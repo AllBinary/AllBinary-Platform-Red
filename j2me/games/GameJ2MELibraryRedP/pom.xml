@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMRed</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMRed</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryRedM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryRedM</module>
+        <!--
+        <module>../../../../working_thirdpartyred/security/BouncyCastleDESJavaLibraryRedM</module>
+        <module>../../../../working_thirdpartyred/communication/XmlRpc/XmlRpcJavaLibraryRedM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryRedM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryRedM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryRedM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryRedM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryRedM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryRedM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryRedM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryRedM</module>
+
+        <module>../../DebugJavaLibraryRedM</module>             
+        <module>../../ResourceLibraryRedM</module>
+        <module>../../ResourceJ2MEJavaLibraryRedM</module>
+        <!--<module>../../AndroidResourceLibraryRedM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryRedM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryRedM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryRedM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryRedM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryRedM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryRedM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryRedM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryRedM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryRedM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryRedM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryRedM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryRedM</module>
+
+        <module>../../games/GameInputLibraryRedM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryRedM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryRedM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryRedM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryRedM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryRedM</module>   
+        <module>../../games/GameConfigurationJavaLibraryRedM</module>
+
+        <module>../../games/GameIntermissionLibraryRedM</module>
+
+        <module>../../GroupLibraryRedM</module>
+
+        <module>../../input/NoSensorJavaLibraryRedM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryRedM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryRedM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryRedM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryRedM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryRedM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryRedM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryRedM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryRedM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryRedM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryRedM</module>
+        <module>../../input/MotionGestureJavaLibraryRedM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryRedM</module>
+
+        <module>../../games/GameInputPersistanceLibraryRedM</module>
+        <module>../../games/GameInputNoPersistanceLibraryRedM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryRedM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryRedM</module>
+        <module>../../input/NoGyroSensorJavaLibraryRedM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryRedM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryRedM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryRedM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryRedM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryRedM</module>
+        <module>../../media/sound/SoundJ2MELibraryRedM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryRedM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryRedM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryRedM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryRedM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryRedM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryRedM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryRedM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryRedM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryRedM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryRedM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryRedM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryRedM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryRedM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryRedM</module>
+        <module>../../games/GameResourceJavaLibraryRedM</module>
+        <module>../../games/GameSoundsJavaLibraryRedM</module>
+
+        <module>../../input/TouchInputLibraryRedP</module>
+
+        <module>../../media/MediaDataRedM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryRedM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryRedM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryRedM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryRedM</module>
+
+        <module>../../FullScreenNoneJavaLibraryRedM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryRedM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryRedM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryRedM</module>
+
+        <module>../../lib/TrigJ2MELibraryRedM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryRedM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryRedM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryRedM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryRedM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryRedM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryRedM</module>
+
+        <module>../GameNotificationJavaLibraryRedM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryRedM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryRedM</module>
+        <module>../SWTJavaLibraryRedM</module>
+        <module>../GameJ2MELibraryRedM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPORedM</module>
+        -->
+    
+    </modules>
+
+</project>
+

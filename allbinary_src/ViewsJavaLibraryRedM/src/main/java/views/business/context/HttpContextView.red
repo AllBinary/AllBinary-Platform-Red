@@ -1,0 +1,114 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage views.business.context
+; jclass HttpContextView extends HttpComponentView
+; jfield HttpContextView logUtil commonStrings
+HttpContextView__sinit: 0.0
+HttpContextView__clinit: func [] [
+    if (not (HttpContextView__sinit == 0.0)) [
+        return 0.0
+    ]
+    HttpContextView__sinit: 1.0
+    (HttpComponentView__clinit)
+    return 0.0
+    0.0
+]
+HttpContextView__initFields: func [l_this] [
+    (HttpContextView__uset_logUtil l_this (LogUtil__s_getInstance_0))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (HttpContextView__uset_commonStrings l_this (CommonStrings__s_getInstance_0))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return 0.0
+    0.0
+]
+HttpContextView__init_1: func [l_this l_p_transformInfoInterface /local l_l_transformInfoInterface] [
+    l_l_transformInfoInterface: 0.0
+    l_l_transformInfoInterface: l_p_transformInfoInterface
+    (HttpComponentView__init_1 l_this l_l_transformInfoInterface)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (HttpContextView__initFields l_this)
+    if ((jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))) <> 0.0) [
+        (jm_putF_3__hSOS (HttpContextView__uget_logUtil l_this) (jr_concat (jr_str (jr_lit "jls_e4f46b16719eda3a")) (jm_getName_0 l_l_transformInfoInterface)) l_this (jgetf_CONSTRUCTOR (HttpContextView__uget_commonStrings l_this)))
+        if (not (jexc == 0.0)) [
+            return 0.0
+        ]
+    ]
+    (jm_setTransformDocumentInterface_1__hU l_this (TransformHttpRequestDocumentFactory__s_getInstance_2__hUU (jm_getPageContext_0 l_this) (jm_getWeblisketSession_0 l_this)))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return 0.0
+    0.0
+]
+HttpContextView__new_1: func [l_p_transformInfoInterface /local l_this] [
+    l_this: 0.0
+    (HttpContextView__clinit)
+    l_this: (jnew jcid_HttpContextView jsize_HttpContextView)
+    (HttpContextView__init_1 l_this l_p_transformInfoInterface)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return l_this
+    0.0
+]
+HttpContextView__m_view_0: func [l_this /local l_l_success l_l_result l_l_e] [
+    l_l_success: 0.0 l_l_result: 0.0 l_l_e: 0.0
+    forever [
+        (jm_toXmlDoc_0 l_this)
+        if (not (jexc == 0.0)) [
+            break
+        ]
+        l_l_success: (XmlDocumentHelper__s_toString_1__hU (jm_getDoc_0 l_this))
+        if (not (jexc == 0.0)) [
+            break
+        ]
+        l_l_result: (jm_translate_1__hS (ContextTransformer__new_2 (HttpContextView__uget_abeClientInformation l_this) (jm_getTransformInfoInterface_0 l_this)) l_l_success)
+        if (not (jexc == 0.0)) [
+            break
+        ]
+        return l_l_result
+        break
+    ]
+    if (all [(not (jexc == 0.0)) ((jr_catch jcid_Exception) <> 0.0)]) [
+        l_l_e: jexc
+        jexc: 0.0
+        if ((jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEWERROR (LogConfigTypeFactory__s_getInstance_0))) <> 0.0) [
+            (jm_put_4__hSOSU (HttpContextView__uget_logUtil l_this) (jgetf_EXCEPTION (HttpContextView__uget_commonStrings l_this)) l_this (jr_str (jr_lit "jls_ff60c592e56c3339")) l_l_e)
+            if (not (jexc == 0.0)) [
+                return 0.0
+            ]
+        ]
+        (jthrow l_l_e)
+        if (not (jexc == 0.0)) [
+            return 0.0
+        ]
+    ]
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return 0.0
+    0.0
+]
+; The String literals (UTF-16 code units) of this file
+put jlsc "jls_e4f46b16719eda3a" [86 105 101 119 32 78 97 109 101 58 32]
+put jlsc "jls_ff60c592e56c3339" [118 105 101 119]
+

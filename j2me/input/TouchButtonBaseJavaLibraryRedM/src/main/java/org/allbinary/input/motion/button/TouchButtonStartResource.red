@@ -1,0 +1,74 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.input.motion.button
+; jclass TouchButtonStartResource extends TouchButtonResource
+TouchButtonStartResource__sinit: 0.0
+TouchButtonStartResource__sv_instance: 0.0
+TouchButtonStartResource__sget_instance: func [] [
+    (TouchButtonStartResource__clinit)
+    return TouchButtonStartResource__sv_instance
+    0.0
+]
+TouchButtonStartResource__sset_instance: func [l_v] [
+    (TouchButtonStartResource__clinit)
+    TouchButtonStartResource__sv_instance: l_v
+    return l_v
+    0.0
+]
+TouchButtonStartResource__clinit: func [] [
+    if (not (TouchButtonStartResource__sinit == 0.0)) [
+        return 0.0
+    ]
+    TouchButtonStartResource__sinit: 1.0
+    (TouchButtonResource__clinit)
+    TouchButtonStartResource__sv_instance: (TouchButtonStartResource__new_0)
+    return 0.0
+    0.0
+]
+TouchButtonStartResource__initFields: func [l_this] [
+    return 0.0
+    0.0
+]
+TouchButtonStartResource__s_getInstance_0: func [] [
+    (TouchButtonStartResource__clinit)
+    return (TouchButtonStartResource__sget_instance)
+    return 0.0
+    0.0
+]
+TouchButtonStartResource__init_0: func [l_this] [
+    (TouchButtonResource__init_2 l_this (jr_str (jr_lit "jls_749bcc95e4a0b809")) (jr_str (jr_lit "jls_6b456b2de18e4e1b")))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (TouchButtonStartResource__initFields l_this)
+    return 0.0
+    0.0
+]
+TouchButtonStartResource__new_0: func [/local l_this] [
+    l_this: 0.0
+    (TouchButtonStartResource__clinit)
+    l_this: (jnew jcid_TouchButtonStartResource jsize_TouchButtonStartResource)
+    (TouchButtonStartResource__init_0 l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return l_this
+    0.0
+]
+; The String literals (UTF-16 code units) of this file
+put jlsc "jls_749bcc95e4a0b809" [47 116 111 117 99 104 95 98 117 116 116 111 110 95 115 116 97 114 116 95 54 52 95 98 121 95 54 52 46 112 110 103]
+put jlsc "jls_6b456b2de18e4e1b" [47 116 111 117 99 104 95 98 117 116 116 111 110 95 115 116 97 114 116 95 104 105 110 116 95 54 52 95 98 121 95 54 52 46 112 110 103]
+

@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPRed</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPRed</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryRedP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryRedM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryRedM</module>        
+
+        <module>../data/DataTableInterfacesRedM</module>
+        
+        <module>../QueueJavaLibraryRedM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryRedM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryRedM</module>
+
+        <module>../JavaUtilLibraryRedM</module>
+        <module>../NullInitInfoJavaLibraryRedM</module>        
+        <module>../InitInfoJavaLibraryRedM</module>
+        <module>../PreLoaderHttpJavaLibraryRedM</module>
+        
+        <module>../TagsBaseJavaLibraryRedM</module>
+        <module>../CustomLoaderJavaLibraryRedM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryRedM</module>
+        <module>../logic/data/file/FileJavaLibraryRedM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryRedM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryRedM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryRedM</module>
+
+        <module>../VisualStyleJavaLibraryRedM</module>
+
+        <module>../ConfigurationJavaLibraryRedM</module>
+
+        <module>../VisualTransformBaseJavaLibraryRedM</module>
+
+        <module>../CategoryBaseJavaLibraryRedM</module>
+        <module>../CategoryJavaLibraryRedM</module>
+
+        <module>../UserJavaLibraryRedM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryRedM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryRedM</module>
+        <module>../PaymentGatewayJavaLibraryRedM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryRedM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryRedM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryRedM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryRedM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryRedM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryRedM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryRedM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryRedM</module>
+        <module>../data/EntityVisualTransformJavaLibraryRedM</module>
+        <module>../data/EntityUserJavaLibraryRedM</module>
+        <module>../data/EntityWorkflowJavaLibraryRedM</module>
+
+        <module>../SMTPConfigurationJavaLibraryRedM</module>
+        <module>../SMTPBaseJavaLibraryRedM</module>
+
+        <module>../VisualTransformJavaLibraryRedM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryRedM</module>
+        <module>../GatewayJavaLibraryRedM</module>
+        
+        <module>../WorkflowBaseJavaLibraryRedM</module>
+        <module>../WorkflowJavaLibraryRedM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryRedM</module>
+        <module>../BlisketPreVOJavaLibraryRedM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryRedM</module>
+
+        <module>../UserCommerceJavaLibraryRedM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryRedM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryRedM</module>
+        <module>../BlisketBaseJavaLibraryRedM</module>
+
+        <module>../logging/LoggingGAEAllRedM</module>
+        <module>../BlisketJavaLibraryRedM</module>
+        
+    </modules>
+
+</project>
+

@@ -1,0 +1,83 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.media.graphics.geography.map.racetrack.threed
+; jclass AllBinaryThreedTiledLayerFactory extends Object
+AllBinaryThreedTiledLayerFactory__sinit: 0.0
+AllBinaryThreedTiledLayerFactory__sv_instance: 0.0
+AllBinaryThreedTiledLayerFactory__sget_instance: func [] [
+    (AllBinaryThreedTiledLayerFactory__clinit)
+    return AllBinaryThreedTiledLayerFactory__sv_instance
+    0.0
+]
+AllBinaryThreedTiledLayerFactory__sset_instance: func [l_v] [
+    (AllBinaryThreedTiledLayerFactory__clinit)
+    AllBinaryThreedTiledLayerFactory__sv_instance: l_v
+    return l_v
+    0.0
+]
+AllBinaryThreedTiledLayerFactory__clinit: func [] [
+    if (not (AllBinaryThreedTiledLayerFactory__sinit == 0.0)) [
+        return 0.0
+    ]
+    AllBinaryThreedTiledLayerFactory__sinit: 1.0
+    (Object__clinit)
+    AllBinaryThreedTiledLayerFactory__sv_instance: (AllBinaryThreedTiledLayerFactory__new_0)
+    return 0.0
+    0.0
+]
+AllBinaryThreedTiledLayerFactory__initFields: func [l_this] [
+    return 0.0
+    0.0
+]
+AllBinaryThreedTiledLayerFactory__init_0: func [l_this] [
+    (Object__init_0 l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return (AllBinaryThreedTiledLayerFactory__initFields l_this)
+    0.0
+]
+AllBinaryThreedTiledLayerFactory__new_0: func [/local l_this] [
+    l_this: 0.0
+    (AllBinaryThreedTiledLayerFactory__clinit)
+    l_this: (jnew jcid_AllBinaryThreedTiledLayerFactory jsize_AllBinaryThreedTiledLayerFactory)
+    (AllBinaryThreedTiledLayerFactory__init_0 l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return l_this
+    0.0
+]
+AllBinaryThreedTiledLayerFactory__s_getInstance_0: func [] [
+    (AllBinaryThreedTiledLayerFactory__clinit)
+    return (AllBinaryThreedTiledLayerFactory__sget_instance)
+    return 0.0
+    0.0
+]
+AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO: func [l_this l_p_raceTrackInfo l_p_raceTrackData /local l_l_raceTrackInfo l_l_raceTrackData] [
+    l_l_raceTrackInfo: 0.0 l_l_raceTrackData: 0.0
+    l_l_raceTrackInfo: l_p_raceTrackInfo
+    l_l_raceTrackData: l_p_raceTrackData
+    (jthrow (Exception__new_1 (jr_str (jr_lit "jls_f5557e83150e26c9"))))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return 0.0
+    0.0
+]
+; The String literals (UTF-16 code units) of this file
+put jlsc "jls_f5557e83150e26c9" [78 111 32 84 104 114 101 101 100]
+

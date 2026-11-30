@@ -1,0 +1,80 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.logic.communication.smtp.configuration.user.event
+; jclass UserEmailEventListenerFactory extends Object
+UserEmailEventListenerFactory__sinit: 0.0
+UserEmailEventListenerFactory__clinit: func [] [
+    if (not (UserEmailEventListenerFactory__sinit == 0.0)) [
+        return 0.0
+    ]
+    UserEmailEventListenerFactory__sinit: 1.0
+    (Object__clinit)
+    return 0.0
+    0.0
+]
+UserEmailEventListenerFactory__initFields: func [l_this] [
+    return 0.0
+    0.0
+]
+UserEmailEventListenerFactory__init_0: func [l_this] [
+    (Object__init_0 l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (UserEmailEventListenerFactory__initFields l_this)
+    return 0.0
+    0.0
+]
+UserEmailEventListenerFactory__new_0: func [/local l_this] [
+    l_this: 0.0
+    (UserEmailEventListenerFactory__clinit)
+    l_this: (jnew jcid_UserEmailEventListenerFactory jsize_UserEmailEventListenerFactory)
+    (UserEmailEventListenerFactory__init_0 l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return l_this
+    0.0
+]
+UserEmailEventListenerFactory__s_getInstance_3__pOOO: func [l_p_abeClientInformation l_p_userEmailEventConfigurationInterface l_p_userInterface /local l_l_abeClientInformation l_l_userEmailEventConfigurationInterface l_l_userInterface l_l_params l_l_classes] [
+    l_l_abeClientInformation: 0.0 l_l_userEmailEventConfigurationInterface: 0.0 l_l_userInterface: 0.0 l_l_params: 0.0 l_l_classes: 0.0
+    (UserEmailEventListenerFactory__clinit)
+    l_l_abeClientInformation: l_p_abeClientInformation
+    l_l_userEmailEventConfigurationInterface: l_p_userEmailEventConfigurationInterface
+    l_l_userInterface: l_p_userInterface
+    l_l_params: (jr_newArray 1.0)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    l_l_classes: (jr_newArray 1.0)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jr_aset l_l_classes 0.0 (jr_str (jr_lit "jls_9cbec3dfeb9130fe")))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jr_aset l_l_params 0.0 l_l_userInterface)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return (jm_getInstance_4__hOSAA (AbeFactory__s_getInstance_0) l_l_abeClientInformation (jm_getEventListenerClassPath_0 l_l_userEmailEventConfigurationInterface) l_l_classes l_l_params)
+    return 0.0
+    0.0
+]
+; The String literals (UTF-16 code units) of this file
+put jlsc "jls_9cbec3dfeb9130fe" [85 115 101 114 73 110 116 101 114 102 97 99 101]
+

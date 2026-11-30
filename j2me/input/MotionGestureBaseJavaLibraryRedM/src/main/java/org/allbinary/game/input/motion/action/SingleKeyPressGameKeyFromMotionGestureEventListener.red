@@ -1,0 +1,101 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.game.input.motion.action
+; jclass SingleKeyPressGameKeyFromMotionGestureEventListener extends CompleteMotionGestureInputEventListener
+; jfield SingleKeyPressGameKeyFromMotionGestureEventListener logUtil
+SingleKeyPressGameKeyFromMotionGestureEventListener__sinit: 0.0
+SingleKeyPressGameKeyFromMotionGestureEventListener__clinit: func [] [
+    if (not (SingleKeyPressGameKeyFromMotionGestureEventListener__sinit == 0.0)) [
+        return 0.0
+    ]
+    SingleKeyPressGameKeyFromMotionGestureEventListener__sinit: 1.0
+    (CompleteMotionGestureInputEventListener__clinit)
+    return 0.0
+    0.0
+]
+SingleKeyPressGameKeyFromMotionGestureEventListener__initFields: func [l_this] [
+    (SingleKeyPressGameKeyFromMotionGestureEventListener__uset_logUtil l_this (LogUtil__s_getInstance_0))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return 0.0
+    0.0
+]
+SingleKeyPressGameKeyFromMotionGestureEventListener__init_0: func [l_this] [
+    (CompleteMotionGestureInputEventListener__init_0 l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return (SingleKeyPressGameKeyFromMotionGestureEventListener__initFields l_this)
+    0.0
+]
+SingleKeyPressGameKeyFromMotionGestureEventListener__new_0: func [/local l_this] [
+    l_this: 0.0
+    (SingleKeyPressGameKeyFromMotionGestureEventListener__clinit)
+    l_this: (jnew jcid_SingleKeyPressGameKeyFromMotionGestureEventListener jsize_SingleKeyPressGameKeyFromMotionGestureEventListener)
+    (SingleKeyPressGameKeyFromMotionGestureEventListener__init_0 l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return l_this
+    0.0
+]
+SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+    l_l_eventObject: 0.0
+    l_l_eventObject: l_p_eventObject
+    (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return 0.0
+    0.0
+]
+SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO: func [l_this l_p_completeMotionGestureInputEvent /local l_l_completeMotionGestureInputEvent l_l_gameKeyCompleteMotionGestureInputEvent l_l_gameKeyEvent l_l_e l_l_commonStrings] [
+    l_l_completeMotionGestureInputEvent: 0.0 l_l_gameKeyCompleteMotionGestureInputEvent: 0.0 l_l_gameKeyEvent: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
+    l_l_completeMotionGestureInputEvent: l_p_completeMotionGestureInputEvent
+    forever [
+        l_l_gameKeyCompleteMotionGestureInputEvent: l_l_completeMotionGestureInputEvent
+        l_l_gameKeyEvent: (jm_getGameKeyEvent_0 l_l_gameKeyCompleteMotionGestureInputEvent)
+        if (not (jexc == 0.0)) [
+            break
+        ]
+        (jm_fireEvent_1__hO (PressGameKeyEventHandler__s_getInstance_0) l_l_gameKeyEvent)
+        if (not (jexc == 0.0)) [
+            break
+        ]
+        break
+    ]
+    if (all [(not (jexc == 0.0)) ((jr_catch jcid_Exception) <> 0.0)]) [
+        l_l_e: jexc
+        jexc: 0.0
+        l_l_commonStrings: (CommonStrings__s_getInstance_0)
+        if (not (jexc == 0.0)) [
+            return 0.0
+        ]
+        (jm_put_4__hSOSU (SingleKeyPressGameKeyFromMotionGestureEventListener__uget_logUtil l_this) (jgetf_EXCEPTION l_l_commonStrings) l_this (jr_str (jr_lit "jls_0dc656ae0e2d8f4c")) l_l_e)
+        if (not (jexc == 0.0)) [
+            return 0.0
+        ]
+    ]
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return 0.0
+    0.0
+]
+; The String literals (UTF-16 code units) of this file
+put jlsc "jls_0dc656ae0e2d8f4c" [111 110 67 111 109 112 108 101 116 101 77 111 116 105 111 110 71 101 115 116 117 114 101 73 110 112 117 116 69 118 101 110 116]
+

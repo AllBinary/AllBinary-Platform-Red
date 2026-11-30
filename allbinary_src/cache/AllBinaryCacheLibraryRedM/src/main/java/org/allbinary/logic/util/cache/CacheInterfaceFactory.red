@@ -1,0 +1,66 @@
+;
+; * 
+; * AllBinary Open License Version 1 
+; * Copyright (c) 2007 AllBinary 
+; *  
+; * By agreeing to this license you and any business entity you represent are 
+; * legally bound to the AllBinary Open License Version 1 legal agreement. 
+; *  
+; * You may obtain the AllBinary Open License Version 1 legal agreement from 
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+; *  
+; * Created By: Travis Berthelot 
+; *   
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.logic.util.cache
+; jclass CacheInterfaceFactory extends Object
+CacheInterfaceFactory__sinit: 0.0
+CacheInterfaceFactory__clinit: func [] [
+    if (not (CacheInterfaceFactory__sinit == 0.0)) [
+        return 0.0
+    ]
+    CacheInterfaceFactory__sinit: 1.0
+    (Object__clinit)
+    return 0.0
+    0.0
+]
+CacheInterfaceFactory__initFields: func [l_this] [
+    return 0.0
+    0.0
+]
+CacheInterfaceFactory__init_0: func [l_this] [
+    (Object__init_0 l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (CacheInterfaceFactory__initFields l_this)
+    return 0.0
+    0.0
+]
+CacheInterfaceFactory__new_0: func [/local l_this] [
+    l_this: 0.0
+    (CacheInterfaceFactory__clinit)
+    l_this: (jnew jcid_CacheInterfaceFactory jsize_CacheInterfaceFactory)
+    (CacheInterfaceFactory__init_0 l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return l_this
+    0.0
+]
+CacheInterfaceFactory__s_getInstance_2__pOO: func [l_p_cacheType l_p_cachePolicy /local l_l_cacheType l_l_cachePolicy] [
+    l_l_cacheType: 0.0 l_l_cachePolicy: 0.0
+    (CacheInterfaceFactory__clinit)
+    l_l_cacheType: l_p_cacheType
+    l_l_cachePolicy: l_p_cachePolicy
+    (jthrow (Exception__new_1 (jr_concat (jr_str (jr_lit "jls_e6bc6fd8a34a16ae")) (jm_toString_0 l_l_cacheType))))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return 0.0
+    0.0
+]
+; The String literals (UTF-16 code units) of this file
+put jlsc "jls_e6bc6fd8a34a16ae" [78 111 32 115 117 99 104 32]
+

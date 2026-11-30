@@ -1,0 +1,61 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.logic.communication.http.file.upload
+; jclass AbFileUpload extends FileUpload
+AbFileUpload__sinit: 0.0
+AbFileUpload__clinit: func [] [
+    if (not (AbFileUpload__sinit == 0.0)) [
+        return 0.0
+    ]
+    AbFileUpload__sinit: 1.0
+    (FileUpload__clinit)
+    return 0.0
+    0.0
+]
+AbFileUpload__initFields: func [l_this] [
+    return 0.0
+    0.0
+]
+AbFileUpload__init_1: func [l_this l_p_fileItemFactory /local l_l_fileItemFactory] [
+    l_l_fileItemFactory: 0.0
+    l_l_fileItemFactory: l_p_fileItemFactory
+    (FileUpload__init_1 l_this l_l_fileItemFactory)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (AbFileUpload__initFields l_this)
+    return 0.0
+    0.0
+]
+AbFileUpload__new_1: func [l_p_fileItemFactory /local l_this] [
+    l_this: 0.0
+    (AbFileUpload__clinit)
+    l_this: (jnew jcid_AbFileUpload jsize_AbFileUpload)
+    (AbFileUpload__init_1 l_this l_p_fileItemFactory)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return l_this
+    0.0
+]
+AbFileUpload__m_getItemIterator_1__pO: func [l_this l_p_request /local l_l_request] [
+    l_l_request: 0.0
+    l_l_request: l_p_request
+    return (FileUpload__m_getItemIterator_1__hO l_this (ServletRequestContext__new_1 l_l_request))
+    return 0.0
+    0.0
+]
+

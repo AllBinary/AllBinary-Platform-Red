@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMRed</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMRed</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryRedM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryRedM</module>
+
+        <module>../../../physics/MovementJavaLibraryRedM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryRedM</module>
+        <module>../../games/PickupGameJavaLibraryRedM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryRedM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryRedM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryRedM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryRedM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryRedM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryRedM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryRedM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryRedM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryRedM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryRedM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryRedM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryRedM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryRedM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryRedM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryRedM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryRedM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryRedM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryRedM</module>
+        <module>../../games/CollisionLibraryRedM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryRedM</module>
+
+        <module>../../games/PickupLayerJavaLibraryRedM</module>
+
+        <module>../../games/DamageGameJavaLibraryRedM</module>
+        <module>../../games/DropJavaLibraryRedM</module>
+        <module>../../games/WeaponLayerJavaLibraryRedM</module>
+
+        <module>../../games/CombatGameJavaLibraryRedM</module>
+        <module>../../games/LifeJavaLibraryRedM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryRedM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryRedM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryRedM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryRedM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryRedM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryRedM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryRedM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryRedM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackRedP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workred/j2me/games/strategy/rts/RTSGameJavaLibraryRedP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryRedP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryRedM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryRedM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryRedM</module>
+
+        <module>../../input/TrackingEventJavaLibraryRedM</module>
+        <module>../../../game/behavior/BehaviorLibraryRedP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryRedP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryRedM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryRedM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryRedM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryRedM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

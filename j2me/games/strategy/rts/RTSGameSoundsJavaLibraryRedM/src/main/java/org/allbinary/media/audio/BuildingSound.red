@@ -1,0 +1,72 @@
+;
+; * 
+; * AllBinary Open License Version 1 
+; * Copyright (c) 2002 AllBinary 
+; *  
+; * By agreeing to this license you and any business entity you represent are 
+; * legally bound to the AllBinary Open License Version 1 legal agreement. 
+; *  
+; * You may obtain the AllBinary Open License Version 1 legal agreement from 
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+; *  
+; * Created By: Travis Berthelot  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.media.audio
+; jclass BuildingSound extends CompositeSound
+BuildingSound__sinit: 0.0
+BuildingSound__sv_soundInterface: 0.0
+BuildingSound__sget_soundInterface: func [] [
+    (BuildingSound__clinit)
+    return BuildingSound__sv_soundInterface
+    0.0
+]
+BuildingSound__sset_soundInterface: func [l_v] [
+    (BuildingSound__clinit)
+    BuildingSound__sv_soundInterface: l_v
+    return l_v
+    0.0
+]
+BuildingSound__clinit: func [] [
+    if (not (BuildingSound__sinit == 0.0)) [
+        return 0.0
+    ]
+    BuildingSound__sinit: 1.0
+    (CompositeSound__clinit)
+    BuildingSound__sv_soundInterface: (BuildingSound__new_0)
+    return 0.0
+    0.0
+]
+BuildingSound__initFields: func [l_this] [
+    return 0.0
+    0.0
+]
+BuildingSound__init_0: func [l_this] [
+    (CompositeSound__init_1 l_this (jr_str (jr_lit "jls_af29b959e103fa0a")))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (BuildingSound__initFields l_this)
+    return 0.0
+    0.0
+]
+BuildingSound__new_0: func [/local l_this] [
+    l_this: 0.0
+    (BuildingSound__clinit)
+    l_this: (jnew jcid_BuildingSound jsize_BuildingSound)
+    (BuildingSound__init_0 l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return l_this
+    0.0
+]
+BuildingSound__s_getInstance_0: func [] [
+    (BuildingSound__clinit)
+    return (BuildingSound__sget_soundInterface)
+    return 0.0
+    0.0
+]
+; The String literals (UTF-16 code units) of this file
+put jlsc "jls_af29b959e103fa0a" [114 101 115 111 117 114 99 101 58 47 119 97 118 47 98 117 105 108 100 105 110 103 46 119 97 118]
+

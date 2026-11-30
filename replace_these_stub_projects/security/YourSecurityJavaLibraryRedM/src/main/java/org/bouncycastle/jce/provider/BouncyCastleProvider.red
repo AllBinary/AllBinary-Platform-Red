@@ -1,0 +1,74 @@
+; Generated Code Do Not Modify
+; jpackage org.bouncycastle.jce.provider
+; jclass BouncyCastleProvider extends Provider
+BouncyCastleProvider__sinit: 0.0
+BouncyCastleProvider__sv_info: 0.0
+BouncyCastleProvider__sget_info: func [] [
+    (BouncyCastleProvider__clinit)
+    return BouncyCastleProvider__sv_info
+    0.0
+]
+BouncyCastleProvider__sset_info: func [l_v] [
+    (BouncyCastleProvider__clinit)
+    BouncyCastleProvider__sv_info: l_v
+    return l_v
+    0.0
+]
+BouncyCastleProvider__sv_PROVIDER_NAME: 0.0
+BouncyCastleProvider__sget_PROVIDER_NAME: func [] [
+    (BouncyCastleProvider__clinit)
+    return BouncyCastleProvider__sv_PROVIDER_NAME
+    0.0
+]
+BouncyCastleProvider__sset_PROVIDER_NAME: func [l_v] [
+    (BouncyCastleProvider__clinit)
+    BouncyCastleProvider__sv_PROVIDER_NAME: l_v
+    return l_v
+    0.0
+]
+BouncyCastleProvider__clinit: func [] [
+    if (not (BouncyCastleProvider__sinit == 0.0)) [
+        return 0.0
+    ]
+    BouncyCastleProvider__sinit: 1.0
+    (Provider__clinit)
+    BouncyCastleProvider__sv_info: (jr_str (jr_lit "jls_07843aca2f2efb12"))
+    BouncyCastleProvider__sv_PROVIDER_NAME: (jr_str (jr_lit "jls_5e728a810da31f59"))
+    return 0.0
+    0.0
+]
+BouncyCastleProvider__initFields: func [l_this] [
+    return 0.0
+    0.0
+]
+BouncyCastleProvider__init_0: func [l_this] [
+    (Provider__init_3 l_this (BouncyCastleProvider__sget_PROVIDER_NAME) 1.41 (BouncyCastleProvider__sget_info))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (BouncyCastleProvider__initFields l_this)
+    return 0.0
+    0.0
+]
+BouncyCastleProvider__new_0: func [/local l_this] [
+    l_this: 0.0
+    (BouncyCastleProvider__clinit)
+    l_this: (jnew jcid_BouncyCastleProvider jsize_BouncyCastleProvider)
+    (BouncyCastleProvider__init_0 l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return l_this
+    0.0
+]
+BouncyCastleProvider__m_setParameter_2__pSO: func [l_this l_p_parameterName l_p_parameter /local l_l_parameterName l_l_parameter] [
+    l_l_parameterName: 0.0 l_l_parameter: 0.0
+    l_l_parameterName: l_p_parameterName
+    l_l_parameter: l_p_parameter
+    return 0.0
+    0.0
+]
+; The String literals (UTF-16 code units) of this file
+put jlsc "jls_07843aca2f2efb12" [66 111 117 110 99 121 67 97 115 116 108 101 32 83 101 99 117 114 105 116 121 32 80 114 111 118 105 100 101 114 32 118 49 46 52 49]
+put jlsc "jls_5e728a810da31f59" [66 67]
+

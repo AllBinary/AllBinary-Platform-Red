@@ -1,0 +1,327 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.input.automation.actions.script.condition
+; jclass TimeIntervalActionScriptConditionJPanel extends JPanel
+; jfield TimeIntervalActionScriptConditionJPanel logUtil commonStrings timeIntervalActionScriptConditionInterface jLabel1 jLabel2 okJButton timeIntervalActionJButton timeIntervalActionJDialog timeIntervalJTextField titleJLabel
+TimeIntervalActionScriptConditionJPanel__sinit: 0.0
+TimeIntervalActionScriptConditionJPanel__clinit: func [] [
+    if (not (TimeIntervalActionScriptConditionJPanel__sinit == 0.0)) [
+        return 0.0
+    ]
+    TimeIntervalActionScriptConditionJPanel__sinit: 1.0
+    (JPanel__clinit)
+    return 0.0
+    0.0
+]
+TimeIntervalActionScriptConditionJPanel__initFields: func [l_this] [
+    (TimeIntervalActionScriptConditionJPanel__uset_logUtil l_this (LogUtil__s_getInstance_0))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (TimeIntervalActionScriptConditionJPanel__uset_commonStrings l_this (CommonStrings__s_getInstance_0))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return 0.0
+    0.0
+]
+TimeIntervalActionScriptConditionJPanel__init_1: func [l_this l_p_timeIntervalActionScriptConditionInterface /local l_l_timeIntervalActionScriptConditionInterface] [
+    l_l_timeIntervalActionScriptConditionInterface: 0.0
+    l_l_timeIntervalActionScriptConditionInterface: l_p_timeIntervalActionScriptConditionInterface
+    (JPanel__init_0 l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (TimeIntervalActionScriptConditionJPanel__initFields l_this)
+    (jm_putF_3__hSOS (TimeIntervalActionScriptConditionJPanel__uget_logUtil l_this) (jgetf_START (TimeIntervalActionScriptConditionJPanel__uget_commonStrings l_this)) l_this (jgetf_CONSTRUCTOR (TimeIntervalActionScriptConditionJPanel__uget_commonStrings l_this)))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_initComponents_0 l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (TimeIntervalActionScriptConditionJPanel__uset_timeIntervalActionScriptConditionInterface l_this l_l_timeIntervalActionScriptConditionInterface)
+    (jm_set_0 l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return 0.0
+    0.0
+]
+TimeIntervalActionScriptConditionJPanel__new_1: func [l_p_timeIntervalActionScriptConditionInterface /local l_this] [
+    l_this: 0.0
+    (TimeIntervalActionScriptConditionJPanel__clinit)
+    l_this: (jnew jcid_TimeIntervalActionScriptConditionJPanel jsize_TimeIntervalActionScriptConditionJPanel)
+    (TimeIntervalActionScriptConditionJPanel__init_1 l_this l_p_timeIntervalActionScriptConditionInterface)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return l_this
+    0.0
+]
+TimeIntervalActionScriptConditionJPanel__m_set_0: func [l_this] [
+    (jm_setText_1__hS (jm_getTimeIntervalJTextField_0 l_this) (jr_strOfLong (jgetf_delay (jm_getTimeDelayHelper_0 (TimeIntervalActionScriptConditionJPanel__uget_timeIntervalActionScriptConditionInterface l_this)))))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_log_0 (TimeIntervalActionScriptConditionJPanel__uget_timeIntervalActionScriptConditionInterface l_this))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return 0.0
+    0.0
+]
+TimeIntervalActionScriptConditionJPanel__m_update_0: func [l_this] [
+    (jsetf_delay (jm_getTimeDelayHelper_0 (TimeIntervalActionScriptConditionJPanel__uget_timeIntervalActionScriptConditionInterface l_this)) (Integer__s_valueOf_1__hU (jm_getText_0 (jm_getTimeIntervalJTextField_0 l_this))))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_log_0 (TimeIntervalActionScriptConditionJPanel__uget_timeIntervalActionScriptConditionInterface l_this))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return 0.0
+    0.0
+]
+TimeIntervalActionScriptConditionJPanel__m_getTimeIntervalJTextField_0: func [l_this] [
+    return (TimeIntervalActionScriptConditionJPanel__uget_timeIntervalJTextField l_this)
+    return 0.0
+    0.0
+]
+TimeIntervalActionScriptConditionJPanel__m_setTimeIntervalJTextField_1__pO: func [l_this l_p_timeIntervalJTextField /local l_l_timeIntervalJTextField] [
+    l_l_timeIntervalJTextField: 0.0
+    l_l_timeIntervalJTextField: l_p_timeIntervalJTextField
+    (TimeIntervalActionScriptConditionJPanel__uset_timeIntervalJTextField l_this l_l_timeIntervalJTextField)
+    return 0.0
+    0.0
+]
+TimeIntervalActionScriptConditionJPanel__m_getTimeIntervalActionJDialog_0: func [l_this] [
+    return (TimeIntervalActionScriptConditionJPanel__uget_timeIntervalActionJDialog l_this)
+    return 0.0
+    0.0
+]
+TimeIntervalActionScriptConditionJPanel__m_setTimeIntervalActionJDialog_1__pO: func [l_this l_p_timeIntervalActionJDialog /local l_l_timeIntervalActionJDialog] [
+    l_l_timeIntervalActionJDialog: 0.0
+    l_l_timeIntervalActionJDialog: l_p_timeIntervalActionJDialog
+    (TimeIntervalActionScriptConditionJPanel__uset_timeIntervalActionJDialog l_this l_l_timeIntervalActionJDialog)
+    return 0.0
+    0.0
+]
+TimeIntervalActionScriptConditionJPanel__m_initComponents_0: func [l_this /local l_l_timeIntervalActionJDialogLayout l_l_layout] [
+    l_l_timeIntervalActionJDialogLayout: 0.0 l_l_layout: 0.0
+    (TimeIntervalActionScriptConditionJPanel__uset_timeIntervalActionJDialog l_this (JDialog__new_0))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (TimeIntervalActionScriptConditionJPanel__uset_titleJLabel l_this (JLabel__new_0))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (TimeIntervalActionScriptConditionJPanel__uset_okJButton l_this (JButton__new_0))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (TimeIntervalActionScriptConditionJPanel__uset_jLabel2 l_this (JLabel__new_0))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (TimeIntervalActionScriptConditionJPanel__uset_timeIntervalJTextField l_this (JTextField__new_0))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (TimeIntervalActionScriptConditionJPanel__uset_timeIntervalActionJButton l_this (JButton__new_0))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (TimeIntervalActionScriptConditionJPanel__uset_jLabel1 l_this (JLabel__new_0))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_setMinimumSize_1__hO (TimeIntervalActionScriptConditionJPanel__uget_timeIntervalActionJDialog l_this) (Dimension__new_2 250.0 150.0))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_setText_1__hS (TimeIntervalActionScriptConditionJPanel__uget_titleJLabel l_this) (jr_str (jr_lit "jls_1c929cb19e1f76e7")))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_setText_1__hS (TimeIntervalActionScriptConditionJPanel__uget_okJButton l_this) (jr_str (jr_lit "jls_96a8ad6328eb7070")))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_addActionListener_1__hO (TimeIntervalActionScriptConditionJPanel__uget_okJButton l_this) (TimeIntervalActionScriptConditionJPanel_1__new_1 l_this))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_setText_1__hS (TimeIntervalActionScriptConditionJPanel__uget_jLabel2 l_this) (jr_str (jr_lit "jls_8ef2f0bab495ff65")))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    l_l_timeIntervalActionJDialogLayout: (GroupLayout__new_1 (jm_getContentPane_0 (TimeIntervalActionScriptConditionJPanel__uget_timeIntervalActionJDialog l_this)))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_setLayout_1__hO (jm_getContentPane_0 (TimeIntervalActionScriptConditionJPanel__uget_timeIntervalActionJDialog l_this)) l_l_timeIntervalActionJDialogLayout)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_setHorizontalGroup_1__hU l_l_timeIntervalActionJDialogLayout (jm_addGroup_1__hU (jm_createParallelGroup_1__hU l_l_timeIntervalActionJDialogLayout (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_2__hII (jm_addGroup_1__hU (jm_createSequentialGroup_0 l_l_timeIntervalActionJDialogLayout) (jm_addGroup_2__hUU (jm_addGroup_2__hUU (jm_createParallelGroup_1__hU l_l_timeIntervalActionJDialogLayout (jgetf_TRAILING (GroupLayout__sget_Alignment))) (jgetf_LEADING (GroupLayout__sget_Alignment)) (jm_addComponent_1__hO (jm_addGap_3__hIII (jm_createSequentialGroup_0 l_l_timeIntervalActionJDialogLayout) 82.0 82.0 82.0) (TimeIntervalActionScriptConditionJPanel__uget_okJButton l_this))) (jgetf_LEADING (GroupLayout__sget_Alignment)) (jm_addGroup_1__hU (jm_addGap_3__hIII (jm_createSequentialGroup_0 l_l_timeIntervalActionJDialogLayout) 32.0 32.0 32.0) (jm_addComponent_1__hO (jm_addGroup_1__hU (jm_createParallelGroup_1__hU l_l_timeIntervalActionJDialogLayout (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_4__hOUII (jm_addGap_3__hIII (jm_addComponent_1__hO (jm_createSequentialGroup_0 l_l_timeIntervalActionJDialogLayout) (TimeIntervalActionScriptConditionJPanel__uget_jLabel2 l_this)) 16.0 16.0 16.0) (TimeIntervalActionScriptConditionJPanel__uget_timeIntervalJTextField l_this) (GroupLayout__sget_DEFAULT_SIZE) 85.0 (Short__sget_MAX_VALUE))) (TimeIntervalActionScriptConditionJPanel__uget_titleJLabel l_this))))) 36.0 (Short__sget_MAX_VALUE))))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_setVerticalGroup_1__hU l_l_timeIntervalActionJDialogLayout (jm_addGroup_1__hU (jm_createParallelGroup_1__hU l_l_timeIntervalActionJDialogLayout (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_0 (jm_addComponent_1__hO (jm_addGap_3__hIII (jm_addGroup_1__hU (jm_addGap_3__hIII (jm_addComponent_1__hO (jm_addContainerGap_0 (jm_createSequentialGroup_0 l_l_timeIntervalActionJDialogLayout)) (TimeIntervalActionScriptConditionJPanel__uget_titleJLabel l_this)) 20.0 20.0 20.0) (jm_addComponent_4__hOUUU (jm_addComponent_1__hO (jm_createParallelGroup_1__hU l_l_timeIntervalActionJDialogLayout (jgetf_BASELINE (GroupLayout__sget_Alignment))) (TimeIntervalActionScriptConditionJPanel__uget_jLabel2 l_this)) (TimeIntervalActionScriptConditionJPanel__uget_timeIntervalJTextField l_this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) 15.0 15.0 15.0) (TimeIntervalActionScriptConditionJPanel__uget_okJButton l_this)))))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (TimeIntervalActionScriptConditionJPanel__u_setMinimumSize_1__hO l_this (Dimension__new_2 100.0 0.0))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_setText_1__hS (TimeIntervalActionScriptConditionJPanel__uget_timeIntervalActionJButton l_this) (jr_str (jr_lit "jls_f525d889371896f4")))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_addActionListener_1__hO (TimeIntervalActionScriptConditionJPanel__uget_timeIntervalActionJButton l_this) (TimeIntervalActionScriptConditionJPanel_2__new_1 l_this))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_setText_1__hS (TimeIntervalActionScriptConditionJPanel__uget_jLabel1 l_this) (jr_str (jr_lit "jls_8ffd8a72a7ecddac")))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    l_l_layout: (GroupLayout__new_1 l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_setLayout_1__hO l_this l_l_layout)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_setHorizontalGroup_1__hU l_l_layout (jm_addGroup_1__hU (jm_createParallelGroup_1__hU l_l_layout (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO (jm_addPreferredGap_3__hUUI (jm_addComponent_1__hO (jm_createSequentialGroup_0 l_l_layout) (TimeIntervalActionScriptConditionJPanel__uget_jLabel1 l_this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE)) (TimeIntervalActionScriptConditionJPanel__uget_timeIntervalActionJButton l_this))))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_setVerticalGroup_1__hU l_l_layout (jm_addGroup_1__hU (jm_createParallelGroup_1__hU l_l_layout (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO (jm_addComponent_1__hO (jm_createParallelGroup_1__hU l_l_layout (jgetf_BASELINE (GroupLayout__sget_Alignment))) (TimeIntervalActionScriptConditionJPanel__uget_jLabel1 l_this)) (TimeIntervalActionScriptConditionJPanel__uget_timeIntervalActionJButton l_this))))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return 0.0
+    0.0
+]
+TimeIntervalActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO: func [l_this l_p_evt /local l_l_evt] [
+    l_l_evt: 0.0
+    l_l_evt: l_p_evt
+    (jm_update_0 l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_setVisible_1__hZ (jm_getTimeIntervalActionJDialog_0 l_this) 0.0)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return 0.0
+    0.0
+]
+TimeIntervalActionScriptConditionJPanel__m_timeIntervalActionJButtonActionPerformed_1__pO: func [l_this l_p_evt /local l_l_evt] [
+    l_l_evt: 0.0
+    l_l_evt: l_p_evt
+    (jm_setVisible_1__hZ (jm_getTimeIntervalActionJDialog_0 l_this) 1.0)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return 0.0
+    0.0
+]
+; jclass TimeIntervalActionScriptConditionJPanel_1 extends ActionListener
+; jfield TimeIntervalActionScriptConditionJPanel_1 jouter
+; jouter TimeIntervalActionScriptConditionJPanel_1 TimeIntervalActionScriptConditionJPanel
+TimeIntervalActionScriptConditionJPanel_1__clinit: func [] [
+    return 0.0
+    0.0
+]
+TimeIntervalActionScriptConditionJPanel_1__initFields: func [l_this] [
+    return 0.0
+    0.0
+]
+TimeIntervalActionScriptConditionJPanel_1__new_1: func [l_p_jouter /local l_this] [
+    l_this: 0.0
+    l_this: (jnew jcid_TimeIntervalActionScriptConditionJPanel_1 jsize_TimeIntervalActionScriptConditionJPanel_1)
+    (TimeIntervalActionScriptConditionJPanel_1__uset_jouter l_this l_p_jouter)
+    (ActionListener__init_0 l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (TimeIntervalActionScriptConditionJPanel_1__initFields l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return l_this
+    0.0
+]
+TimeIntervalActionScriptConditionJPanel_1__m_actionPerformed_1__pO: func [l_this l_p_evt /local l_l_evt] [
+    l_l_evt: 0.0
+    l_l_evt: l_p_evt
+    (TimeIntervalActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU l_this l_l_evt)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return 0.0
+    0.0
+]
+; jclass TimeIntervalActionScriptConditionJPanel_2 extends ActionListener
+; jfield TimeIntervalActionScriptConditionJPanel_2 jouter
+; jouter TimeIntervalActionScriptConditionJPanel_2 TimeIntervalActionScriptConditionJPanel
+TimeIntervalActionScriptConditionJPanel_2__clinit: func [] [
+    return 0.0
+    0.0
+]
+TimeIntervalActionScriptConditionJPanel_2__initFields: func [l_this] [
+    return 0.0
+    0.0
+]
+TimeIntervalActionScriptConditionJPanel_2__new_1: func [l_p_jouter /local l_this] [
+    l_this: 0.0
+    l_this: (jnew jcid_TimeIntervalActionScriptConditionJPanel_2 jsize_TimeIntervalActionScriptConditionJPanel_2)
+    (TimeIntervalActionScriptConditionJPanel_2__uset_jouter l_this l_p_jouter)
+    (ActionListener__init_0 l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (TimeIntervalActionScriptConditionJPanel_2__initFields l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return l_this
+    0.0
+]
+TimeIntervalActionScriptConditionJPanel_2__m_actionPerformed_1__pO: func [l_this l_p_evt /local l_l_evt] [
+    l_l_evt: 0.0
+    l_l_evt: l_p_evt
+    (TimeIntervalActionScriptConditionJPanel_2__u_timeIntervalActionJButtonActionPerformed_1__hU l_this l_l_evt)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return 0.0
+    0.0
+]
+; The String literals (UTF-16 code units) of this file
+put jlsc "jls_1c929cb19e1f76e7" [84 105 109 101 32 73 110 116 101 114 118 97 108 32 67 111 110 100 105 116 105 111 110 32 79 112 116 105 111 110 115]
+put jlsc "jls_96a8ad6328eb7070" [79 75]
+put jlsc "jls_8ef2f0bab495ff65" [84 105 109 101 32 40 109 115 41 58]
+put jlsc "jls_f525d889371896f4" [69 100 105 116]
+put jlsc "jls_8ffd8a72a7ecddac" [84 105 109 101 32 73 110 116 101 114 118 97 108 58]
+

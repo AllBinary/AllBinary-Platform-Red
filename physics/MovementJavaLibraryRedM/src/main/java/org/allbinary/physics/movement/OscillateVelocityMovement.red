@@ -1,0 +1,89 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.physics.movement
+; jclass OscillateVelocityMovement extends BasicConstantVelocityMovement
+; jfield OscillateVelocityMovement oscillateMin oscillateMax oscillate oscillatePositive
+OscillateVelocityMovement__sinit: 0.0
+OscillateVelocityMovement__clinit: func [] [
+    if (not (OscillateVelocityMovement__sinit == 0.0)) [
+        return 0.0
+    ]
+    OscillateVelocityMovement__sinit: 1.0
+    (BasicConstantVelocityMovement__clinit)
+    return 0.0
+    0.0
+]
+OscillateVelocityMovement__initFields: func [l_this] [
+    return 0.0
+    0.0
+]
+OscillateVelocityMovement__init_3: func [l_this l_p_speedBasicDecimal l_p_oscillateMin l_p_oscillateMax /local l_l_speedBasicDecimal l_l_oscillateMin l_l_oscillateMax] [
+    l_l_speedBasicDecimal: 0.0 l_l_oscillateMin: 0.0 l_l_oscillateMax: 0.0
+    l_l_speedBasicDecimal: l_p_speedBasicDecimal
+    l_l_oscillateMin: l_p_oscillateMin
+    l_l_oscillateMax: l_p_oscillateMax
+    (BasicConstantVelocityMovement__init_2 l_this l_l_speedBasicDecimal (VelocityProperties__new_2 (ji (jm_getUnscaled_0 l_l_speedBasicDecimal)) (ji (jm_getUnscaled_0 l_l_speedBasicDecimal))))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (OscillateVelocityMovement__initFields l_this)
+    (OscillateVelocityMovement__uset_oscillateMin l_this l_l_oscillateMin)
+    (OscillateVelocityMovement__uset_oscillateMax l_this l_l_oscillateMax)
+    return 0.0
+    0.0
+]
+OscillateVelocityMovement__new_3: func [l_p_speedBasicDecimal l_p_oscillateMin l_p_oscillateMax /local l_this] [
+    l_this: 0.0
+    (OscillateVelocityMovement__clinit)
+    l_this: (jnew jcid_OscillateVelocityMovement jsize_OscillateVelocityMovement)
+    (OscillateVelocityMovement__init_3 l_this l_p_speedBasicDecimal l_p_oscillateMin l_p_oscillateMax)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return l_this
+    0.0
+]
+OscillateVelocityMovement__m_process_1__pO: func [l_this l_p_layer /local l_l_layer] [
+    l_l_layer: 0.0
+    l_l_layer: l_p_layer
+    (BasicConstantVelocityMovement__m_process_1__hO l_this l_l_layer)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    either ((either ((OscillateVelocityMovement__uget_oscillate l_this) < (OscillateVelocityMovement__uget_oscillateMin l_this)) [1.0] [0.0]) <> 0.0) [
+        (OscillateVelocityMovement__uset_oscillatePositive l_this 1.0)
+    ] [
+        if ((either ((OscillateVelocityMovement__uget_oscillate l_this) > (OscillateVelocityMovement__uget_oscillateMax l_this)) [1.0] [0.0]) <> 0.0) [
+            (OscillateVelocityMovement__uset_oscillatePositive l_this 0.0)
+        ]
+    ]
+    either ((OscillateVelocityMovement__uget_oscillatePositive l_this) <> 0.0) [
+        (OscillateVelocityMovement__uset_oscillate l_this (ji ((OscillateVelocityMovement__uget_oscillate l_this) + 1.0)))
+        (jm_addint_1__hI (jm_getVelocityXBasicDecimalP_0 (jm_getVelocityProperties_0 l_this)) 2000.0)
+        if (not (jexc == 0.0)) [
+            return 0.0
+        ]
+    ] [
+        (OscillateVelocityMovement__uset_oscillate l_this (ji ((OscillateVelocityMovement__uget_oscillate l_this) - 1.0)))
+        (jm_subtractint_1__hI (jm_getVelocityXBasicDecimalP_0 (jm_getVelocityProperties_0 l_this)) 2000.0)
+        if (not (jexc == 0.0)) [
+            return 0.0
+        ]
+    ]
+    return 0.0
+    0.0
+]
+

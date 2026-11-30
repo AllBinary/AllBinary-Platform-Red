@@ -1,0 +1,79 @@
+;
+; *
+; * AllBinary Open License Version 1
+; * Copyright (c) 2011 AllBinary
+; * 
+; * By agreeing to this license you and any business entity you represent are
+; * legally bound to the AllBinary Open License Version 1 legal agreement.
+; * 
+; * You may obtain the AllBinary Open License Version 1 legal agreement from
+; * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+; * 
+; * Created By: Travis Berthelot
+; *  
+; 
+; Generated Code Do Not Modify
+; jpackage org.allbinary.input.motion.touch.action
+; jclass DownTouchInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
+DownTouchInputToGameKeyEventAction__sinit: 0.0
+DownTouchInputToGameKeyEventAction__sv_instance: 0.0
+DownTouchInputToGameKeyEventAction__sget_instance: func [] [
+    (DownTouchInputToGameKeyEventAction__clinit)
+    return DownTouchInputToGameKeyEventAction__sv_instance
+    0.0
+]
+DownTouchInputToGameKeyEventAction__sset_instance: func [l_v] [
+    (DownTouchInputToGameKeyEventAction__clinit)
+    DownTouchInputToGameKeyEventAction__sv_instance: l_v
+    return l_v
+    0.0
+]
+DownTouchInputToGameKeyEventAction__clinit: func [] [
+    if (not (DownTouchInputToGameKeyEventAction__sinit == 0.0)) [
+        return 0.0
+    ]
+    DownTouchInputToGameKeyEventAction__sinit: 1.0
+    (GameKeyCompleteMotionGestureInputEvent__clinit)
+    DownTouchInputToGameKeyEventAction__sv_instance: (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))
+    return 0.0
+    0.0
+]
+DownTouchInputToGameKeyEventAction__initFields: func [l_this] [
+    return 0.0
+    0.0
+]
+DownTouchInputToGameKeyEventAction__s_getInstance_0: func [] [
+    (DownTouchInputToGameKeyEventAction__clinit)
+    if ((either ((DownTouchInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+        (DownTouchInputToGameKeyEventAction__sset_instance (DownTouchInputToGameKeyEventAction__new_0))
+        if (not (jexc == 0.0)) [
+            return 0.0
+        ]
+    ]
+    return (DownTouchInputToGameKeyEventAction__sget_instance)
+    return 0.0
+    0.0
+]
+DownTouchInputToGameKeyEventAction__init_0: func [l_this] [
+    (GameKeyCompleteMotionGestureInputEvent__init_3 l_this (jr_str (jr_lit "jls_f6026153c29eb60a")) (jgetf_DOWN (TouchMotionGestureFactory__s_getInstance_0)) (jm_getInputMapping_0 (jm_getPersistentInputMappingInstance_0 (PlatformInputMappingFactory__s_getInstance_0))))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (DownTouchInputToGameKeyEventAction__initFields l_this)
+    return 0.0
+    0.0
+]
+DownTouchInputToGameKeyEventAction__new_0: func [/local l_this] [
+    l_this: 0.0
+    (DownTouchInputToGameKeyEventAction__clinit)
+    l_this: (jnew jcid_DownTouchInputToGameKeyEventAction jsize_DownTouchInputToGameKeyEventAction)
+    (DownTouchInputToGameKeyEventAction__init_0 l_this)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return l_this
+    0.0
+]
+; The String literals (UTF-16 code units) of this file
+put jlsc "jls_f6026153c29eb60a" [68 111 119 110 32 65 99 116 105 111 110]
+

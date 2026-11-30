@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMRed</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMRed</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryRedM</module>
+        <module>../TempBaseJavaLibraryRedM</module>
+        
+        <module>../../allbinary_src/LogRedM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcRedM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryRedM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryRedM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryRedM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryRedM</module>
+
+        <module>../ExceptionHTMLJavaLibraryRedM</module>
+        <module>../J2MEExceptionLibraryRedM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryRedM</module>
+        <module>../J2MEUtilJavaLibraryRedM</module>
+        <module>../J2MEColorJavaLibraryRedM</module>
+        <module>../EventJ2MELibraryRedM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryRedM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryRedM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryRedM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryRedM</module>-->
+        <module>../logging/LoggingNoneRedM</module>
+        <module>../logging/LoggingJ2MEAllRedM</module>
+        <module>../logging/LoggingJ2MEExceptionRedM</module>
+        <!--<module>../logging/LoggingAndroidAllRedM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionRedM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryRedM</module>
+        
+        <module>../lib/BaseMathLibraryRedM</module>
+        <module>../lib/BasicMathLibraryRedM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryRedM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryRedM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryRedM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryRedM</module>
+        <module>../time/TimeJavaLibraryRedM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryRedM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryRedM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryRedM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryRedM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryRedM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPORedM</module>
+
+        <module>../lib/TrigBaseLibraryRedM</module>
+
+    </modules>
+
+</project>
+
