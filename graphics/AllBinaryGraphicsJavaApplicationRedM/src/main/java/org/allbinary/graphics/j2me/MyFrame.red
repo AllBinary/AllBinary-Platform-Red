@@ -1103,8 +1103,8 @@ MyFrame__m_jMenuItem1ActionPerformed_1__pO: func [l_this l_p_evt /local l_l_evt 
     return 0.0
     0.0
 ]
-MyFrame__m_onFiles_1__pA: func [l_this l_p_files /local l_l_files l_l_index l_jfirst_N92153 l_l_document l_l_workAreaJPanel l_l_e] [
-    l_l_files: 0.0 l_l_index: 0.0 l_jfirst_N92153: 0.0 l_l_document: 0.0 l_l_workAreaJPanel: 0.0 l_l_e: 0.0
+MyFrame__m_onFiles_1__pA: func [l_this l_p_files /local l_l_files l_l_index l_jfirst_N92139 l_l_document l_l_workAreaJPanel l_l_e] [
+    l_l_files: 0.0 l_l_index: 0.0 l_jfirst_N92139: 0.0 l_l_document: 0.0 l_l_workAreaJPanel: 0.0 l_l_e: 0.0
     l_l_files: l_p_files
     forever [
         (jm_putF_3__hSOS (MyFrame__uget_logUtil l_this) (jr_concat (jr_str (jr_lit "jls_181bc4ec2608d079")) (jr_strOf l_l_files)) l_this (jr_str (jr_lit "jls_ffa9ee3828a1071e")))
@@ -1112,12 +1112,12 @@ MyFrame__m_onFiles_1__pA: func [l_this l_p_files /local l_l_files l_l_index l_jf
             break
         ]
         l_l_index: 0.0
-        l_jfirst_N92153: 1.0
+        l_jfirst_N92139: 1.0
         forever [
-            if (not (l_jfirst_N92153 <> 0.0)) [
+            if (not (l_jfirst_N92139 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N92153: 0.0
+            l_jfirst_N92139: 0.0
             if (not ((either (l_l_index < (jr_alen l_l_files)) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -1313,19 +1313,19 @@ MyFrame__m_getSelectedWorkArea_0: func [l_this] [
     return 0.0
     0.0
 ]
-MyFrame__m_updateSelectedWorkArea_0: func [l_this /local l_l_numberOfTabs l_l_index l_jfirst_N94496 l_l_workAreaJPanel] [
-    l_l_numberOfTabs: 0.0 l_l_index: 0.0 l_jfirst_N94496: 0.0 l_l_workAreaJPanel: 0.0
+MyFrame__m_updateSelectedWorkArea_0: func [l_this /local l_l_numberOfTabs l_l_index l_jfirst_N94482 l_l_workAreaJPanel] [
+    l_l_numberOfTabs: 0.0 l_l_index: 0.0 l_jfirst_N94482: 0.0 l_l_workAreaJPanel: 0.0
     l_l_numberOfTabs: (jm_getTabCount_0 (MyFrame__uget_jTabbedPane l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N94496: 1.0
+    l_jfirst_N94482: 1.0
     forever [
-        if (not (l_jfirst_N94496 <> 0.0)) [
+        if (not (l_jfirst_N94482 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N94496: 0.0
+        l_jfirst_N94482: 0.0
         if (not ((either (l_l_index < l_l_numberOfTabs) [1.0] [0.0]) <> 0.0)) [
             break
         ]

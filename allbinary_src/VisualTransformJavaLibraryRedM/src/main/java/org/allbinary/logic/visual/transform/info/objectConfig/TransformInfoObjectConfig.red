@@ -662,7 +662,7 @@ TransformInfoObjectConfig__m_getInputOutputTypeName_0: func [l_this /local l_l_n
 ]
 TransformInfoObjectConfig__m_getInputOutputTypeFile_0: func [l_this /local l_l_node] [
     l_l_node: 0.0
-    l_l_node: (DomSearchHelper__s_getNode_2__hUU (jgetf_FILE (InputOutputTypeData__s_getInstance_0)) (jm_getChildNodes_0 (jm_getRootNode_0 l_this)))
+    l_l_node: (DomSearchHelper__s_getNode_2__hSU (jgetf_FILE (InputOutputTypeData__s_getInstance_0)) (jm_getChildNodes_0 (jm_getRootNode_0 l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

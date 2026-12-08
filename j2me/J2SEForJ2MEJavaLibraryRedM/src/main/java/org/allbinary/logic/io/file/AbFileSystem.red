@@ -120,8 +120,8 @@ AbFileSystem__m_readAsString_1__pS: func [l_this l_p_fileName /local l_l_fileNam
     return 0.0
     0.0
 ]
-AbFileSystem__m_readAsString_2__pSA: func [l_this l_p_fileName l_p_bytes /local l_l_fileName l_l_bytes l_l_closeable l_l_idFile l_l_size l_l_e l_jsave_N70595] [
-    l_l_fileName: 0.0 l_l_bytes: 0.0 l_l_closeable: 0.0 l_l_idFile: 0.0 l_l_size: 0.0 l_l_e: 0.0 l_jsave_N70595: 0.0
+AbFileSystem__m_readAsString_2__pSA: func [l_this l_p_fileName l_p_bytes /local l_l_fileName l_l_bytes l_l_closeable l_l_idFile l_l_size l_l_e l_jsave_N70581] [
+    l_l_fileName: 0.0 l_l_bytes: 0.0 l_l_closeable: 0.0 l_l_idFile: 0.0 l_l_size: 0.0 l_l_e: 0.0 l_jsave_N70581: 0.0
     l_l_fileName: l_p_fileName
     l_l_bytes: l_p_bytes
     l_l_closeable: (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))
@@ -151,14 +151,14 @@ AbFileSystem__m_readAsString_2__pSA: func [l_this l_p_fileName l_p_bytes /local 
             return 0.0
         ]
     ]
-    l_jsave_N70595: jexc
+    l_jsave_N70581: jexc
     jexc: 0.0
     (jm_close_1__hO l_this l_l_closeable)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     if (jexc == 0.0) [
-        jexc: l_jsave_N70595
+        jexc: l_jsave_N70581
     ]
     if (not (jexc == 0.0)) [
         return 0.0

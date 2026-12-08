@@ -53,7 +53,7 @@ BasicWorkFlow__init_0: func [l_this /local l_l_workFlowNode] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_workFlowNode: (jm_createElement_1__hU (BasicWorkFlow__uget_workFlowDoc l_this) (jgetf_WORKFLOW (WorkFlowData__s_getInstance_0)))
+    l_l_workFlowNode: (jm_createElement_1__hS (BasicWorkFlow__uget_workFlowDoc l_this) (jgetf_WORKFLOW (WorkFlowData__s_getInstance_0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -251,7 +251,7 @@ BasicWorkFlow__m_toXmlNode_1__pO: func [l_this l_p_document /local l_l_document 
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_node: (jm_createElement_1__hU l_l_document (jgetf_WORKFLOW (WorkFlowData__s_getInstance_0)))
+        l_l_node: (jm_createElement_1__hS l_l_document (jgetf_WORKFLOW (WorkFlowData__s_getInstance_0)))
         if (not (jexc == 0.0)) [
             break
         ]

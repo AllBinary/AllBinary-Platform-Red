@@ -174,7 +174,7 @@ OrderTag__m_doStartTag_0: func [l_this /local l_l_e] [
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_put_2__hUS (OrderTag__uget_propertiesHashMap l_this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) (OrderTag__uget_storeName l_this))
+            (jm_put_2__hSS (OrderTag__uget_propertiesHashMap l_this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) (OrderTag__uget_storeName l_this))
             if (not (jexc == 0.0)) [
                 break
             ]

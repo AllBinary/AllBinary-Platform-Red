@@ -142,8 +142,8 @@ Replace__m_all_1__pS: func [l_this l_p_replace /local l_l_replace] [
     return 0.0
     0.0
 ]
-Replace__m_upTo_2__pSI: func [l_this l_p_replace l_p_total /local l_l_replace l_l_total l_l_newStringBuffer l_l_totalNumberOfReplaces l_l_keys l_l_values l_l_keyArray l_l_size l_l_index2 l_jfirst_N70836 l_l_foundTotal l_l_index l_l_nextKey l_l_end l_l_nextSecondKey l_l_begin2 l_l_begin l_l_end2] [
-    l_l_replace: 0.0 l_l_total: 0.0 l_l_newStringBuffer: 0.0 l_l_totalNumberOfReplaces: 0.0 l_l_keys: 0.0 l_l_values: 0.0 l_l_keyArray: 0.0 l_l_size: 0.0 l_l_index2: 0.0 l_jfirst_N70836: 0.0 l_l_foundTotal: 0.0 l_l_index: 0.0 l_l_nextKey: 0.0 l_l_end: 0.0 l_l_nextSecondKey: 0.0 l_l_begin2: 0.0 l_l_begin: 0.0 l_l_end2: 0.0
+Replace__m_upTo_2__pSI: func [l_this l_p_replace l_p_total /local l_l_replace l_l_total l_l_newStringBuffer l_l_totalNumberOfReplaces l_l_keys l_l_values l_l_keyArray l_l_size l_l_index2 l_jfirst_N70822 l_l_foundTotal l_l_index l_l_nextKey l_l_end l_l_nextSecondKey l_l_begin2 l_l_begin l_l_end2] [
+    l_l_replace: 0.0 l_l_total: 0.0 l_l_newStringBuffer: 0.0 l_l_totalNumberOfReplaces: 0.0 l_l_keys: 0.0 l_l_values: 0.0 l_l_keyArray: 0.0 l_l_size: 0.0 l_l_index2: 0.0 l_jfirst_N70822: 0.0 l_l_foundTotal: 0.0 l_l_index: 0.0 l_l_nextKey: 0.0 l_l_end: 0.0 l_l_nextSecondKey: 0.0 l_l_begin2: 0.0 l_l_begin: 0.0 l_l_end2: 0.0
     l_l_replace: l_p_replace
     l_l_total: l_p_total
     l_l_newStringBuffer: (StringMaker__new_0)
@@ -159,12 +159,12 @@ Replace__m_upTo_2__pSI: func [l_this l_p_replace l_p_total /local l_l_replace l_
     ]
     l_l_size: (jr_alen l_l_keyArray)
     l_l_index2: 0.0
-    l_jfirst_N70836: 1.0
+    l_jfirst_N70822: 1.0
     forever [
-        if (not (l_jfirst_N70836 <> 0.0)) [
+        if (not (l_jfirst_N70822 <> 0.0)) [
             l_l_index2: (ji (l_l_index2 + 1.0))
         ]
-        l_jfirst_N70836: 0.0
+        l_jfirst_N70822: 0.0
         if (not ((either (l_l_index2 < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -294,8 +294,8 @@ Replace__m_upTo_2__pSI: func [l_this l_p_replace l_p_total /local l_l_replace l_
     return 0.0
     0.0
 ]
-Replace__m_line_1__pS: func [l_this l_p_replace /local l_l_replace l_l_newStringBuffer l_l_totalNumberOfReplaces l_l_key l_l_value l_l_keyArray l_l_size l_l_index2 l_jfirst_N72844 l_l_index l_l_begin l_l_end] [
-    l_l_replace: 0.0 l_l_newStringBuffer: 0.0 l_l_totalNumberOfReplaces: 0.0 l_l_key: 0.0 l_l_value: 0.0 l_l_keyArray: 0.0 l_l_size: 0.0 l_l_index2: 0.0 l_jfirst_N72844: 0.0 l_l_index: 0.0 l_l_begin: 0.0 l_l_end: 0.0
+Replace__m_line_1__pS: func [l_this l_p_replace /local l_l_replace l_l_newStringBuffer l_l_totalNumberOfReplaces l_l_key l_l_value l_l_keyArray l_l_size l_l_index2 l_jfirst_N72830 l_l_index l_l_begin l_l_end] [
+    l_l_replace: 0.0 l_l_newStringBuffer: 0.0 l_l_totalNumberOfReplaces: 0.0 l_l_key: 0.0 l_l_value: 0.0 l_l_keyArray: 0.0 l_l_size: 0.0 l_l_index2: 0.0 l_jfirst_N72830: 0.0 l_l_index: 0.0 l_l_begin: 0.0 l_l_end: 0.0
     l_l_replace: l_p_replace
     l_l_newStringBuffer: (StringMaker__new_0)
     if (not (jexc == 0.0)) [
@@ -310,12 +310,12 @@ Replace__m_line_1__pS: func [l_this l_p_replace /local l_l_replace l_l_newString
     ]
     l_l_size: (jr_alen l_l_keyArray)
     l_l_index2: 0.0
-    l_jfirst_N72844: 1.0
+    l_jfirst_N72830: 1.0
     forever [
-        if (not (l_jfirst_N72844 <> 0.0)) [
+        if (not (l_jfirst_N72830 <> 0.0)) [
             l_l_index2: (ji (l_l_index2 + 1.0))
         ]
-        l_jfirst_N72844: 0.0
+        l_jfirst_N72830: 0.0
         if (not ((either (l_l_index2 < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]

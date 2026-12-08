@@ -93,7 +93,7 @@ TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO: func [l_this l_p
     either ((either (any [((either (any [((either (l_l_type == 0.0) [1.0] [0.0]) <> 0.0) ((either ((jm_compareTo_1__hS l_l_type (jgetf_RESPONSE (InputOutputTypeData__s_getInstance_0))) == 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((jm_isChild_0 l_l_transformInfoInterface) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
         return (BasicGenerator__new_0)
     ] [
-        either ((either ((jm_compareTo_1__hU l_l_type (jgetf_FILE (InputOutputTypeData__s_getInstance_0))) == 0.0) [1.0] [0.0]) <> 0.0) [
+        either ((either ((jm_compareTo_1__hS l_l_type (jgetf_FILE (InputOutputTypeData__s_getInstance_0))) == 0.0) [1.0] [0.0]) <> 0.0) [
             return (StoreFileGenerator__new_1 l_l_transformInfoInterface)
         ] [
             (jthrow (Exception__new_1 (jr_str (jr_lit "jls_55d2310d9dda6c6d"))))

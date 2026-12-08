@@ -137,7 +137,7 @@ BasicWeblisketSession__m_setTimeout_1__pS: func [l_this l_p_value /local l_l_val
 BasicWeblisketSession__m_setStoreName_1__pS: func [l_this l_p_value /local l_l_value] [
     l_l_value: 0.0
     l_l_value: l_p_value
-    (jm_setAttribute_2__hUS (BasicWeblisketSession__uget_session l_this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) l_l_value)
+    (jm_setAttribute_2__hSS (BasicWeblisketSession__uget_session l_this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) l_l_value)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -180,7 +180,7 @@ BasicWeblisketSession__m_getTimeout_0: func [l_this] [
     0.0
 ]
 BasicWeblisketSession__m_getStoreName_0: func [l_this] [
-    return (jm_getAttribute_1__hU (BasicWeblisketSession__uget_session l_this) (jgetf_NAME (StoreFrontData__s_getInstance_0)))
+    return (jm_getAttribute_1__hS (BasicWeblisketSession__uget_session l_this) (jgetf_NAME (StoreFrontData__s_getInstance_0)))
     return 0.0
     0.0
 ]

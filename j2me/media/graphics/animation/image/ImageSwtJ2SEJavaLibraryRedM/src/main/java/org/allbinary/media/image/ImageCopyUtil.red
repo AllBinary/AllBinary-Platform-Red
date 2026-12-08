@@ -425,8 +425,8 @@ ImageCopyUtil__m_createImage2_4__pOIIZ: func [l_this l_p_originalImage l_p_width
     return 0.0
     0.0
 ]
-ImageCopyUtil__m_createImageScale_3__pODZ: func [l_this l_p_originalImage l_p_canvasScale l_p_resize /local l_l_originalImage l_l_canvasScale l_l_resize l_l_newWidth l_l_newHeight l_l_image l_l_originalImageData l_l_mutableImage2 l_l_halfWidthDelta l_l_halfHeightDelta l_l_originalPixelArray l_l_newPixelArray l_l_width l_l_height l_l_i l_jfirst_N91542 l_l_index l_jfirst_N91692 l_l_index2 l_jfirst_N91700 l_l_originalImmutableImage l_jfirst_N90388 l_jfirst_N90538 l_jfirst_N90546] [
-    l_l_originalImage: 0.0 l_l_canvasScale: 0.0 l_l_resize: 0.0 l_l_newWidth: 0.0 l_l_newHeight: 0.0 l_l_image: 0.0 l_l_originalImageData: 0.0 l_l_mutableImage2: 0.0 l_l_halfWidthDelta: 0.0 l_l_halfHeightDelta: 0.0 l_l_originalPixelArray: 0.0 l_l_newPixelArray: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_i: 0.0 l_jfirst_N91542: 0.0 l_l_index: 0.0 l_jfirst_N91692: 0.0 l_l_index2: 0.0 l_jfirst_N91700: 0.0 l_l_originalImmutableImage: 0.0 l_jfirst_N90388: 0.0 l_jfirst_N90538: 0.0 l_jfirst_N90546: 0.0
+ImageCopyUtil__m_createImageScale_3__pODZ: func [l_this l_p_originalImage l_p_canvasScale l_p_resize /local l_l_originalImage l_l_canvasScale l_l_resize l_l_newWidth l_l_newHeight l_l_image l_l_originalImageData l_l_mutableImage2 l_l_halfWidthDelta l_l_halfHeightDelta l_l_originalPixelArray l_l_newPixelArray l_l_width l_l_height l_l_i l_jfirst_N91548 l_l_index l_jfirst_N91698 l_l_index2 l_jfirst_N91706 l_l_originalImmutableImage l_jfirst_N90394 l_jfirst_N90544 l_jfirst_N90552] [
+    l_l_originalImage: 0.0 l_l_canvasScale: 0.0 l_l_resize: 0.0 l_l_newWidth: 0.0 l_l_newHeight: 0.0 l_l_image: 0.0 l_l_originalImageData: 0.0 l_l_mutableImage2: 0.0 l_l_halfWidthDelta: 0.0 l_l_halfHeightDelta: 0.0 l_l_originalPixelArray: 0.0 l_l_newPixelArray: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_i: 0.0 l_jfirst_N91548: 0.0 l_l_index: 0.0 l_jfirst_N91698: 0.0 l_l_index2: 0.0 l_jfirst_N91706: 0.0 l_l_originalImmutableImage: 0.0 l_jfirst_N90394: 0.0 l_jfirst_N90544: 0.0 l_jfirst_N90552: 0.0
     l_l_originalImage: l_p_originalImage
     l_l_canvasScale: l_p_canvasScale
     l_l_resize: l_p_resize
@@ -488,12 +488,12 @@ ImageCopyUtil__m_createImageScale_3__pODZ: func [l_this l_p_originalImage l_p_ca
             return 0.0
         ]
         l_l_i: 0.0
-        l_jfirst_N91542: 1.0
+        l_jfirst_N91548: 1.0
         forever [
-            if (not (l_jfirst_N91542 <> 0.0)) [
+            if (not (l_jfirst_N91548 <> 0.0)) [
                 l_l_i: (ji (l_l_i + 1.0))
             ]
-            l_jfirst_N91542: 0.0
+            l_jfirst_N91548: 0.0
             if (not ((either (l_l_i < l_l_height) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -506,22 +506,22 @@ ImageCopyUtil__m_createImageScale_3__pODZ: func [l_this l_p_originalImage l_p_ca
             return 0.0
         ]
         l_l_index: l_l_halfWidthDelta
-        l_jfirst_N91692: 1.0
+        l_jfirst_N91698: 1.0
         forever [
-            if (not (l_jfirst_N91692 <> 0.0)) [
+            if (not (l_jfirst_N91698 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N91692: 0.0
+            l_jfirst_N91698: 0.0
             if (not ((either (l_l_index < l_l_width) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_index2: l_l_halfHeightDelta
-            l_jfirst_N91700: 1.0
+            l_jfirst_N91706: 1.0
             forever [
-                if (not (l_jfirst_N91700 <> 0.0)) [
+                if (not (l_jfirst_N91706 <> 0.0)) [
                     l_l_index2: (ji (l_l_index2 + 1.0))
                 ]
-                l_jfirst_N91700: 0.0
+                l_jfirst_N91706: 0.0
                 if (not ((either (l_l_index2 < l_l_height) [1.0] [0.0]) <> 0.0)) [
                     break
                 ]
@@ -573,12 +573,12 @@ ImageCopyUtil__m_createImageScale_3__pODZ: func [l_this l_p_originalImage l_p_ca
             return 0.0
         ]
         l_l_i: 0.0
-        l_jfirst_N90388: 1.0
+        l_jfirst_N90394: 1.0
         forever [
-            if (not (l_jfirst_N90388 <> 0.0)) [
+            if (not (l_jfirst_N90394 <> 0.0)) [
                 l_l_i: (ji (l_l_i + 1.0))
             ]
-            l_jfirst_N90388: 0.0
+            l_jfirst_N90394: 0.0
             if (not ((either (l_l_i < l_l_height) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -591,22 +591,22 @@ ImageCopyUtil__m_createImageScale_3__pODZ: func [l_this l_p_originalImage l_p_ca
             return 0.0
         ]
         l_l_index: l_l_halfWidthDelta
-        l_jfirst_N90538: 1.0
+        l_jfirst_N90544: 1.0
         forever [
-            if (not (l_jfirst_N90538 <> 0.0)) [
+            if (not (l_jfirst_N90544 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N90538: 0.0
+            l_jfirst_N90544: 0.0
             if (not ((either (l_l_index < l_l_width) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_index2: l_l_halfHeightDelta
-            l_jfirst_N90546: 1.0
+            l_jfirst_N90552: 1.0
             forever [
-                if (not (l_jfirst_N90546 <> 0.0)) [
+                if (not (l_jfirst_N90552 <> 0.0)) [
                     l_l_index2: (ji (l_l_index2 + 1.0))
                 ]
-                l_jfirst_N90546: 0.0
+                l_jfirst_N90552: 0.0
                 if (not ((either (l_l_index2 < l_l_height) [1.0] [0.0]) <> 0.0)) [
                     break
                 ]

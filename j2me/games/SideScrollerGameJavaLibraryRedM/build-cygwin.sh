@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 
-# Checks the Red files the Red converter generated. The Red files are the Goose converter's output translated to Red, so a
+# Own converter and runtime (2026-12): the Red files now come from the Red converter's own XSL (converter/red),
+# not from the Goose output translated as said below, and the runtime class files in workred J2SEForRedLibraryRedM are
+# Red source (the Goose route that first made them is retired: planned_language_build/red/retired_goose_route).
+# Checks the Red files the Red converter generated. The Red files were once the Goose converter's output translated to Red, so a
 # project is one program like Goose: the hand written runtime, the Red sources of the dependencies (META-INF/red/src of
 # their jars) and this project are copied to one tree and RedProgramGenerator writes jprogram.red (class ids, every file,
 # method dispatchers, field accessors, and stubs for classes of dependencies Maven does not add, which are reported). The
@@ -8,9 +11,11 @@
 # undeclared words, literal keys, case collisions: Red does not check argument counts, and a set-word of an undeclared
 # local makes a global). Then the Red toolchain compiles the whole program to Red/System (red-toolchain -c --red-only:
 # a word nothing defines fails the compile; no executable is written; the toolchain's libRedRT cache, built once, is
-# RED_RT_CACHE), and the Red console interpreter (red-cli beside the toolchain, or RED_CLI) runs it: the runtime setup
-# and every static initializer, then "Red program initialized". A Red error (a "*** " line: a wrong type, a missing
-# value) fails the module.
+# RED_RT_CACHE; a program too big for the toolchain's word table is compiled as its module subset, RedToolchainSubset),
+# and the Red console interpreter (red-cli beside the toolchain, or RED_CLI) runs it: the runtime setup
+# and every static initializer (a Java exception left by one is reported "Red static initializer X left exception E" and
+# reset), then the count line "Red static initializers run: N (K left an exception)" and "Red program initialized". A
+# Red error (a "*** " line: a wrong type, a missing value), a missing count line or a missing end line fails the module.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # compiler: red-toolchain-066.exe; flags: the run's timeout in seconds
@@ -126,6 +131,17 @@ errors=$((errors + findings))
 mkdir -p "$rt_cache"
 "$compiler" -c --red-only -o "$(cygpath -w "$rt_cache")\x_check_red.exe" "$(cygpath -w "$short_tree/jprogram.red")" < /dev/null > toolchain.out 2>&1
 compile_status=$?
+# The toolchain runs on Rebol 2, whose word table is full for the programs of bigger modules ("No more global variable
+# space": a capacity limit, not an error of the program). Then the module subset is compiled instead (RedToolchainSubset:
+# the runtime core, this module's files and stubs of the other names they use), so an undefined word of the module still
+# fails the compile; the dependencies' files were compiled by their own modules.
+if grep -q 'No more global variable space' toolchain.out; then
+    (cd "$source_dir" && find . -type f -name '*.red') > module_files.txt
+    java "$(dirname "$generator")/RedToolchainSubset.java" jprogram.red jsubset.red module_files.txt || { echo "Red toolchain subset failed"; errors=$((errors + 1)); }
+    echo "Red compile: the whole program is too big for the toolchain's word table, compiling the module subset"
+    "$compiler" -c --red-only -o "$(cygpath -w "$rt_cache")\x_check_red.exe" "$(cygpath -w "$short_tree/jsubset.red")" < /dev/null > toolchain.out 2>&1
+    compile_status=$?
+fi
 if [ "$compile_status" != "0" ] || grep -q '^\*\*\* ' toolchain.out; then
     grep -A3 '^\*\*\* ' toolchain.out | head -20
     echo "Red compile failed (exit $compile_status)"
@@ -136,7 +152,7 @@ fi
 output="$(timeout "$run_seconds" "$interpreter" "$(cygpath -w "$short_tree/jprogram.red")" < /dev/null 2>&1)"
 status=$?
 echo "$output" | head -60
-if [ "$status" != "0" ] || echo "$output" | grep -q '^\*\*\* ' || ! echo "$output" | grep -q "^Red program initialized"; then
+if [ "$status" != "0" ] || echo "$output" | grep -q '^\*\*\* ' || ! echo "$output" | grep -q "^Red static initializers run: " || ! echo "$output" | grep -q "^Red program initialized"; then
     errors=$((errors + 1))
 fi
 if [ "$errors" = "0" ]; then

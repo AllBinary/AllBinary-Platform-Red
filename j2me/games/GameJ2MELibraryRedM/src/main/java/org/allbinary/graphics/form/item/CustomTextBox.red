@@ -135,7 +135,7 @@ CustomTextBox__m_keyPressedByDevice_2__pII: func [l_this l_p_keyCode l_p_deviceI
     l_l_keyCode: l_p_keyCode
     l_l_deviceId: l_p_deviceId
     forever [
-        (jm_putF_3__hSOU (CustomTextBox__uget_logUtil l_this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hU (StringMaker__new_0) (jgetf_SPACE (CommonSeps__s_getInstance_0))) l_l_keyCode)) l_this (jgetf_KEY_PRESSED (CustomTextBox__uget_gameInputStrings l_this)))
+        (jm_putF_3__hSOU (CustomTextBox__uget_logUtil l_this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_SPACE (CommonSeps__s_getInstance_0))) l_l_keyCode)) l_this (jgetf_KEY_PRESSED (CustomTextBox__uget_gameInputStrings l_this)))
         if (not (jexc == 0.0)) [
             break
         ]

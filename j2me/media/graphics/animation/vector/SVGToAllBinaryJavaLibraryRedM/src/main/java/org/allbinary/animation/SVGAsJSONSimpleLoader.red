@@ -144,8 +144,8 @@ SVGAsJSONSimpleLoader__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-SVGAsJSONSimpleLoader__m_load_1__pS: func [l_this l_p_svgAsJson /local l_l_svgAsJson l_l_root l_l_svgValue l_l_svg l_l_pointVector l_l_objectArray l_l_size l_l_index l_jfirst_N70533 l_l_key l_l_value l_l_e] [
-    l_l_svgAsJson: 0.0 l_l_root: 0.0 l_l_svgValue: 0.0 l_l_svg: 0.0 l_l_pointVector: 0.0 l_l_objectArray: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N70533: 0.0 l_l_key: 0.0 l_l_value: 0.0 l_l_e: 0.0
+SVGAsJSONSimpleLoader__m_load_1__pS: func [l_this l_p_svgAsJson /local l_l_svgAsJson l_l_root l_l_svgValue l_l_svg l_l_pointVector l_l_objectArray l_l_size l_l_index l_jfirst_N70519 l_l_key l_l_value l_l_e] [
+    l_l_svgAsJson: 0.0 l_l_root: 0.0 l_l_svgValue: 0.0 l_l_svg: 0.0 l_l_pointVector: 0.0 l_l_objectArray: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N70519: 0.0 l_l_key: 0.0 l_l_value: 0.0 l_l_e: 0.0
     l_l_svgAsJson: l_p_svgAsJson
     if ((either (l_l_svgAsJson == 0.0) [1.0] [0.0]) <> 0.0) [
         return (SVGAsJSONSimpleLoader__uget_EMPTY_POINTS l_this)
@@ -173,12 +173,12 @@ SVGAsJSONSimpleLoader__m_load_1__pS: func [l_this l_p_svgAsJson /local l_l_svgAs
         ]
         l_l_size: (jr_alen l_l_objectArray)
         l_l_index: 0.0
-        l_jfirst_N70533: 1.0
+        l_jfirst_N70519: 1.0
         forever [
-            if (not (l_jfirst_N70533 <> 0.0)) [
+            if (not (l_jfirst_N70519 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N70533: 0.0
+            l_jfirst_N70519: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -231,8 +231,8 @@ SVGAsJSONSimpleLoader__m_load_1__pS: func [l_this l_p_svgAsJson /local l_l_svgAs
     return 0.0
     0.0
 ]
-SVGAsJSONSimpleLoader__m_addShapes_3__pOOO: func [l_this l_p_pointVector l_p_value l_p_shapeType /local l_l_pointVector l_l_value l_l_shapeType l_l_array l_l_size l_l_index l_jfirst_N71428] [
-    l_l_pointVector: 0.0 l_l_value: 0.0 l_l_shapeType: 0.0 l_l_array: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71428: 0.0
+SVGAsJSONSimpleLoader__m_addShapes_3__pOOO: func [l_this l_p_pointVector l_p_value l_p_shapeType /local l_l_pointVector l_l_value l_l_shapeType l_l_array l_l_size l_l_index l_jfirst_N71414] [
+    l_l_pointVector: 0.0 l_l_value: 0.0 l_l_shapeType: 0.0 l_l_array: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71414: 0.0
     l_l_pointVector: l_p_pointVector
     l_l_value: l_p_value
     l_l_shapeType: l_p_shapeType
@@ -243,12 +243,12 @@ SVGAsJSONSimpleLoader__m_addShapes_3__pOOO: func [l_this l_p_pointVector l_p_val
             return 0.0
         ]
         l_l_index: 0.0
-        l_jfirst_N71428: 1.0
+        l_jfirst_N71414: 1.0
         forever [
-            if (not (l_jfirst_N71428 <> 0.0)) [
+            if (not (l_jfirst_N71414 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N71428: 0.0
+            l_jfirst_N71414: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -318,8 +318,8 @@ SVGAsJSONSimpleLoader__m_addLine_2__pOO: func [l_this l_p_pointVector l_p_line /
     return 0.0
     0.0
 ]
-SVGAsJSONSimpleLoader__m_addCircle_2__pOO: func [l_this l_p_pointVector l_p_circle /local l_l_pointVector l_l_circle l_l_cx l_l_cy l_l_radius l_l_index l_jfirst_N72520 l_l_angle l_l_x l_l_y] [
-    l_l_pointVector: 0.0 l_l_circle: 0.0 l_l_cx: 0.0 l_l_cy: 0.0 l_l_radius: 0.0 l_l_index: 0.0 l_jfirst_N72520: 0.0 l_l_angle: 0.0 l_l_x: 0.0 l_l_y: 0.0
+SVGAsJSONSimpleLoader__m_addCircle_2__pOO: func [l_this l_p_pointVector l_p_circle /local l_l_pointVector l_l_circle l_l_cx l_l_cy l_l_radius l_l_index l_jfirst_N72506 l_l_angle l_l_x l_l_y] [
+    l_l_pointVector: 0.0 l_l_circle: 0.0 l_l_cx: 0.0 l_l_cy: 0.0 l_l_radius: 0.0 l_l_index: 0.0 l_jfirst_N72506: 0.0 l_l_angle: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_pointVector: l_p_pointVector
     l_l_circle: l_p_circle
     l_l_cx: (jm_readInt_2__hOS l_this l_l_circle (SVGAsJSONSimpleLoader__uget_KEY_CX l_this))
@@ -335,12 +335,12 @@ SVGAsJSONSimpleLoader__m_addCircle_2__pOO: func [l_this l_p_pointVector l_p_circ
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N72520: 1.0
+    l_jfirst_N72506: 1.0
     forever [
-        if (not (l_jfirst_N72520 <> 0.0)) [
+        if (not (l_jfirst_N72506 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N72520: 0.0
+        l_jfirst_N72506: 0.0
         if (not ((either (l_l_index <= (SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS l_this)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -516,8 +516,8 @@ SVGAsJSONSimpleLoader__m_asObject_2__pOS: func [l_this l_p_value l_p_name /local
     return 0.0
     0.0
 ]
-SVGAsJSONSimpleLoader__m_toPoints_1__pO: func [l_this l_p_pointVector /local l_l_pointVector l_l_points l_l_index l_jfirst_N75150 l_l_point] [
-    l_l_pointVector: 0.0 l_l_points: 0.0 l_l_index: 0.0 l_jfirst_N75150: 0.0 l_l_point: 0.0
+SVGAsJSONSimpleLoader__m_toPoints_1__pO: func [l_this l_p_pointVector /local l_l_pointVector l_l_points l_l_index l_jfirst_N75136 l_l_point] [
+    l_l_pointVector: 0.0 l_l_points: 0.0 l_l_index: 0.0 l_jfirst_N75136: 0.0 l_l_point: 0.0
     l_l_pointVector: l_p_pointVector
     if ((either ((jm_size_0 l_l_pointVector) == 0.0) [1.0] [0.0]) <> 0.0) [
         return (SVGAsJSONSimpleLoader__uget_EMPTY_POINTS l_this)
@@ -527,12 +527,12 @@ SVGAsJSONSimpleLoader__m_toPoints_1__pO: func [l_this l_p_pointVector /local l_l
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N75150: 1.0
+    l_jfirst_N75136: 1.0
     forever [
-        if (not (l_jfirst_N75150 <> 0.0)) [
+        if (not (l_jfirst_N75136 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N75150: 0.0
+        l_jfirst_N75136: 0.0
         if (not ((either (l_l_index < (jm_size_0 l_l_pointVector)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -552,8 +552,8 @@ SVGAsJSONSimpleLoader__m_toPoints_1__pO: func [l_this l_p_pointVector /local l_l
     return 0.0
     0.0
 ]
-SVGAsJSONSimpleLoader__s_main_1__pA: func [l_p_args /local l_l_args l_l_svgAsJson l_l_points l_l_stringBuilder l_l_size l_l_index l_jfirst_N75709 l_l_size2 l_l_index2 l_jfirst_N75775] [
-    l_l_args: 0.0 l_l_svgAsJson: 0.0 l_l_points: 0.0 l_l_stringBuilder: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N75709: 0.0 l_l_size2: 0.0 l_l_index2: 0.0 l_jfirst_N75775: 0.0
+SVGAsJSONSimpleLoader__s_main_1__pA: func [l_p_args /local l_l_args l_l_svgAsJson l_l_points l_l_stringBuilder l_l_size l_l_index l_jfirst_N75695 l_l_size2 l_l_index2 l_jfirst_N75761] [
+    l_l_args: 0.0 l_l_svgAsJson: 0.0 l_l_points: 0.0 l_l_stringBuilder: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N75695: 0.0 l_l_size2: 0.0 l_l_index2: 0.0 l_jfirst_N75761: 0.0
     (SVGAsJSONSimpleLoader__clinit)
     l_l_args: l_p_args
     l_l_svgAsJson: (jr_concat (jr_concat (jr_concat (jr_concat (jr_concat (jr_concat (jr_concat (jr_concat (jr_concat (jr_str (jr_lit "jls_205e851fce7d093d")) (jr_str (jr_lit "jls_f4e71494e58e3619"))) (jr_str (jr_lit "jls_f5ebd44302861616"))) (jr_str (jr_lit "jls_b584cd529b6b7684"))) (jr_str (jr_lit "jls_40ad2e4b0d62a924"))) (jr_str (jr_lit "jls_83c9f358320a17fe"))) (jr_str (jr_lit "jls_62a73b6c99ec0f8d"))) (jr_str (jr_lit "jls_a03546f18c9e8027"))) (jr_str (jr_lit "jls_76b2dcadf6fefd00"))) (jr_str (jr_lit "jls_c7a16eb05290bb25")))
@@ -567,12 +567,12 @@ SVGAsJSONSimpleLoader__s_main_1__pA: func [l_p_args /local l_l_args l_l_svgAsJso
     ]
     l_l_size: (jr_alen l_l_points)
     l_l_index: 0.0
-    l_jfirst_N75709: 1.0
+    l_jfirst_N75695: 1.0
     forever [
-        if (not (l_jfirst_N75709 <> 0.0)) [
+        if (not (l_jfirst_N75695 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N75709: 0.0
+        l_jfirst_N75695: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -581,12 +581,12 @@ SVGAsJSONSimpleLoader__s_main_1__pA: func [l_p_args /local l_l_args l_l_svgAsJso
             break
         ]
         l_l_index2: 0.0
-        l_jfirst_N75775: 1.0
+        l_jfirst_N75761: 1.0
         forever [
-            if (not (l_jfirst_N75775 <> 0.0)) [
+            if (not (l_jfirst_N75761 <> 0.0)) [
                 l_l_index2: (ji (l_l_index2 + 1.0))
             ]
-            l_jfirst_N75775: 0.0
+            l_jfirst_N75761: 0.0
             if (not ((either (l_l_index2 < l_l_size2) [1.0] [0.0]) <> 0.0)) [
                 break
             ]

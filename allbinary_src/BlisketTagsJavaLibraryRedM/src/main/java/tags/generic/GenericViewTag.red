@@ -75,7 +75,7 @@ GenericViewTag__m_setFile_1__pS: func [l_this l_p_value /local l_l_value] [
     l_l_value: 0.0
     l_l_value: l_p_value
     (GenericViewTag__uset_file l_this l_l_value)
-    (jm_put_2__hUS (jm_getPropertiesHashMap_0 l_this) (jgetf_FILE (InputOutputTypeData__s_getInstance_0)) (GenericViewTag__uget_file l_this))
+    (jm_put_2__hSS (jm_getPropertiesHashMap_0 l_this) (jgetf_FILE (InputOutputTypeData__s_getInstance_0)) (GenericViewTag__uget_file l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

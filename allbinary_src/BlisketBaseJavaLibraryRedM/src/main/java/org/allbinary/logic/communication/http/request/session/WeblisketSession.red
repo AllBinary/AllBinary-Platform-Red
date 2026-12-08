@@ -65,7 +65,7 @@ WeblisketSession__init_b_2: func [l_this l_p_hashMap l_p_httpServletRequest /loc
         return 0.0
     ]
     if ((either ((jm_getStoreName_0 l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
-        (jm_setStoreName_1__hO l_this (jm_get_1__hU l_l_propertiesHashMap (jgetf_NAME (StoreFrontData__s_getInstance_0))))
+        (jm_setStoreName_1__hO l_this (jm_get_1__hS l_l_propertiesHashMap (jgetf_NAME (StoreFrontData__s_getInstance_0))))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -160,7 +160,7 @@ WeblisketSession__m_setTimeout_1__pS: func [l_this l_p_value /local l_l_value] [
 WeblisketSession__m_setStoreName_1__pS: func [l_this l_p_value /local l_l_value] [
     l_l_value: 0.0
     l_l_value: l_p_value
-    (jm_setAttribute_2__hUS (WeblisketSession__uget_session l_this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) l_l_value)
+    (jm_setAttribute_2__hSS (WeblisketSession__uget_session l_this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) l_l_value)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -203,7 +203,7 @@ WeblisketSession__m_getTimeout_0: func [l_this] [
     0.0
 ]
 WeblisketSession__m_getStoreName_0: func [l_this] [
-    return (jm_getAttribute_1__hU (WeblisketSession__uget_session l_this) (jgetf_NAME (StoreFrontData__s_getInstance_0)))
+    return (jm_getAttribute_1__hS (WeblisketSession__uget_session l_this) (jgetf_NAME (StoreFrontData__s_getInstance_0)))
     return 0.0
     0.0
 ]

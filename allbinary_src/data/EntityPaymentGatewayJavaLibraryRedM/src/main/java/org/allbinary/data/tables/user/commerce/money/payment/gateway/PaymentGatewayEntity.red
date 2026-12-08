@@ -506,7 +506,7 @@ PaymentGatewayEntity__m_createTableStatement_0: func [l_this /local l_l_stringBu
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hU l_l_stringBuffer (jgetf_NAME (StoreFrontData__s_getInstance_0)))
+    (jm_append_1__hS l_l_stringBuffer (jgetf_NAME (StoreFrontData__s_getInstance_0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

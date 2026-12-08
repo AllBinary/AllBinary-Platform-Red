@@ -71,7 +71,7 @@ StoreFileGenerator__init_1: func [l_this l_p_transformInfoInterface /local l_l_t
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_fileName: (jm_get_1__hU (jm_getPropertiesHashMap_0 l_l_httpTransformInfoInterface) (jgetf_FILE (InputOutputTypeData__s_getInstance_0)))
+    l_l_fileName: (jm_get_1__hS (jm_getPropertiesHashMap_0 l_l_httpTransformInfoInterface) (jgetf_FILE (InputOutputTypeData__s_getInstance_0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

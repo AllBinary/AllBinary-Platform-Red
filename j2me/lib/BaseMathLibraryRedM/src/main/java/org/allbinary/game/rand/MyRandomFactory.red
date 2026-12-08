@@ -123,8 +123,8 @@ MyRandomFactory__m_shuffle_1__pA: func [l_this l_p_intArray /local l_l_intArray]
     return 0.0
     0.0
 ]
-MyRandomFactory__m_shuffleTotal_2__pAI: func [l_this l_p_intArray l_p_shuffleTotal /local l_l_intArray l_l_shuffleTotal l_l_size l_l_randomIndex l_l_randomIndex2 l_l_value l_l_index l_jfirst_N68052] [
-    l_l_intArray: 0.0 l_l_shuffleTotal: 0.0 l_l_size: 0.0 l_l_randomIndex: 0.0 l_l_randomIndex2: 0.0 l_l_value: 0.0 l_l_index: 0.0 l_jfirst_N68052: 0.0
+MyRandomFactory__m_shuffleTotal_2__pAI: func [l_this l_p_intArray l_p_shuffleTotal /local l_l_intArray l_l_shuffleTotal l_l_size l_l_randomIndex l_l_randomIndex2 l_l_value l_l_index l_jfirst_N68038] [
+    l_l_intArray: 0.0 l_l_shuffleTotal: 0.0 l_l_size: 0.0 l_l_randomIndex: 0.0 l_l_randomIndex2: 0.0 l_l_value: 0.0 l_l_index: 0.0 l_jfirst_N68038: 0.0
     l_l_intArray: l_p_intArray
     l_l_shuffleTotal: l_p_shuffleTotal
     l_l_size: (jr_alen l_l_intArray)
@@ -132,12 +132,12 @@ MyRandomFactory__m_shuffleTotal_2__pAI: func [l_this l_p_intArray l_p_shuffleTot
     l_l_randomIndex2: 0.0
     l_l_value: 0.0
     l_l_index: 0.0
-    l_jfirst_N68052: 1.0
+    l_jfirst_N68038: 1.0
     forever [
-        if (not (l_jfirst_N68052 <> 0.0)) [
+        if (not (l_jfirst_N68038 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N68052: 0.0
+        l_jfirst_N68038: 0.0
         if (not ((either (l_l_index < l_l_shuffleTotal) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -179,8 +179,8 @@ MyRandomFactory__m_shuffle2_2__pAA: func [l_this l_p_intArray l_p_intArray2 /loc
     return 0.0
     0.0
 ]
-MyRandomFactory__m_shuffle2Total_3__pAAI: func [l_this l_p_intArray l_p_intArray2 l_p_shuffleTotal /local l_l_intArray l_l_intArray2 l_l_shuffleTotal l_l_size l_l_randomIndex l_l_randomIndex2 l_l_value l_l_value2 l_l_index l_jfirst_N68697] [
-    l_l_intArray: 0.0 l_l_intArray2: 0.0 l_l_shuffleTotal: 0.0 l_l_size: 0.0 l_l_randomIndex: 0.0 l_l_randomIndex2: 0.0 l_l_value: 0.0 l_l_value2: 0.0 l_l_index: 0.0 l_jfirst_N68697: 0.0
+MyRandomFactory__m_shuffle2Total_3__pAAI: func [l_this l_p_intArray l_p_intArray2 l_p_shuffleTotal /local l_l_intArray l_l_intArray2 l_l_shuffleTotal l_l_size l_l_randomIndex l_l_randomIndex2 l_l_value l_l_value2 l_l_index l_jfirst_N68683] [
+    l_l_intArray: 0.0 l_l_intArray2: 0.0 l_l_shuffleTotal: 0.0 l_l_size: 0.0 l_l_randomIndex: 0.0 l_l_randomIndex2: 0.0 l_l_value: 0.0 l_l_value2: 0.0 l_l_index: 0.0 l_jfirst_N68683: 0.0
     l_l_intArray: l_p_intArray
     l_l_intArray2: l_p_intArray2
     l_l_shuffleTotal: l_p_shuffleTotal
@@ -190,12 +190,12 @@ MyRandomFactory__m_shuffle2Total_3__pAAI: func [l_this l_p_intArray l_p_intArray
     l_l_value: 0.0
     l_l_value2: 0.0
     l_l_index: 0.0
-    l_jfirst_N68697: 1.0
+    l_jfirst_N68683: 1.0
     forever [
-        if (not (l_jfirst_N68697 <> 0.0)) [
+        if (not (l_jfirst_N68683 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N68697: 0.0
+        l_jfirst_N68683: 0.0
         if (not ((either (l_l_index < l_l_shuffleTotal) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -238,8 +238,8 @@ MyRandomFactory__m_shuffle2Total_3__pAAI: func [l_this l_p_intArray l_p_intArray
     return 0.0
     0.0
 ]
-MyRandomFactory__s_main_1__pA: func [l_p_args /local l_l_args l_l_randomFactory l_l_stringBuilder l_l_commonSeps l_l_size2 l_l_index l_jfirst_N69384 l_l_intArray l_l_intArray2 l_l_size l_jfirst_N69775 l_jfirst_N69962 l_jfirst_N70196 l_l_found l_jfirst_N70414 l_l_index2 l_jfirst_N70443] [
-    l_l_args: 0.0 l_l_randomFactory: 0.0 l_l_stringBuilder: 0.0 l_l_commonSeps: 0.0 l_l_size2: 0.0 l_l_index: 0.0 l_jfirst_N69384: 0.0 l_l_intArray: 0.0 l_l_intArray2: 0.0 l_l_size: 0.0 l_jfirst_N69775: 0.0 l_jfirst_N69962: 0.0 l_jfirst_N70196: 0.0 l_l_found: 0.0 l_jfirst_N70414: 0.0 l_l_index2: 0.0 l_jfirst_N70443: 0.0
+MyRandomFactory__s_main_1__pA: func [l_p_args /local l_l_args l_l_randomFactory l_l_stringBuilder l_l_commonSeps l_l_size2 l_l_index l_jfirst_N69370 l_l_intArray l_l_intArray2 l_l_size l_jfirst_N69761 l_jfirst_N69948 l_jfirst_N70182 l_l_found l_jfirst_N70400 l_l_index2 l_jfirst_N70429] [
+    l_l_args: 0.0 l_l_randomFactory: 0.0 l_l_stringBuilder: 0.0 l_l_commonSeps: 0.0 l_l_size2: 0.0 l_l_index: 0.0 l_jfirst_N69370: 0.0 l_l_intArray: 0.0 l_l_intArray2: 0.0 l_l_size: 0.0 l_jfirst_N69761: 0.0 l_jfirst_N69948: 0.0 l_jfirst_N70182: 0.0 l_l_found: 0.0 l_jfirst_N70400: 0.0 l_l_index2: 0.0 l_jfirst_N70429: 0.0
     (MyRandomFactory__clinit)
     l_l_args: l_p_args
     l_l_randomFactory: (MyRandomFactory__s_getInstance_0)
@@ -256,12 +256,12 @@ MyRandomFactory__s_main_1__pA: func [l_p_args /local l_l_args l_l_randomFactory 
     ]
     l_l_size2: 100.0
     l_l_index: 0.0
-    l_jfirst_N69384: 1.0
+    l_jfirst_N69370: 1.0
     forever [
-        if (not (l_jfirst_N69384 <> 0.0)) [
+        if (not (l_jfirst_N69370 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N69384: 0.0
+        l_jfirst_N69370: 0.0
         if (not ((either (l_l_index < l_l_size2) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -291,12 +291,12 @@ MyRandomFactory__s_main_1__pA: func [l_p_args /local l_l_args l_l_randomFactory 
     ]
     l_l_size: (jr_alen l_l_intArray)
     l_l_index: 0.0
-    l_jfirst_N69775: 1.0
+    l_jfirst_N69761: 1.0
     forever [
-        if (not (l_jfirst_N69775 <> 0.0)) [
+        if (not (l_jfirst_N69761 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N69775: 0.0
+        l_jfirst_N69761: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -317,12 +317,12 @@ MyRandomFactory__s_main_1__pA: func [l_p_args /local l_l_args l_l_randomFactory 
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N69962: 1.0
+    l_jfirst_N69948: 1.0
     forever [
-        if (not (l_jfirst_N69962 <> 0.0)) [
+        if (not (l_jfirst_N69948 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N69962: 0.0
+        l_jfirst_N69948: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -343,12 +343,12 @@ MyRandomFactory__s_main_1__pA: func [l_p_args /local l_l_args l_l_randomFactory 
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N70196: 1.0
+    l_jfirst_N70182: 1.0
     forever [
-        if (not (l_jfirst_N70196 <> 0.0)) [
+        if (not (l_jfirst_N70182 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N70196: 0.0
+        l_jfirst_N70182: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -366,23 +366,23 @@ MyRandomFactory__s_main_1__pA: func [l_p_args /local l_l_args l_l_randomFactory 
     ]
     l_l_found: 0.0
     l_l_index: 0.0
-    l_jfirst_N70414: 1.0
+    l_jfirst_N70400: 1.0
     forever [
-        if (not (l_jfirst_N70414 <> 0.0)) [
+        if (not (l_jfirst_N70400 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N70414: 0.0
+        l_jfirst_N70400: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_found: 0.0
         l_l_index2: 0.0
-        l_jfirst_N70443: 1.0
+        l_jfirst_N70429: 1.0
         forever [
-            if (not (l_jfirst_N70443 <> 0.0)) [
+            if (not (l_jfirst_N70429 <> 0.0)) [
                 l_l_index2: (ji (l_l_index2 + 1.0))
             ]
-            l_jfirst_N70443: 0.0
+            l_jfirst_N70429: 0.0
             if (not ((either (l_l_index2 < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]

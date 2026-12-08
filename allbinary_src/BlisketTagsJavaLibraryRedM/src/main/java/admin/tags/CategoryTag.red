@@ -176,7 +176,7 @@ CategoryTag__m_doStartTag_0: func [l_this /local l_l_output l_l_e] [
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                either ((either ((jm_compareTo_1__hU (jm_getCommand_0 l_this) (jgetf_VIEW (CategoryData__s_getInstance_0))) == 0.0) [1.0] [0.0]) <> 0.0) [
+                either ((either ((jm_compareTo_1__hS (jm_getCommand_0 l_this) (jgetf_VIEW (CategoryData__s_getInstance_0))) == 0.0) [1.0] [0.0]) <> 0.0) [
                     l_l_output: (jm_viewCategory_0 l_this)
                     if (not (jexc == 0.0)) [
                         break
@@ -188,7 +188,7 @@ CategoryTag__m_doStartTag_0: func [l_this /local l_l_output l_l_e] [
                         ]
                     ]
                 ] [
-                    either ((either ((jm_compareTo_1__hU (jm_getCommand_0 l_this) (jgetf_VIEW (CategoryData__s_getInstance_0))) == 0.0) [1.0] [0.0]) <> 0.0) [
+                    either ((either ((jm_compareTo_1__hS (jm_getCommand_0 l_this) (jgetf_VIEW (CategoryData__s_getInstance_0))) == 0.0) [1.0] [0.0]) <> 0.0) [
                         l_l_output: (jm_viewCategories_0 l_this)
                         if (not (jexc == 0.0)) [
                             break

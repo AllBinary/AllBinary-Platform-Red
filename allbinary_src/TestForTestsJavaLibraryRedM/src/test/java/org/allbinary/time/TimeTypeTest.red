@@ -62,12 +62,12 @@ TimeTypeTest__s_millisForHourLocal_1__pI: func [l_p_hour /local l_l_hour l_l_cal
     return 0.0
     0.0
 ]
-TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0: func [l_this /local l_jiterable_N67060 l_jiterator_N67060 l_l_h l_l_util] [
-    l_jiterable_N67060: 0.0 l_jiterator_N67060: 0.0 l_l_h: 0.0 l_l_util: 0.0
-    l_jiterable_N67060: (jr_arrayOfL (reduce [0.0 1.0 2.0 3.0 4.0 5.0]))
-    l_jiterator_N67060: (jm_iterator_0 l_jiterable_N67060)
-    while [(all [(jexc == 0.0) (not ((jm_hasNext_0 l_jiterator_N67060) == 0.0))])] [
-        l_l_h: (jm_next_0 l_jiterator_N67060)
+TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0: func [l_this /local l_jiterable_N67050 l_jiterator_N67050 l_l_h l_l_util] [
+    l_jiterable_N67050: 0.0 l_jiterator_N67050: 0.0 l_l_h: 0.0 l_l_util: 0.0
+    l_jiterable_N67050: (jr_arrayOfL (reduce [0.0 1.0 2.0 3.0 4.0 5.0]))
+    l_jiterator_N67050: (jm_iterator_0 l_jiterable_N67050)
+    while [(all [(jexc == 0.0) (not ((jm_hasNext_0 l_jiterator_N67050) == 0.0))])] [
+        l_l_h: (jm_next_0 l_jiterator_N67050)
         l_l_util: (TestableTimeTypeUtil__new_1 l_l_h)
         if (not (jexc == 0.0)) [
             break
@@ -83,12 +83,12 @@ TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0: func [l_this /local
     return 0.0
     0.0
 ]
-TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0: func [l_this /local l_jiterable_N67282 l_jiterator_N67282 l_l_h l_l_util] [
-    l_jiterable_N67282: 0.0 l_jiterator_N67282: 0.0 l_l_h: 0.0 l_l_util: 0.0
-    l_jiterable_N67282: (jr_arrayOfL (reduce [19.0 20.0 21.0 22.0 23.0]))
-    l_jiterator_N67282: (jm_iterator_0 l_jiterable_N67282)
-    while [(all [(jexc == 0.0) (not ((jm_hasNext_0 l_jiterator_N67282) == 0.0))])] [
-        l_l_h: (jm_next_0 l_jiterator_N67282)
+TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0: func [l_this /local l_jiterable_N67272 l_jiterator_N67272 l_l_h l_l_util] [
+    l_jiterable_N67272: 0.0 l_jiterator_N67272: 0.0 l_l_h: 0.0 l_l_util: 0.0
+    l_jiterable_N67272: (jr_arrayOfL (reduce [19.0 20.0 21.0 22.0 23.0]))
+    l_jiterator_N67272: (jm_iterator_0 l_jiterable_N67272)
+    while [(all [(jexc == 0.0) (not ((jm_hasNext_0 l_jiterator_N67272) == 0.0))])] [
+        l_l_h: (jm_next_0 l_jiterator_N67272)
         l_l_util: (TestableTimeTypeUtil__new_1 l_l_h)
         if (not (jexc == 0.0)) [
             break
@@ -104,12 +104,12 @@ TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0: func [l_this /l
     return 0.0
     0.0
 ]
-TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0: func [l_this /local l_jiterable_N67500 l_jiterator_N67500 l_l_h l_l_util] [
-    l_jiterable_N67500: 0.0 l_jiterator_N67500: 0.0 l_l_h: 0.0 l_l_util: 0.0
-    l_jiterable_N67500: (jr_arrayOfL (reduce [6.0 18.0]))
-    l_jiterator_N67500: (jm_iterator_0 l_jiterable_N67500)
-    while [(all [(jexc == 0.0) (not ((jm_hasNext_0 l_jiterator_N67500) == 0.0))])] [
-        l_l_h: (jm_next_0 l_jiterator_N67500)
+TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0: func [l_this /local l_jiterable_N67490 l_jiterator_N67490 l_l_h l_l_util] [
+    l_jiterable_N67490: 0.0 l_jiterator_N67490: 0.0 l_l_h: 0.0 l_l_util: 0.0
+    l_jiterable_N67490: (jr_arrayOfL (reduce [6.0 18.0]))
+    l_jiterator_N67490: (jm_iterator_0 l_jiterable_N67490)
+    while [(all [(jexc == 0.0) (not ((jm_hasNext_0 l_jiterator_N67490) == 0.0))])] [
+        l_l_h: (jm_next_0 l_jiterator_N67490)
         l_l_util: (TestableTimeTypeUtil__new_1 l_l_h)
         if (not (jexc == 0.0)) [
             break
@@ -146,16 +146,16 @@ TimeTypeTest__m_getNightOrDay_returns_expected_label_0: func [l_this /local l_l_
     return 0.0
     0.0
 ]
-TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0: func [l_this /local l_l_util l_jiterable_N67988 l_jiterator_N67988 l_l_h l_l_millis] [
-    l_l_util: 0.0 l_jiterable_N67988: 0.0 l_jiterator_N67988: 0.0 l_l_h: 0.0 l_l_millis: 0.0
+TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0: func [l_this /local l_l_util l_jiterable_N67978 l_jiterator_N67978 l_l_h l_l_millis] [
+    l_l_util: 0.0 l_jiterable_N67978: 0.0 l_jiterator_N67978: 0.0 l_l_h: 0.0 l_l_millis: 0.0
     l_l_util: (TimeTypeUtil__new_0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_jiterable_N67988: (jr_arrayOfL (reduce [0.0 6.0 12.0 18.0 23.0]))
-    l_jiterator_N67988: (jm_iterator_0 l_jiterable_N67988)
-    while [(all [(jexc == 0.0) (not ((jm_hasNext_0 l_jiterator_N67988) == 0.0))])] [
-        l_l_h: (jm_next_0 l_jiterator_N67988)
+    l_jiterable_N67978: (jr_arrayOfL (reduce [0.0 6.0 12.0 18.0 23.0]))
+    l_jiterator_N67978: (jm_iterator_0 l_jiterable_N67978)
+    while [(all [(jexc == 0.0) (not ((jm_hasNext_0 l_jiterator_N67978) == 0.0))])] [
+        l_l_h: (jm_next_0 l_jiterator_N67978)
         l_l_millis: (TimeTypeTest__s_millisForHourLocal_1__hI l_l_h)
         if (not (jexc == 0.0)) [
             break
@@ -171,16 +171,16 @@ TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0: func [l_this /
     return 0.0
     0.0
 ]
-TimeTypeTest__m_isNight_long_expected_ranges_0: func [l_this /local l_l_util l_jiterable_N68264 l_jiterator_N68264 l_l_h l_l_millis l_jiterable_N68480 l_jiterator_N68480] [
-    l_l_util: 0.0 l_jiterable_N68264: 0.0 l_jiterator_N68264: 0.0 l_l_h: 0.0 l_l_millis: 0.0 l_jiterable_N68480: 0.0 l_jiterator_N68480: 0.0
+TimeTypeTest__m_isNight_long_expected_ranges_0: func [l_this /local l_l_util l_jiterable_N68254 l_jiterator_N68254 l_l_h l_l_millis l_jiterable_N68470 l_jiterator_N68470] [
+    l_l_util: 0.0 l_jiterable_N68254: 0.0 l_jiterator_N68254: 0.0 l_l_h: 0.0 l_l_millis: 0.0 l_jiterable_N68470: 0.0 l_jiterator_N68470: 0.0
     l_l_util: (TimeTypeUtil__new_0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_jiterable_N68264: (jr_arrayOfL (reduce [0.0 1.0 2.0 3.0 4.0 5.0 19.0 20.0 21.0 22.0 23.0]))
-    l_jiterator_N68264: (jm_iterator_0 l_jiterable_N68264)
-    while [(all [(jexc == 0.0) (not ((jm_hasNext_0 l_jiterator_N68264) == 0.0))])] [
-        l_l_h: (jm_next_0 l_jiterator_N68264)
+    l_jiterable_N68254: (jr_arrayOfL (reduce [0.0 1.0 2.0 3.0 4.0 5.0 19.0 20.0 21.0 22.0 23.0]))
+    l_jiterator_N68254: (jm_iterator_0 l_jiterable_N68254)
+    while [(all [(jexc == 0.0) (not ((jm_hasNext_0 l_jiterator_N68254) == 0.0))])] [
+        l_l_h: (jm_next_0 l_jiterator_N68254)
         l_l_millis: (TimeTypeTest__s_millisForHourLocal_1__hI l_l_h)
         if (not (jexc == 0.0)) [
             break
@@ -193,10 +193,10 @@ TimeTypeTest__m_isNight_long_expected_ranges_0: func [l_this /local l_l_util l_j
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_jiterable_N68480: (jr_arrayOfL (reduce [6.0 7.0 12.0 18.0]))
-    l_jiterator_N68480: (jm_iterator_0 l_jiterable_N68480)
-    while [(all [(jexc == 0.0) (not ((jm_hasNext_0 l_jiterator_N68480) == 0.0))])] [
-        l_l_h: (jm_next_0 l_jiterator_N68480)
+    l_jiterable_N68470: (jr_arrayOfL (reduce [6.0 7.0 12.0 18.0]))
+    l_jiterator_N68470: (jm_iterator_0 l_jiterable_N68470)
+    while [(all [(jexc == 0.0) (not ((jm_hasNext_0 l_jiterator_N68470) == 0.0))])] [
+        l_l_h: (jm_next_0 l_jiterator_N68470)
         l_l_millis: (TimeTypeTest__s_millisForHourLocal_1__hI l_l_h)
         if (not (jexc == 0.0)) [
             break
@@ -237,16 +237,16 @@ TimeTypeTest__m_getNightOrDay_long_consistency_0: func [l_this /local l_l_util l
     return 0.0
     0.0
 ]
-TimeTypeTest__m_boundaries_day_for_long_based_api_0: func [l_this /local l_l_util l_jiterable_N69052 l_jiterator_N69052 l_l_h l_l_millis] [
-    l_l_util: 0.0 l_jiterable_N69052: 0.0 l_jiterator_N69052: 0.0 l_l_h: 0.0 l_l_millis: 0.0
+TimeTypeTest__m_boundaries_day_for_long_based_api_0: func [l_this /local l_l_util l_jiterable_N69042 l_jiterator_N69042 l_l_h l_l_millis] [
+    l_l_util: 0.0 l_jiterable_N69042: 0.0 l_jiterator_N69042: 0.0 l_l_h: 0.0 l_l_millis: 0.0
     l_l_util: (TimeTypeUtil__new_0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_jiterable_N69052: (jr_arrayOfL (reduce [6.0 18.0]))
-    l_jiterator_N69052: (jm_iterator_0 l_jiterable_N69052)
-    while [(all [(jexc == 0.0) (not ((jm_hasNext_0 l_jiterator_N69052) == 0.0))])] [
-        l_l_h: (jm_next_0 l_jiterator_N69052)
+    l_jiterable_N69042: (jr_arrayOfL (reduce [6.0 18.0]))
+    l_jiterator_N69042: (jm_iterator_0 l_jiterable_N69042)
+    while [(all [(jexc == 0.0) (not ((jm_hasNext_0 l_jiterator_N69042) == 0.0))])] [
+        l_l_h: (jm_next_0 l_jiterator_N69042)
         l_l_millis: (TimeTypeTest__s_millisForHourLocal_1__hI l_l_h)
         if (not (jexc == 0.0)) [
             break

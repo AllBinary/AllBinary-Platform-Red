@@ -38,8 +38,8 @@ LicenseClientAndServerTest__initFields: func [l_this] [
     return 0.0
     0.0
 ]
-LicenseClientAndServerTest__init_1: func [l_this l_p_options /local l_l_options l_l_index l_jfirst_N69582 l_l_file l_l_reader l_l_lineNumberReader] [
-    l_l_options: 0.0 l_l_index: 0.0 l_jfirst_N69582: 0.0 l_l_file: 0.0 l_l_reader: 0.0 l_l_lineNumberReader: 0.0
+LicenseClientAndServerTest__init_1: func [l_this l_p_options /local l_l_options l_l_index l_jfirst_N69568 l_l_file l_l_reader l_l_lineNumberReader] [
+    l_l_options: 0.0 l_l_index: 0.0 l_jfirst_N69568: 0.0 l_l_file: 0.0 l_l_reader: 0.0 l_l_lineNumberReader: 0.0
     l_l_options: l_p_options
     (Object__init_0 l_this)
     if (not (jexc == 0.0)) [
@@ -51,12 +51,12 @@ LicenseClientAndServerTest__init_1: func [l_this l_p_options /local l_l_options 
         return 0.0
     ]
     l_l_index: 1.0
-    l_jfirst_N69582: 1.0
+    l_jfirst_N69568: 1.0
     forever [
-        if (not (l_jfirst_N69582 <> 0.0)) [
+        if (not (l_jfirst_N69568 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N69582: 0.0
+        l_jfirst_N69568: 0.0
         if (not ((either (l_l_index < (jr_alen l_l_options)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -105,8 +105,8 @@ LicenseClientAndServerTest__new_1: func [l_p_options /local l_this] [
     return l_this
     0.0
 ]
-LicenseClientAndServerTest__m_test_0: func [l_this /local l_l_stringBuffer l_l_list l_l_TESTING l_l_PROCESSING l_l_END l_l_RESULT l_l_size l_l_index l_jfirst_N70331 l_l_serverName l_l_licenseInitInfo l_l_abeClientInformation l_l_xmlRpcAbeLicenseClient l_l_abeLicenseInterface l_l_e] [
-    l_l_stringBuffer: 0.0 l_l_list: 0.0 l_l_TESTING: 0.0 l_l_PROCESSING: 0.0 l_l_END: 0.0 l_l_RESULT: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N70331: 0.0 l_l_serverName: 0.0 l_l_licenseInitInfo: 0.0 l_l_abeClientInformation: 0.0 l_l_xmlRpcAbeLicenseClient: 0.0 l_l_abeLicenseInterface: 0.0 l_l_e: 0.0
+LicenseClientAndServerTest__m_test_0: func [l_this /local l_l_stringBuffer l_l_list l_l_TESTING l_l_PROCESSING l_l_END l_l_RESULT l_l_size l_l_index l_jfirst_N70317 l_l_serverName l_l_licenseInitInfo l_l_abeClientInformation l_l_xmlRpcAbeLicenseClient l_l_abeLicenseInterface l_l_e] [
+    l_l_stringBuffer: 0.0 l_l_list: 0.0 l_l_TESTING: 0.0 l_l_PROCESSING: 0.0 l_l_END: 0.0 l_l_RESULT: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N70317: 0.0 l_l_serverName: 0.0 l_l_licenseInitInfo: 0.0 l_l_abeClientInformation: 0.0 l_l_xmlRpcAbeLicenseClient: 0.0 l_l_abeLicenseInterface: 0.0 l_l_e: 0.0
     l_l_stringBuffer: (StringMaker__new_0)
     if (not (jexc == 0.0)) [
         return 0.0
@@ -125,12 +125,12 @@ LicenseClientAndServerTest__m_test_0: func [l_this /local l_l_stringBuffer l_l_l
             break
         ]
         l_l_index: 0.0
-        l_jfirst_N70331: 1.0
+        l_jfirst_N70317: 1.0
         forever [
-            if (not (l_jfirst_N70331 <> 0.0)) [
+            if (not (l_jfirst_N70317 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N70331: 0.0
+            l_jfirst_N70317: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]

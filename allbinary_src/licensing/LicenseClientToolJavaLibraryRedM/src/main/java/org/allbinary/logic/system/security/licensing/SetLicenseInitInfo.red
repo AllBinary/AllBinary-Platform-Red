@@ -47,8 +47,8 @@ SetLicenseInitInfo__initFields: func [l_this] [
     return 0.0
     0.0
 ]
-SetLicenseInitInfo__init_1: func [l_this l_p_options /local l_l_options l_l_index l_jfirst_N68804] [
-    l_l_options: 0.0 l_l_index: 0.0 l_jfirst_N68804: 0.0
+SetLicenseInitInfo__init_1: func [l_this l_p_options /local l_l_options l_l_index l_jfirst_N68790] [
+    l_l_options: 0.0 l_l_index: 0.0 l_jfirst_N68790: 0.0
     l_l_options: l_p_options
     (Object__init_0 l_this)
     if (not (jexc == 0.0)) [
@@ -60,12 +60,12 @@ SetLicenseInitInfo__init_1: func [l_this l_p_options /local l_l_options l_l_inde
         return 0.0
     ]
     l_l_index: 1.0
-    l_jfirst_N68804: 1.0
+    l_jfirst_N68790: 1.0
     forever [
-        if (not (l_jfirst_N68804 <> 0.0)) [
+        if (not (l_jfirst_N68790 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N68804: 0.0
+        l_jfirst_N68790: 0.0
         if (not ((either (l_l_index < (jr_alen l_l_options)) [1.0] [0.0]) <> 0.0)) [
             break
         ]

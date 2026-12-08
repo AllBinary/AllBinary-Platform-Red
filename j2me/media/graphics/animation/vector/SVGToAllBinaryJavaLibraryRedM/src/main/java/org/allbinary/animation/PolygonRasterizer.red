@@ -53,8 +53,8 @@ PolygonRasterizer__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-PolygonRasterizer__m_getPixelBuffer_6__pSAAAII: func [l_this l_p_svgPath l_p_pathX l_p_pathY l_p_pixelBuffer l_p_width l_p_height /local l_l_svgPath l_l_pathX l_l_pathY l_l_pixelBuffer l_l_width l_l_height l_l_pointCount l_l_i l_jfirst_N66171] [
-    l_l_svgPath: 0.0 l_l_pathX: 0.0 l_l_pathY: 0.0 l_l_pixelBuffer: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_pointCount: 0.0 l_l_i: 0.0 l_jfirst_N66171: 0.0
+PolygonRasterizer__m_getPixelBuffer_6__pSAAAII: func [l_this l_p_svgPath l_p_pathX l_p_pathY l_p_pixelBuffer l_p_width l_p_height /local l_l_svgPath l_l_pathX l_l_pathY l_l_pixelBuffer l_l_width l_l_height l_l_pointCount l_l_i l_jfirst_N66157] [
+    l_l_svgPath: 0.0 l_l_pathX: 0.0 l_l_pathY: 0.0 l_l_pixelBuffer: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_pointCount: 0.0 l_l_i: 0.0 l_jfirst_N66157: 0.0
     l_l_svgPath: l_p_svgPath
     l_l_pathX: l_p_pathX
     l_l_pathY: l_p_pathY
@@ -66,12 +66,12 @@ PolygonRasterizer__m_getPixelBuffer_6__pSAAAII: func [l_this l_p_svgPath l_p_pat
         return 0.0
     ]
     l_l_i: 0.0
-    l_jfirst_N66171: 1.0
+    l_jfirst_N66157: 1.0
     forever [
-        if (not (l_jfirst_N66171 <> 0.0)) [
+        if (not (l_jfirst_N66157 <> 0.0)) [
             l_l_i: (ji (l_l_i + 1.0))
         ]
-        l_jfirst_N66171: 0.0
+        l_jfirst_N66157: 0.0
         if (not ((either (l_l_i < (jr_alen l_l_pixelBuffer)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -91,8 +91,8 @@ PolygonRasterizer__m_getPixelBuffer_6__pSAAAII: func [l_this l_p_svgPath l_p_pat
     return 0.0
     0.0
 ]
-PolygonRasterizer__m_fillPolygon_7__pAAIAIII: func [l_this l_p_polyX l_p_polyY l_p_numPoints l_p_buffer l_p_width l_p_height l_p_colorRGB /local l_l_polyX l_l_polyY l_l_numPoints l_l_buffer l_l_width l_l_height l_l_colorRGB l_l_fixedPoint l_l_x l_l_y l_l_minY l_l_maxY l_l_i l_jfirst_N66781 l_l_scanlineX l_l_scanY l_jfirst_N67299 l_l_intersectCount l_jfirst_N67334 l_l_next l_l_x1 l_l_y1 l_l_x2 l_l_y2 l_l_interX l_jfirst_N67936 l_l_j l_jfirst_N67944 l_l_temp l_jfirst_N68295 l_l_startX l_l_endX l_l_rowOffset l_l_pixelX l_jfirst_N68580] [
-    l_l_polyX: 0.0 l_l_polyY: 0.0 l_l_numPoints: 0.0 l_l_buffer: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_colorRGB: 0.0 l_l_fixedPoint: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_minY: 0.0 l_l_maxY: 0.0 l_l_i: 0.0 l_jfirst_N66781: 0.0 l_l_scanlineX: 0.0 l_l_scanY: 0.0 l_jfirst_N67299: 0.0 l_l_intersectCount: 0.0 l_jfirst_N67334: 0.0 l_l_next: 0.0 l_l_x1: 0.0 l_l_y1: 0.0 l_l_x2: 0.0 l_l_y2: 0.0 l_l_interX: 0.0 l_jfirst_N67936: 0.0 l_l_j: 0.0 l_jfirst_N67944: 0.0 l_l_temp: 0.0 l_jfirst_N68295: 0.0 l_l_startX: 0.0 l_l_endX: 0.0 l_l_rowOffset: 0.0 l_l_pixelX: 0.0 l_jfirst_N68580: 0.0
+PolygonRasterizer__m_fillPolygon_7__pAAIAIII: func [l_this l_p_polyX l_p_polyY l_p_numPoints l_p_buffer l_p_width l_p_height l_p_colorRGB /local l_l_polyX l_l_polyY l_l_numPoints l_l_buffer l_l_width l_l_height l_l_colorRGB l_l_fixedPoint l_l_x l_l_y l_l_minY l_l_maxY l_l_i l_jfirst_N66767 l_l_scanlineX l_l_scanY l_jfirst_N67285 l_l_intersectCount l_jfirst_N67320 l_l_next l_l_x1 l_l_y1 l_l_x2 l_l_y2 l_l_interX l_jfirst_N67922 l_l_j l_jfirst_N67930 l_l_temp l_jfirst_N68281 l_l_startX l_l_endX l_l_rowOffset l_l_pixelX l_jfirst_N68566] [
+    l_l_polyX: 0.0 l_l_polyY: 0.0 l_l_numPoints: 0.0 l_l_buffer: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_colorRGB: 0.0 l_l_fixedPoint: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_minY: 0.0 l_l_maxY: 0.0 l_l_i: 0.0 l_jfirst_N66767: 0.0 l_l_scanlineX: 0.0 l_l_scanY: 0.0 l_jfirst_N67285: 0.0 l_l_intersectCount: 0.0 l_jfirst_N67320: 0.0 l_l_next: 0.0 l_l_x1: 0.0 l_l_y1: 0.0 l_l_x2: 0.0 l_l_y2: 0.0 l_l_interX: 0.0 l_jfirst_N67922: 0.0 l_l_j: 0.0 l_jfirst_N67930: 0.0 l_l_temp: 0.0 l_jfirst_N68281: 0.0 l_l_startX: 0.0 l_l_endX: 0.0 l_l_rowOffset: 0.0 l_l_pixelX: 0.0 l_jfirst_N68566: 0.0
     l_l_polyX: l_p_polyX
     l_l_polyY: l_p_polyY
     l_l_numPoints: l_p_numPoints
@@ -118,12 +118,12 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII: func [l_this l_p_polyX l_p_polyY l
     l_l_minY: l_l_height
     l_l_maxY: 0.0
     l_l_i: 0.0
-    l_jfirst_N66781: 1.0
+    l_jfirst_N66767: 1.0
     forever [
-        if (not (l_jfirst_N66781 <> 0.0)) [
+        if (not (l_jfirst_N66767 <> 0.0)) [
             l_l_i: (ji (l_l_i + 1.0))
         ]
-        l_jfirst_N66781: 0.0
+        l_jfirst_N66767: 0.0
         if (not ((either (l_l_i < l_l_numPoints) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -162,23 +162,23 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII: func [l_this l_p_polyX l_p_polyY l
         return 0.0
     ]
     l_l_scanY: l_l_minY
-    l_jfirst_N67299: 1.0
+    l_jfirst_N67285: 1.0
     forever [
-        if (not (l_jfirst_N67299 <> 0.0)) [
+        if (not (l_jfirst_N67285 <> 0.0)) [
             l_l_scanY: (ji (l_l_scanY + 1.0))
         ]
-        l_jfirst_N67299: 0.0
+        l_jfirst_N67285: 0.0
         if (not ((either (l_l_scanY <= l_l_maxY) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_intersectCount: 0.0
         l_l_i: 0.0
-        l_jfirst_N67334: 1.0
+        l_jfirst_N67320: 1.0
         forever [
-            if (not (l_jfirst_N67334 <> 0.0)) [
+            if (not (l_jfirst_N67320 <> 0.0)) [
                 l_l_i: (ji (l_l_i + 1.0))
             ]
-            l_jfirst_N67334: 0.0
+            l_jfirst_N67320: 0.0
             if (not ((either (l_l_i < l_l_numPoints) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -207,22 +207,22 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII: func [l_this l_p_polyX l_p_polyY l
             break
         ]
         l_l_i: 0.0
-        l_jfirst_N67936: 1.0
+        l_jfirst_N67922: 1.0
         forever [
-            if (not (l_jfirst_N67936 <> 0.0)) [
+            if (not (l_jfirst_N67922 <> 0.0)) [
                 l_l_i: (ji (l_l_i + 1.0))
             ]
-            l_jfirst_N67936: 0.0
+            l_jfirst_N67922: 0.0
             if (not ((either (l_l_i < (ji (l_l_intersectCount - 1.0))) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_j: (ji (l_l_i + 1.0))
-            l_jfirst_N67944: 1.0
+            l_jfirst_N67930: 1.0
             forever [
-                if (not (l_jfirst_N67944 <> 0.0)) [
+                if (not (l_jfirst_N67930 <> 0.0)) [
                     l_l_j: (ji (l_l_j + 1.0))
                 ]
-                l_jfirst_N67944: 0.0
+                l_jfirst_N67930: 0.0
                 if (not ((either (l_l_j < l_l_intersectCount) [1.0] [0.0]) <> 0.0)) [
                     break
                 ]
@@ -249,12 +249,12 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII: func [l_this l_p_polyX l_p_polyY l
             break
         ]
         l_l_i: 0.0
-        l_jfirst_N68295: 1.0
+        l_jfirst_N68281: 1.0
         forever [
-            if (not (l_jfirst_N68295 <> 0.0)) [
+            if (not (l_jfirst_N68281 <> 0.0)) [
                 l_l_i: (ji (l_l_i + 2.0))
             ]
-            l_jfirst_N68295: 0.0
+            l_jfirst_N68281: 0.0
             if (not ((either (l_l_i < l_l_intersectCount) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -277,12 +277,12 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII: func [l_this l_p_polyX l_p_polyY l
             ]
             l_l_rowOffset: (ji (jr_imul l_l_scanY l_l_width))
             l_l_pixelX: l_l_startX
-            l_jfirst_N68580: 1.0
+            l_jfirst_N68566: 1.0
             forever [
-                if (not (l_jfirst_N68580 <> 0.0)) [
+                if (not (l_jfirst_N68566 <> 0.0)) [
                     l_l_pixelX: (ji (l_l_pixelX + 1.0))
                 ]
-                l_jfirst_N68580: 0.0
+                l_jfirst_N68566: 0.0
                 if (not ((either (l_l_pixelX <= l_l_endX) [1.0] [0.0]) <> 0.0)) [
                     break
                 ]

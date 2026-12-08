@@ -1311,7 +1311,7 @@ UnitLayer__m_fireOrMove_0: func [l_this /local l_l_gameKeyEventFactory] [
             return 0.0
         ]
     ] [
-        (jm_update_2__hUU (UnitLayer__uget_captionAnimationHelper l_this) (jgetf_FIRE (CommonPhoneStrings__s_getInstance_0)) (jgetf_RED (UnitLayer__uget_basicColorFactory l_this)))
+        (jm_update_2__hSU (UnitLayer__uget_captionAnimationHelper l_this) (jgetf_FIRE (CommonPhoneStrings__s_getInstance_0)) (jgetf_RED (UnitLayer__uget_basicColorFactory l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]

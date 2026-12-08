@@ -98,8 +98,8 @@ BasicArrayListUtil__m_getRandomIndex_1__pO: func [l_this l_p_list /local l_l_lis
     return 0.0
     0.0
 ]
-BasicArrayListUtil__m_reverse_1__pO: func [l_this l_p_list /local l_l_list l_l_lastMinusOneIndex l_l_temp l_l_size l_l_secondSwapIndex l_l_index l_jfirst_N68128] [
-    l_l_list: 0.0 l_l_lastMinusOneIndex: 0.0 l_l_temp: 0.0 l_l_size: 0.0 l_l_secondSwapIndex: 0.0 l_l_index: 0.0 l_jfirst_N68128: 0.0
+BasicArrayListUtil__m_reverse_1__pO: func [l_this l_p_list /local l_l_list l_l_lastMinusOneIndex l_l_temp l_l_size l_l_secondSwapIndex l_l_index l_jfirst_N68114] [
+    l_l_list: 0.0 l_l_lastMinusOneIndex: 0.0 l_l_temp: 0.0 l_l_size: 0.0 l_l_secondSwapIndex: 0.0 l_l_index: 0.0 l_jfirst_N68114: 0.0
     l_l_list: l_p_list
     l_l_lastMinusOneIndex: (ji ((jm_size_0 l_l_list) - 2.0))
     if (not (jexc == 0.0)) [
@@ -109,12 +109,12 @@ BasicArrayListUtil__m_reverse_1__pO: func [l_this l_p_list /local l_l_list l_l_l
     l_l_size: (jidiv l_l_lastMinusOneIndex 2.0)
     l_l_secondSwapIndex: 0.0
     l_l_index: 0.0
-    l_jfirst_N68128: 1.0
+    l_jfirst_N68114: 1.0
     forever [
-        if (not (l_jfirst_N68128 <> 0.0)) [
+        if (not (l_jfirst_N68114 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N68128: 0.0
+        l_jfirst_N68114: 0.0
         if (not ((either (l_l_index <= l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -138,8 +138,8 @@ BasicArrayListUtil__m_reverse_1__pO: func [l_this l_p_list /local l_l_list l_l_l
     return 0.0
     0.0
 ]
-BasicArrayListUtil__m_log_1__pO: func [l_this l_p_list /local l_l_list l_l_S_LABEL l_l_size l_l_stringBuffer l_l_index l_jfirst_N68654 l_l_usedList] [
-    l_l_list: 0.0 l_l_S_LABEL: 0.0 l_l_size: 0.0 l_l_stringBuffer: 0.0 l_l_index: 0.0 l_jfirst_N68654: 0.0 l_l_usedList: 0.0
+BasicArrayListUtil__m_log_1__pO: func [l_this l_p_list /local l_l_list l_l_S_LABEL l_l_size l_l_stringBuffer l_l_index l_jfirst_N68640 l_l_usedList] [
+    l_l_list: 0.0 l_l_S_LABEL: 0.0 l_l_size: 0.0 l_l_stringBuffer: 0.0 l_l_index: 0.0 l_jfirst_N68640: 0.0 l_l_usedList: 0.0
     l_l_list: l_p_list
     l_l_S_LABEL: (jr_str (jr_lit "jls_fff68f98414677f1"))
     l_l_size: (jm_size_0 l_l_list)
@@ -159,12 +159,12 @@ BasicArrayListUtil__m_log_1__pO: func [l_this l_p_list /local l_l_list l_l_S_LAB
         return 0.0
     ]
     l_l_index: (ji (l_l_size - 1.0))
-    l_jfirst_N68654: 1.0
+    l_jfirst_N68640: 1.0
     forever [
-        if (not (l_jfirst_N68654 <> 0.0)) [
+        if (not (l_jfirst_N68640 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N68654: 0.0
+        l_jfirst_N68640: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]

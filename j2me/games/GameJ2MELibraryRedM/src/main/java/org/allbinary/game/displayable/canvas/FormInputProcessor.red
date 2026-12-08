@@ -86,7 +86,7 @@ FormInputProcessor__m_keyPressedByDevice_2__pII: func [l_this l_p_keyCode l_p_de
     l_l_keyCode: l_p_keyCode
     l_l_deviceId: l_p_deviceId
     forever [
-        (PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hU (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory l_this))) l_l_keyCode) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory l_this))) l_l_deviceId)) l_this (jgetf_KEY_PRESSED (FormInputProcessor__uget_gameInputStrings l_this)))
+        (PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory l_this))) l_l_keyCode) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory l_this))) l_l_deviceId)) l_this (jgetf_KEY_PRESSED (FormInputProcessor__uget_gameInputStrings l_this)))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -129,7 +129,7 @@ FormInputProcessor__m_keyReleasedByDevice_3__pOII: func [l_this l_p_canvas l_p_k
             break
         ]
         if ((jm_isEnter_1__hO (FormInputProcessor__uget_platformKeyFactory l_this) l_l_input) <> 0.0) [
-            (PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hU (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory l_this))) l_l_keyCode) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory l_this))) l_l_deviceId)) l_this (jgetf_KEY_RELEASED (FormInputProcessor__uget_gameInputStrings l_this)))
+            (PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory l_this))) l_l_keyCode) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory l_this))) l_l_deviceId)) l_this (jgetf_KEY_RELEASED (FormInputProcessor__uget_gameInputStrings l_this)))
             if (not (jexc == 0.0)) [
                 break
             ]

@@ -77,8 +77,8 @@ AngleFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-AngleFactory__init_0: func [l_this /local l_l_commonPhoneStrings l_l_total l_l_index l_jfirst_N68543 l_jfirst_N68778 l_jfirst_N69013 l_jfirst_N69248] [
-    l_l_commonPhoneStrings: 0.0 l_l_total: 0.0 l_l_index: 0.0 l_jfirst_N68543: 0.0 l_jfirst_N68778: 0.0 l_jfirst_N69013: 0.0 l_jfirst_N69248: 0.0
+AngleFactory__init_0: func [l_this /local l_l_commonPhoneStrings l_l_total l_l_index l_jfirst_N68529 l_jfirst_N68764 l_jfirst_N68999 l_jfirst_N69234] [
+    l_l_commonPhoneStrings: 0.0 l_l_total: 0.0 l_l_index: 0.0 l_jfirst_N68529: 0.0 l_jfirst_N68764: 0.0 l_jfirst_N68999: 0.0 l_jfirst_N69234: 0.0
     (Object__init_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
@@ -98,12 +98,12 @@ AngleFactory__init_0: func [l_this /local l_l_commonPhoneStrings l_l_total l_l_i
         return 0.0
     ]
     l_l_index: 1.0
-    l_jfirst_N68543: 1.0
+    l_jfirst_N68529: 1.0
     forever [
-        if (not (l_jfirst_N68543 <> 0.0)) [
+        if (not (l_jfirst_N68529 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N68543: 0.0
+        l_jfirst_N68529: 0.0
         if (not ((either (l_l_index < 90.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -124,12 +124,12 @@ AngleFactory__init_0: func [l_this /local l_l_commonPhoneStrings l_l_total l_l_i
         return 0.0
     ]
     l_l_index: 91.0
-    l_jfirst_N68778: 1.0
+    l_jfirst_N68764: 1.0
     forever [
-        if (not (l_jfirst_N68778 <> 0.0)) [
+        if (not (l_jfirst_N68764 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N68778: 0.0
+        l_jfirst_N68764: 0.0
         if (not ((either (l_l_index < 180.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -150,12 +150,12 @@ AngleFactory__init_0: func [l_this /local l_l_commonPhoneStrings l_l_total l_l_i
         return 0.0
     ]
     l_l_index: 181.0
-    l_jfirst_N69013: 1.0
+    l_jfirst_N68999: 1.0
     forever [
-        if (not (l_jfirst_N69013 <> 0.0)) [
+        if (not (l_jfirst_N68999 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N69013: 0.0
+        l_jfirst_N68999: 0.0
         if (not ((either (l_l_index < 270.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -176,12 +176,12 @@ AngleFactory__init_0: func [l_this /local l_l_commonPhoneStrings l_l_total l_l_i
         return 0.0
     ]
     l_l_index: 271.0
-    l_jfirst_N69248: 1.0
+    l_jfirst_N69234: 1.0
     forever [
-        if (not (l_jfirst_N69248 <> 0.0)) [
+        if (not (l_jfirst_N69234 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N69248: 0.0
+        l_jfirst_N69234: 0.0
         if (not ((either (l_l_index < l_l_total) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -248,8 +248,8 @@ AngleFactory__m_getGeneralDirection_0: func [l_this] [
     return 0.0
     0.0
 ]
-AngleFactory__s_main_1__pA: func [l_p_args /local l_l_args l_l_stringMaker l_l_angleFactory l_l_index l_jfirst_N70164] [
-    l_l_args: 0.0 l_l_stringMaker: 0.0 l_l_angleFactory: 0.0 l_l_index: 0.0 l_jfirst_N70164: 0.0
+AngleFactory__s_main_1__pA: func [l_p_args /local l_l_args l_l_stringMaker l_l_angleFactory l_l_index l_jfirst_N70150] [
+    l_l_args: 0.0 l_l_stringMaker: 0.0 l_l_angleFactory: 0.0 l_l_index: 0.0 l_jfirst_N70150: 0.0
     (AngleFactory__clinit)
     l_l_args: l_p_args
     l_l_stringMaker: (StringMaker__new_0)
@@ -261,12 +261,12 @@ AngleFactory__s_main_1__pA: func [l_p_args /local l_l_args l_l_stringMaker l_l_a
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N70164: 1.0
+    l_jfirst_N70150: 1.0
     forever [
-        if (not (l_jfirst_N70164 <> 0.0)) [
+        if (not (l_jfirst_N70150 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N70164: 0.0
+        l_jfirst_N70150: 0.0
         if (not ((either (l_l_index < 360.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]

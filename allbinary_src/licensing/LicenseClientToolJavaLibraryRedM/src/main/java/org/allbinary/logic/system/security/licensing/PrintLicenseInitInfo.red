@@ -86,8 +86,8 @@ PrintLicenseInitInfo__m_getLicenseInitInfo_0: func [l_this /local l_l_licenseIni
     return 0.0
     0.0
 ]
-PrintLicenseInitInfo__m_printInitInfo_0: func [l_this /local l_l_licenseInitInfo l_l_list l_l_size l_l_index l_jfirst_N68511 l_l_e] [
-    l_l_licenseInitInfo: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N68511: 0.0 l_l_e: 0.0
+PrintLicenseInitInfo__m_printInitInfo_0: func [l_this /local l_l_licenseInitInfo l_l_list l_l_size l_l_index l_jfirst_N68497 l_l_e] [
+    l_l_licenseInitInfo: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N68497: 0.0 l_l_e: 0.0
     forever [
         l_l_licenseInitInfo: (jm_getLicenseInitInfo_0 l_this)
         if (not (jexc == 0.0)) [
@@ -106,12 +106,12 @@ PrintLicenseInitInfo__m_printInitInfo_0: func [l_this /local l_l_licenseInitInfo
             break
         ]
         l_l_index: 0.0
-        l_jfirst_N68511: 1.0
+        l_jfirst_N68497: 1.0
         forever [
-            if (not (l_jfirst_N68511 <> 0.0)) [
+            if (not (l_jfirst_N68497 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N68511: 0.0
+            l_jfirst_N68497: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
