@@ -129,7 +129,7 @@ RunnableCanvas__init_3: func [l_this l_p_commandListener l_p_childNameList l_p_h
         return 0.0
     ]
     either ((either (not (l_l_commandListener == 0.0)) [1.0] [0.0]) <> 0.0) [
-        (jm_initCommands_1__hO l_this l_l_commandListener)
+        (jm_initCommands_1__hO__xCommandListener l_this l_l_commandListener)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -155,7 +155,7 @@ RunnableCanvas__new_3: func [l_p_commandListener l_p_childNameList l_p_hasParam 
     return l_this
     0.0
 ]
-RunnableCanvas__m_initCommands_1__pO: func [l_this l_p_cmdListener /local l_l_cmdListener] [
+RunnableCanvas__m_initCommands_1__pO__xCommandListener: func [l_this l_p_cmdListener /local l_l_cmdListener] [
     l_l_cmdListener: 0.0
     l_l_cmdListener: l_p_cmdListener
     (jm_putF_3__hSOS (RunnableCanvas__uget_logUtil l_this) (jgetf_NOT_IMPLEMENTED (RunnableCanvas__uget_commonStrings l_this)) l_this (jr_str (jr_lit "jls_355158911b094b50")))
@@ -174,7 +174,7 @@ RunnableCanvas__m_isMainCanvas_0: func [l_this] [
     return 0.0
     0.0
 ]
-RunnableCanvas__m_setThread_1__pO: func [l_this l_p_thread /local l_l_thread] [
+RunnableCanvas__m_setThread_1__pO__xThread: func [l_this l_p_thread /local l_l_thread] [
     l_l_thread: 0.0
     l_l_thread: l_p_thread
     (RunnableCanvas__uset_thread l_this l_l_thread)

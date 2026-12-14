@@ -68,12 +68,12 @@ DemoGameMidletEventHandler__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-DemoGameMidletEventHandler__m_process_2__pOO: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_demoGameMidletEventListener] [
+DemoGameMidletEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_demoGameMidletEventListener] [
     l_l_eventObject: 0.0 l_l_eventListenerInterface: 0.0 l_l_demoGameMidletEventListener: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_eventListenerInterface: l_p_eventListenerInterface
     l_l_demoGameMidletEventListener: l_l_eventListenerInterface
-    (jm_onDemoGameMidletEvent_1__hO l_l_demoGameMidletEventListener l_l_eventObject)
+    (jm_onDemoGameMidletEvent_1__hO__xDemoGameMidletEvent l_l_demoGameMidletEventListener l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -48,7 +48,7 @@ TileMapPlacementVisitor__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-TileMapPlacementVisitor__m_visit_2__pOA: func [l_this l_p_lastMap l_p_mapData /local l_l_lastMap l_l_mapData] [
+TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA: func [l_this l_p_lastMap l_p_mapData /local l_l_lastMap l_l_mapData] [
     l_l_lastMap: 0.0 l_l_mapData: 0.0
     l_l_lastMap: l_p_lastMap
     l_l_mapData: l_p_mapData

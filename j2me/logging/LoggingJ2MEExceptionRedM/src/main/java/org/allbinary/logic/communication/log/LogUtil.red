@@ -77,7 +77,7 @@ LogUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-LogUtil__m_putL_1__pO: func [l_this l_p_log /local l_l_log l_l_exception l_l_specialMessage l_l_anyType l_l_functionName] [
+LogUtil__m_putL_1__pO__xLog: func [l_this l_p_log /local l_l_log l_l_exception l_l_specialMessage l_l_anyType l_l_functionName] [
     l_l_log: 0.0 l_l_exception: 0.0 l_l_specialMessage: 0.0 l_l_anyType: 0.0 l_l_functionName: 0.0
     l_l_log: l_p_log
     if ((either (l_l_log == (LogFactory__sget_LOG)) [1.0] [0.0]) <> 0.0) [
@@ -102,14 +102,14 @@ LogUtil__m_putL_1__pO: func [l_this l_p_log /local l_l_log l_l_exception l_l_spe
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_put_4__hSOSO l_this l_l_specialMessage l_l_anyType l_l_functionName l_l_exception)
+    (jm_put_4__hSOSO__xString_Any_String_Any l_this l_l_specialMessage l_l_anyType l_l_functionName l_l_exception)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-LogUtil__m_putF_3__pSOS: func [l_this l_p_specialMessage l_p_anyType l_p_functionName /local l_l_specialMessage l_l_anyType l_l_functionName] [
+LogUtil__m_putF_3__pSOS__xString_Any_String: func [l_this l_p_specialMessage l_p_anyType l_p_functionName /local l_l_specialMessage l_l_anyType l_l_functionName] [
     l_l_specialMessage: 0.0 l_l_anyType: 0.0 l_l_functionName: 0.0
     l_l_specialMessage: l_p_specialMessage
     l_l_anyType: l_p_anyType
@@ -125,7 +125,7 @@ LogUtil__m_putFS_3__pSSS: func [l_this l_p_specialMessage l_p_className l_p_func
     return 0.0
     0.0
 ]
-LogUtil__m_put_4__pSOSO: func [l_this l_p_specialMessage l_p_anyType l_p_functionName l_p_exception /local l_l_specialMessage l_l_anyType l_l_functionName l_l_exception l_l_className l_l_message] [
+LogUtil__m_put_4__pSOSO__xString_Any_String_Any: func [l_this l_p_specialMessage l_p_anyType l_p_functionName l_p_exception /local l_l_specialMessage l_l_anyType l_l_functionName l_l_exception l_l_className l_l_message] [
     l_l_specialMessage: 0.0 l_l_anyType: 0.0 l_l_functionName: 0.0 l_l_exception: 0.0 l_l_className: 0.0 l_l_message: 0.0
     l_l_specialMessage: l_p_specialMessage
     l_l_anyType: l_p_anyType
@@ -141,7 +141,7 @@ LogUtil__m_put_4__pSOSO: func [l_this l_p_specialMessage l_p_anyType l_p_functio
             return 0.0
         ]
     ]
-    l_l_message: (jm_get_4__hSSSO (LogUtil__uget_logFormatUtil l_this) l_l_className l_l_functionName l_l_specialMessage l_l_exception)
+    l_l_message: (jm_get_4__hSSSO__xString_String_String_Any (LogUtil__uget_logFormatUtil l_this) l_l_className l_l_functionName l_l_specialMessage l_l_exception)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

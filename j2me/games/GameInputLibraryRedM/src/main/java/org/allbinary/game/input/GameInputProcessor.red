@@ -68,21 +68,21 @@ GameInputProcessor__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-GameInputProcessor__m_processEvent_2__pOO: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
+GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
     l_l_allbinaryLayerManager: 0.0 l_l_gameKeyEvent: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
     return 0.0
     0.0
 ]
-GameInputProcessor__m_processReleasedEvent_2__pOO: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
+GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
     l_l_allbinaryLayerManager: 0.0 l_l_gameKeyEvent: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
     return 0.0
     0.0
 ]
-GameInputProcessor__m_processAnalog_3__pOOI: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent l_p_analogValue /local l_l_allbinaryLayerManager l_l_gameKeyEvent l_l_analogValue] [
+GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent l_p_analogValue /local l_l_allbinaryLayerManager l_l_gameKeyEvent l_l_analogValue] [
     l_l_allbinaryLayerManager: 0.0 l_l_gameKeyEvent: 0.0 l_l_analogValue: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
@@ -90,14 +90,14 @@ GameInputProcessor__m_processAnalog_3__pOOI: func [l_this l_p_allbinaryLayerMana
     return 0.0
     0.0
 ]
-GameInputProcessor__m_process_2__pOO: func [l_this l_p_allbinaryLayerManager l_p_keyAsInteger /local l_l_allbinaryLayerManager l_l_keyAsInteger] [
+GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer: func [l_this l_p_allbinaryLayerManager l_p_keyAsInteger /local l_l_allbinaryLayerManager l_l_keyAsInteger] [
     l_l_allbinaryLayerManager: 0.0 l_l_keyAsInteger: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_keyAsInteger: l_p_keyAsInteger
     return 0.0
     0.0
 ]
-GameInputProcessor__m_processReleased_2__pOO: func [l_this l_p_allbinaryLayerManager l_p_keyAsInteger /local l_l_allbinaryLayerManager l_l_keyAsInteger] [
+GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer: func [l_this l_p_allbinaryLayerManager l_p_keyAsInteger /local l_l_allbinaryLayerManager l_l_keyAsInteger] [
     l_l_allbinaryLayerManager: 0.0 l_l_keyAsInteger: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_keyAsInteger: l_p_keyAsInteger

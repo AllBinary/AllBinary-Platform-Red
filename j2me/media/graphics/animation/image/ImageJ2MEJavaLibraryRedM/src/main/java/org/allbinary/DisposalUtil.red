@@ -67,13 +67,13 @@ DisposalUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-DisposalUtil__m_disposeImage_1__pO: func [l_this l_p_image /local l_l_image] [
+DisposalUtil__m_disposeImage_1__pO__xImage: func [l_this l_p_image /local l_l_image] [
     l_l_image: 0.0
     l_l_image: l_p_image
     return 0.0
     0.0
 ]
-DisposalUtil__m_disposeResource_1__pO: func [l_this l_p_resource /local l_l_resource] [
+DisposalUtil__m_disposeResource_1__pO__xResource: func [l_this l_p_resource /local l_l_resource] [
     l_l_resource: 0.0
     l_l_resource: l_p_resource
     if ((jnot (jm_isDisposed_0 l_l_resource)) <> 0.0) [

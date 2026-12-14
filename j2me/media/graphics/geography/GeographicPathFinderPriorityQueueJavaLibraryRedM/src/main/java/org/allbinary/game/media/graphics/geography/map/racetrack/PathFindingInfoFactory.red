@@ -98,7 +98,7 @@ PathFindingInfoFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA: func [l_this l_p_geographicMapInterface l_p_mapArray /local l_l_geographicMapInterface l_l_mapArray l_l_pathFindingInfo] [
+PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA: func [l_this l_p_geographicMapInterface l_p_mapArray /local l_l_geographicMapInterface l_l_mapArray l_l_pathFindingInfo] [
     l_l_geographicMapInterface: 0.0 l_l_mapArray: 0.0 l_l_pathFindingInfo: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
     l_l_mapArray: l_p_mapArray
@@ -110,11 +110,11 @@ PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA: func [l_this l_p_ge
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_init_3__hOOA l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray)
+    (jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_init_1__hO (PathFindingInfoFactory__uget_pathFinder l_this) l_l_geographicMapInterface)
+    (jm_init_1__hO__xBasicGeographicMap (PathFindingInfoFactory__uget_pathFinder l_this) l_l_geographicMapInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -126,23 +126,23 @@ PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA: func [l_this l_p_ge
     return 0.0
     0.0
 ]
-PathFindingInfoFactory__m_init_3__pOOA: func [l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray /local l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray] [
+PathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA: func [l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray /local l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray] [
     l_l_geographicMapInterface: 0.0 l_l_pathFindingInfo: 0.0 l_l_mapArray: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
     l_l_pathFindingInfo: l_p_pathFindingInfo
     l_l_mapArray: l_p_mapArray
-    (BasePathFindingInfoFactory__m_init_3__hOOA l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray)
+    (BasePathFindingInfoFactory__m_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_buildPathFindingNodes_3__hOOA l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray)
+    (jm_buildPathFindingNodes_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO: func [l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray l_p_cellPosition /local l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray l_l_cellPosition] [
+PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition: func [l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray l_p_cellPosition /local l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray l_l_cellPosition] [
     l_l_geographicMapInterface: 0.0 l_l_pathFindingInfo: 0.0 l_l_mapArray: 0.0 l_l_cellPosition: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
     l_l_pathFindingInfo: l_p_pathFindingInfo
@@ -151,7 +151,7 @@ PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO: func [l
     return 0.0
     0.0
 ]
-PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA: func [l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray /local l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray l_l_geographicMapCellPositionFactory l_l_allBinaryTiledLayer l_l_totalColumns l_l_totalRows l_l_column l_jfirst_N71926 l_l_row l_jfirst_N71934] [
+PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA: func [l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray /local l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray l_l_geographicMapCellPositionFactory l_l_allBinaryTiledLayer l_l_totalColumns l_l_totalRows l_l_column l_jfirst_N71926 l_l_row l_jfirst_N71934] [
     l_l_geographicMapInterface: 0.0 l_l_pathFindingInfo: 0.0 l_l_mapArray: 0.0 l_l_geographicMapCellPositionFactory: 0.0 l_l_allBinaryTiledLayer: 0.0 l_l_totalColumns: 0.0 l_l_totalRows: 0.0 l_l_column: 0.0 l_jfirst_N71926: 0.0 l_l_row: 0.0 l_jfirst_N71934: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
     l_l_pathFindingInfo: l_p_pathFindingInfo
@@ -192,7 +192,7 @@ PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA: func [l_this l_p_geogra
             if (not ((either (l_l_row < l_l_totalRows) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
-            (jm_buildPathFindingNodesForCellPosition_4__hOOAU l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray (jm_getAt_2__hII l_l_geographicMapCellPositionFactory l_l_column l_l_row))
+            (jm_buildPathFindingNodesForCellPosition_4__hOOAU__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray (jm_getAt_2__hII l_l_geographicMapCellPositionFactory l_l_column l_l_row))
             if (not (jexc == 0.0)) [
                 break
             ]

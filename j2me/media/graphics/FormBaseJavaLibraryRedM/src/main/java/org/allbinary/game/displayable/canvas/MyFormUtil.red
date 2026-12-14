@@ -80,7 +80,7 @@ MyFormUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-MyFormUtil__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_displayInfo l_l_features l_l_isOpenGL l_l_TOTAL_CHAR_WIDTH l_l_width l_l_pointFactory] [
+MyFormUtil__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_displayInfo l_l_features l_l_isOpenGL l_l_TOTAL_CHAR_WIDTH l_l_width l_l_pointFactory] [
     l_l_graphics: 0.0 l_l_font: 0.0 l_l_displayInfo: 0.0 l_l_features: 0.0 l_l_isOpenGL: 0.0 l_l_TOTAL_CHAR_WIDTH: 0.0 l_l_width: 0.0 l_l_pointFactory: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -103,7 +103,7 @@ MyFormUtil__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_grap
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_width: (MyFontProcessor__s_defaultStringWidth_2__hOI l_l_font l_l_TOTAL_CHAR_WIDTH)
+    l_l_width: (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int l_l_font l_l_TOTAL_CHAR_WIDTH)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

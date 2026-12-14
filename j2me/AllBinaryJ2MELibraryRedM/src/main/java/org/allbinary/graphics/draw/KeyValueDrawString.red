@@ -63,7 +63,7 @@ KeyValueDrawString__new_2: func [l_p_label l_p_x /local l_this] [
     return l_this
     0.0
 ]
-KeyValueDrawString__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_labelWidth] [
+KeyValueDrawString__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_labelWidth] [
     l_l_graphics: 0.0 l_l_labelWidth: 0.0
     l_l_graphics: l_p_graphics
     l_l_labelWidth: (ji ((jm_stringWidth_1__hS (jm_getFont_0 l_l_graphics) (KeyValueDrawString__uget_LABEL l_this)) - (jm_length_0 (KeyValueDrawString__uget_LABEL l_this))))
@@ -78,11 +78,11 @@ KeyValueDrawString__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local 
     return 0.0
     0.0
 ]
-KeyValueDrawString__m_paint_2__pOI: func [l_this l_p_graphics l_p_y /local l_l_graphics l_l_y] [
+KeyValueDrawString__m_paint_2__pOI__xGraphics_int: func [l_this l_p_graphics l_p_y /local l_l_graphics l_l_y] [
     l_l_graphics: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_y: l_p_y
-    (jm_process_1__hO (KeyValueDrawString__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (KeyValueDrawString__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

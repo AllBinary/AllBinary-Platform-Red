@@ -75,7 +75,7 @@ ImageAnimationFactory__m_getInstance_1__pI: func [l_this l_p_instanceId /local l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_scaledImage: (jm_addImage_1__hO l_l_openGLUtil l_l_scaledImage)
+    l_l_scaledImage: (jm_addImage_1__hO__xImage l_l_openGLUtil l_l_scaledImage)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

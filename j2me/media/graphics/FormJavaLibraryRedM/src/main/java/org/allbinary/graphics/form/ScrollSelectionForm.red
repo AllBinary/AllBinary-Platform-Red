@@ -132,7 +132,7 @@ ScrollSelectionForm__s_createForm_6__pSAOIOO: func [l_p_title l_p_items l_p_form
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_putF_3__hSOS l_l_logUtil (jgetf_EXCEPTION l_l_commonStrings) l_l_logUtil (jgetf_EXCEPTION l_l_commonStrings))
+            (jm_putF_3__hSOS__xString_LogUtil_String l_l_logUtil (jgetf_EXCEPTION l_l_commonStrings) l_l_logUtil (jgetf_EXCEPTION l_l_commonStrings))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -223,11 +223,11 @@ ScrollSelectionForm__new_7: func [l_p_title l_p_items l_p_formPaintableFactory l
     return l_this
     0.0
 ]
-ScrollSelectionForm__m_init_2__pOO: func [l_this l_p_rectangle l_p_formType /local l_l_rectangle l_l_formType l_l_formTypeFactory] [
+ScrollSelectionForm__m_init_2__pOO__xRectangle_FormType: func [l_this l_p_rectangle l_p_formType /local l_l_rectangle l_l_formType l_l_formTypeFactory] [
     l_l_rectangle: 0.0 l_l_formType: 0.0 l_l_formTypeFactory: 0.0
     l_l_rectangle: l_p_rectangle
     l_l_formType: l_p_formType
-    (PaintableForm__m_init_2__hOO l_this l_l_rectangle l_l_formType)
+    (PaintableForm__m_init_2__hOO__xRectangle_FormType l_this l_l_rectangle l_l_formType)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -278,7 +278,7 @@ ScrollSelectionForm__m_init_2__pOO: func [l_this l_p_rectangle l_p_formType /loc
     return 0.0
     0.0
 ]
-ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII: func [l_this l_p_graphics l_p_index l_p_item l_p_x l_p_y /local l_l_graphics l_l_index l_l_item l_l_x l_l_y l_l_width] [
+ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int: func [l_this l_p_graphics l_p_index l_p_item l_p_x l_p_y /local l_l_graphics l_l_index l_l_item l_l_x l_l_y l_l_width] [
     l_l_graphics: 0.0 l_l_index: 0.0 l_l_item: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_width: 0.0
     l_l_graphics: l_p_graphics
     l_l_index: l_p_index
@@ -293,7 +293,7 @@ ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII: func [l_this l_p_graphics 
     return 0.0
     0.0
 ]
-ScrollSelectionForm__m_paintItemVertical_5__pOIOII: func [l_this l_p_graphics l_p_index l_p_item l_p_x l_p_y /local l_l_graphics l_l_index l_l_item l_l_x l_l_y l_l_height] [
+ScrollSelectionForm__m_paintItemVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int: func [l_this l_p_graphics l_p_index l_p_item l_p_x l_p_y /local l_l_graphics l_l_index l_l_item l_l_x l_l_y l_l_height] [
     l_l_graphics: 0.0 l_l_index: 0.0 l_l_item: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_height: 0.0
     l_l_graphics: l_p_graphics
     l_l_index: l_p_index
@@ -308,7 +308,7 @@ ScrollSelectionForm__m_paintItemVertical_5__pOIOII: func [l_this l_p_graphics l_
     return 0.0
     0.0
 ]
-ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII: func [l_this l_p_graphics l_p_index l_p_item l_p_x l_p_y /local l_l_graphics l_l_index l_l_item l_l_x l_l_y] [
+ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int: func [l_this l_p_graphics l_p_index l_p_item l_p_x l_p_y /local l_l_graphics l_l_index l_l_item l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_index: 0.0 l_l_item: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_index: l_p_index
@@ -319,7 +319,7 @@ ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII: func [l_this l_p_graph
     return 0.0
     0.0
 ]
-ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII: func [l_this l_p_index l_p_item l_p_dx l_p_dy /local l_l_index l_l_item l_l_dx l_l_dy] [
+ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII__xint_ABCustomItem_int_int: func [l_this l_p_index l_p_item l_p_dx l_p_dy /local l_l_index l_l_item l_l_dx l_l_dy] [
     l_l_index: 0.0 l_l_item: 0.0 l_l_dx: 0.0 l_l_dy: 0.0
     l_l_index: l_p_index
     l_l_item: l_p_item
@@ -329,37 +329,37 @@ ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII: func [l_th
     return 0.0
     0.0
 ]
-ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII: func [l_this l_p_index l_p_item l_p_dx l_p_dy /local l_l_index l_l_item l_l_dx l_l_dy] [
+ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int: func [l_this l_p_index l_p_item l_p_dx l_p_dy /local l_l_index l_l_item l_l_dx l_l_dy] [
     l_l_index: 0.0 l_l_item: 0.0 l_l_dx: 0.0 l_l_dy: 0.0
     l_l_index: l_p_index
     l_l_item: l_p_item
     l_l_dx: l_p_dx
     l_l_dy: l_p_dy
-    return (ji (l_l_dx + (jm_getDiffX_1__hO l_this l_l_item)))
+    return (ji (l_l_dx + (jm_getDiffX_1__hO__xABCustomItem l_this l_l_item)))
     return 0.0
     0.0
 ]
-ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII: func [l_this l_p_index l_p_item l_p_dx l_p_dy /local l_l_index l_l_item l_l_dx l_l_dy] [
+ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII__xint_ABCustomItem_int_int: func [l_this l_p_index l_p_item l_p_dx l_p_dy /local l_l_index l_l_item l_l_dx l_l_dy] [
     l_l_index: 0.0 l_l_item: 0.0 l_l_dx: 0.0 l_l_dy: 0.0
     l_l_index: l_p_index
     l_l_item: l_p_item
     l_l_dx: l_p_dx
     l_l_dy: l_p_dy
-    return (ji (l_l_dx + (jm_getDiffX_1__hO l_this l_l_item)))
+    return (ji (l_l_dx + (jm_getDiffX_1__hO__xABCustomItem l_this l_l_item)))
     return 0.0
     0.0
 ]
-ScrollSelectionForm__m_append_1__pO: func [l_this l_p_item /local l_l_item] [
+ScrollSelectionForm__m_append_1__pO__xABCustomItem: func [l_this l_p_item /local l_l_item] [
     l_l_item: 0.0
     l_l_item: l_p_item
-    return (PaintableForm__m_append_1__hO l_this l_l_item)
+    return (PaintableForm__m_append_1__hO__xABCustomItem l_this l_l_item)
     return 0.0
     0.0
 ]
-ScrollSelectionForm__m_getSelectedItem_1__pO: func [l_this l_p_point /local l_l_point l_l_index] [
+ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint: func [l_this l_p_point /local l_l_point l_l_index] [
     l_l_point: 0.0 l_l_index: 0.0
     l_l_point: l_p_point
-    l_l_index: (jm_getSelectedIndexForPoint_1__hO l_this l_l_point)
+    l_l_index: (jm_getSelectedIndexForPoint_1__hO__xGPoint l_this l_l_point)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -371,8 +371,8 @@ ScrollSelectionForm__m_getSelectedItem_1__pO: func [l_this l_p_point /local l_l_
     return 0.0
     0.0
 ]
-ScrollSelectionForm__m_getItemIndex_1__pO: func [l_this l_p_item /local l_l_item l_l_nextItem l_l_size l_l_index l_jfirst_N84409] [
-    l_l_item: 0.0 l_l_nextItem: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N84409: 0.0
+ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem: func [l_this l_p_item /local l_l_item l_l_nextItem l_l_size l_l_index l_jfirst_N84507] [
+    l_l_item: 0.0 l_l_nextItem: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N84507: 0.0
     l_l_item: l_p_item
     l_l_nextItem: 0.0
     l_l_size: (jm_size_0 l_this)
@@ -380,12 +380,12 @@ ScrollSelectionForm__m_getItemIndex_1__pO: func [l_this l_p_item /local l_l_item
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N84409: 1.0
+    l_jfirst_N84507: 1.0
     forever [
-        if (not (l_jfirst_N84409 <> 0.0)) [
+        if (not (l_jfirst_N84507 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N84409: 0.0
+        l_jfirst_N84507: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -409,8 +409,8 @@ ScrollSelectionForm__m_getStartIndex_0: func [l_this] [
     return 0.0
     0.0
 ]
-ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO: func [l_this l_p_point /local l_l_point l_l_start l_l_size l_l_dx l_l_dy l_l_formTypeFactory l_l_commonLabels l_l_stringBuffer l_l_item l_l_width l_l_height l_l_diffX l_l_index l_jfirst_N85371] [
-    l_l_point: 0.0 l_l_start: 0.0 l_l_size: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_formTypeFactory: 0.0 l_l_commonLabels: 0.0 l_l_stringBuffer: 0.0 l_l_item: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_diffX: 0.0 l_l_index: 0.0 l_jfirst_N85371: 0.0
+ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint: func [l_this l_p_point /local l_l_point l_l_start l_l_size l_l_dx l_l_dy l_l_formTypeFactory l_l_commonLabels l_l_stringBuffer l_l_item l_l_width l_l_height l_l_diffX l_l_index l_jfirst_N85469] [
+    l_l_point: 0.0 l_l_start: 0.0 l_l_size: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_formTypeFactory: 0.0 l_l_commonLabels: 0.0 l_l_stringBuffer: 0.0 l_l_item: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_diffX: 0.0 l_l_index: 0.0 l_jfirst_N85469: 0.0
     l_l_point: l_p_point
     l_l_start: (jm_getStartIndex_0 l_this)
     if (not (jexc == 0.0)) [
@@ -469,12 +469,12 @@ ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO: func [l_this l_p_point /l
     l_l_height: 0.0
     l_l_diffX: 0.0
     l_l_index: l_l_start
-    l_jfirst_N85371: 1.0
+    l_jfirst_N85469: 1.0
     forever [
-        if (not (l_jfirst_N85371 <> 0.0)) [
+        if (not (l_jfirst_N85469 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N85371: 0.0
+        l_jfirst_N85469: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -490,7 +490,7 @@ ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO: func [l_this l_p_point /l
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_diffX: (jm_getDx_4__hIOII (ScrollSelectionForm__uget_formTypeItemIndexDx l_this) l_l_index l_l_item l_l_dx l_l_dy)
+        l_l_diffX: (jm_getDx_4__hIOII__xint_ABCustomItem_int_int (ScrollSelectionForm__uget_formTypeItemIndexDx l_this) l_l_index l_l_item l_l_dx l_l_dy)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -621,11 +621,11 @@ ScrollSelectionForm__m_processInputKey_1__pI: func [l_this l_p_gameKeyCode /loca
     return 0.0
     0.0
 ]
-ScrollSelectionForm__m_isInForm_1__pO: func [l_this l_p_point /local l_l_point] [
+ScrollSelectionForm__m_isInForm_1__pO__xGPoint: func [l_this l_p_point /local l_l_point] [
     l_l_point: 0.0
     l_l_point: l_p_point
     if ((jm_isInside_6__hUUIIII (ScrollSelectionForm__uget_rectangleCollisionUtil l_this) (ScrollSelectionForm__uget_x l_this) (ji ((ScrollSelectionForm__uget_y l_this) - (ScrollSelectionForm__uget_halfBorder l_this))) (ji ((jm_getMaxX_0 (ScrollSelectionForm__uget_rectangle l_this)) + (ScrollSelectionForm__uget_border l_this))) (ji ((jm_getMaxY_0 (ScrollSelectionForm__uget_rectangle l_this)) + (ScrollSelectionForm__uget_border l_this))) (jm_getX_0 l_l_point) (jm_getY_0 l_l_point)) <> 0.0) [
-        (jm_putF_3__hSOS (ScrollSelectionForm__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_point)) (ScrollSelectionForm__sget_INSIDE_FORM))) l_this (ScrollSelectionForm__sget_IS_IN_FORM))
+        (jm_putF_3__hSOS (ScrollSelectionForm__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_toString_1__hO__xGPoint (StringUtil__s_getInstance_0) l_l_point)) (ScrollSelectionForm__sget_INSIDE_FORM))) l_this (ScrollSelectionForm__sget_IS_IN_FORM))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -635,14 +635,14 @@ ScrollSelectionForm__m_isInForm_1__pO: func [l_this l_p_point /local l_l_point] 
     return 0.0
     0.0
 ]
-ScrollSelectionForm__m_paintItem_5__pOIOII: func [l_this l_p_graphics l_p_index l_p_item l_p_x l_p_y /local l_l_graphics l_l_index l_l_item l_l_x l_l_y l_l_width l_l_height l_l_adjustedBorder] [
+ScrollSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int: func [l_this l_p_graphics l_p_index l_p_item l_p_x l_p_y /local l_l_graphics l_l_index l_l_item l_l_x l_l_y l_l_width l_l_height l_l_adjustedBorder] [
     l_l_graphics: 0.0 l_l_index: 0.0 l_l_item: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_adjustedBorder: 0.0
     l_l_graphics: l_p_graphics
     l_l_index: l_p_index
     l_l_item: l_p_item
     l_l_x: l_p_x
     l_l_y: l_p_y
-    (jm_paintXY_3__hOII l_l_item l_l_graphics l_l_x l_l_y)
+    (jm_paintXY_3__hOII__xGraphics_int_int l_l_item l_l_graphics l_l_x l_l_y)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -663,11 +663,11 @@ ScrollSelectionForm__m_paintItem_5__pOIOII: func [l_this l_p_graphics l_p_index 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    return (jm_paint_5__hOIOII (ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable l_this) l_l_graphics l_l_index l_l_item l_l_x l_l_y)
+    return (jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int (ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable l_this) l_l_graphics l_l_index l_l_item l_l_x l_l_y)
     return 0.0
     0.0
 ]
-ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII: func [l_this l_p_graphics l_p_index l_p_item l_p_x l_p_y /local l_l_graphics l_l_index l_l_item l_l_x l_l_y] [
+ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int: func [l_this l_p_graphics l_p_index l_p_item l_p_x l_p_y /local l_l_graphics l_l_index l_l_item l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_index: 0.0 l_l_item: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_index: l_p_index
@@ -678,15 +678,15 @@ ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII: func [l_this l_p_graphics 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paintUnselected_3__hOII l_l_item l_l_graphics l_l_x l_l_y)
+    (jm_paintUnselected_3__hOII__xGraphics_int_int l_l_item l_l_graphics l_l_x l_l_y)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    return (jm_paint_5__hOIOII (ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable l_this) l_l_graphics l_l_index l_l_item l_l_x l_l_y)
+    return (jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int (ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable l_this) l_l_graphics l_l_index l_l_item l_l_x l_l_y)
     return 0.0
     0.0
 ]
-ScrollSelectionForm__m_getDiffX_1__pO: func [l_this l_p_item /local l_l_item] [
+ScrollSelectionForm__m_getDiffX_1__pO__xABCustomItem: func [l_this l_p_item /local l_l_item] [
     l_l_item: 0.0
     l_l_item: l_p_item
     return 0.0
@@ -703,7 +703,7 @@ ScrollSelectionForm__m_getDy_0: func [l_this] [
     return 0.0
     0.0
 ]
-ScrollSelectionForm__m_setButtonBasicColor_1__pO: func [l_this l_p_buttonBasicColor /local l_l_buttonBasicColor] [
+ScrollSelectionForm__m_setButtonBasicColor_1__pO__xBasicColor: func [l_this l_p_buttonBasicColor /local l_l_buttonBasicColor] [
     l_l_buttonBasicColor: 0.0
     l_l_buttonBasicColor: l_p_buttonBasicColor
     (ScrollSelectionForm__uset_buttonBasicColor l_this l_l_buttonBasicColor)

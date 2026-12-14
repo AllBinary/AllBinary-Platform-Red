@@ -69,11 +69,11 @@ RTSLayerCompositePaintable__new_1: func [l_p_upgradableRTSLayerHudPaintable /loc
     return l_this
     0.0
 ]
-RTSLayerCompositePaintable__m_update_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer] [
+RTSLayerCompositePaintable__m_update_1__pO__xRTSLayer: func [l_this l_p_rtsLayer /local l_l_rtsLayer] [
     l_l_rtsLayer: 0.0
     l_l_rtsLayer: l_p_rtsLayer
     either ((jm_isUpgradeable_0 l_l_rtsLayer) <> 0.0) [
-        (jm_setUpgradeCost_1__hS l_this (jm_toString_0 (jm_appendint_1__hU (jm_append_1__hS (StringMaker__new_0) (RTSLayerCompositePaintable__uget_UPGRADE l_this)) (ji (jm_getUpgradeCost_0 l_l_rtsLayer)))))
+        (jm_setUpgradeCost_1__hS l_this (jm_toString_0 (jm_appendint_1__hU__xint (jm_append_1__hS (StringMaker__new_0) (RTSLayerCompositePaintable__uget_UPGRADE l_this)) (ji (jm_getUpgradeCost_0 l_l_rtsLayer)))))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -97,7 +97,7 @@ RTSLayerCompositePaintable__m_update_1__pO: func [l_this l_p_rtsLayer /local l_l
     return 0.0
     0.0
 ]
-RTSLayerCompositePaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+RTSLayerCompositePaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     (jm_drawString_4__hOIII l_l_graphics (jm_getDownGradeCost_0 l_this) (jgetf_textX (RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable l_this)) (jgetf_costY1 (RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable l_this)) 0.0)

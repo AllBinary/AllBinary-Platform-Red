@@ -67,7 +67,7 @@ FullScreenUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-FullScreenUtil__m_initOnRun_2__pOO: func [l_this l_p_fullScreenInterface l_p_commandListener /local l_l_fullScreenInterface l_l_commandListener] [
+FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener: func [l_this l_p_fullScreenInterface l_p_commandListener /local l_l_fullScreenInterface l_l_commandListener] [
     l_l_fullScreenInterface: 0.0 l_l_commandListener: 0.0
     l_l_fullScreenInterface: l_p_fullScreenInterface
     l_l_commandListener: l_p_commandListener
@@ -76,7 +76,7 @@ FullScreenUtil__m_initOnRun_2__pOO: func [l_this l_p_fullScreenInterface l_p_com
         return 0.0
     ]
     if ((either (not (l_l_commandListener == 0.0)) [1.0] [0.0]) <> 0.0) [
-        (jm_init_1__hO l_this l_l_fullScreenInterface)
+        (jm_init_1__hO__xCanvas l_this l_l_fullScreenInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -84,7 +84,7 @@ FullScreenUtil__m_initOnRun_2__pOO: func [l_this l_p_fullScreenInterface l_p_com
     return 0.0
     0.0
 ]
-FullScreenUtil__m_init_1__pO: func [l_this l_p_fullScreenInterface /local l_l_fullScreenInterface l_l_mainFeatureFactory l_l_features] [
+FullScreenUtil__m_init_1__pO__xCanvas: func [l_this l_p_fullScreenInterface /local l_l_fullScreenInterface l_l_mainFeatureFactory l_l_features] [
     l_l_fullScreenInterface: 0.0 l_l_mainFeatureFactory: 0.0 l_l_features: 0.0
     l_l_fullScreenInterface: l_p_fullScreenInterface
     l_l_mainFeatureFactory: (MainFeatureFactory__s_getInstance_0)
@@ -127,7 +127,7 @@ FullScreenUtil__m_isScreenChange_1__pZ: func [l_this l_p_isFullScreen /local l_l
     return 0.0
     0.0
 ]
-FullScreenUtil__m_isScreenChangeCanvas_1__pO: func [l_this l_p_fullScreenInterface /local l_l_fullScreenInterface] [
+FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas: func [l_this l_p_fullScreenInterface /local l_l_fullScreenInterface] [
     l_l_fullScreenInterface: 0.0
     l_l_fullScreenInterface: l_p_fullScreenInterface
     return (jm_isScreenChange_1__hZ l_this (jm_isFullScreenMode_0 l_l_fullScreenInterface))

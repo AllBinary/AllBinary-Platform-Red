@@ -51,7 +51,7 @@ SourceCollisionHelper__new_1: func [l_p_layerInterface /local l_this] [
     return l_this
     0.0
 ]
-SourceCollisionHelper__m_isCollidable_1__pO: func [l_this l_p_layerInterface /local l_l_layerInterface] [
+SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer: func [l_this l_p_layerInterface /local l_l_layerInterface] [
     l_l_layerInterface: 0.0
     l_l_layerInterface: l_p_layerInterface
     if ((either (not ((SourceCollisionHelper__uget_sourceLayerInterface l_this) == l_l_layerInterface)) [1.0] [0.0]) <> 0.0) [

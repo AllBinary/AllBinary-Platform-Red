@@ -69,7 +69,7 @@ EndGameInfo__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-EndGameInfo__m_update_2__pOO: func [l_this l_p_gameInfo l_p_myCanvas /local l_l_gameInfo l_l_myCanvas] [
+EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas: func [l_this l_p_gameInfo l_p_myCanvas /local l_l_gameInfo l_l_myCanvas] [
     l_l_gameInfo: 0.0 l_l_myCanvas: 0.0
     l_l_gameInfo: l_p_gameInfo
     l_l_myCanvas: l_p_myCanvas

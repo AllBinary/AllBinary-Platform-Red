@@ -89,7 +89,7 @@ TimeHudWidget__new_5: func [l_p_location l_p_direction l_p_bufferZone l_p_basicC
     return l_this
     0.0
 ]
-TimeHudWidget__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+TimeHudWidget__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -100,11 +100,11 @@ TimeHudWidget__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_g
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (TimeHudWidget__uset_offset l_this (ji ((jm_stringWidth_1__hS l_l_font (TimeHudWidget__uget_TIME_STRING l_this)) + (MyFontProcessor__s_defaultStringWidth_2__hOI l_l_font 3.0))))
+    (TimeHudWidget__uset_offset l_this (ji ((jm_stringWidth_1__hS l_l_font (TimeHudWidget__uget_TIME_STRING l_this)) + (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int l_l_font 3.0))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BasicHud__m_updateMeasurement_1__hO l_this l_l_graphics)
+    (BasicHud__m_updateMeasurement_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -140,7 +140,7 @@ TimeHudWidget__m_getTimer_0: func [l_this] [
     return 0.0
     0.0
 ]
-TimeHudWidget__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+TimeHudWidget__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     (BasicHud__m_paintDX_8__hOAIIAIII l_this l_l_graphics (TimeHudWidget__uget_TIME_CHAR_ARRAY l_this) 0.0 (jr_alen (TimeHudWidget__uget_TIME_CHAR_ARRAY l_this)) (TimeHudWidget__uget_string l_this) 0.0 (TimeHudWidget__uget_totalDigits l_this) (TimeHudWidget__uget_offset l_this))

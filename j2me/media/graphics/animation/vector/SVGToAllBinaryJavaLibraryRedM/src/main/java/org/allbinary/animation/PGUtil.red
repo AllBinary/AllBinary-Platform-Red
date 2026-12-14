@@ -53,7 +53,7 @@ PGUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI: func [l_this l_p_x0 l_p_y0 l_p_x1 l_p_y1 l_p_x2 l_p_y2 l_p_x3 l_p_y3 l_p_outX l_p_outY l_p_count l_p_maxPoints /local l_l_x0 l_l_y0 l_l_x1 l_l_y1 l_l_x2 l_l_y2 l_l_x3 l_l_y3 l_l_outX l_l_outY l_l_count l_l_maxPoints l_l_fixedPoint l_l_steps l_l_i l_jfirst_N65848 l_l_t l_l_mt l_l_mt3 l_l_mt2t3 l_l_mtt23 l_l_t3 l_l_x l_l_y] [
+PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int: func [l_this l_p_x0 l_p_y0 l_p_x1 l_p_y1 l_p_x2 l_p_y2 l_p_x3 l_p_y3 l_p_outX l_p_outY l_p_count l_p_maxPoints /local l_l_x0 l_l_y0 l_l_x1 l_l_y1 l_l_x2 l_l_y2 l_l_x3 l_l_y3 l_l_outX l_l_outY l_l_count l_l_maxPoints l_l_fixedPoint l_l_steps l_l_i l_jfirst_N65848 l_l_t l_l_mt l_l_mt3 l_l_mt2t3 l_l_mtt23 l_l_t3 l_l_x l_l_y] [
     l_l_x0: 0.0 l_l_y0: 0.0 l_l_x1: 0.0 l_l_y1: 0.0 l_l_x2: 0.0 l_l_y2: 0.0 l_l_x3: 0.0 l_l_y3: 0.0 l_l_outX: 0.0 l_l_outY: 0.0 l_l_count: 0.0 l_l_maxPoints: 0.0 l_l_fixedPoint: 0.0 l_l_steps: 0.0 l_l_i: 0.0 l_jfirst_N65848: 0.0 l_l_t: 0.0 l_l_mt: 0.0 l_l_mt3: 0.0 l_l_mt2t3: 0.0 l_l_mtt23: 0.0 l_l_t3: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_x0: l_p_x0
     l_l_y0: l_p_y0

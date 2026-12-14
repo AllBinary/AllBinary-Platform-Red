@@ -69,7 +69,7 @@ CompositeGroup__m_clear_0: func [l_this] [
     return 0.0
     0.0
 ]
-CompositeGroup__m_add_1__pO: func [l_this l_p_groupInterface /local l_l_groupInterface l_l_commonStrings l_l_groupCommonFactory l_l_stringBuffer] [
+CompositeGroup__m_add_1__pO__xGroup: func [l_this l_p_groupInterface /local l_l_groupInterface l_l_commonStrings l_l_groupCommonFactory l_l_stringBuffer] [
     l_l_groupInterface: 0.0 l_l_commonStrings: 0.0 l_l_groupCommonFactory: 0.0 l_l_stringBuffer: 0.0
     l_l_groupInterface: l_p_groupInterface
     l_l_commonStrings: (CommonStrings__s_getInstance_0)
@@ -104,17 +104,17 @@ CompositeGroup__m_add_1__pO: func [l_this l_p_groupInterface /local l_l_groupInt
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_add_1__hO (CompositeGroup__uget_list l_this) l_l_groupInterface)
+    (jm_add_1__hO__xGroup (CompositeGroup__uget_list l_this) l_l_groupInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CompositeGroup__m_isInGroup_1__pO: func [l_this l_p_groupInterface /local l_l_groupInterface] [
+CompositeGroup__m_isInGroup_1__pO__xGroup: func [l_this l_p_groupInterface /local l_l_groupInterface] [
     l_l_groupInterface: 0.0
     l_l_groupInterface: l_p_groupInterface
-    either ((jm_contains_1__hO (CompositeGroup__uget_list l_this) l_l_groupInterface) <> 0.0) [
+    either ((jm_contains_1__hO__xGroup (CompositeGroup__uget_list l_this) l_l_groupInterface) <> 0.0) [
         return 1.0
     ] [
         return 0.0

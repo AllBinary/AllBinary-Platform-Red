@@ -89,27 +89,27 @@ PathFindingInfo__m_getPathFinder_0: func [l_this] [
     return 0.0
     0.0
 ]
-PathFindingInfo__m_addStartPathFindingNode_1__pO: func [l_this l_p_startPathFindingNode /local l_l_startPathFindingNode] [
+PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode: func [l_this l_p_startPathFindingNode /local l_l_startPathFindingNode] [
     l_l_startPathFindingNode: 0.0
     l_l_startPathFindingNode: l_p_startPathFindingNode
-    (jm_add_1__hO (PathFindingInfo__uget_startPathFindingNodeList l_this) l_l_startPathFindingNode)
+    (jm_add_1__hO__xPathFindingNode (PathFindingInfo__uget_startPathFindingNodeList l_this) l_l_startPathFindingNode)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-PathFindingInfo__m_addEndPathFindingNode_1__pO: func [l_this l_p_endPathFindingNode /local l_l_endPathFindingNode] [
+PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode: func [l_this l_p_endPathFindingNode /local l_l_endPathFindingNode] [
     l_l_endPathFindingNode: 0.0
     l_l_endPathFindingNode: l_p_endPathFindingNode
-    (jm_add_1__hO (PathFindingInfo__uget_endPathFindingNodeList l_this) l_l_endPathFindingNode)
+    (jm_add_1__hO__xPathFindingNode (PathFindingInfo__uget_endPathFindingNodeList l_this) l_l_endPathFindingNode)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-PathFindingInfo__m_setPathFinder_1__pO: func [l_this l_p_pathFinder /local l_l_pathFinder] [
+PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase: func [l_this l_p_pathFinder /local l_l_pathFinder] [
     l_l_pathFinder: 0.0
     l_l_pathFinder: l_p_pathFinder
     (PathFindingInfo__uset_pathFinder l_this l_l_pathFinder)

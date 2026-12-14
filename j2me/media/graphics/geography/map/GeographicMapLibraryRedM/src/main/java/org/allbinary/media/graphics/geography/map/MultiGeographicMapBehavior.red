@@ -48,7 +48,7 @@ MultiGeographicMapBehavior__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO: func [l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPosition /local l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_geographicMapCellPosition l_l_size l_l_cellType l_l_index l_jfirst_N68073] [
+MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition: func [l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPosition /local l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_geographicMapCellPosition l_l_size l_l_cellType l_l_index l_jfirst_N68073] [
     l_l_geographicMapInterfaceArray: 0.0 l_l_geographicMapCellTypeArray: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_size: 0.0 l_l_cellType: 0.0 l_l_index: 0.0 l_jfirst_N68073: 0.0
     l_l_geographicMapInterfaceArray: l_p_geographicMapInterfaceArray
     l_l_geographicMapCellTypeArray: l_p_geographicMapCellTypeArray
@@ -62,7 +62,7 @@ MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO: func [l_this l_p_geographic
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        l_l_cellType: (jm_getCellTypeAt_1__hO (jr_aget l_l_geographicMapInterfaceArray l_l_index) l_l_geographicMapCellPosition)
+        l_l_cellType: (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (jr_aget l_l_geographicMapInterfaceArray l_l_index) l_l_geographicMapCellPosition)
         if (not (jexc == 0.0)) [
             break
         ]

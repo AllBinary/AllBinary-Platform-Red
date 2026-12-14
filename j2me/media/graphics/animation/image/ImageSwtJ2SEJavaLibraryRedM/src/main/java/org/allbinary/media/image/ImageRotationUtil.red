@@ -77,7 +77,7 @@ ImageRotationUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-ImageRotationUtil__m_rotateImage_3__pOOI: func [l_this l_p_originalImage l_p_image l_p_totalAngle /local l_l_originalImage l_l_image l_l_totalAngle l_l_originalImage2 l_l_openGLESImage l_l_originalSwtImage l_l_gc l_l_copySwtImage l_l_swtImage] [
+ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int: func [l_this l_p_originalImage l_p_image l_p_totalAngle /local l_l_originalImage l_l_image l_l_totalAngle l_l_originalImage2 l_l_openGLESImage l_l_originalSwtImage l_l_gc l_l_copySwtImage l_l_swtImage] [
     l_l_originalImage: 0.0 l_l_image: 0.0 l_l_totalAngle: 0.0 l_l_originalImage2: 0.0 l_l_openGLESImage: 0.0 l_l_originalSwtImage: 0.0 l_l_gc: 0.0 l_l_copySwtImage: 0.0 l_l_swtImage: 0.0
     l_l_originalImage: l_p_originalImage
     l_l_image: l_p_image
@@ -85,7 +85,7 @@ ImageRotationUtil__m_rotateImage_3__pOOI: func [l_this l_p_originalImage l_p_ima
     l_l_originalImage2: l_l_originalImage
     if ((jm_isFeature_1__hU (ImageRotationUtil__uget_features l_this) (jgetf_OPENGL (OpenGLFeatureFactory__s_getInstance_0))) <> 0.0) [
         either ((either ((jm_getType_0 l_l_image) >= (OpenGLESImage__sget_TYPE)) [1.0] [0.0]) <> 0.0) [
-            l_l_openGLESImage: (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO l_l_image)
+            l_l_openGLESImage: (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage l_l_image)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -114,7 +114,7 @@ ImageRotationUtil__m_rotateImage_3__pOOI: func [l_this l_p_originalImage l_p_ima
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_rotateImage_4__hOOOI (ImageRotationUtil__uget_imageSwtRotationUtil l_this) l_l_originalSwtImage l_l_copySwtImage l_l_gc l_l_totalAngle)
+        (jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int (ImageRotationUtil__uget_imageSwtRotationUtil l_this) l_l_originalSwtImage l_l_copySwtImage l_l_gc l_l_totalAngle)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -127,7 +127,7 @@ ImageRotationUtil__m_rotateImage_3__pOOI: func [l_this l_p_originalImage l_p_ima
     return 0.0
     0.0
 ]
-ImageRotationUtil__m_createRotatedImage_2__pOI: func [l_this l_p_originalImage l_p_rotationInDegrees /local l_l_originalImage l_l_rotationInDegrees] [
+ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int: func [l_this l_p_originalImage l_p_rotationInDegrees /local l_l_originalImage l_l_rotationInDegrees] [
     l_l_originalImage: 0.0 l_l_rotationInDegrees: 0.0
     l_l_originalImage: l_p_originalImage
     l_l_rotationInDegrees: l_p_rotationInDegrees

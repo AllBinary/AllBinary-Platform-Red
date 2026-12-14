@@ -68,10 +68,10 @@ NullRTSGameLayerPositionFinder__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition l_l_layerInterface] [
+NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition l_l_layerInterface] [
     l_l_geographicMapCellPosition: 0.0 l_l_layerInterface: 0.0
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
-    l_l_layerInterface: (jm_getLayerInterface_1__hO (DropCellPositionHistory__s_getInstance_0) l_l_geographicMapCellPosition)
+    l_l_layerInterface: (jm_getLayerInterface_1__hO__xGeographicMapCellPosition (DropCellPositionHistory__s_getInstance_0) l_l_geographicMapCellPosition)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

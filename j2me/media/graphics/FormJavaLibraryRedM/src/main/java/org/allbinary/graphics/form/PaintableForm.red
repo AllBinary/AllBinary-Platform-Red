@@ -82,7 +82,7 @@ PaintableForm__new_4: func [l_p_title l_p_items l_p_backgroundBasicColor l_p_for
     return l_this
     0.0
 ]
-PaintableForm__m_init_2__pOO: func [l_this l_p_rectangle l_p_formType /local l_l_rectangle l_l_formType l_l_point] [
+PaintableForm__m_init_2__pOO__xRectangle_FormType: func [l_this l_p_rectangle l_p_formType /local l_l_rectangle l_l_formType l_l_point] [
     l_l_rectangle: 0.0 l_l_formType: 0.0 l_l_point: 0.0
     l_l_rectangle: l_p_rectangle
     l_l_formType: l_p_formType

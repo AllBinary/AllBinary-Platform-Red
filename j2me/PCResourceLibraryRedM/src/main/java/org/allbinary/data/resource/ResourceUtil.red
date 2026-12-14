@@ -90,7 +90,7 @@ ResourceUtil__m_setLoadingPaths_2__pSS: func [l_this l_p_path l_p_ext /local l_l
     return 0.0
     0.0
 ]
-ResourceUtil__m_setClassLoader_1__pO: func [l_this l_p_classLoader /local l_l_classLoader] [
+ResourceUtil__m_setClassLoader_1__pO__xClassLoader: func [l_this l_p_classLoader /local l_l_classLoader] [
     l_l_classLoader: 0.0
     l_l_classLoader: l_p_classLoader
     return 0.0
@@ -132,7 +132,7 @@ ResourceUtil__m_getResourceAsStreamAtStart_2__pSI: func [l_this l_p_resource l_p
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_getByteArray_3__hOOA (StreamUtil__s_getInstance_0) l_l_inputStream (ByteArrayOutputStream__new_0) l_l_byteArray)
+        (jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA (StreamUtil__s_getInstance_0) l_l_inputStream (ByteArrayOutputStream__new_0) l_l_byteArray)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -142,7 +142,7 @@ ResourceUtil__m_getResourceAsStreamAtStart_2__pSI: func [l_this l_p_resource l_p
     return 0.0
     0.0
 ]
-ResourceUtil__m_addResource_2__pSO: func [l_this l_p_resource l_p_value /local l_l_resource l_l_value] [
+ResourceUtil__m_addResource_2__pSO__xString_Integer: func [l_this l_p_resource l_p_value /local l_l_resource l_l_value] [
     l_l_resource: 0.0 l_l_value: 0.0
     l_l_resource: l_p_resource
     l_l_value: l_p_value

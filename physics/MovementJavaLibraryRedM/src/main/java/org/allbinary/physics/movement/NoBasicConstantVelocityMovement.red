@@ -49,7 +49,7 @@ NoBasicConstantVelocityMovement__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-NoBasicConstantVelocityMovement__m_process_1__pO: func [l_this l_p_layer /local l_l_layer] [
+NoBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer: func [l_this l_p_layer /local l_l_layer] [
     l_l_layer: 0.0
     l_l_layer: l_p_layer
     return 0.0

@@ -84,7 +84,7 @@ RTSLayerSelectedLogHelper__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_pathsList /local l_l_associatedAdvancedRTSGameLayer l_l_pathsList l_l_stringBuffer] [
+RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_pathsList /local l_l_associatedAdvancedRTSGameLayer l_l_pathsList l_l_stringBuffer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_pathsList: 0.0 l_l_stringBuffer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_pathsList: l_p_pathsList
@@ -112,7 +112,7 @@ RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO: func [l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_pathsList))
+    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO__xBasicArrayList (StringUtil__s_getInstance_0) l_l_pathsList))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -123,7 +123,7 @@ RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO: func [l_
     return 0.0
     0.0
 ]
-RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_nextUnvisitedPathGeographicMapCellPosition l_p_dx l_p_dy l_p_reason /local l_l_associatedAdvancedRTSGameLayer l_l_nextUnvisitedPathGeographicMapCellPosition l_l_dx l_l_dy l_l_reason l_l_stringBuffer] [
+RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_nextUnvisitedPathGeographicMapCellPosition l_p_dx l_p_dy l_p_reason /local l_l_associatedAdvancedRTSGameLayer l_l_nextUnvisitedPathGeographicMapCellPosition l_l_dx l_l_dy l_l_reason l_l_stringBuffer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_nextUnvisitedPathGeographicMapCellPosition: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_reason: 0.0 l_l_stringBuffer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_nextUnvisitedPathGeographicMapCellPosition: l_p_nextUnvisitedPathGeographicMapCellPosition
@@ -142,7 +142,7 @@ RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS: func [l_this l_p_associatedAdvan
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_nextUnvisitedPathGeographicMapCellPosition))
+    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO__xGeographicMapCellPosition (StringUtil__s_getInstance_0) l_l_nextUnvisitedPathGeographicMapCellPosition))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -181,7 +181,7 @@ RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS: func [l_this l_p_associatedAdvan
     return 0.0
     0.0
 ]
-RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_dx l_p_dy l_p_angleInfo l_p_angle l_p_movementAngle l_p_evading l_p_targetAngle /local l_l_associatedAdvancedRTSGameLayer l_l_dx l_l_dy l_l_angleInfo l_l_angle l_l_movementAngle l_l_evading l_l_targetAngle l_l_stringBuffer l_l_angleIncrement] [
+RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_dx l_p_dy l_p_angleInfo l_p_angle l_p_movementAngle l_p_evading l_p_targetAngle /local l_l_associatedAdvancedRTSGameLayer l_l_dx l_l_dy l_l_angleInfo l_l_angle l_l_movementAngle l_l_evading l_l_targetAngle l_l_stringBuffer l_l_angleIncrement] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_angleInfo: 0.0 l_l_angle: 0.0 l_l_movementAngle: 0.0 l_l_evading: 0.0 l_l_targetAngle: 0.0 l_l_stringBuffer: 0.0 l_l_angleIncrement: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_dx: l_p_dx
@@ -276,7 +276,7 @@ RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI: func [l_this l_p_associatedAdv
     return 0.0
     0.0
 ]
-RTSLayerSelectedLogHelper__m_doneMoving_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerSelectedLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer)) (jr_str (jr_lit "jls_983aa5ec49f3967a")))) l_this (RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO l_this))
@@ -286,7 +286,7 @@ RTSLayerSelectedLogHelper__m_doneMoving_1__pO: func [l_this l_p_associatedAdvanc
     return 0.0
     0.0
 ]
-RTSLayerSelectedLogHelper__m_closeEnough_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerSelectedLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer)) (jr_str (jr_lit "jls_7e88fa3d5512fce6")))) l_this (RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO l_this))
@@ -296,7 +296,7 @@ RTSLayerSelectedLogHelper__m_closeEnough_1__pO: func [l_this l_p_associatedAdvan
     return 0.0
     0.0
 ]
-RTSLayerSelectedLogHelper__m_movingLeft_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerSelectedLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer)) (jr_str (jr_lit "jls_a54f7b4b40d2425a")))) l_this (RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO l_this))
@@ -306,7 +306,7 @@ RTSLayerSelectedLogHelper__m_movingLeft_1__pO: func [l_this l_p_associatedAdvanc
     return 0.0
     0.0
 ]
-RTSLayerSelectedLogHelper__m_movingRight_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerSelectedLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer)) (jr_str (jr_lit "jls_a1ffffb3aa61fb2c")))) l_this (RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO l_this))
@@ -316,7 +316,7 @@ RTSLayerSelectedLogHelper__m_movingRight_1__pO: func [l_this l_p_associatedAdvan
     return 0.0
     0.0
 ]
-RTSLayerSelectedLogHelper__m_movingUp_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerSelectedLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer)) (jr_str (jr_lit "jls_873333e02c35e8b9")))) l_this (RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO l_this))
@@ -326,7 +326,7 @@ RTSLayerSelectedLogHelper__m_movingUp_1__pO: func [l_this l_p_associatedAdvanced
     return 0.0
     0.0
 ]
-RTSLayerSelectedLogHelper__m_movingDown_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerSelectedLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer)) (jr_str (jr_lit "jls_51b09bd395c41f6a")))) l_this (RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO l_this))
@@ -336,7 +336,7 @@ RTSLayerSelectedLogHelper__m_movingDown_1__pO: func [l_this l_p_associatedAdvanc
     return 0.0
     0.0
 ]
-RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer)) (jr_str (jr_lit "jls_466cade5b92aaddf")))) l_this (RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO l_this))
@@ -346,7 +346,7 @@ RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO: func [l_this l_p_associated
     return 0.0
     0.0
 ]
-RTSLayerSelectedLogHelper__m_evade_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerSelectedLogHelper__m_evade_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer)) (jr_str (jr_lit "jls_d2cabb2138c3c739")))) l_this (RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO l_this))
@@ -356,7 +356,7 @@ RTSLayerSelectedLogHelper__m_evade_1__pO: func [l_this l_p_associatedAdvancedRTS
     return 0.0
     0.0
 ]
-RTSLayerSelectedLogHelper__m_rotateLeft_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerSelectedLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer)) (jr_str (jr_lit "jls_ff7e978dedf910c5")))) l_this (RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO l_this))
@@ -366,7 +366,7 @@ RTSLayerSelectedLogHelper__m_rotateLeft_1__pO: func [l_this l_p_associatedAdvanc
     return 0.0
     0.0
 ]
-RTSLayerSelectedLogHelper__m_rotateRight_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerSelectedLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer)) (jr_str (jr_lit "jls_d820d0b09039a667")))) l_this (RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO l_this))
@@ -376,7 +376,7 @@ RTSLayerSelectedLogHelper__m_rotateRight_1__pO: func [l_this l_p_associatedAdvan
     return 0.0
     0.0
 ]
-RTSLayerSelectedLogHelper__m_handle_2__pOO: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_movementAngle /local l_l_associatedAdvancedRTSGameLayer l_l_movementAngle] [
+RTSLayerSelectedLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_movementAngle /local l_l_associatedAdvancedRTSGameLayer l_l_movementAngle] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_movementAngle: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_movementAngle: l_p_movementAngle
@@ -387,7 +387,7 @@ RTSLayerSelectedLogHelper__m_handle_2__pOO: func [l_this l_p_associatedAdvancedR
     return 0.0
     0.0
 ]
-RTSLayerSelectedLogHelper__m_noRotation_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerSelectedLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer)) (jr_str (jr_lit "jls_0ed61f6e0647fb8c")))) l_this (RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO l_this))
@@ -397,7 +397,7 @@ RTSLayerSelectedLogHelper__m_noRotation_1__pO: func [l_this l_p_associatedAdvanc
     return 0.0
     0.0
 ]
-RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_geographicMapCellHistory l_p_currentGeographicMapCellPosition l_p_pathList /local l_l_associatedAdvancedRTSGameLayer l_l_geographicMapCellHistory l_l_currentGeographicMapCellPosition l_l_pathList l_l_stringUtil] [
+RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_geographicMapCellHistory l_p_currentGeographicMapCellPosition l_p_pathList /local l_l_associatedAdvancedRTSGameLayer l_l_geographicMapCellHistory l_l_currentGeographicMapCellPosition l_l_pathList l_l_stringUtil] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_geographicMapCellHistory: 0.0 l_l_currentGeographicMapCellPosition: 0.0 l_l_pathList: 0.0 l_l_stringUtil: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_geographicMapCellHistory: l_p_geographicMapCellHistory
@@ -407,7 +407,7 @@ RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO: func [l_this l_p_associatedAdva
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer)) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jm_getTotalVisited_0 l_l_geographicMapCellHistory)) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jm_toString_1__hO l_l_stringUtil l_l_currentGeographicMapCellPosition)) (jr_str (jr_lit "jls_52346bfe7b4c3e31"))) (jm_toString_1__hO l_l_stringUtil l_l_pathList))) l_this (jr_str (jr_lit "jls_735be1e9bbb4eb06")))
+    (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer)) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jm_getTotalVisited_0 l_l_geographicMapCellHistory)) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jm_toString_1__hO__xGeographicMapCellPosition l_l_stringUtil l_l_currentGeographicMapCellPosition)) (jr_str (jr_lit "jls_52346bfe7b4c3e31"))) (jm_toString_1__hO__xBasicArrayList l_l_stringUtil l_l_pathList))) l_this (jr_str (jr_lit "jls_735be1e9bbb4eb06")))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

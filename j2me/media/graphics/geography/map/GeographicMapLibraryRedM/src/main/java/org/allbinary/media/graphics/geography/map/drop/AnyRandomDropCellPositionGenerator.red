@@ -57,7 +57,7 @@ AnyRandomDropCellPositionGenerator__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-AnyRandomDropCellPositionGenerator__m_update_2__pOO: func [l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface /local l_l_allBinaryGameLayerManager l_l_geographicMapInterface l_l_basicGeographicMapCellPositionFactory l_l_randomFactory l_l_tiledLayer l_l_total l_l_randomColumn l_l_randomRow l_l_geographicMapCellPosition l_l_index l_jfirst_N71238] [
+AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap: func [l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface /local l_l_allBinaryGameLayerManager l_l_geographicMapInterface l_l_basicGeographicMapCellPositionFactory l_l_randomFactory l_l_tiledLayer l_l_total l_l_randomColumn l_l_randomRow l_l_geographicMapCellPosition l_l_index l_jfirst_N71238] [
     l_l_allBinaryGameLayerManager: 0.0 l_l_geographicMapInterface: 0.0 l_l_basicGeographicMapCellPositionFactory: 0.0 l_l_randomFactory: 0.0 l_l_tiledLayer: 0.0 l_l_total: 0.0 l_l_randomColumn: 0.0 l_l_randomRow: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_index: 0.0 l_jfirst_N71238: 0.0
     l_l_allBinaryGameLayerManager: l_p_allBinaryGameLayerManager
     l_l_geographicMapInterface: l_p_geographicMapInterface
@@ -100,8 +100,8 @@ AnyRandomDropCellPositionGenerator__m_update_2__pOO: func [l_this l_p_allBinaryG
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((jm_isDropAllowedAt_1__hO l_this l_l_geographicMapCellPosition) <> 0.0) [
-            (jm_add_1__hO (AnyRandomDropCellPositionGenerator__uget_list l_this) l_l_geographicMapCellPosition)
+        if ((jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition l_this l_l_geographicMapCellPosition) <> 0.0) [
+            (jm_add_1__hO__xGeographicMapCellPosition (AnyRandomDropCellPositionGenerator__uget_list l_this) l_l_geographicMapCellPosition)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -113,7 +113,7 @@ AnyRandomDropCellPositionGenerator__m_update_2__pOO: func [l_this l_p_allBinaryG
     return 0.0
     0.0
 ]
-AnyRandomDropCellPositionGenerator__m_processTick_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
+AnyRandomDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
     l_l_allBinaryLayerManager: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     return 0.0

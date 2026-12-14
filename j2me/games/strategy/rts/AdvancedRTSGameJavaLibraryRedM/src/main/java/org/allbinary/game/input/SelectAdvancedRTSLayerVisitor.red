@@ -53,8 +53,8 @@ SelectAdvancedRTSLayerVisitor__new_1: func [l_p_selectedRTSLayersPlayerGameInput
     return l_this
     0.0
 ]
-SelectAdvancedRTSLayerVisitor__m_visit_1__pO: func [l_this l_p_anyType /local l_l_anyType l_l_selectedLayer l_l_rtsGameLayer l_l_assignWaypointsUtil l_l_list l_l_currentRTSLayer l_l_unitLayer l_l_index l_jfirst_N78922] [
-    l_l_anyType: 0.0 l_l_selectedLayer: 0.0 l_l_rtsGameLayer: 0.0 l_l_assignWaypointsUtil: 0.0 l_l_list: 0.0 l_l_currentRTSLayer: 0.0 l_l_unitLayer: 0.0 l_l_index: 0.0 l_jfirst_N78922: 0.0
+SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType l_l_selectedLayer l_l_rtsGameLayer l_l_assignWaypointsUtil l_l_list l_l_currentRTSLayer l_l_unitLayer l_l_index l_jfirst_N78937] [
+    l_l_anyType: 0.0 l_l_selectedLayer: 0.0 l_l_rtsGameLayer: 0.0 l_l_assignWaypointsUtil: 0.0 l_l_list: 0.0 l_l_currentRTSLayer: 0.0 l_l_unitLayer: 0.0 l_l_index: 0.0 l_jfirst_N78937: 0.0
     l_l_anyType: l_p_anyType
     l_l_selectedLayer: l_l_anyType
     if ((either (all [((either (not (l_l_selectedLayer == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) [1.0] [0.0]) <> 0.0) ((either ((jm_getType_0 l_l_selectedLayer) == (BuildingLayer__s_getStaticType_0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
@@ -70,12 +70,12 @@ SelectAdvancedRTSLayerVisitor__m_visit_1__pO: func [l_this l_p_anyType /local l_
         l_l_currentRTSLayer: 0.0
         l_l_unitLayer: 0.0
         l_l_index: (ji ((jm_size_0 l_l_list) - 1.0))
-        l_jfirst_N78922: 1.0
+        l_jfirst_N78937: 1.0
         forever [
-            if (not (l_jfirst_N78922 <> 0.0)) [
+            if (not (l_jfirst_N78937 <> 0.0)) [
                 l_l_index: (ji (l_l_index - 1.0))
             ]
-            l_jfirst_N78922: 0.0
+            l_jfirst_N78937: 0.0
             if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -85,11 +85,11 @@ SelectAdvancedRTSLayerVisitor__m_visit_1__pO: func [l_this l_p_anyType /local l_
             ]
             if ((either ((jm_getType_0 l_l_currentRTSLayer) == (UnitLayer__s_getStaticType_0)) [1.0] [0.0]) <> 0.0) [
                 l_l_unitLayer: l_l_currentRTSLayer
-                (jm_setParentLayer_1__hO l_l_unitLayer l_l_rtsGameLayer)
+                (jm_setParentLayer_1__hO__xAdvancedRTSGameLayer l_l_unitLayer l_l_rtsGameLayer)
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                (jm_set_2__hOO l_l_assignWaypointsUtil l_l_unitLayer l_l_rtsGameLayer)
+                (jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer l_l_assignWaypointsUtil l_l_unitLayer l_l_rtsGameLayer)
                 if (not (jexc == 0.0)) [
                     break
                 ]

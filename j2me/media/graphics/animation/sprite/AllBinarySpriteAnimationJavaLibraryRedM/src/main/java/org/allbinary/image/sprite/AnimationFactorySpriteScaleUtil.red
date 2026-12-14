@@ -88,7 +88,7 @@ AnimationFactorySpriteScaleUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII: func [l_this l_p_image l_p_width l_p_height l_p_scaleWidth l_p_scaleHeight /local l_l_image l_l_width l_l_height l_l_scaleWidth l_l_scaleHeight l_l_spriteFactory l_l_sprite l_l_scaledImage l_l_scaleX l_l_scaleY l_l_width2 l_l_height2 l_l_multiplesOf16Width l_l_by16Width l_l_multiplesOf16Height l_l_by16Height] [
+AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int: func [l_this l_p_image l_p_width l_p_height l_p_scaleWidth l_p_scaleHeight /local l_l_image l_l_width l_l_height l_l_scaleWidth l_l_scaleHeight l_l_spriteFactory l_l_sprite l_l_scaledImage l_l_scaleX l_l_scaleY l_l_width2 l_l_height2 l_l_multiplesOf16Width l_l_by16Width l_l_multiplesOf16Height l_l_by16Height] [
     l_l_image: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_scaleWidth: 0.0 l_l_scaleHeight: 0.0 l_l_spriteFactory: 0.0 l_l_sprite: 0.0 l_l_scaledImage: 0.0 l_l_scaleX: 0.0 l_l_scaleY: 0.0 l_l_width2: 0.0 l_l_height2: 0.0 l_l_multiplesOf16Width: 0.0 l_l_by16Width: 0.0 l_l_multiplesOf16Height: 0.0 l_l_by16Height: 0.0
     l_l_image: l_p_image
     l_l_width: l_p_width
@@ -105,16 +105,16 @@ AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII: func [l_this l_p_image
         l_l_scaleX: (jr_f32 ((jr_f32 l_l_scaleWidth) / (jr_f32 l_l_width)))
         l_l_scaleY: (jr_f32 ((jr_f32 l_l_scaleHeight) / (jr_f32 l_l_height)))
         either ((either (any [((either (all [((either (jr_feq l_l_scaleX 1.0) [1.0] [0.0]) <> 0.0) ((either (jr_feq l_l_scaleY 1.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (any [((either (jr_feq l_l_scaleX 0.0) [1.0] [0.0]) <> 0.0) ((either (jr_feq l_l_scaleY 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-            l_l_scaledImage: (jm_addImage_1__hO (AnimationFactorySpriteScaleUtil__uget_openGLUtil l_this) l_l_image)
+            l_l_scaledImage: (jm_addImage_1__hO__xImage (AnimationFactorySpriteScaleUtil__uget_openGLUtil l_this) l_l_image)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            l_l_sprite: (jm_createSprite_3__hOII l_l_spriteFactory l_l_scaledImage l_l_width l_l_height)
+            l_l_sprite: (jm_createSprite_3__hOII__xImage_int_int l_l_spriteFactory l_l_scaledImage l_l_width l_l_height)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
-            if ((jm_isCustomScaling_1__hO (AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil l_this) l_l_image) <> 0.0) [
+            if ((jm_isCustomScaling_1__hO__xImage (AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil l_this) l_l_image) <> 0.0) [
                 l_l_width2: (jm_round_1__hD (AnimationFactorySpriteScaleUtil__uget_j2seMath l_this) (jr_f32 ((jr_f32 l_l_scaleWidth) - 0.5)))
                 if (not (jexc == 0.0)) [
                     return 0.0
@@ -140,17 +140,17 @@ AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII: func [l_this l_p_image
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            l_l_sprite: (jm_createSprite_3__hOII l_l_spriteFactory l_l_scaledImage (jr_d2i (jr_f32 ((jr_f32 l_l_width) * l_l_scaleX))) (jr_d2i (jr_f32 ((jr_f32 l_l_height) * l_l_scaleY))))
+            l_l_sprite: (jm_createSprite_3__hOII__xImage_int_int l_l_spriteFactory l_l_scaledImage (jr_d2i (jr_f32 ((jr_f32 l_l_width) * l_l_scaleX))) (jr_d2i (jr_f32 ((jr_f32 l_l_height) * l_l_scaleY))))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ]
     ] [
-        l_l_scaledImage: (jm_addImage_1__hO (AnimationFactorySpriteScaleUtil__uget_openGLUtil l_this) l_l_image)
+        l_l_scaledImage: (jm_addImage_1__hO__xImage (AnimationFactorySpriteScaleUtil__uget_openGLUtil l_this) l_l_image)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        l_l_sprite: (jm_createSprite_3__hOII l_l_spriteFactory l_l_scaledImage l_l_width l_l_height)
+        l_l_sprite: (jm_createSprite_3__hOII__xImage_int_int l_l_spriteFactory l_l_scaledImage l_l_width l_l_height)
         if (not (jexc == 0.0)) [
             return 0.0
         ]

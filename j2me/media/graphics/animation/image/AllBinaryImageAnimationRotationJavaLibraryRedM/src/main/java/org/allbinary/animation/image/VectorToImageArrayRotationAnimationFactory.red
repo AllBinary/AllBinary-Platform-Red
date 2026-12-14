@@ -39,7 +39,7 @@ VectorToImageArrayRotationAnimationFactory__init_3: func [l_this l_p_vectorInfo 
     l_l_vectorInfo: l_p_vectorInfo
     l_l_basicColor: l_p_basicColor
     l_l_animationBehaviorFactory: l_p_animationBehaviorFactory
-    (BaseImageAnimationFactory__init_7 l_this (jm_getInstanceTranslate_3__hIIU (AnimationFrameToImageUtil__s_getInstance_0) (jm_getWidth_0 l_l_vectorInfo) (jm_getHeight_0 l_l_vectorInfo) (VectorAnimation__s_createVectorAnimation_3__hUOU (jm_getPoints_0 l_l_vectorInfo) l_l_basicColor (jm_getOrCreateInstance_0 l_l_animationBehaviorFactory))) (PrimitiveIntUtil__s_getArrayInstance_0) 0.0 0.0 0.0 0.0 l_l_animationBehaviorFactory)
+    (BaseImageAnimationFactory__init_7 l_this (jm_getInstanceTranslate_3__hIIU__xint_int_VectorAnimation (AnimationFrameToImageUtil__s_getInstance_0) (jm_getWidth_0 l_l_vectorInfo) (jm_getHeight_0 l_l_vectorInfo) (VectorAnimation__s_createVectorAnimation_3__hUOU__xintAA_BasicColor_AnimationBehavior (jm_getPoints_0 l_l_vectorInfo) l_l_basicColor (jm_getOrCreateInstance_0 l_l_animationBehaviorFactory))) (PrimitiveIntUtil__s_getArrayInstance_0) 0.0 0.0 0.0 0.0 l_l_animationBehaviorFactory)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -95,7 +95,7 @@ VectorToImageArrayRotationAnimationFactory__m_getAngleIncrement_0: func [l_this]
     return 0.0
     0.0
 ]
-VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO: func [l_this l_p_scaleProperties /local l_l_scaleProperties] [
+VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties: func [l_this l_p_scaleProperties /local l_l_scaleProperties] [
     l_l_scaleProperties: 0.0
     l_l_scaleProperties: l_p_scaleProperties
     return 0.0

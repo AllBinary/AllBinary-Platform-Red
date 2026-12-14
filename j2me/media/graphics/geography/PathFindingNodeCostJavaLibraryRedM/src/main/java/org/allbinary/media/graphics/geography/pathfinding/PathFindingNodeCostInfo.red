@@ -102,7 +102,7 @@ PathFindingNodeCostInfo__m_addCostFromStart_1__pL: func [l_this l_p_cost /local 
     return 0.0
     0.0
 ]
-PathFindingNodeCostInfo__m_compareTo_1__pO: func [l_this l_p_pathFindingNodeCostInfo /local l_l_pathFindingNodeCostInfo] [
+PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo: func [l_this l_p_pathFindingNodeCostInfo /local l_l_pathFindingNodeCostInfo] [
     l_l_pathFindingNodeCostInfo: 0.0
     l_l_pathFindingNodeCostInfo: l_p_pathFindingNodeCostInfo
     either ((either ((PathFindingNodeCostInfo__uget_totalCostP l_this) < (jgetf_totalCostP l_l_pathFindingNodeCostInfo)) [1.0] [0.0]) <> 0.0) [

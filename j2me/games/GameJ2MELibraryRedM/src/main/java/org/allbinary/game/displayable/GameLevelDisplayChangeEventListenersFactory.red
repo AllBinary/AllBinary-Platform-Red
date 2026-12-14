@@ -72,14 +72,14 @@ GameLevelDisplayChangeEventListenersFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-GameLevelDisplayChangeEventListenersFactory__m_add_1__pO: func [l_this l_p_displayChangeEventListener /local l_l_displayChangeEventListener] [
+GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener: func [l_this l_p_displayChangeEventListener /local l_l_displayChangeEventListener] [
     l_l_displayChangeEventListener: 0.0
     l_l_displayChangeEventListener: l_p_displayChangeEventListener
-    (jm_add_1__hO (GameLevelDisplayChangeEventListenersFactory__uget_list l_this) l_l_displayChangeEventListener)
+    (jm_add_1__hO__xDisplayChangeEventListener (GameLevelDisplayChangeEventListenersFactory__uget_list l_this) l_l_displayChangeEventListener)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addListenerInterface_1__hO (DisplayChangeEventHandler__s_getInstance_0) l_l_displayChangeEventListener)
+    (jm_addListenerInterface_1__hO__xDisplayChangeEventListener (DisplayChangeEventHandler__s_getInstance_0) l_l_displayChangeEventListener)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -104,7 +104,7 @@ GameLevelDisplayChangeEventListenersFactory__m_clear_0: func [l_this /local l_l_
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_removeListener_1__hO l_l_displayChangeEventHandler l_l_displayChangeEventListener)
+        (jm_removeListener_1__hO__xDisplayChangeEventListener l_l_displayChangeEventHandler l_l_displayChangeEventListener)
         if (not (jexc == 0.0)) [
             break
         ]

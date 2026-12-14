@@ -53,10 +53,10 @@ FormPaintable__new_1: func [l_p_form /local l_this] [
     return l_this
     0.0
 ]
-FormPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+FormPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paint_1__hO (FormPaintable__uget_form l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (FormPaintable__uget_form l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

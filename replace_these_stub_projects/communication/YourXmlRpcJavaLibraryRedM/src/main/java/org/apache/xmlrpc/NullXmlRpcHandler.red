@@ -61,7 +61,7 @@ NullXmlRpcHandler__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-NullXmlRpcHandler__m_execute_2__pSO: func [l_this l_p_method l_p_params /local l_l_method l_l_params] [
+NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList: func [l_this l_p_method l_p_params /local l_l_method l_l_params] [
     l_l_method: 0.0 l_l_params: 0.0
     l_l_method: l_p_method
     l_l_params: l_p_params

@@ -57,8 +57,8 @@ PropsTileMapPlacementVisitor__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-PropsTileMapPlacementVisitor__m_visit_2__pOA: func [l_this l_p_lastMap l_p_mapData /local l_l_lastMap l_l_mapData l_l_layerIndex l_l_tileLayer l_l_mapArray l_l_size l_l_size2 l_l_index l_jfirst_N70340 l_l_index2 l_jfirst_N70348 l_l_randomInt] [
-    l_l_lastMap: 0.0 l_l_mapData: 0.0 l_l_layerIndex: 0.0 l_l_tileLayer: 0.0 l_l_mapArray: 0.0 l_l_size: 0.0 l_l_size2: 0.0 l_l_index: 0.0 l_jfirst_N70340: 0.0 l_l_index2: 0.0 l_jfirst_N70348: 0.0 l_l_randomInt: 0.0
+PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA: func [l_this l_p_lastMap l_p_mapData /local l_l_lastMap l_l_mapData l_l_layerIndex l_l_tileLayer l_l_mapArray l_l_size l_l_size2 l_l_index l_jfirst_N70367 l_l_index2 l_jfirst_N70375 l_l_randomInt] [
+    l_l_lastMap: 0.0 l_l_mapData: 0.0 l_l_layerIndex: 0.0 l_l_tileLayer: 0.0 l_l_mapArray: 0.0 l_l_size: 0.0 l_l_size2: 0.0 l_l_index: 0.0 l_jfirst_N70367: 0.0 l_l_index2: 0.0 l_jfirst_N70375: 0.0 l_l_randomInt: 0.0
     l_l_lastMap: l_p_lastMap
     l_l_mapData: l_p_mapData
     l_l_layerIndex: 0.0
@@ -76,28 +76,28 @@ PropsTileMapPlacementVisitor__m_visit_2__pOA: func [l_this l_p_lastMap l_p_mapDa
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N70340: 1.0
+    l_jfirst_N70367: 1.0
     forever [
-        if (not (l_jfirst_N70340 <> 0.0)) [
+        if (not (l_jfirst_N70367 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N70340: 0.0
+        l_jfirst_N70367: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_index2: 0.0
-        l_jfirst_N70348: 1.0
+        l_jfirst_N70375: 1.0
         forever [
-            if (not (l_jfirst_N70348 <> 0.0)) [
+            if (not (l_jfirst_N70375 <> 0.0)) [
                 l_l_index2: (ji (l_l_index2 + 1.0))
             ]
-            l_jfirst_N70348: 0.0
+            l_jfirst_N70375: 0.0
             if (not ((either (l_l_index2 < l_l_size2) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             either ((either ((jr_aget (jr_aget l_l_mapArray l_l_index) l_l_index2) == 14.0) [1.0] [0.0]) <> 0.0) [
             ] [
-                (jm_visit2_4__hAAII l_this l_l_mapArray l_l_mapData l_l_index l_l_index2)
+                (jm_visit2_4__hAAII__xintAA_intAA_int_int l_this l_l_mapArray l_l_mapData l_l_index l_l_index2)
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -203,8 +203,8 @@ PropsTileMapPlacementVisitor__m_visit_2__pOA: func [l_this l_p_lastMap l_p_mapDa
     return 0.0
     0.0
 ]
-PropsTileMapPlacementVisitor__m_visit2_4__pAAII: func [l_this l_p_mapArray l_p_mapData l_p_index l_p_index2 /local l_l_mapArray l_l_mapData l_l_index l_l_index2 l_l_commonStrings l_l_countX l_l_countY l_l_index3 l_l_index4 l_jfirst_N71962 l_l_index5 l_jfirst_N72182 l_l_index6 l_jfirst_N72190 l_l_x l_l_y] [
-    l_l_mapArray: 0.0 l_l_mapData: 0.0 l_l_index: 0.0 l_l_index2: 0.0 l_l_commonStrings: 0.0 l_l_countX: 0.0 l_l_countY: 0.0 l_l_index3: 0.0 l_l_index4: 0.0 l_jfirst_N71962: 0.0 l_l_index5: 0.0 l_jfirst_N72182: 0.0 l_l_index6: 0.0 l_jfirst_N72190: 0.0 l_l_x: 0.0 l_l_y: 0.0
+PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int: func [l_this l_p_mapArray l_p_mapData l_p_index l_p_index2 /local l_l_mapArray l_l_mapData l_l_index l_l_index2 l_l_commonStrings l_l_countX l_l_countY l_l_index3 l_l_index4 l_jfirst_N71989 l_l_index5 l_jfirst_N72209 l_l_index6 l_jfirst_N72217 l_l_x l_l_y] [
+    l_l_mapArray: 0.0 l_l_mapData: 0.0 l_l_index: 0.0 l_l_index2: 0.0 l_l_commonStrings: 0.0 l_l_countX: 0.0 l_l_countY: 0.0 l_l_index3: 0.0 l_l_index4: 0.0 l_jfirst_N71989: 0.0 l_l_index5: 0.0 l_jfirst_N72209: 0.0 l_l_index6: 0.0 l_jfirst_N72217: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_mapArray: l_p_mapArray
     l_l_mapData: l_p_mapData
     l_l_index: l_p_index
@@ -217,12 +217,12 @@ PropsTileMapPlacementVisitor__m_visit2_4__pAAII: func [l_this l_p_mapArray l_p_m
     l_l_countY: 0.0
     l_l_index3: (ji (l_l_index - 1.0))
     l_l_index4: (ji (l_l_index2 - 1.0))
-    l_jfirst_N71962: 1.0
+    l_jfirst_N71989: 1.0
     forever [
-        if (not (l_jfirst_N71962 <> 0.0)) [
+        if (not (l_jfirst_N71989 <> 0.0)) [
             l_l_index4: (ji (l_l_index4 - 1.0))
         ]
-        l_jfirst_N71962: 0.0
+        l_jfirst_N71989: 0.0
         if (not ((either (l_l_index4 > 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -233,22 +233,22 @@ PropsTileMapPlacementVisitor__m_visit2_4__pAAII: func [l_this l_p_mapArray l_p_m
         if ((either (any [((either (not ((jr_aget (jr_aget l_l_mapArray l_l_index3) l_l_index4) == 14.0)) [1.0] [0.0]) <> 0.0) ((either (not ((jr_aget (jr_aget l_l_mapData l_l_index3) l_l_index4) == 0.0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
             if ((either (all [((either (l_l_countX > 10.0) [1.0] [0.0]) <> 0.0) ((either (l_l_countY > 10.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
                 l_l_index5: (ji (l_l_index3 + 1.0))
-                l_jfirst_N72182: 1.0
+                l_jfirst_N72209: 1.0
                 forever [
-                    if (not (l_jfirst_N72182 <> 0.0)) [
+                    if (not (l_jfirst_N72209 <> 0.0)) [
                         l_l_index5: (ji (l_l_index5 + 1.0))
                     ]
-                    l_jfirst_N72182: 0.0
+                    l_jfirst_N72209: 0.0
                     if (not ((either (l_l_index5 < (ji (l_l_index - 1.0))) [1.0] [0.0]) <> 0.0)) [
                         break
                     ]
                     l_l_index6: (ji (l_l_index4 + 1.0))
-                    l_jfirst_N72190: 1.0
+                    l_jfirst_N72217: 1.0
                     forever [
-                        if (not (l_jfirst_N72190 <> 0.0)) [
+                        if (not (l_jfirst_N72217 <> 0.0)) [
                             l_l_index6: (ji (l_l_index6 + 1.0))
                         ]
-                        l_jfirst_N72190: 0.0
+                        l_jfirst_N72217: 0.0
                         if (not ((either (l_l_index6 < (ji (l_l_index2 - 1.0))) [1.0] [0.0]) <> 0.0)) [
                             break
                         ]

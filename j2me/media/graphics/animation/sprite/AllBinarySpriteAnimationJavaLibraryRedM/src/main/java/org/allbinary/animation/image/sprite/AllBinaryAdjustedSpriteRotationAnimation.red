@@ -58,7 +58,7 @@ AllBinaryAdjustedSpriteRotationAnimation__new_5: func [l_p_sprite l_p_image l_p_
     return l_this
     0.0
 ]
-AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII: func [l_this l_p_g l_p_x l_p_y /local l_l_g l_l_x l_l_y] [
+AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_g l_p_x l_p_y /local l_l_g l_l_x l_l_y] [
     l_l_g: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_g: l_p_g
     l_l_x: l_p_x
@@ -67,7 +67,7 @@ AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII: func [l_this l_p_g 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO l_this l_l_g)
+    (jm_paint_1__hO__xGraphics l_this l_l_g)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

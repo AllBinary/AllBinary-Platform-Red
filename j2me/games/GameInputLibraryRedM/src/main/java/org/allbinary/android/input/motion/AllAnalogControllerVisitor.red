@@ -48,7 +48,7 @@ AllAnalogControllerVisitor__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-AllAnalogControllerVisitor__m_process_2__pOO: func [l_this l_p_allbinaryLayerManager l_p_analogLocationInputProcessor /local l_l_allbinaryLayerManager l_l_analogLocationInputProcessor l_l_analogLocationInputList l_l_analogLocationInput l_l_index l_jfirst_N68345] [
+AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor: func [l_this l_p_allbinaryLayerManager l_p_analogLocationInputProcessor /local l_l_allbinaryLayerManager l_l_analogLocationInputProcessor l_l_analogLocationInputList l_l_analogLocationInput l_l_index l_jfirst_N68345] [
     l_l_allbinaryLayerManager: 0.0 l_l_analogLocationInputProcessor: 0.0 l_l_analogLocationInputList: 0.0 l_l_analogLocationInput: 0.0 l_l_index: 0.0 l_jfirst_N68345: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_analogLocationInputProcessor: l_p_analogLocationInputProcessor
@@ -71,7 +71,7 @@ AllAnalogControllerVisitor__m_process_2__pOO: func [l_this l_p_allbinaryLayerMan
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_process_2__hOO l_l_analogLocationInputProcessor l_l_allbinaryLayerManager l_l_analogLocationInput)
+        (jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput l_l_analogLocationInputProcessor l_l_allbinaryLayerManager l_l_analogLocationInput)
         if (not (jexc == 0.0)) [
             break
         ]

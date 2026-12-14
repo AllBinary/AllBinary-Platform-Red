@@ -71,11 +71,11 @@ BasicLayerProcessor__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-BasicLayerProcessor__m_add_1__pO: func [l_this l_p_layerInterface /local l_l_layerInterface] [
+BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer: func [l_this l_p_layerInterface /local l_l_layerInterface] [
     l_l_layerInterface: 0.0
     l_l_layerInterface: l_p_layerInterface
-    if ((jnot (jm_contains_1__hO (BasicLayerProcessor__uget_list l_this) l_l_layerInterface)) <> 0.0) [
-        (jm_add_1__hO (BasicLayerProcessor__uget_list l_this) l_l_layerInterface)
+    if ((jnot (jm_contains_1__hO__xAllBinaryLayer (BasicLayerProcessor__uget_list l_this) l_l_layerInterface)) <> 0.0) [
+        (jm_add_1__hO__xAllBinaryLayer (BasicLayerProcessor__uget_list l_this) l_l_layerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -83,7 +83,7 @@ BasicLayerProcessor__m_add_1__pO: func [l_this l_p_layerInterface /local l_l_lay
     return 0.0
     0.0
 ]
-BasicLayerProcessor__m_process_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
+BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
     l_l_allBinaryLayerManager: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     (jthrow (Exception__new_1 (jgetf_NOT_IMPLEMENTED (CommonStrings__s_getInstance_0))))

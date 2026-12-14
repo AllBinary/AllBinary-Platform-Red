@@ -85,7 +85,7 @@ SmallBasicColorCacheFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-SmallBasicColorCacheFactory__m_add_1__pO: func [l_this l_p_basicDefaultColor /local l_l_basicDefaultColor] [
+SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor: func [l_this l_p_basicDefaultColor /local l_l_basicDefaultColor] [
     l_l_basicDefaultColor: 0.0
     l_l_basicDefaultColor: l_p_basicDefaultColor
     (jr_aset (SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY l_this) (SmallBasicColorCacheFactory__uget_colorIndex l_this) l_l_basicDefaultColor)
@@ -126,7 +126,7 @@ SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI: func [l_this l_p_colorAsInt
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_add_1__hO l_this l_l_basicColor)
+    (jm_add_1__hO__xBasicColor l_this l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

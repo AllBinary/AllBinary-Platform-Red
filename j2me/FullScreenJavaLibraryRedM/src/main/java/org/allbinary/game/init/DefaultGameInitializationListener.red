@@ -57,7 +57,7 @@ DefaultGameInitializationListener__init_0: func [l_this /local l_l_gameInitializ
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addListenerInterface_1__hO l_l_gameInitializedEventHandler l_this)
+    (jm_addListenerInterface_1__hO__xGameInitializedListenerInterface l_l_gameInitializedEventHandler l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -75,7 +75,7 @@ DefaultGameInitializationListener__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-DefaultGameInitializationListener__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
@@ -85,7 +85,7 @@ DefaultGameInitializationListener__m_onEvent_1__pO: func [l_this l_p_eventObject
     return 0.0
     0.0
 ]
-DefaultGameInitializationListener__m_onGameInitialized_1__pO: func [l_this l_p_gameInitializedEvent /local l_l_gameInitializedEvent l_l_ON_GAME_INITIALIZED l_l_commonStrings l_l_e] [
+DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent: func [l_this l_p_gameInitializedEvent /local l_l_gameInitializedEvent l_l_ON_GAME_INITIALIZED l_l_commonStrings l_l_e] [
     l_l_gameInitializedEvent: 0.0 l_l_ON_GAME_INITIALIZED: 0.0 l_l_commonStrings: 0.0 l_l_e: 0.0
     l_l_gameInitializedEvent: l_p_gameInitializedEvent
     l_l_ON_GAME_INITIALIZED: (jr_str (jr_lit "jls_b86d241cc8034a80"))

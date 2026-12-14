@@ -104,7 +104,7 @@ GameKeyEventHandler__m_removeAllListeners_0: func [l_this] [
     return 0.0
     0.0
 ]
-GameKeyEventHandler__m_addListenerForPlayer_2__pOI: func [l_this l_p_eventListenerInterface l_p_playerInputId /local l_l_eventListenerInterface l_l_playerInputId] [
+GameKeyEventHandler__m_addListenerForPlayer_2__pOI__xEventListenerInterface_int: func [l_this l_p_eventListenerInterface l_p_playerInputId /local l_l_eventListenerInterface l_l_playerInputId] [
     l_l_eventListenerInterface: 0.0 l_l_playerInputId: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
     l_l_playerInputId: l_p_playerInputId
@@ -112,59 +112,59 @@ GameKeyEventHandler__m_addListenerForPlayer_2__pOI: func [l_this l_p_eventListen
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_pressGameKeyEventHandler l_this) l_l_eventListenerInterface)
+    (jm_addListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_pressGameKeyEventHandler l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addListenerSingleThreaded_1__hO (jm_getInstanceForPlayer_1__hI (GameKeyEventHandler__uget_upGameKeyEventHandler l_this) l_l_playerInputId) l_l_eventListenerInterface)
+    (jm_addListenerSingleThreaded_1__hO__xEventListenerInterface (jm_getInstanceForPlayer_1__hI (GameKeyEventHandler__uget_upGameKeyEventHandler l_this) l_l_playerInputId) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addListenerSingleThreaded_1__hO (jm_getInstanceForPlayer_1__hI (GameKeyEventHandler__uget_downGameKeyEventHandler l_this) l_l_playerInputId) l_l_eventListenerInterface)
+    (jm_addListenerSingleThreaded_1__hO__xEventListenerInterface (jm_getInstanceForPlayer_1__hI (GameKeyEventHandler__uget_downGameKeyEventHandler l_this) l_l_playerInputId) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GameKeyEventHandler__m_addListener_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
+GameKeyEventHandler__m_addListener_1__pO__xEventListenerInterface: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
     l_l_eventListenerInterface: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
     (jm_putF_3__hSOS (GameKeyEventHandler__uget_logUtil l_this) (jm_toString_0 l_l_eventListenerInterface) l_this (jgetf_ADD_LISTENER (GameKeyEventHandler__uget_commonStrings l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_pressGameKeyEventHandler l_this) l_l_eventListenerInterface)
+    (jm_addListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_pressGameKeyEventHandler l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_upGameKeyEventHandler l_this) l_l_eventListenerInterface)
+    (jm_addListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_upGameKeyEventHandler l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_downGameKeyEventHandler l_this) l_l_eventListenerInterface)
+    (jm_addListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_downGameKeyEventHandler l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GameKeyEventHandler__m_removeListener_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
+GameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
     l_l_eventListenerInterface: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
     (jm_putF_3__hSOS (GameKeyEventHandler__uget_logUtil l_this) (jm_toString_0 l_l_eventListenerInterface) l_this (jgetf_REMOVE_LISTENER (GameKeyEventHandler__uget_commonStrings l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_removeListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_pressGameKeyEventHandler l_this) l_l_eventListenerInterface)
+    (jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_pressGameKeyEventHandler l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_removeListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_upGameKeyEventHandler l_this) l_l_eventListenerInterface)
+    (jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_upGameKeyEventHandler l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_removeListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_downGameKeyEventHandler l_this) l_l_eventListenerInterface)
+    (jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_downGameKeyEventHandler l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

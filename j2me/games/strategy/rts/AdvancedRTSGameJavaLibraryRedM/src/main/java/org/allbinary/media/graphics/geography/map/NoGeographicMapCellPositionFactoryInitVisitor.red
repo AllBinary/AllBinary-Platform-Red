@@ -48,7 +48,7 @@ NoGeographicMapCellPositionFactoryInitVisitor__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO: func [l_this l_p_tiledLayer l_p_cellPosition /local l_l_tiledLayer l_l_cellPosition] [
+NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition: func [l_this l_p_tiledLayer l_p_cellPosition /local l_l_tiledLayer l_l_cellPosition] [
     l_l_tiledLayer: 0.0 l_l_cellPosition: 0.0
     l_l_tiledLayer: l_p_tiledLayer
     l_l_cellPosition: l_p_cellPosition

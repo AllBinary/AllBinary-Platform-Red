@@ -85,7 +85,7 @@ VectorExplosionGenerator__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-VectorExplosionGenerator__m_createList_3__pOIO: func [l_this l_p_list l_p_howMuch l_p_type /local l_l_list l_l_howMuch l_l_type l_l_point l_l_size l_l_points l_l_index l_jfirst_N67412] [
+VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType: func [l_this l_p_list l_p_howMuch l_p_type /local l_l_list l_l_howMuch l_l_type l_l_point l_l_size l_l_points l_l_index l_jfirst_N67412] [
     l_l_list: 0.0 l_l_howMuch: 0.0 l_l_type: 0.0 l_l_point: 0.0 l_l_size: 0.0 l_l_points: 0.0 l_l_index: 0.0 l_jfirst_N67412: 0.0
     l_l_list: l_p_list
     l_l_howMuch: l_p_howMuch
@@ -125,16 +125,16 @@ VectorExplosionGenerator__m_createList_3__pOIO: func [l_this l_p_list l_p_howMuc
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    return (jm_createListFromPoints_4__hOAIO l_this l_l_list l_l_points l_l_howMuch l_l_type)
+    return (jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType l_this l_l_list l_l_points l_l_howMuch l_l_type)
     return 0.0
     0.0
 ]
-VectorExplosionGenerator__m_getInstance_3__pAIO: func [l_this l_p_points l_p_howMuch l_p_type /local l_l_points l_l_howMuch l_l_type l_l_pointsBasicArrayList l_l_tempBasicArrayList l_l_newPoints] [
+VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType: func [l_this l_p_points l_p_howMuch l_p_type /local l_l_points l_l_howMuch l_l_type l_l_pointsBasicArrayList l_l_tempBasicArrayList l_l_newPoints] [
     l_l_points: 0.0 l_l_howMuch: 0.0 l_l_type: 0.0 l_l_pointsBasicArrayList: 0.0 l_l_tempBasicArrayList: 0.0 l_l_newPoints: 0.0
     l_l_points: l_p_points
     l_l_howMuch: l_p_howMuch
     l_l_type: l_p_type
-    l_l_pointsBasicArrayList: (jm_getInstanceStartFrame_4__hAIOZ l_this l_l_points l_l_howMuch l_l_type 1.0)
+    l_l_pointsBasicArrayList: (jm_getInstanceStartFrame_4__hAIOZ__xintAA_int_VectorExplosionType_boolean l_this l_l_points l_l_howMuch l_l_type 1.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -142,7 +142,7 @@ VectorExplosionGenerator__m_getInstance_3__pAIO: func [l_this l_p_points l_p_how
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_newPoints: (jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI (VectorExplosionGenerator__uget_vectorAnimationUtil l_this) l_l_pointsBasicArrayList (jm_size_0 l_l_tempBasicArrayList))
+    l_l_newPoints: (jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int (VectorExplosionGenerator__uget_vectorAnimationUtil l_this) l_l_pointsBasicArrayList (jm_size_0 l_l_tempBasicArrayList))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -150,7 +150,7 @@ VectorExplosionGenerator__m_getInstance_3__pAIO: func [l_this l_p_points l_p_how
     return 0.0
     0.0
 ]
-VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ: func [l_this l_p_points l_p_howMuch l_p_type l_p_startFrame /local l_l_points l_l_howMuch l_l_type l_l_startFrame l_l_pointsBasicArrayList l_l_frameIndex l_l_tempBasicArrayList l_l_pointBasicArrayList l_l_e] [
+VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean: func [l_this l_p_points l_p_howMuch l_p_type l_p_startFrame /local l_l_points l_l_howMuch l_l_type l_l_startFrame l_l_pointsBasicArrayList l_l_frameIndex l_l_tempBasicArrayList l_l_pointBasicArrayList l_l_e] [
     l_l_points: 0.0 l_l_howMuch: 0.0 l_l_type: 0.0 l_l_startFrame: 0.0 l_l_pointsBasicArrayList: 0.0 l_l_frameIndex: 0.0 l_l_tempBasicArrayList: 0.0 l_l_pointBasicArrayList: 0.0 l_l_e: 0.0
     l_l_points: l_p_points
     l_l_howMuch: l_p_howMuch
@@ -161,7 +161,7 @@ VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ: func [l_this l_p_poi
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_add_1__hO l_l_pointsBasicArrayList (jm_createPointsBasicArrayList_1__hA l_this l_l_points))
+        (jm_add_1__hO l_l_pointsBasicArrayList (jm_createPointsBasicArrayList_1__hA__xintAA l_this l_l_points))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -173,11 +173,11 @@ VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ: func [l_this l_p_poi
             if (not (jexc == 0.0)) [
                 break
             ]
-            l_l_pointBasicArrayList: (jm_createListFromPoints_4__hOAIO l_this l_l_tempBasicArrayList l_l_points l_l_howMuch l_l_type)
+            l_l_pointBasicArrayList: (jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType l_this l_l_tempBasicArrayList l_l_points l_l_howMuch l_l_type)
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_add_1__hO l_l_pointsBasicArrayList l_l_pointBasicArrayList)
+            (jm_add_1__hO__xBasicArrayList l_l_pointsBasicArrayList l_l_pointBasicArrayList)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -209,7 +209,7 @@ VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ: func [l_this l_p_poi
     return 0.0
     0.0
 ]
-VectorExplosionGenerator__m_createListFromPoints_4__pOAIO: func [l_this l_p_tempBasicArrayList l_p_points l_p_howMuch l_p_type /local l_l_tempBasicArrayList l_l_points l_l_howMuch l_l_type l_l_index l_l_pointBasicArrayList l_l_sectionBasicArrayList l_l_size l_l_index2 l_jfirst_N69374] [
+VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType: func [l_this l_p_tempBasicArrayList l_p_points l_p_howMuch l_p_type /local l_l_tempBasicArrayList l_l_points l_l_howMuch l_l_type l_l_index l_l_pointBasicArrayList l_l_sectionBasicArrayList l_l_size l_l_index2 l_jfirst_N69374] [
     l_l_tempBasicArrayList: 0.0 l_l_points: 0.0 l_l_howMuch: 0.0 l_l_type: 0.0 l_l_index: 0.0 l_l_pointBasicArrayList: 0.0 l_l_sectionBasicArrayList: 0.0 l_l_size: 0.0 l_l_index2: 0.0 l_jfirst_N69374: 0.0
     l_l_tempBasicArrayList: l_p_tempBasicArrayList
     l_l_points: l_p_points
@@ -239,12 +239,12 @@ VectorExplosionGenerator__m_createListFromPoints_4__pOAIO: func [l_this l_p_temp
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_sectionBasicArrayList: (RandomTranslation__s_getInstance_2__hOI l_l_sectionBasicArrayList l_l_howMuch)
+        l_l_sectionBasicArrayList: (RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int l_l_sectionBasicArrayList l_l_howMuch)
         if (not (jexc == 0.0)) [
             break
         ]
         if ((either (l_l_type == (VectorExplosionGenerator__uget_ROTATION l_this)) [1.0] [0.0]) <> 0.0) [
-            l_l_sectionBasicArrayList: (jm_getInstanceList_2__hOI (VectorExplosionGenerator__uget_randomRotationFactory l_this) l_l_sectionBasicArrayList l_l_howMuch)
+            l_l_sectionBasicArrayList: (jm_getInstanceList_2__hOI__xBasicArrayList_int (VectorExplosionGenerator__uget_randomRotationFactory l_this) l_l_sectionBasicArrayList l_l_howMuch)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -290,7 +290,7 @@ VectorExplosionGenerator__m_createListFromPoints_4__pOAIO: func [l_this l_p_temp
     return 0.0
     0.0
 ]
-VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA: func [l_this l_p_points /local l_l_points l_l_firstPointBasicArrayList l_l_pointFactory l_l_index l_jfirst_N70022] [
+VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA: func [l_this l_p_points /local l_l_points l_l_firstPointBasicArrayList l_l_pointFactory l_l_index l_jfirst_N70022] [
     l_l_points: 0.0 l_l_firstPointBasicArrayList: 0.0 l_l_pointFactory: 0.0 l_l_index: 0.0 l_jfirst_N70022: 0.0
     l_l_points: l_p_points
     if ((either ((jr_alen l_l_points) == 0.0) [1.0] [0.0]) <> 0.0) [
@@ -317,7 +317,7 @@ VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA: func [l_this l_p_p
         if (not ((either (l_l_index < (jr_alen l_l_points)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_add_1__hU l_l_firstPointBasicArrayList (jm_createXY_2__hUU l_l_pointFactory (jr_aget (jr_aget l_l_points l_l_index) 0.0) (jr_aget (jr_aget l_l_points l_l_index) 1.0)))
+        (jm_add_1__hU__xGPoint l_l_firstPointBasicArrayList (jm_createXY_2__hUU l_l_pointFactory (jr_aget (jr_aget l_l_points l_l_index) 0.0) (jr_aget (jr_aget l_l_points l_l_index) 1.0)))
         if (not (jexc == 0.0)) [
             break
         ]

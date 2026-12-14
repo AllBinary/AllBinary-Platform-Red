@@ -66,7 +66,7 @@ OpenGLLogUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-OpenGLLogUtil__m_logError_1__pO: func [l_this l_p_gl /local l_l_gl l_l_error l_l_stringBuffer l_l_maxTextureSize] [
+OpenGLLogUtil__m_logError_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl l_l_error l_l_stringBuffer l_l_maxTextureSize] [
     l_l_gl: 0.0 l_l_error: 0.0 l_l_stringBuffer: 0.0 l_l_maxTextureSize: 0.0
     l_l_gl: l_p_gl
     l_l_error: (jm_glGetError_0 l_l_gl)
@@ -95,7 +95,7 @@ OpenGLLogUtil__m_logError_1__pO: func [l_this l_p_gl /local l_l_gl l_l_error l_l
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            (jm_glGetIntegerv_3__hIAI l_l_gl (GL10__sget_GL_MAX_TEXTURE_SIZE) l_l_maxTextureSize 0.0)
+            (jm_glGetIntegerv_3__hIAI__xint_intA_int l_l_gl (GL10__sget_GL_MAX_TEXTURE_SIZE) l_l_maxTextureSize 0.0)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -119,7 +119,7 @@ OpenGLLogUtil__m_logError_1__pO: func [l_this l_p_gl /local l_l_gl l_l_error l_l
     return 0.0
     0.0
 ]
-OpenGLLogUtil__m_logError_2__pOO: func [l_this l_p_gl l_p_image /local l_l_gl l_l_image l_l_error l_l_stringBuffer l_l_maxTextureSize] [
+OpenGLLogUtil__m_logError_2__pOO__xGL10_Image: func [l_this l_p_gl l_p_image /local l_l_gl l_l_image l_l_error l_l_stringBuffer l_l_maxTextureSize] [
     l_l_gl: 0.0 l_l_image: 0.0 l_l_error: 0.0 l_l_stringBuffer: 0.0 l_l_maxTextureSize: 0.0
     l_l_gl: l_p_gl
     l_l_image: l_p_image
@@ -149,7 +149,7 @@ OpenGLLogUtil__m_logError_2__pOO: func [l_this l_p_gl l_p_image /local l_l_gl l_
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            (jm_glGetIntegerv_3__hIAI l_l_gl (GL10__sget_GL_MAX_TEXTURE_SIZE) l_l_maxTextureSize 0.0)
+            (jm_glGetIntegerv_3__hIAI__xint_intA_int l_l_gl (GL10__sget_GL_MAX_TEXTURE_SIZE) l_l_maxTextureSize 0.0)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]

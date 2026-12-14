@@ -57,7 +57,7 @@ HighScoresHelper2__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-HighScoresHelper2__m_setSelectedHighScores_1__pO: func [l_this l_p_selectedHighScores /local l_l_selectedHighScores] [
+HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores: func [l_this l_p_selectedHighScores /local l_l_selectedHighScores] [
     l_l_selectedHighScores: 0.0
     l_l_selectedHighScores: l_p_selectedHighScores
     (HighScoresHelper2__uset_selectedHighScores l_this l_l_selectedHighScores)
@@ -69,10 +69,10 @@ HighScoresHelper2__m_getSelectedHighScores_0: func [l_this] [
     return 0.0
     0.0
 ]
-HighScoresHelper2__m_setHighScoresArray_1__pA: func [l_this l_p_highScoresArrayP /local l_l_highScoresArrayP] [
+HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA: func [l_this l_p_highScoresArrayP /local l_l_highScoresArrayP] [
     l_l_highScoresArrayP: 0.0
     l_l_highScoresArrayP: l_p_highScoresArrayP
-    (HighScoresHelperBase__m_setHighScoresArray_1__hA l_this l_l_highScoresArrayP)
+    (HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA l_this l_l_highScoresArrayP)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -90,7 +90,7 @@ HighScoresHelper2__m_setHighScoresArray_1__pA: func [l_this l_p_highScoresArrayP
 HighScoresHelper2__m_selectHighScores_0: func [l_this /local l_l_highScores l_l_index] [
     l_l_highScores: 0.0 l_l_index: 0.0
     if ((either ((jr_alen (HighScoresHelper2__uget_highScoresArrayP l_this)) == 0.0) [1.0] [0.0]) <> 0.0) [
-        (jm_setSelectedHighScores_1__hU l_this (NullHighScoresSingletonFactory__s_getInstance_0))
+        (jm_setSelectedHighScores_1__hU__xHighScores l_this (NullHighScoresSingletonFactory__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -115,7 +115,7 @@ HighScoresHelper2__m_selectHighScores_0: func [l_this /local l_l_highScores l_l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setSelectedHighScores_1__hO l_this l_l_highScores)
+    (jm_setSelectedHighScores_1__hO__xHighScores l_this l_l_highScores)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

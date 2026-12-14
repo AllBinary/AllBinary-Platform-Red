@@ -86,7 +86,7 @@ ExceptionUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-ExceptionUtil__m_getStackTrace_1__pO: func [l_this l_p_e /local l_l_e] [
+ExceptionUtil__m_getStackTrace_1__pO__xThrowable: func [l_this l_p_e /local l_l_e] [
     l_l_e: 0.0
     l_l_e: l_p_e
     (jm_printStackTrace_0 l_l_e)

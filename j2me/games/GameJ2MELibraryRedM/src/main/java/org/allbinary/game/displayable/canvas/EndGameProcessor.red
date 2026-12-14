@@ -76,7 +76,7 @@ EndGameProcessor__m_process_0: func [l_this /local l_l_highScoresBase l_l_highSc
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
-                    (jm_setHighScores_1__hO (jm_getRealHighScoresPaintable_0 (EndGameProcessor__uget_gameCanvas l_this)) l_l_highScores)
+                    (jm_setHighScores_1__hO__xHighScores (jm_getRealHighScoresPaintable_0 (EndGameProcessor__uget_gameCanvas l_this)) l_l_highScores)
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
@@ -84,7 +84,7 @@ EndGameProcessor__m_process_0: func [l_this /local l_l_highScoresBase l_l_highSc
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
-                    (jm_setHighScoresPaintable_1__hU (EndGameProcessor__uget_gameCanvas l_this) (jm_getRealHighScoresPaintable_0 (EndGameProcessor__uget_gameCanvas l_this)))
+                    (jm_setHighScoresPaintable_1__hU__xHighScoresPaintable (EndGameProcessor__uget_gameCanvas l_this) (jm_getRealHighScoresPaintable_0 (EndGameProcessor__uget_gameCanvas l_this)))
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
@@ -95,7 +95,7 @@ EndGameProcessor__m_process_0: func [l_this /local l_l_highScoresBase l_l_highSc
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
-                    (jm_setHighScoresPaintable_1__hU (EndGameProcessor__uget_gameCanvas l_this) (NullPaintable__s_getInstance_0))
+                    (jm_setHighScoresPaintable_1__hU__xPaintable (EndGameProcessor__uget_gameCanvas l_this) (NullPaintable__s_getInstance_0))
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]

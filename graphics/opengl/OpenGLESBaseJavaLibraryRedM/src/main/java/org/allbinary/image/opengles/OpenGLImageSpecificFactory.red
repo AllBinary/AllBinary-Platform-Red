@@ -76,7 +76,7 @@ OpenGLImageSpecificFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-OpenGLImageSpecificFactory__m_setImageFactory_1__pO: func [l_this l_p_imageFactory /local l_l_imageFactory] [
+OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory: func [l_this l_p_imageFactory /local l_l_imageFactory] [
     l_l_imageFactory: 0.0
     l_l_imageFactory: l_p_imageFactory
     (OpenGLImageSpecificFactory__uset_imageFactory l_this l_l_imageFactory)

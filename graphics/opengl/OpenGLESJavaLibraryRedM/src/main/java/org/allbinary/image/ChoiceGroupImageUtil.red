@@ -67,8 +67,8 @@ ChoiceGroupImageUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-ChoiceGroupImageUtil__m_init_0: func [l_this /local l_l_features l_l_choiceGroupFactory l_l_imageArray l_l_preResourceImageUtil l_l_size l_l_index l_jfirst_N71876] [
-    l_l_features: 0.0 l_l_choiceGroupFactory: 0.0 l_l_imageArray: 0.0 l_l_preResourceImageUtil: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71876: 0.0
+ChoiceGroupImageUtil__m_init_0: func [l_this /local l_l_features l_l_choiceGroupFactory l_l_imageArray l_l_preResourceImageUtil l_l_size l_l_index l_jfirst_N71903] [
+    l_l_features: 0.0 l_l_choiceGroupFactory: 0.0 l_l_imageArray: 0.0 l_l_preResourceImageUtil: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71903: 0.0
     l_l_features: (Features__s_getInstance_0)
     if (not (jexc == 0.0)) [
         return 0.0
@@ -88,12 +88,12 @@ ChoiceGroupImageUtil__m_init_0: func [l_this /local l_l_features l_l_choiceGroup
         ]
         l_l_size: (jr_alen l_l_imageArray)
         l_l_index: 0.0
-        l_jfirst_N71876: 1.0
+        l_jfirst_N71903: 1.0
         forever [
-            if (not (l_jfirst_N71876 <> 0.0)) [
+            if (not (l_jfirst_N71903 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N71876: 0.0
+            l_jfirst_N71903: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -105,7 +105,7 @@ ChoiceGroupImageUtil__m_init_0: func [l_this /local l_l_features l_l_choiceGroup
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_init_1__hA l_l_choiceGroupFactory l_l_imageArray)
+        (jm_init_1__hA__xImageA l_l_choiceGroupFactory l_l_imageArray)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -113,8 +113,8 @@ ChoiceGroupImageUtil__m_init_0: func [l_this /local l_l_features l_l_choiceGroup
     return 0.0
     0.0
 ]
-ChoiceGroupImageUtil__m_update_1__pO: func [l_this l_p_gl /local l_l_gl l_l_features l_l_choiceGroupFactory l_l_imageArray l_l_preResourceImageUtil l_l_size l_l_index l_jfirst_N72379] [
-    l_l_gl: 0.0 l_l_features: 0.0 l_l_choiceGroupFactory: 0.0 l_l_imageArray: 0.0 l_l_preResourceImageUtil: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N72379: 0.0
+ChoiceGroupImageUtil__m_update_1__pO__xGL: func [l_this l_p_gl /local l_l_gl l_l_features l_l_choiceGroupFactory l_l_imageArray l_l_preResourceImageUtil l_l_size l_l_index l_jfirst_N72406] [
+    l_l_gl: 0.0 l_l_features: 0.0 l_l_choiceGroupFactory: 0.0 l_l_imageArray: 0.0 l_l_preResourceImageUtil: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N72406: 0.0
     l_l_gl: l_p_gl
     l_l_features: (Features__s_getInstance_0)
     if (not (jexc == 0.0)) [
@@ -135,12 +135,12 @@ ChoiceGroupImageUtil__m_update_1__pO: func [l_this l_p_gl /local l_l_gl l_l_feat
         ]
         l_l_size: (jr_alen l_l_imageArray)
         l_l_index: 0.0
-        l_jfirst_N72379: 1.0
+        l_jfirst_N72406: 1.0
         forever [
-            if (not (l_jfirst_N72379 <> 0.0)) [
+            if (not (l_jfirst_N72406 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N72379: 0.0
+            l_jfirst_N72406: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -153,15 +153,15 @@ ChoiceGroupImageUtil__m_update_1__pO: func [l_this l_p_gl /local l_l_gl l_l_feat
             return 0.0
         ]
     ]
-    (jm_init_1__hA l_l_choiceGroupFactory l_l_imageArray)
+    (jm_init_1__hA__xImageA l_l_choiceGroupFactory l_l_imageArray)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-ChoiceGroupImageUtil__m_update_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_features l_l_choiceGroupFactory l_l_imageArray l_l_preResourceImageUtil l_l_size l_l_index l_jfirst_N72885] [
-    l_l_graphics: 0.0 l_l_features: 0.0 l_l_choiceGroupFactory: 0.0 l_l_imageArray: 0.0 l_l_preResourceImageUtil: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N72885: 0.0
+ChoiceGroupImageUtil__m_update_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_features l_l_choiceGroupFactory l_l_imageArray l_l_preResourceImageUtil l_l_size l_l_index l_jfirst_N72912] [
+    l_l_graphics: 0.0 l_l_features: 0.0 l_l_choiceGroupFactory: 0.0 l_l_imageArray: 0.0 l_l_preResourceImageUtil: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N72912: 0.0
     l_l_graphics: l_p_graphics
     l_l_features: (Features__s_getInstance_0)
     if (not (jexc == 0.0)) [
@@ -182,12 +182,12 @@ ChoiceGroupImageUtil__m_update_1__pO: func [l_this l_p_graphics /local l_l_graph
         ]
         l_l_size: (jr_alen l_l_imageArray)
         l_l_index: 0.0
-        l_jfirst_N72885: 1.0
+        l_jfirst_N72912: 1.0
         forever [
-            if (not (l_jfirst_N72885 <> 0.0)) [
+            if (not (l_jfirst_N72912 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N72885: 0.0
+            l_jfirst_N72912: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -200,7 +200,7 @@ ChoiceGroupImageUtil__m_update_1__pO: func [l_this l_p_graphics /local l_l_graph
             return 0.0
         ]
     ]
-    (jm_init_1__hA l_l_choiceGroupFactory l_l_imageArray)
+    (jm_init_1__hA__xImageA l_l_choiceGroupFactory l_l_imageArray)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

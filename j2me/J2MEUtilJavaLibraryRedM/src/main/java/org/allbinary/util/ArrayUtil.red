@@ -58,7 +58,7 @@ ArrayUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-ArrayUtil__m_copyOf_2__pAI: func [l_this l_p_original l_p_newLength /local l_l_original l_l_newLength] [
+ArrayUtil__m_copyOf_2__pAI__xAnyA_int: func [l_this l_p_original l_p_newLength /local l_l_original l_l_newLength] [
     l_l_original: 0.0 l_l_newLength: 0.0
     l_l_original: l_p_original
     l_l_newLength: l_p_newLength
@@ -66,7 +66,7 @@ ArrayUtil__m_copyOf_2__pAI: func [l_this l_p_original l_p_newLength /local l_l_o
     return 0.0
     0.0
 ]
-ArrayUtil__m_copyOfType_3__pAIO: func [l_this l_p_original l_p_newLength l_p_newType /local l_l_original l_l_newLength l_l_newType l_l_copy] [
+ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class: func [l_this l_p_original l_p_newLength l_p_newType /local l_l_original l_l_newLength l_l_newType l_l_copy] [
     l_l_original: 0.0 l_l_newLength: 0.0 l_l_newType: 0.0 l_l_copy: 0.0
     l_l_original: l_p_original
     l_l_newLength: l_p_newLength
@@ -83,7 +83,7 @@ ArrayUtil__m_copyOfType_3__pAIO: func [l_this l_p_original l_p_newLength l_p_new
     return 0.0
     0.0
 ]
-ArrayUtil__m_copyOfbyte_2__pAI: func [l_this l_p_original l_p_newLength /local l_l_original l_l_newLength l_l_copy] [
+ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int: func [l_this l_p_original l_p_newLength /local l_l_original l_l_newLength l_l_copy] [
     l_l_original: 0.0 l_l_newLength: 0.0 l_l_copy: 0.0
     l_l_original: l_p_original
     l_l_newLength: l_p_newLength
@@ -99,7 +99,7 @@ ArrayUtil__m_copyOfbyte_2__pAI: func [l_this l_p_original l_p_newLength /local l
     return 0.0
     0.0
 ]
-ArrayUtil__m_copyOfshort_2__pAI: func [l_this l_p_original l_p_newLength /local l_l_original l_l_newLength l_l_copy] [
+ArrayUtil__m_copyOfshort_2__pAI__xshortA_int: func [l_this l_p_original l_p_newLength /local l_l_original l_l_newLength l_l_copy] [
     l_l_original: 0.0 l_l_newLength: 0.0 l_l_copy: 0.0
     l_l_original: l_p_original
     l_l_newLength: l_p_newLength
@@ -115,7 +115,7 @@ ArrayUtil__m_copyOfshort_2__pAI: func [l_this l_p_original l_p_newLength /local 
     return 0.0
     0.0
 ]
-ArrayUtil__m_copyOfint_2__pAI: func [l_this l_p_original l_p_newLength /local l_l_original l_l_newLength l_l_copy] [
+ArrayUtil__m_copyOfint_2__pAI__xintA_int: func [l_this l_p_original l_p_newLength /local l_l_original l_l_newLength l_l_copy] [
     l_l_original: 0.0 l_l_newLength: 0.0 l_l_copy: 0.0
     l_l_original: l_p_original
     l_l_newLength: l_p_newLength
@@ -131,7 +131,7 @@ ArrayUtil__m_copyOfint_2__pAI: func [l_this l_p_original l_p_newLength /local l_
     return 0.0
     0.0
 ]
-ArrayUtil__m_copyOflong_2__pAI: func [l_this l_p_original l_p_newLength /local l_l_original l_l_newLength l_l_copy] [
+ArrayUtil__m_copyOflong_2__pAI__xlongA_int: func [l_this l_p_original l_p_newLength /local l_l_original l_l_newLength l_l_copy] [
     l_l_original: 0.0 l_l_newLength: 0.0 l_l_copy: 0.0
     l_l_original: l_p_original
     l_l_newLength: l_p_newLength
@@ -147,7 +147,7 @@ ArrayUtil__m_copyOflong_2__pAI: func [l_this l_p_original l_p_newLength /local l
     return 0.0
     0.0
 ]
-ArrayUtil__m_copyOfchar_2__pAI: func [l_this l_p_original l_p_newLength /local l_l_original l_l_newLength l_l_copy] [
+ArrayUtil__m_copyOfchar_2__pAI__xcharA_int: func [l_this l_p_original l_p_newLength /local l_l_original l_l_newLength l_l_copy] [
     l_l_original: 0.0 l_l_newLength: 0.0 l_l_copy: 0.0
     l_l_original: l_p_original
     l_l_newLength: l_p_newLength
@@ -163,7 +163,7 @@ ArrayUtil__m_copyOfchar_2__pAI: func [l_this l_p_original l_p_newLength /local l
     return 0.0
     0.0
 ]
-ArrayUtil__m_copyOffloat_2__pAI: func [l_this l_p_original l_p_newLength /local l_l_original l_l_newLength l_l_copy] [
+ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int: func [l_this l_p_original l_p_newLength /local l_l_original l_l_newLength l_l_copy] [
     l_l_original: 0.0 l_l_newLength: 0.0 l_l_copy: 0.0
     l_l_original: l_p_original
     l_l_newLength: l_p_newLength
@@ -179,7 +179,7 @@ ArrayUtil__m_copyOffloat_2__pAI: func [l_this l_p_original l_p_newLength /local 
     return 0.0
     0.0
 ]
-ArrayUtil__m_copyOfdouble_2__pAI: func [l_this l_p_original l_p_newLength /local l_l_original l_l_newLength l_l_copy] [
+ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int: func [l_this l_p_original l_p_newLength /local l_l_original l_l_newLength l_l_copy] [
     l_l_original: 0.0 l_l_newLength: 0.0 l_l_copy: 0.0
     l_l_original: l_p_original
     l_l_newLength: l_p_newLength
@@ -195,7 +195,7 @@ ArrayUtil__m_copyOfdouble_2__pAI: func [l_this l_p_original l_p_newLength /local
     return 0.0
     0.0
 ]
-ArrayUtil__m_copyOfboolean_2__pAI: func [l_this l_p_original l_p_newLength /local l_l_original l_l_newLength l_l_copy] [
+ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int: func [l_this l_p_original l_p_newLength /local l_l_original l_l_newLength l_l_copy] [
     l_l_original: 0.0 l_l_newLength: 0.0 l_l_copy: 0.0
     l_l_original: l_p_original
     l_l_newLength: l_p_newLength
@@ -211,7 +211,7 @@ ArrayUtil__m_copyOfboolean_2__pAI: func [l_this l_p_original l_p_newLength /loca
     return 0.0
     0.0
 ]
-ArrayUtil__m_reverse_1__pA: func [l_this l_p_intArray /local l_l_intArray l_l_length l_l_temp l_l_size l_l_index l_jfirst_N70021] [
+ArrayUtil__m_reverse_1__pA__xintA: func [l_this l_p_intArray /local l_l_intArray l_l_length l_l_temp l_l_size l_l_index l_jfirst_N70021] [
     l_l_intArray: 0.0 l_l_length: 0.0 l_l_temp: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N70021: 0.0
     l_l_intArray: l_p_intArray
     l_l_length: (ji ((jr_alen l_l_intArray) - 1.0))
@@ -246,7 +246,7 @@ ArrayUtil__m_reverse_1__pA: func [l_this l_p_intArray /local l_l_intArray l_l_le
     return 0.0
     0.0
 ]
-ArrayUtil__m_flip_3__pAII: func [l_this l_p_intArray l_p_width l_p_height /local l_l_intArray l_l_width l_l_height l_l_length l_l_temp l_l_index l_l_rowIndex l_l_y l_jfirst_N70424 l_l_x l_jfirst_N70432] [
+ArrayUtil__m_flip_3__pAII__xintA_int_int: func [l_this l_p_intArray l_p_width l_p_height /local l_l_intArray l_l_width l_l_height l_l_length l_l_temp l_l_index l_l_rowIndex l_l_y l_jfirst_N70424 l_l_x l_jfirst_N70432] [
     l_l_intArray: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_length: 0.0 l_l_temp: 0.0 l_l_index: 0.0 l_l_rowIndex: 0.0 l_l_y: 0.0 l_jfirst_N70424: 0.0 l_l_x: 0.0 l_jfirst_N70432: 0.0
     l_l_intArray: l_p_intArray
     l_l_width: l_p_width
@@ -300,7 +300,7 @@ ArrayUtil__m_flip_3__pAII: func [l_this l_p_intArray l_p_width l_p_height /local
     return 0.0
     0.0
 ]
-ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA: func [l_this l_p_twoDimensionalIntArray /local l_l_twoDimensionalIntArray l_l_stringBuffer l_l_commonSeps l_l_endIndex l_l_endIndex2 l_l_index l_jfirst_N71144 l_l_index2 l_jfirst_N71191] [
+ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA: func [l_this l_p_twoDimensionalIntArray /local l_l_twoDimensionalIntArray l_l_stringBuffer l_l_commonSeps l_l_endIndex l_l_endIndex2 l_l_index l_jfirst_N71144 l_l_index2 l_jfirst_N71191] [
     l_l_twoDimensionalIntArray: 0.0 l_l_stringBuffer: 0.0 l_l_commonSeps: 0.0 l_l_endIndex: 0.0 l_l_endIndex2: 0.0 l_l_index: 0.0 l_jfirst_N71144: 0.0 l_l_index2: 0.0 l_jfirst_N71191: 0.0
     l_l_twoDimensionalIntArray: l_p_twoDimensionalIntArray
     l_l_stringBuffer: (StringMaker__new_0)
@@ -368,7 +368,7 @@ ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA: func [l_this l_p_twoDimension
     return 0.0
     0.0
 ]
-ArrayUtil__m_toStringFromObjectArray_1__pA: func [l_this l_p_objectArray /local l_l_objectArray l_l_stringBuffer l_l_commonSeps l_l_index l_jfirst_N71693] [
+ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA: func [l_this l_p_objectArray /local l_l_objectArray l_l_stringBuffer l_l_commonSeps l_l_index l_jfirst_N71693] [
     l_l_objectArray: 0.0 l_l_stringBuffer: 0.0 l_l_commonSeps: 0.0 l_l_index: 0.0 l_jfirst_N71693: 0.0
     l_l_objectArray: l_p_objectArray
     l_l_stringBuffer: (StringMaker__new_0)
@@ -405,7 +405,7 @@ ArrayUtil__m_toStringFromObjectArray_1__pA: func [l_this l_p_objectArray /local 
     return 0.0
     0.0
 ]
-ArrayUtil__m_toStringFromByteArray_1__pA: func [l_this l_p_byteArray /local l_l_byteArray l_l_stringBuffer l_l_commonSeps l_l_index l_jfirst_N72073] [
+ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA: func [l_this l_p_byteArray /local l_l_byteArray l_l_stringBuffer l_l_commonSeps l_l_index l_jfirst_N72073] [
     l_l_byteArray: 0.0 l_l_stringBuffer: 0.0 l_l_commonSeps: 0.0 l_l_index: 0.0 l_jfirst_N72073: 0.0
     l_l_byteArray: l_p_byteArray
     l_l_stringBuffer: (StringMaker__new_0)

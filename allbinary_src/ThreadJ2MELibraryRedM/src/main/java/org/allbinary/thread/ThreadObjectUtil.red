@@ -58,7 +58,7 @@ ThreadObjectUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-ThreadObjectUtil__m_notifyObject_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+ThreadObjectUtil__m_notifyObject_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
     (jm_notify_0 l_l_anyType)
@@ -68,7 +68,7 @@ ThreadObjectUtil__m_notifyObject_1__pO: func [l_this l_p_anyType /local l_l_anyT
     return 0.0
     0.0
 ]
-ThreadObjectUtil__m_waitObject_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+ThreadObjectUtil__m_waitObject_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
     (jm_wait_0 l_l_anyType)
@@ -78,18 +78,18 @@ ThreadObjectUtil__m_waitObject_1__pO: func [l_this l_p_anyType /local l_l_anyTyp
     return 0.0
     0.0
 ]
-ThreadObjectUtil__m_waitObjectFor_2__pOL: func [l_this l_p_anyType l_p_delay /local l_l_anyType l_l_delay] [
+ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long: func [l_this l_p_anyType l_p_delay /local l_l_anyType l_l_delay] [
     l_l_anyType: 0.0 l_l_delay: 0.0
     l_l_anyType: l_p_anyType
     l_l_delay: l_p_delay
-    (jm_waitFor_2__hOL (TsUtil__s_getInstance_0) l_l_anyType l_l_delay)
+    (jm_waitFor_2__hOL__xAny_long (TsUtil__s_getInstance_0) l_l_anyType l_l_delay)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-ThreadObjectUtil__m_processThread_1__pO: func [l_this l_p_runnable /local l_l_runnable l_l_thread] [
+ThreadObjectUtil__m_processThread_1__pO__xRunnable: func [l_this l_p_runnable /local l_l_runnable l_l_thread] [
     l_l_runnable: 0.0 l_l_thread: 0.0
     l_l_runnable: l_p_runnable
     l_l_thread: (Thread__new_1 l_l_runnable)

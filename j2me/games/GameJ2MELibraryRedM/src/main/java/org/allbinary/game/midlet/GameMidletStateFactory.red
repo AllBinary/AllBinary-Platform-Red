@@ -68,10 +68,10 @@ GameMidletStateFactory__m_getCurrentGameState_0: func [l_this] [
     return 0.0
     0.0
 ]
-GameMidletStateFactory__m_setCurrentGameState_1__pO: func [l_this l_p_currentGameState /local l_l_currentGameState] [
+GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState: func [l_this l_p_currentGameState /local l_l_currentGameState] [
     l_l_currentGameState: 0.0
     l_l_currentGameState: l_p_currentGameState
-    (jm_putF_3__hSOS (GameMidletStateFactory__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_CURRENT (CommonLabels__s_getInstance_0))) (jr_str (jr_lit "jls_66492a62e57b884a"))) (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_currentGameState))) l_this (jr_str (jr_lit "jls_d8b0b105055045b7")))
+    (jm_putF_3__hSOS (GameMidletStateFactory__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_CURRENT (CommonLabels__s_getInstance_0))) (jr_str (jr_lit "jls_66492a62e57b884a"))) (jm_toString_1__hO__xGameState (StringUtil__s_getInstance_0) l_l_currentGameState))) l_this (jr_str (jr_lit "jls_d8b0b105055045b7")))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

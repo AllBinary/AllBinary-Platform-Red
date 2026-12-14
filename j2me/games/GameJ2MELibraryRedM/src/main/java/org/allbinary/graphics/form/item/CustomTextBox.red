@@ -147,7 +147,7 @@ CustomTextBox__m_keyPressedByDevice_2__pII: func [l_this l_p_keyCode l_p_deviceI
         if (not (jexc == 0.0)) [
             break
         ]
-        either ((jm_isSubmission_1__hO l_l_platformKeyFactory l_l_input) <> 0.0) [
+        either ((jm_isSubmission_1__hO__xInput l_l_platformKeyFactory l_l_input) <> 0.0) [
             (jm_submit_0 l_this)
             if (not (jexc == 0.0)) [
                 break
@@ -181,7 +181,7 @@ CustomTextBox__m_keyReleasedByDevice_2__pII: func [l_this l_p_keyCode l_p_device
     return 0.0
     0.0
 ]
-CustomTextBox__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+CustomTextBox__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     (jm_setColor_1__hU l_l_graphics (CustomTextBox__uget_backgroundColor l_this))
@@ -202,23 +202,23 @@ CustomTextBox__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
             return 0.0
         ]
     ]
-    (jm_paintXY_3__hOII l_this l_l_graphics 8.0 (ji ((jm_getHeight_0 (jm_getFont_0 l_l_graphics)) + 2.0)))
+    (jm_paintXY_3__hOII__xGraphics_int_int l_this l_l_graphics 8.0 (ji ((jm_getHeight_0 (jm_getFont_0 l_l_graphics)) + 2.0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (GameCommandCanvas__m_paint_1__hO l_this l_l_graphics)
+    (GameCommandCanvas__m_paint_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CustomTextBox__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
+CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
     l_l_y: l_p_y
-    (jm_paintXY_3__hOII (CustomTextBox__uget_textFieldItem l_this) l_l_graphics l_l_x l_l_y)
+    (jm_paintXY_3__hOII__xGraphics_int_int (CustomTextBox__uget_textFieldItem l_this) l_l_graphics l_l_x l_l_y)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

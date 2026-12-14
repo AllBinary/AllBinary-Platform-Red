@@ -82,7 +82,7 @@ LicenseUtil__m_setRunning_1__pZ: func [l_this l_p_running /local l_l_running] [
     return 0.0
     0.0
 ]
-LicenseUtil__m_shouldWait_1__pO: func [l_this l_p_commandListener /local l_l_commandListener] [
+LicenseUtil__m_shouldWait_1__pO__xCommandListener: func [l_this l_p_commandListener /local l_l_commandListener] [
     l_l_commandListener: 0.0
     l_l_commandListener: l_p_commandListener
     return (jm_isRunning_0 l_this)

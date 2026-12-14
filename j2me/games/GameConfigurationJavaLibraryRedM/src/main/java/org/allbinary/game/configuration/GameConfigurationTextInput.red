@@ -120,7 +120,7 @@ GameConfigurationTextInput__s_update_1__pO: func [l_p_textField /local l_l_textF
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_gameConfigurationTextInput: (jm_get_1__hO (GameConfigurationTextInput__sget_hashtable) l_l_anyType)
+    l_l_gameConfigurationTextInput: (jm_get_1__hO__xAny (GameConfigurationTextInput__sget_hashtable) l_l_anyType)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

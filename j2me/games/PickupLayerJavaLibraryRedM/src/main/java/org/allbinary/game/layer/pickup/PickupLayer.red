@@ -52,7 +52,7 @@ PickupLayer__init_7: func [l_this l_p_name l_p_remoteInfo l_p_total l_p_pickedUp
         return 0.0
     ]
     (PickupLayer__initFields l_this)
-    (jm_setCollidableInferface_1__hU l_this (jm_createBehavior_0 (CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0)))
+    (jm_setCollidableInferface_1__hU__xCollidableBaseBehavior l_this (jm_createBehavior_0 (CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -64,7 +64,7 @@ PickupLayer__init_7: func [l_this l_p_name l_p_remoteInfo l_p_total l_p_pickedUp
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_init_2__hOO l_this l_l_pickedUpLayerInterfaceFactoryInterface l_l_animationInterface)
+    (jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation l_this l_l_pickedUpLayerInterfaceFactoryInterface l_l_animationInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -82,7 +82,7 @@ PickupLayer__new_7: func [l_p_name l_p_remoteInfo l_p_total l_p_pickedUpLayerInt
     return l_this
     0.0
 ]
-PickupLayer__m_init_2__pOO: func [l_this l_p_pickedUpLayerInterfaceFactoryInterface l_p_animationInterface /local l_l_pickedUpLayerInterfaceFactoryInterface l_l_animationInterface] [
+PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation: func [l_this l_p_pickedUpLayerInterfaceFactoryInterface l_p_animationInterface /local l_l_pickedUpLayerInterfaceFactoryInterface l_l_animationInterface] [
     l_l_pickedUpLayerInterfaceFactoryInterface: 0.0 l_l_animationInterface: 0.0
     l_l_pickedUpLayerInterfaceFactoryInterface: l_p_pickedUpLayerInterfaceFactoryInterface
     l_l_animationInterface: l_p_animationInterface
@@ -107,7 +107,7 @@ PickupLayer__m_initXYZ_3__pIII: func [l_this l_p_x l_p_y l_p_z /local l_l_x l_l_
     return 0.0
     0.0
 ]
-PickupLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition l_l_viewX l_l_viewY] [
+PickupLayer__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition l_l_viewX l_l_viewY] [
     l_l_graphics: 0.0 l_l_viewPosition: 0.0 l_l_viewX: 0.0 l_l_viewY: 0.0
     l_l_graphics: l_p_graphics
     l_l_viewPosition: (jm_getViewPosition_0 l_this)
@@ -122,14 +122,14 @@ PickupLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_vi
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paintXY_3__hOII (PickupLayer__uget_animationInterface l_this) l_l_graphics l_l_viewX l_l_viewY)
+    (jm_paintXY_3__hOII__xGraphics_int_int (PickupLayer__uget_animationInterface l_this) l_l_graphics l_l_viewX l_l_viewY)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-PickupLayer__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition l_l_viewX l_l_viewY] [
+PickupLayer__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition l_l_viewX l_l_viewY] [
     l_l_graphics: 0.0 l_l_viewPosition: 0.0 l_l_viewX: 0.0 l_l_viewY: 0.0
     l_l_graphics: l_p_graphics
     l_l_viewPosition: (jm_getViewPosition_0 l_this)
@@ -144,7 +144,7 @@ PickupLayer__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paintThreedXYZ_4__hOIII (PickupLayer__uget_animationInterface l_this) l_l_graphics l_l_viewX l_l_viewY 3.0)
+    (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (PickupLayer__uget_animationInterface l_this) l_l_graphics l_l_viewX l_l_viewY 3.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -196,11 +196,11 @@ PickupLayer__m_getDamage_1__pI: func [l_this l_p_damageType /local l_l_damageTyp
     return 0.0
     0.0
 ]
-PickupLayer__m_set_1__pO: func [l_this l_p_gl /local l_l_gl l_l_openGLSurfaceChangedInterface] [
+PickupLayer__m_set_1__pO__xGL: func [l_this l_p_gl /local l_l_gl l_l_openGLSurfaceChangedInterface] [
     l_l_gl: 0.0 l_l_openGLSurfaceChangedInterface: 0.0
     l_l_gl: l_p_gl
     l_l_openGLSurfaceChangedInterface: (PickupLayer__uget_animationInterface l_this)
-    (jm_set_1__hO l_l_openGLSurfaceChangedInterface l_l_gl)
+    (jm_set_1__hO__xGL l_l_openGLSurfaceChangedInterface l_l_gl)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

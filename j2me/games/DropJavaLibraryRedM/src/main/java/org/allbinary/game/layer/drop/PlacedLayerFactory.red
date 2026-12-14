@@ -81,10 +81,10 @@ PlacedLayerFactory__m_getRandomInstance_0: func [l_this] [
     return 0.0
     0.0
 ]
-PlacedLayerFactory__m_add_1__pO: func [l_this l_p_layerInterfaceFactoryInterface /local l_l_layerInterfaceFactoryInterface] [
+PlacedLayerFactory__m_add_1__pO__xAllBinaryLayerFactoryInterface: func [l_this l_p_layerInterfaceFactoryInterface /local l_l_layerInterfaceFactoryInterface] [
     l_l_layerInterfaceFactoryInterface: 0.0
     l_l_layerInterfaceFactoryInterface: l_p_layerInterfaceFactoryInterface
-    (jm_add_1__hO (PlacedLayerFactory__uget_list l_this) l_l_layerInterfaceFactoryInterface)
+    (jm_add_1__hO__xAllBinaryLayerFactoryInterface (PlacedLayerFactory__uget_list l_this) l_l_layerInterfaceFactoryInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -70,20 +70,20 @@ ImageCacheBase__initFields: func [l_this] [
     return 0.0
     0.0
 ]
-ImageCacheBase__init_0: func [l_this /local l_l_index l_jfirst_N74824 l_jfirst_N74966] [
-    l_l_index: 0.0 l_jfirst_N74824: 0.0 l_jfirst_N74966: 0.0
+ImageCacheBase__init_0: func [l_this /local l_l_index l_jfirst_N74894 l_jfirst_N75036] [
+    l_l_index: 0.0 l_jfirst_N74894: 0.0 l_jfirst_N75036: 0.0
     (Object__init_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     (ImageCacheBase__initFields l_this)
     l_l_index: (ji ((jr_alen (ImageCacheBase__uget_listOfList l_this)) - 1.0))
-    l_jfirst_N74824: 1.0
+    l_jfirst_N74894: 1.0
     forever [
-        if (not (l_jfirst_N74824 <> 0.0)) [
+        if (not (l_jfirst_N74894 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N74824: 0.0
+        l_jfirst_N74894: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -96,12 +96,12 @@ ImageCacheBase__init_0: func [l_this /local l_l_index l_jfirst_N74824 l_jfirst_N
         return 0.0
     ]
     l_l_index: (ji ((jr_alen (ImageCacheBase__uget_availableListOfList l_this)) - 1.0))
-    l_jfirst_N74966: 1.0
+    l_jfirst_N75036: 1.0
     forever [
-        if (not (l_jfirst_N74966 <> 0.0)) [
+        if (not (l_jfirst_N75036 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N74966: 0.0
+        l_jfirst_N75036: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -127,10 +127,10 @@ ImageCacheBase__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-ImageCacheBase__m_getImage_1__pO: func [l_this l_p_resourceId /local l_l_resourceId l_l_imageCanBeNull] [
+ImageCacheBase__m_getImage_1__pO__xAny: func [l_this l_p_resourceId /local l_l_resourceId l_l_imageCanBeNull] [
     l_l_resourceId: 0.0 l_l_imageCanBeNull: 0.0
     l_l_resourceId: l_p_resourceId
-    l_l_imageCanBeNull: (jm_get_1__hO (ImageCacheBase__uget_hashtable l_this) l_l_resourceId)
+    l_l_imageCanBeNull: (jm_get_1__hO__xAny (ImageCacheBase__uget_hashtable l_this) l_l_resourceId)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -141,15 +141,15 @@ ImageCacheBase__m_getImage_1__pO: func [l_this l_p_resourceId /local l_l_resourc
     return 0.0
     0.0
 ]
-ImageCacheBase__m_releaseAll_0: func [l_this /local l_l_index l_jfirst_N75322] [
-    l_l_index: 0.0 l_jfirst_N75322: 0.0
+ImageCacheBase__m_releaseAll_0: func [l_this /local l_l_index l_jfirst_N75392] [
+    l_l_index: 0.0 l_jfirst_N75392: 0.0
     l_l_index: (ji ((jr_alen (ImageCacheBase__uget_listOfList l_this)) - 1.0))
-    l_jfirst_N75322: 1.0
+    l_jfirst_N75392: 1.0
     forever [
-        if (not (l_jfirst_N75322 <> 0.0)) [
+        if (not (l_jfirst_N75392 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N75322: 0.0
+        l_jfirst_N75392: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -172,19 +172,19 @@ ImageCacheBase__m_releaseAll_0: func [l_this /local l_l_index l_jfirst_N75322] [
     return 0.0
     0.0
 ]
-ImageCacheBase__m_getIndexWH_2__pII: func [l_this l_p_width l_p_height /local l_l_width l_l_height l_l_foundIndex l_l_size l_l_index l_jfirst_N75701] [
-    l_l_width: 0.0 l_l_height: 0.0 l_l_foundIndex: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N75701: 0.0
+ImageCacheBase__m_getIndexWH_2__pII: func [l_this l_p_width l_p_height /local l_l_width l_l_height l_l_foundIndex l_l_size l_l_index l_jfirst_N75771] [
+    l_l_width: 0.0 l_l_height: 0.0 l_l_foundIndex: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N75771: 0.0
     l_l_width: l_p_width
     l_l_height: l_p_height
     l_l_foundIndex: (0.0 - 1.0)
     l_l_size: (jr_alen (ImageCacheBase__uget_widths l_this))
     l_l_index: 0.0
-    l_jfirst_N75701: 1.0
+    l_jfirst_N75771: 1.0
     forever [
-        if (not (l_jfirst_N75701 <> 0.0)) [
+        if (not (l_jfirst_N75771 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N75701: 0.0
+        l_jfirst_N75771: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -230,7 +230,7 @@ ImageCacheBase__m_get_3__pSII: func [l_this l_p_caller l_p_width l_p_height /loc
     return 0.0
     0.0
 ]
-ImageCacheBase__m_getWithKey_1__pO: func [l_this l_p_key /local l_l_key] [
+ImageCacheBase__m_getWithKey_1__pO__xAny: func [l_this l_p_key /local l_l_key] [
     l_l_key: 0.0
     l_l_key: l_p_key
     (jthrow (RuntimeException__new_0))
@@ -249,27 +249,27 @@ ImageCacheBase__m_createImage_3__pSII: func [l_this l_p_caller l_p_width l_p_hei
     return 0.0
     0.0
 ]
-ImageCacheBase__m_createImageFromInputStream_2__pOO: func [l_this l_p_key l_p_inputStream /local l_l_key l_l_inputStream] [
+ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream: func [l_this l_p_key l_p_inputStream /local l_l_key l_l_inputStream] [
     l_l_key: 0.0 l_l_inputStream: 0.0
     l_l_key: l_p_key
     l_l_inputStream: l_p_inputStream
-    return (jm_createImageFromInputStream_2__hOO (ImageCacheBase__uget_imageFactory l_this) l_l_key l_l_inputStream)
+    return (jm_createImageFromInputStream_2__hOO__xAny_InputStream (ImageCacheBase__uget_imageFactory l_this) l_l_key l_l_inputStream)
     return 0.0
     0.0
 ]
-ImageCacheBase__m_toString_0: func [l_this /local l_l_stringBuffer l_l_index l_jfirst_N76842 l_l_width l_l_height l_l_total l_l_totalAvailable] [
-    l_l_stringBuffer: 0.0 l_l_index: 0.0 l_jfirst_N76842: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_total: 0.0 l_l_totalAvailable: 0.0
+ImageCacheBase__m_toString_0: func [l_this /local l_l_stringBuffer l_l_index l_jfirst_N76912 l_l_width l_l_height l_l_total l_l_totalAvailable] [
+    l_l_stringBuffer: 0.0 l_l_index: 0.0 l_jfirst_N76912: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_total: 0.0 l_l_totalAvailable: 0.0
     l_l_stringBuffer: (StringMaker__new_0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_index: (ji ((ImageCacheBase__uget_nextIndex l_this) - 1.0))
-    l_jfirst_N76842: 1.0
+    l_jfirst_N76912: 1.0
     forever [
-        if (not (l_jfirst_N76842 <> 0.0)) [
+        if (not (l_jfirst_N76912 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N76842: 0.0
+        l_jfirst_N76912: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -338,7 +338,7 @@ ImageCacheBase__m_getHashtableP_0: func [l_this] [
     return 0.0
     0.0
 ]
-ImageCacheBase__m_init_1__pO: func [l_this l_p_image /local l_l_image] [
+ImageCacheBase__m_init_1__pO__xImage: func [l_this l_p_image /local l_l_image] [
     l_l_image: 0.0
     l_l_image: l_p_image
     return 0.0

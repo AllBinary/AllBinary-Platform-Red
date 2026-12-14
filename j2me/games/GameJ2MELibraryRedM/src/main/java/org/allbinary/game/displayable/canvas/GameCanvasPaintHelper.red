@@ -57,10 +57,10 @@ GameCanvasPaintHelper__m_process_0: func [l_this] [
     return 0.0
     0.0
 ]
-GameCanvasPaintHelper__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+GameCanvasPaintHelper__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_draw_1__hO (GameCanvasPaintHelper__uget_gameCanvas l_this) l_l_graphics)
+    (jm_draw_1__hO__xGraphics (GameCanvasPaintHelper__uget_gameCanvas l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -53,7 +53,7 @@ ThirdPartyStore__new_1: func [l_p_name /local l_this] [
     return l_this
     0.0
 ]
-ThirdPartyStore__m_authorize_1__pO: func [l_this l_p_clientInformationInterface /local l_l_clientInformationInterface] [
+ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface: func [l_this l_p_clientInformationInterface /local l_l_clientInformationInterface] [
     l_l_clientInformationInterface: 0.0
     l_l_clientInformationInterface: l_p_clientInformationInterface
     return 0.0

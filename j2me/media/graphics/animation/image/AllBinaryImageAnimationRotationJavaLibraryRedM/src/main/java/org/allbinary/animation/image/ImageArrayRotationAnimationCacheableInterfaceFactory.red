@@ -48,7 +48,7 @@ ImageArrayRotationAnimationCacheableInterfaceFactory__new_0: func [/local l_this
     return l_this
     0.0
 ]
-ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO: func [l_this l_p_key /local l_l_key] [
+ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO__xAny: func [l_this l_p_key /local l_l_key] [
     l_l_key: 0.0
     l_l_key: l_p_key
     return (ImageArrayRotationAnimationCacheable__new_2 l_l_key (AnimationBehavior__s_getInstance_0))

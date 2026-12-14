@@ -67,18 +67,18 @@ RaceTrackPickupLayer__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-RaceTrackPickupLayer__m_setTiledLayer_1__pO: func [l_this l_p_tiledLayer /local l_l_tiledLayer l_l_viewPosition] [
+RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer: func [l_this l_p_tiledLayer /local l_l_tiledLayer l_l_viewPosition] [
     l_l_tiledLayer: 0.0 l_l_viewPosition: 0.0
     l_l_tiledLayer: l_p_tiledLayer
     l_l_viewPosition: (jm_getViewPosition_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setTiledLayer_1__hO l_l_viewPosition l_l_tiledLayer)
+    (jm_setTiledLayer_1__hO__xAllBinaryTiledLayer l_l_viewPosition l_l_tiledLayer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addListener_1__hO (RaceTrackPickupLayer__uget_viewPositionEventHandler l_this) l_this)
+    (jm_addListener_1__hO__xAllBinaryLayer (RaceTrackPickupLayer__uget_viewPositionEventHandler l_this) l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

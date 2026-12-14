@@ -47,7 +47,7 @@ AllBinaryOrientationSensor__initFields: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryOrientationSensor__m_setListener_1__pO: func [l_this l_p_completeMotionGestureInputEventListenerInterface /local l_l_completeMotionGestureInputEventListenerInterface] [
+AllBinaryOrientationSensor__m_setListener_1__pO__xCompleteMotionGestureInputEventListenerInterface: func [l_this l_p_completeMotionGestureInputEventListenerInterface /local l_l_completeMotionGestureInputEventListenerInterface] [
     l_l_completeMotionGestureInputEventListenerInterface: 0.0
     l_l_completeMotionGestureInputEventListenerInterface: l_p_completeMotionGestureInputEventListenerInterface
     (AllBinaryOrientationSensor__uset_listener l_this l_l_completeMotionGestureInputEventListenerInterface)

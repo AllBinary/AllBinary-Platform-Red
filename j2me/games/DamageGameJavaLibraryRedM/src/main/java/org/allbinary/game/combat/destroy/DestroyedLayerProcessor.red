@@ -77,8 +77,8 @@ DestroyedLayerProcessor__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-DestroyedLayerProcessor__m_process_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_list l_l_size l_l_destroyedEventHandler l_l_destroyEventCircularStaticPool l_l_destroyedEvent l_l_layerInterface l_l_index l_jfirst_N74046 l_l_layerInterfaceCanBeNull l_l_commonStrings] [
-    l_l_allBinaryLayerManager: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_destroyedEventHandler: 0.0 l_l_destroyEventCircularStaticPool: 0.0 l_l_destroyedEvent: 0.0 l_l_layerInterface: 0.0 l_l_index: 0.0 l_jfirst_N74046: 0.0 l_l_layerInterfaceCanBeNull: 0.0 l_l_commonStrings: 0.0
+DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_list l_l_size l_l_destroyedEventHandler l_l_destroyEventCircularStaticPool l_l_destroyedEvent l_l_layerInterface l_l_index l_jfirst_N74061 l_l_layerInterfaceCanBeNull l_l_commonStrings] [
+    l_l_allBinaryLayerManager: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_destroyedEventHandler: 0.0 l_l_destroyEventCircularStaticPool: 0.0 l_l_destroyedEvent: 0.0 l_l_layerInterface: 0.0 l_l_index: 0.0 l_jfirst_N74061: 0.0 l_l_layerInterfaceCanBeNull: 0.0 l_l_commonStrings: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     l_l_list: (jm_getList_0 l_this)
     if (not (jexc == 0.0)) [
@@ -99,12 +99,12 @@ DestroyedLayerProcessor__m_process_1__pO: func [l_this l_p_allBinaryLayerManager
     l_l_destroyedEvent: 0.0
     l_l_layerInterface: 0.0
     l_l_index: 0.0
-    l_jfirst_N74046: 1.0
+    l_jfirst_N74061: 1.0
     forever [
-        if (not (l_jfirst_N74046 <> 0.0)) [
+        if (not (l_jfirst_N74061 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N74046: 0.0
+        l_jfirst_N74061: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -114,15 +114,15 @@ DestroyedLayerProcessor__m_process_1__pO: func [l_this l_p_allBinaryLayerManager
         ]
         either ((either (not (l_l_layerInterfaceCanBeNull == 0.0)) [1.0] [0.0]) <> 0.0) [
             l_l_layerInterface: l_l_layerInterfaceCanBeNull
-            (jm_remove_1__hO l_l_allBinaryLayerManager l_l_layerInterface)
+            (jm_remove_1__hO__xAllBinaryLayer l_l_allBinaryLayerManager l_l_layerInterface)
             if (not (jexc == 0.0)) [
                 break
             ]
-            l_l_destroyedEvent: (jm_getInstanceForLayer_1__hO l_l_destroyEventCircularStaticPool l_l_layerInterface)
+            l_l_destroyedEvent: (jm_getInstanceForLayer_1__hO__xAllBinaryLayer l_l_destroyEventCircularStaticPool l_l_layerInterface)
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_fireEvent_1__hO l_l_destroyedEventHandler l_l_destroyedEvent)
+            (jm_fireEvent_1__hO__xDestroyedEvent l_l_destroyedEventHandler l_l_destroyedEvent)
             if (not (jexc == 0.0)) [
                 break
             ]

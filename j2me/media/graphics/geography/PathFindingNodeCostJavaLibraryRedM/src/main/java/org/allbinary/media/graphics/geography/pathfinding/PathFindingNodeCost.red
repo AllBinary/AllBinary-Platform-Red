@@ -89,14 +89,14 @@ PathFindingNodeCost__m_getPathFindingNodeCostInfo_0: func [l_this] [
     return 0.0
     0.0
 ]
-PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO: func [l_this l_p_pathFindingNodeCostInfo /local l_l_pathFindingNodeCostInfo] [
+PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo: func [l_this l_p_pathFindingNodeCostInfo /local l_l_pathFindingNodeCostInfo] [
     l_l_pathFindingNodeCostInfo: 0.0
     l_l_pathFindingNodeCostInfo: l_p_pathFindingNodeCostInfo
     (PathFindingNodeCost__uset_pathFindingNodeCostInfoP l_this l_l_pathFindingNodeCostInfo)
     return 0.0
     0.0
 ]
-PathFindingNodeCost__m_compareTo_1__pO: func [l_this l_p_pathFindingNodeCost /local l_l_pathFindingNodeCost] [
+PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost: func [l_this l_p_pathFindingNodeCost /local l_l_pathFindingNodeCost] [
     l_l_pathFindingNodeCost: 0.0
     l_l_pathFindingNodeCost: l_p_pathFindingNodeCost
     return (jm_compareTo_1__hU (PathFindingNodeCost__uget_pathFindingNodeCostInfoP l_this) (jgetf_pathFindingNodeCostInfoP l_l_pathFindingNodeCost))

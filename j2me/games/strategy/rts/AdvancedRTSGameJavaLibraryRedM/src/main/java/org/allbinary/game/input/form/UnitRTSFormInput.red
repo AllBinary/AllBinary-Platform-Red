@@ -84,10 +84,10 @@ UnitRTSFormInput__new_1: func [l_p_groupInterface /local l_this] [
     return l_this
     0.0
 ]
-UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager l_l_geographicMapCompositeInterface l_l_geographicMapInterface] [
+UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager l_l_geographicMapCompositeInterface l_l_geographicMapInterface] [
     l_l_allBinaryGameLayerManager: 0.0 l_l_geographicMapCompositeInterface: 0.0 l_l_geographicMapInterface: 0.0
     l_l_allBinaryGameLayerManager: l_p_allBinaryGameLayerManager
-    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO l_this l_l_allBinaryGameLayerManager)
+    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager l_this l_l_allBinaryGameLayerManager)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -96,25 +96,25 @@ UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: func [l_this l_p_allBina
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hU (UnitRTSFormInput__uget_noMoneyGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
+    (jm_setBasicColorP_1__hU__xBasicColor (UnitRTSFormInput__uget_noMoneyGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hU (UnitRTSFormInput__uget_newUnitGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
+    (jm_setBasicColorP_1__hU__xBasicColor (UnitRTSFormInput__uget_newUnitGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-UnitRTSFormInput__m_processGameSpecific_5__pOOOOI: func [l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_itemIndex /local l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_itemIndex l_l_associatedRtsLayer2 l_l_geographicMapCellPositionArea l_l_geographicMapCellPosition l_l_selectedCellPoint l_l_positionedLayer l_l_geographicMapCompositeInterface l_l_geographicMapInterface l_l_cellPoint l_l_rtsLayer] [
+UnitRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int: func [l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_itemIndex /local l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_itemIndex l_l_associatedRtsLayer2 l_l_geographicMapCellPositionArea l_l_geographicMapCellPosition l_l_selectedCellPoint l_l_positionedLayer l_l_geographicMapCompositeInterface l_l_geographicMapInterface l_l_cellPoint l_l_rtsLayer] [
     l_l_associatedRtsLayer: 0.0 l_l_rtsPlayerLayerInterface: 0.0 l_l_layerManager: 0.0 l_l_item: 0.0 l_l_itemIndex: 0.0 l_l_associatedRtsLayer2: 0.0 l_l_geographicMapCellPositionArea: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_selectedCellPoint: 0.0 l_l_positionedLayer: 0.0 l_l_geographicMapCompositeInterface: 0.0 l_l_geographicMapInterface: 0.0 l_l_cellPoint: 0.0 l_l_rtsLayer: 0.0
     l_l_associatedRtsLayer: l_p_associatedRtsLayer
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
     l_l_layerManager: l_p_layerManager
     l_l_item: l_p_item
     l_l_itemIndex: l_p_itemIndex
-    (RTSFormInput__m_process_1__hO l_this l_l_layerManager)
+    (RTSFormInput__m_process_1__hO__xAllBinaryLayerManager l_this l_l_layerManager)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -133,7 +133,7 @@ UnitRTSFormInput__m_processGameSpecific_5__pOOOOI: func [l_this l_p_associatedRt
         return 0.0
     ]
     either ((either ((jr_aget (UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_this) l_l_itemIndex) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0)) [1.0] [0.0]) <> 0.0) [
-        (jr_aset (UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_this) l_l_itemIndex (jm_getInstance_3__hOOO l_this l_l_layerManager l_l_item l_l_geographicMapCellPosition))
+        (jr_aset (UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_this) l_l_itemIndex (jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition l_this l_l_layerManager l_l_item l_l_geographicMapCellPosition))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -155,7 +155,7 @@ UnitRTSFormInput__m_processGameSpecific_5__pOOOOI: func [l_this l_p_associatedRt
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_update_1__hO (jgetf_geographicMapCellPositionAreaBase l_l_positionedLayer) l_l_geographicMapInterface)
+        (jm_update_1__hO__xBasicGeographicMap (jgetf_geographicMapCellPositionAreaBase l_l_positionedLayer) l_l_geographicMapInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -172,14 +172,14 @@ UnitRTSFormInput__m_processGameSpecific_5__pOOOOI: func [l_this l_p_associatedRt
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_attemptBuild_5__hOOOOI l_this l_l_associatedRtsLayer2 l_l_rtsPlayerLayerInterface l_l_layerManager l_l_rtsLayer l_l_itemIndex)
+    (jm_attemptBuild_5__hOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int l_this l_l_associatedRtsLayer2 l_l_rtsPlayerLayerInterface l_l_layerManager l_l_rtsLayer l_l_itemIndex)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-UnitRTSFormInput__m_attemptBuild_5__pOOOOI: func [l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_layerInterface l_p_itemIndex /local l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_layerInterface l_l_itemIndex l_l_cost l_l_capital l_l_stringBuffer l_l_advancedRTSPlayerLayerInterface l_l_advancedPlayerOwnedRTSLayers] [
+UnitRTSFormInput__m_attemptBuild_5__pOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int: func [l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_layerInterface l_p_itemIndex /local l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_layerInterface l_l_itemIndex l_l_cost l_l_capital l_l_stringBuffer l_l_advancedRTSPlayerLayerInterface l_l_advancedPlayerOwnedRTSLayers] [
     l_l_associatedRtsLayer: 0.0 l_l_rtsPlayerLayerInterface: 0.0 l_l_layerManager: 0.0 l_l_layerInterface: 0.0 l_l_itemIndex: 0.0 l_l_cost: 0.0 l_l_capital: 0.0 l_l_stringBuffer: 0.0 l_l_advancedRTSPlayerLayerInterface: 0.0 l_l_advancedPlayerOwnedRTSLayers: 0.0
     l_l_associatedRtsLayer: l_p_associatedRtsLayer
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
@@ -227,7 +227,7 @@ UnitRTSFormInput__m_attemptBuild_5__pOOOOI: func [l_this l_p_associatedRtsLayer 
         return 0.0
     ]
     either ((either (l_l_cost <= (jm_getTotalMoney_0 l_l_capital)) [1.0] [0.0]) <> 0.0) [
-        (jm_construct_1__hO l_l_layerInterface l_l_rtsPlayerLayerInterface)
+        (jm_construct_1__hO__xRTSPlayerLayerInterface l_l_layerInterface l_l_rtsPlayerLayerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -235,7 +235,7 @@ UnitRTSFormInput__m_attemptBuild_5__pOOOOI: func [l_this l_p_associatedRtsLayer 
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_add_1__hU l_l_rtsPlayerLayerInterface (BuildingSound__s_getInstance_0))
+        (jm_add_1__hU__xSound l_l_rtsPlayerLayerInterface (BuildingSound__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -243,11 +243,11 @@ UnitRTSFormInput__m_attemptBuild_5__pOOOOI: func [l_this l_p_associatedRtsLayer 
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_set_2__hOO (AssignWaypointsUtil__s_getInstance_0) l_l_layerInterface l_l_associatedRtsLayer)
+        (jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer (AssignWaypointsUtil__s_getInstance_0) l_l_layerInterface l_l_associatedRtsLayer)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_appendAt_2__hOI l_l_layerManager l_l_layerInterface (PlayersSingletonFactory__sget_total))
+        (jm_appendAt_2__hOI__xRTSLayer_int l_l_layerManager l_l_layerInterface (PlayersSingletonFactory__sget_total))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -256,7 +256,7 @@ UnitRTSFormInput__m_attemptBuild_5__pOOOOI: func [l_this l_p_associatedRtsLayer 
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_addUnit_1__hO l_l_advancedPlayerOwnedRTSLayers l_l_layerInterface)
+        (jm_addUnit_1__hO__xRTSLayer l_l_advancedPlayerOwnedRTSLayers l_l_layerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -267,7 +267,7 @@ UnitRTSFormInput__m_attemptBuild_5__pOOOOI: func [l_this l_p_associatedRtsLayer 
             ]
         ]
     ] [
-        (jm_add_1__hU l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
+        (jm_add_1__hU__xSound l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
         ]

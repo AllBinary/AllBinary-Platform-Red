@@ -71,12 +71,12 @@ CustomTextAnimation__new_3: func [l_p_text l_p_fontSize l_p_animationBehavior /l
     return l_this
     0.0
 ]
-CustomTextAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_existingFont] [
+CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_existingFont] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_existingFont: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
     l_l_y: l_p_y
-    (jm_process_1__hO (CustomTextAnimation__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (CustomTextAnimation__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -88,11 +88,11 @@ CustomTextAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (TextAnimation__m_paintXYNoUpdate_3__hOII l_this l_l_graphics l_l_x l_l_y)
+    (TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int l_this l_l_graphics l_l_x l_l_y)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setFont_2__hOO (CustomTextAnimation__uget_fontDebugFactory l_this) l_l_existingFont l_l_graphics)
+    (jm_setFont_2__hOO__xFont_Graphics (CustomTextAnimation__uget_fontDebugFactory l_this) l_l_existingFont l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -117,11 +117,11 @@ CustomTextAnimation__m_setScale_2__pDD: func [l_this l_p_scaleX l_p_scaleY /loca
     return 0.0
     0.0
 ]
-CustomTextAnimation__m_setTextWithOnMeasure_2__pSO: func [l_this l_p_text l_p_textChangeListener /local l_l_text l_l_textChangeListener] [
+CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener: func [l_this l_p_text l_p_textChangeListener /local l_l_text l_l_textChangeListener] [
     l_l_text: 0.0 l_l_textChangeListener: 0.0
     l_l_text: l_p_text
     l_l_textChangeListener: l_p_textChangeListener
-    (TextAnimation__m_setTextWithOnMeasure_2__hSO l_this l_l_text l_l_textChangeListener)
+    (TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener l_this l_l_text l_l_textChangeListener)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

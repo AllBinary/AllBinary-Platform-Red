@@ -66,14 +66,14 @@ MultiKeyPressesAI__new_3: func [l_p_hashtable l_p_ownerLayerInterface l_p_gameIn
     return l_this
     0.0
 ]
-MultiKeyPressesAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
+MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
     l_l_allBinaryLayerManager: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     return 0.0
     0.0
 ]
-MultiKeyPressesAI__m_update_0: func [l_this /local l_l_gameInput l_l_keys l_l_size l_l_index l_jfirst_N71785 l_l_key l_jfirst_N71564] [
-    l_l_gameInput: 0.0 l_l_keys: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71785: 0.0 l_l_key: 0.0 l_jfirst_N71564: 0.0
+MultiKeyPressesAI__m_update_0: func [l_this /local l_l_gameInput l_l_keys l_l_size l_l_index l_jfirst_N71843 l_l_key l_jfirst_N71622] [
+    l_l_gameInput: 0.0 l_l_keys: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71843: 0.0 l_l_key: 0.0 l_jfirst_N71622: 0.0
     l_l_gameInput: (jm_getGameInput_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
@@ -82,12 +82,12 @@ MultiKeyPressesAI__m_update_0: func [l_this /local l_l_gameInput l_l_keys l_l_si
     l_l_size: (jr_alen l_l_keys)
     either ((jm_isOn_0 l_this) <> 0.0) [
         l_l_index: 0.0
-        l_jfirst_N71785: 1.0
+        l_jfirst_N71843: 1.0
         forever [
-            if (not (l_jfirst_N71785 <> 0.0)) [
+            if (not (l_jfirst_N71843 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N71785: 0.0
+            l_jfirst_N71843: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -107,12 +107,12 @@ MultiKeyPressesAI__m_update_0: func [l_this /local l_l_gameInput l_l_keys l_l_si
         ]
     ] [
         l_l_index: 0.0
-        l_jfirst_N71564: 1.0
+        l_jfirst_N71622: 1.0
         forever [
-            if (not (l_jfirst_N71564 <> 0.0)) [
+            if (not (l_jfirst_N71622 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N71564: 0.0
+            l_jfirst_N71622: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]

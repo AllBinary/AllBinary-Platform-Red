@@ -73,11 +73,11 @@ AnalogControllerConfigurationEventHandler__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-AnalogControllerConfigurationEventHandler__m_addListener_1__pO: func [l_this l_p_analogControllerConfigurationEventListenerInterface /local l_l_analogControllerConfigurationEventListenerInterface] [
+AnalogControllerConfigurationEventHandler__m_addListener_1__pO__xAnalogControllerConfigurationEventListenerInterface: func [l_this l_p_analogControllerConfigurationEventListenerInterface /local l_l_analogControllerConfigurationEventListenerInterface] [
     l_l_analogControllerConfigurationEventListenerInterface: 0.0
     l_l_analogControllerConfigurationEventListenerInterface: l_p_analogControllerConfigurationEventListenerInterface
-    if ((jnot (jm_contains_1__hO (AnalogControllerConfigurationEventHandler__uget_list l_this) l_l_analogControllerConfigurationEventListenerInterface)) <> 0.0) [
-        (jm_add_1__hO (AnalogControllerConfigurationEventHandler__uget_list l_this) l_l_analogControllerConfigurationEventListenerInterface)
+    if ((jnot (jm_contains_1__hO__xAnalogControllerConfigurationEventListenerInterface (AnalogControllerConfigurationEventHandler__uget_list l_this) l_l_analogControllerConfigurationEventListenerInterface)) <> 0.0) [
+        (jm_add_1__hO__xAnalogControllerConfigurationEventListenerInterface (AnalogControllerConfigurationEventHandler__uget_list l_this) l_l_analogControllerConfigurationEventListenerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -97,21 +97,21 @@ AnalogControllerConfigurationEventHandler__m_removeAllListeners_0: func [l_this]
     return 0.0
     0.0
 ]
-AnalogControllerConfigurationEventHandler__m_removeListener_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
+AnalogControllerConfigurationEventHandler__m_removeListener_1__pO__xEventListenerInterface: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
     l_l_eventListenerInterface: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    (jm_remove_1__hO (AnalogControllerConfigurationEventHandler__uget_list l_this) l_l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (AnalogControllerConfigurationEventHandler__uget_list l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BasicEventHandler__m_removeListener_1__hO l_this l_l_eventListenerInterface)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface l_this l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject l_l_index l_jfirst_N67668 l_l_playerGameInput l_l_e] [
+AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject l_l_index l_jfirst_N67668 l_l_playerGameInput l_l_e] [
     l_l_eventObject: 0.0 l_l_index: 0.0 l_jfirst_N67668: 0.0 l_l_playerGameInput: 0.0 l_l_e: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_index: (jm_size_0 (AnalogControllerConfigurationEventHandler__uget_list l_this))
@@ -126,7 +126,7 @@ AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO: func [l_this l_p_e
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_onAnalogControllerConfigurationEvent_1__hO l_l_playerGameInput l_l_eventObject)
+            (jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent l_l_playerGameInput l_l_eventObject)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -147,19 +147,19 @@ AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO: func [l_this l_p_e
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BasicEventHandler__m_fireEvent_1__hO l_this l_l_eventObject)
+    (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject l_this l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-AnalogControllerConfigurationEventHandler__m_process_2__pOO: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_analogControllerConfigurationEventListenerInterface] [
+AnalogControllerConfigurationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_analogControllerConfigurationEventListenerInterface] [
     l_l_eventObject: 0.0 l_l_eventListenerInterface: 0.0 l_l_analogControllerConfigurationEventListenerInterface: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_eventListenerInterface: l_p_eventListenerInterface
     l_l_analogControllerConfigurationEventListenerInterface: l_l_eventListenerInterface
-    (jm_onAnalogControllerConfigurationEvent_1__hO l_l_analogControllerConfigurationEventListenerInterface l_l_eventObject)
+    (jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent l_l_analogControllerConfigurationEventListenerInterface l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

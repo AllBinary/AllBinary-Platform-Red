@@ -95,17 +95,17 @@ MineCountedPickedUpLayerInterfaceFactory__m_getTotal_0: func [l_this] [
     return 0.0
     0.0
 ]
-MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII: func [l_this l_p_hashtable l_p_x l_p_y l_p_z /local l_l_hashtable l_l_x l_l_y l_l_z l_l_sourceLayerInterface l_l_angle l_l_scoreableInterface] [
+MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int: func [l_this l_p_hashtable l_p_x l_p_y l_p_z /local l_l_hashtable l_l_x l_l_y l_l_z l_l_sourceLayerInterface l_l_angle l_l_scoreableInterface] [
     l_l_hashtable: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0 l_l_sourceLayerInterface: 0.0 l_l_angle: 0.0 l_l_scoreableInterface: 0.0
     l_l_hashtable: l_p_hashtable
     l_l_x: l_p_x
     l_l_y: l_p_y
     l_l_z: l_p_z
-    l_l_sourceLayerInterface: (jm_get_1__hO l_l_hashtable (jm_getAt_1__hI (MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory l_this) 0.0))
+    l_l_sourceLayerInterface: (jm_get_1__hO__xAny l_l_hashtable (jm_getAt_1__hI (MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory l_this) 0.0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_angle: (jm_get_1__hO l_l_hashtable (jm_getAt_1__hI (MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory l_this) 1.0))
+    l_l_angle: (jm_get_1__hO__xAny l_l_hashtable (jm_getAt_1__hI (MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory l_this) 1.0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -116,11 +116,11 @@ AbFileSystem__m_readAsString_1__pS: func [l_this l_p_fileName /local l_l_fileNam
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    return (jm_readAsString_2__hSA l_this l_l_fileName l_l_bytes)
+    return (jm_readAsString_2__hSA__xString_byteA l_this l_l_fileName l_l_bytes)
     return 0.0
     0.0
 ]
-AbFileSystem__m_readAsString_2__pSA: func [l_this l_p_fileName l_p_bytes /local l_l_fileName l_l_bytes l_l_closeable l_l_idFile l_l_size l_l_e l_jsave_N70581] [
+AbFileSystem__m_readAsString_2__pSA__xString_byteA: func [l_this l_p_fileName l_p_bytes /local l_l_fileName l_l_bytes l_l_closeable l_l_idFile l_l_size l_l_e l_jsave_N70581] [
     l_l_fileName: 0.0 l_l_bytes: 0.0 l_l_closeable: 0.0 l_l_idFile: 0.0 l_l_size: 0.0 l_l_e: 0.0 l_jsave_N70581: 0.0
     l_l_fileName: l_p_fileName
     l_l_bytes: l_p_bytes
@@ -134,7 +134,7 @@ AbFileSystem__m_readAsString_2__pSA: func [l_this l_p_fileName l_p_bytes /local 
             break
         ]
         l_l_closeable: l_l_idFile
-        l_l_size: (jm_read_1__hA l_l_idFile l_l_bytes)
+        l_l_size: (jm_read_1__hA__xbyteA l_l_idFile l_l_bytes)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -153,7 +153,7 @@ AbFileSystem__m_readAsString_2__pSA: func [l_this l_p_fileName l_p_bytes /local 
     ]
     l_jsave_N70581: jexc
     jexc: 0.0
-    (jm_close_1__hO l_this l_l_closeable)
+    (jm_close_1__hO__xAny l_this l_l_closeable)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -167,7 +167,7 @@ AbFileSystem__m_readAsString_2__pSA: func [l_this l_p_fileName l_p_bytes /local 
     return 0.0
     0.0
 ]
-AbFileSystem__m_close_1__pO: func [l_this l_p_closeable /local l_l_closeable l_l_inputStream l_l_e] [
+AbFileSystem__m_close_1__pO__xAny: func [l_this l_p_closeable /local l_l_closeable l_l_inputStream l_l_e] [
     l_l_closeable: 0.0 l_l_inputStream: 0.0 l_l_e: 0.0
     l_l_closeable: l_p_closeable
     forever [

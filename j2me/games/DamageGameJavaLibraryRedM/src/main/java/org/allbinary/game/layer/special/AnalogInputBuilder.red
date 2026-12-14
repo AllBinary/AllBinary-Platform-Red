@@ -67,7 +67,7 @@ AnalogInputBuilder__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-AnalogInputBuilder__m_disable_2__pAO: func [l_this l_p_inputProcessorArray l_p_collidableDestroyableDamageableLayer /local l_l_inputProcessorArray l_l_collidableDestroyableDamageableLayer] [
+AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer: func [l_this l_p_inputProcessorArray l_p_collidableDestroyableDamageableLayer /local l_l_inputProcessorArray l_l_collidableDestroyableDamageableLayer] [
     l_l_inputProcessorArray: 0.0 l_l_collidableDestroyableDamageableLayer: 0.0
     l_l_inputProcessorArray: l_p_inputProcessorArray
     l_l_collidableDestroyableDamageableLayer: l_p_collidableDestroyableDamageableLayer
@@ -98,7 +98,7 @@ AnalogInputBuilder__m_disable_2__pAO: func [l_this l_p_inputProcessorArray l_p_c
     return 0.0
     0.0
 ]
-AnalogInputBuilder__m_enable_2__pAO: func [l_this l_p_inputProcessorArray l_p_collidableDestroyableDamageableLayer /local l_l_inputProcessorArray l_l_collidableDestroyableDamageableLayer] [
+AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer: func [l_this l_p_inputProcessorArray l_p_collidableDestroyableDamageableLayer /local l_l_inputProcessorArray l_l_collidableDestroyableDamageableLayer] [
     l_l_inputProcessorArray: 0.0 l_l_collidableDestroyableDamageableLayer: 0.0
     l_l_inputProcessorArray: l_p_inputProcessorArray
     l_l_collidableDestroyableDamageableLayer: l_p_collidableDestroyableDamageableLayer

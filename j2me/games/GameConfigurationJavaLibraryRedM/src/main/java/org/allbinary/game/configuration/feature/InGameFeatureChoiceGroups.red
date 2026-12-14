@@ -97,11 +97,11 @@ InGameFeatureChoiceGroups__m_get_0: func [l_this] [
     return 0.0
     0.0
 ]
-InGameFeatureChoiceGroups__m_add_2__pSO: func [l_this l_p_name l_p_list /local l_l_name l_l_list] [
+InGameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList: func [l_this l_p_name l_p_list /local l_l_name l_l_list] [
     l_l_name: 0.0 l_l_list: 0.0
     l_l_name: l_p_name
     l_l_list: l_p_list
-    (jm_put_2__hSO (InGameFeatureChoiceGroups__uget_hashtable l_this) l_l_name l_l_list)
+    (jm_put_2__hSO__xString_BasicArrayList (InGameFeatureChoiceGroups__uget_hashtable l_this) l_l_name l_l_list)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

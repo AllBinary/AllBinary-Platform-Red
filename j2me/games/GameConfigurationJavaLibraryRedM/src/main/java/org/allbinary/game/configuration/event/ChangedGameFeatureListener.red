@@ -67,10 +67,10 @@ ChangedGameFeatureListener__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO: func [l_this l_p_gameConfiguration /local l_l_gameConfiguration] [
+ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration: func [l_this l_p_gameConfiguration /local l_l_gameConfiguration] [
     l_l_gameConfiguration: 0.0
     l_l_gameConfiguration: l_p_gameConfiguration
-    return (jm_contains_1__hO (ChangedGameFeatureListener__uget_list l_this) l_l_gameConfiguration)
+    return (jm_contains_1__hO__xGameConfiguration (ChangedGameFeatureListener__uget_list l_this) l_l_gameConfiguration)
     return 0.0
     0.0
 ]

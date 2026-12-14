@@ -73,14 +73,14 @@ StreamUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-StreamUtil__m_get_3__pOOA: func [l_this l_p_inputStream l_p_outputStream l_p_buffer /local l_l_inputStream l_l_outputStream l_l_buffer l_l_len] [
+StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA: func [l_this l_p_inputStream l_p_outputStream l_p_buffer /local l_l_inputStream l_l_outputStream l_l_buffer l_l_len] [
     l_l_inputStream: 0.0 l_l_outputStream: 0.0 l_l_buffer: 0.0 l_l_len: 0.0
     l_l_inputStream: l_p_inputStream
     l_l_outputStream: l_p_outputStream
     l_l_buffer: l_p_buffer
     l_l_len: 0.0
     while [(1.0 <> 0.0)] [
-        l_l_len: (jm_read_3__hAII l_l_inputStream l_l_buffer 0.0 (jr_alen l_l_buffer))
+        l_l_len: (jm_read_3__hAII__xbyteA_int_int l_l_inputStream l_l_buffer 0.0 (jr_alen l_l_buffer))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -88,7 +88,7 @@ StreamUtil__m_get_3__pOOA: func [l_this l_p_inputStream l_p_outputStream l_p_buf
         ] [
             break
         ]
-        (jm_write_3__hAII l_l_outputStream l_l_buffer 0.0 l_l_len)
+        (jm_write_3__hAII__xbyteA_int_int l_l_outputStream l_l_buffer 0.0 l_l_len)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -100,14 +100,14 @@ StreamUtil__m_get_3__pOOA: func [l_this l_p_inputStream l_p_outputStream l_p_buf
     return 0.0
     0.0
 ]
-StreamUtil__m_getByteArray_3__pOOA: func [l_this l_p_inputStream l_p_outputStream2 l_p_byteArray /local l_l_inputStream l_l_outputStream2 l_l_byteArray l_l_outputStream l_l_e l_jsave_N69233] [
+StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA: func [l_this l_p_inputStream l_p_outputStream2 l_p_byteArray /local l_l_inputStream l_l_outputStream2 l_l_byteArray l_l_outputStream l_l_e l_jsave_N69233] [
     l_l_inputStream: 0.0 l_l_outputStream2: 0.0 l_l_byteArray: 0.0 l_l_outputStream: 0.0 l_l_e: 0.0 l_jsave_N69233: 0.0
     l_l_inputStream: l_p_inputStream
     l_l_outputStream2: l_p_outputStream2
     l_l_byteArray: l_p_byteArray
     l_l_outputStream: l_l_outputStream2
     forever [
-        (jm_get_3__hOOA l_this l_l_inputStream l_l_outputStream l_l_byteArray)
+        (jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA l_this l_l_inputStream l_l_outputStream l_l_byteArray)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -124,7 +124,7 @@ StreamUtil__m_getByteArray_3__pOOA: func [l_this l_p_inputStream l_p_outputStrea
     ]
     l_jsave_N69233: jexc
     jexc: 0.0
-    (jm_close_1__hO l_this l_l_outputStream)
+    (jm_close_1__hO__xByteArrayOutputStream l_this l_l_outputStream)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -137,7 +137,7 @@ StreamUtil__m_getByteArray_3__pOOA: func [l_this l_p_inputStream l_p_outputStrea
     return 0.0
     0.0
 ]
-StreamUtil__m_close_1__pO: func [l_this l_p_closeable /local l_l_closeable l_l_e l_l_commonStrings] [
+StreamUtil__m_close_1__pO__xCloseable: func [l_this l_p_closeable /local l_l_closeable l_l_e l_l_commonStrings] [
     l_l_closeable: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_closeable: l_p_closeable
     forever [

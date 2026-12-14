@@ -61,10 +61,10 @@ HighScoresCanvasInputProcessor__m_close_0: func [l_this] [
     return 0.0
     0.0
 ]
-HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
+HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
     l_l_gameKeyEvent: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
-    (PlayerGameInput__m_onPressGameKeyEvent_1__hO l_this l_l_gameKeyEvent)
+    (PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent l_this l_l_gameKeyEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -75,10 +75,10 @@ HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO: func [l_this l_p_ga
     return 0.0
     0.0
 ]
-HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
+HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
     l_l_gameKeyEvent: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
-    (PlayerGameInput__m_onDownGameKeyEvent_1__hO l_this l_l_gameKeyEvent)
+    (PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent l_this l_l_gameKeyEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -89,10 +89,10 @@ HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO: func [l_this l_p_gam
     return 0.0
     0.0
 ]
-HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
+HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
     l_l_gameKeyEvent: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
-    (PlayerGameInput__m_onUpGameKeyEvent_1__hO l_this l_l_gameKeyEvent)
+    (PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent l_this l_l_gameKeyEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -103,7 +103,7 @@ HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO: func [l_this l_p_gameK
     return 0.0
     0.0
 ]
-HighScoresCanvasInputProcessor__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0

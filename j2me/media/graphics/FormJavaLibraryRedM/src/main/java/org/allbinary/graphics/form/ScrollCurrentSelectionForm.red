@@ -80,11 +80,11 @@ ScrollCurrentSelectionForm__new_8: func [l_p_title l_p_items l_p_formPaintableFa
     return l_this
     0.0
 ]
-ScrollCurrentSelectionForm__m_init_2__pOO: func [l_this l_p_rectangle l_p_formType /local l_l_rectangle l_l_formType l_l_formTypeFactory] [
+ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType: func [l_this l_p_rectangle l_p_formType /local l_l_rectangle l_l_formType l_l_formTypeFactory] [
     l_l_rectangle: 0.0 l_l_formType: 0.0 l_l_formTypeFactory: 0.0
     l_l_rectangle: l_p_rectangle
     l_l_formType: l_p_formType
-    (ScrollSelectionForm__m_init_2__hOO l_this l_l_rectangle l_l_formType)
+    (ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType l_this l_l_rectangle l_l_formType)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -136,7 +136,7 @@ ScrollCurrentSelectionForm__m_init_2__pOO: func [l_this l_p_rectangle l_p_formTy
     return 0.0
     0.0
 ]
-ScrollCurrentSelectionForm__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+ScrollCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     (ScrollCurrentSelectionForm__uset_myFontProcessor l_this (MyFontProcessor__s_getInstance_0))
@@ -155,8 +155,8 @@ ScrollCurrentSelectionForm__m_processTempHorizontalForm_0: func [l_this] [
     return 0.0
     0.0
 ]
-ScrollCurrentSelectionForm__m_processHorizontalForm_0: func [l_this /local l_l_size l_l_totalWidth l_l_item l_l_index l_jfirst_N75084 l_l_maxTitleHeight] [
-    l_l_size: 0.0 l_l_totalWidth: 0.0 l_l_item: 0.0 l_l_index: 0.0 l_jfirst_N75084: 0.0 l_l_maxTitleHeight: 0.0
+ScrollCurrentSelectionForm__m_processHorizontalForm_0: func [l_this /local l_l_size l_l_totalWidth l_l_item l_l_index l_jfirst_N75104 l_l_maxTitleHeight] [
+    l_l_size: 0.0 l_l_totalWidth: 0.0 l_l_item: 0.0 l_l_index: 0.0 l_jfirst_N75104: 0.0 l_l_maxTitleHeight: 0.0
     l_l_size: (jm_size_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
@@ -164,12 +164,12 @@ ScrollCurrentSelectionForm__m_processHorizontalForm_0: func [l_this /local l_l_s
     l_l_totalWidth: 0.0
     l_l_item: 0.0
     l_l_index: 0.0
-    l_jfirst_N75084: 1.0
+    l_jfirst_N75104: 1.0
     forever [
-        if (not (l_jfirst_N75084 <> 0.0)) [
+        if (not (l_jfirst_N75104 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N75084: 0.0
+        l_jfirst_N75104: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -202,8 +202,8 @@ ScrollCurrentSelectionForm__m_processHorizontalForm_0: func [l_this /local l_l_s
     return 0.0
     0.0
 ]
-ScrollCurrentSelectionForm__m_processVerticalForm_0: func [l_this /local l_l_totalHeight l_l_size l_l_item2 l_l_index l_jfirst_N75641 l_l_maxTitleHeight] [
-    l_l_totalHeight: 0.0 l_l_size: 0.0 l_l_item2: 0.0 l_l_index: 0.0 l_jfirst_N75641: 0.0 l_l_maxTitleHeight: 0.0
+ScrollCurrentSelectionForm__m_processVerticalForm_0: func [l_this /local l_l_totalHeight l_l_size l_l_item2 l_l_index l_jfirst_N75661 l_l_maxTitleHeight] [
+    l_l_totalHeight: 0.0 l_l_size: 0.0 l_l_item2: 0.0 l_l_index: 0.0 l_jfirst_N75661: 0.0 l_l_maxTitleHeight: 0.0
     l_l_totalHeight: 0.0
     l_l_size: (jm_size_0 l_this)
     if (not (jexc == 0.0)) [
@@ -211,12 +211,12 @@ ScrollCurrentSelectionForm__m_processVerticalForm_0: func [l_this /local l_l_tot
     ]
     l_l_item2: 0.0
     l_l_index: 0.0
-    l_jfirst_N75641: 1.0
+    l_jfirst_N75661: 1.0
     forever [
-        if (not (l_jfirst_N75641 <> 0.0)) [
+        if (not (l_jfirst_N75661 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N75641: 0.0
+        l_jfirst_N75661: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -259,17 +259,17 @@ ScrollCurrentSelectionForm__m_processVerticalForm_0: func [l_this /local l_l_tot
     return 0.0
     0.0
 ]
-ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII: func [l_this l_p_index l_p_item l_p_dx l_p_dy /local l_l_index l_l_item l_l_dx l_l_dy] [
+ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII__xint_ABCustomItem_int_int: func [l_this l_p_index l_p_item l_p_dx l_p_dy /local l_l_index l_l_item l_l_dx l_l_dy] [
     l_l_index: 0.0 l_l_item: 0.0 l_l_dx: 0.0 l_l_dy: 0.0
     l_l_index: l_p_index
     l_l_item: l_p_item
     l_l_dx: l_p_dx
     l_l_dy: l_p_dy
-    return (jm_getDiffX_1__hO l_this l_l_item)
+    return (jm_getDiffX_1__hO__xABCustomItem l_this l_l_item)
     return 0.0
     0.0
 ]
-ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII: func [l_this l_p_index l_p_item l_p_dx l_p_dy /local l_l_index l_l_item l_l_dx l_l_dy] [
+ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII__xint_ABCustomItem_int_int: func [l_this l_p_index l_p_item l_p_dx l_p_dy /local l_l_index l_l_item l_l_dx l_l_dy] [
     l_l_index: 0.0 l_l_item: 0.0 l_l_dx: 0.0 l_l_dy: 0.0
     l_l_index: l_p_index
     l_l_item: l_p_item
@@ -279,17 +279,17 @@ ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII: func [l_this l_p_inde
     return 0.0
     0.0
 ]
-ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII: func [l_this l_p_index l_p_item l_p_dx l_p_dy /local l_l_index l_l_item l_l_dx l_l_dy] [
+ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int: func [l_this l_p_index l_p_item l_p_dx l_p_dy /local l_l_index l_l_item l_l_dx l_l_dy] [
     l_l_index: 0.0 l_l_item: 0.0 l_l_dx: 0.0 l_l_dy: 0.0
     l_l_index: l_p_index
     l_l_item: l_p_item
     l_l_dx: l_p_dx
     l_l_dy: l_p_dy
-    return (ji ((jm_getDiffX_1__hO l_this l_l_item) + (ScrollCurrentSelectionForm__uget_halfBorder l_this)))
+    return (ji ((jm_getDiffX_1__hO__xABCustomItem l_this l_l_item) + (ScrollCurrentSelectionForm__uget_halfBorder l_this)))
     return 0.0
     0.0
 ]
-ScrollCurrentSelectionForm__m_getDiffX_1__pO: func [l_this l_p_item /local l_l_item] [
+ScrollCurrentSelectionForm__m_getDiffX_1__pO__xABCustomItem: func [l_this l_p_item /local l_l_item] [
     l_l_item: 0.0
     l_l_item: l_p_item
     return (jishr (ji ((ScrollCurrentSelectionForm__uget_maxWidth l_this) - (jm_getMinimumWidth_0 l_l_item))) 1.0)
@@ -306,8 +306,8 @@ ScrollCurrentSelectionForm__m_getDy_0: func [l_this] [
     return 0.0
     0.0
 ]
-ScrollCurrentSelectionForm__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_delta l_l_deltaX l_l_deltaY l_l_size l_l_formTypeFactory l_l_item l_l_index l_jfirst_N77097 l_l_diffX l_l_e] [
-    l_l_graphics: 0.0 l_l_delta: 0.0 l_l_deltaX: 0.0 l_l_deltaY: 0.0 l_l_size: 0.0 l_l_formTypeFactory: 0.0 l_l_item: 0.0 l_l_index: 0.0 l_jfirst_N77097: 0.0 l_l_diffX: 0.0 l_l_e: 0.0
+ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_delta l_l_deltaX l_l_deltaY l_l_size l_l_formTypeFactory l_l_item l_l_index l_jfirst_N77117 l_l_diffX l_l_e] [
+    l_l_graphics: 0.0 l_l_delta: 0.0 l_l_deltaX: 0.0 l_l_deltaY: 0.0 l_l_size: 0.0 l_l_formTypeFactory: 0.0 l_l_item: 0.0 l_l_index: 0.0 l_jfirst_N77117: 0.0 l_l_diffX: 0.0 l_l_e: 0.0
     l_l_graphics: l_p_graphics
     forever [
         (jm_process_0 (ScrollCurrentSelectionForm__uget_processor l_this))
@@ -333,12 +333,12 @@ ScrollCurrentSelectionForm__m_paint_1__pO: func [l_this l_p_graphics /local l_l_
         ]
         l_l_item: 0.0
         l_l_index: 0.0
-        l_jfirst_N77097: 1.0
+        l_jfirst_N77117: 1.0
         forever [
-            if (not (l_jfirst_N77097 <> 0.0)) [
+            if (not (l_jfirst_N77117 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N77097: 0.0
+            l_jfirst_N77117: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -346,25 +346,25 @@ ScrollCurrentSelectionForm__m_paint_1__pO: func [l_this l_p_graphics /local l_l_
             if (not (jexc == 0.0)) [
                 break
             ]
-            l_l_diffX: (jm_getDx_4__hIOII (ScrollCurrentSelectionForm__uget_preItemIndexDx l_this) l_l_index l_l_item (ScrollCurrentSelectionForm__uget_dx l_this) (ScrollCurrentSelectionForm__uget_dy l_this))
+            l_l_diffX: (jm_getDx_4__hIOII__xint_ABCustomItem_int_int (ScrollCurrentSelectionForm__uget_preItemIndexDx l_this) l_l_index l_l_item (ScrollCurrentSelectionForm__uget_dx l_this) (ScrollCurrentSelectionForm__uget_dy l_this))
             if (not (jexc == 0.0)) [
                 break
             ]
             either ((either (l_l_index == (jm_getSelectedIndex_0 l_this)) [1.0] [0.0]) <> 0.0) [
-                l_l_delta: (jm_paintItem_5__hOIOII l_this l_l_graphics l_l_index l_l_item (ji (l_l_deltaX + l_l_diffX)) l_l_deltaY)
+                l_l_delta: (jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int l_this l_l_graphics l_l_index l_l_item (ji (l_l_deltaX + l_l_diffX)) l_l_deltaY)
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                (jm_paint_4__hOIII (ScrollCurrentSelectionForm__uget_paintable l_this) l_l_graphics l_l_index (ji (l_l_deltaX + l_l_diffX)) l_l_deltaY)
+                (jm_paint_4__hOIII__xGraphics_int_int_int (ScrollCurrentSelectionForm__uget_paintable l_this) l_l_graphics l_l_index (ji (l_l_deltaX + l_l_diffX)) l_l_deltaY)
                 if (not (jexc == 0.0)) [
                     break
                 ]
             ] [
-                l_l_delta: (jm_paintUnselectedItem_5__hOIOII l_this l_l_graphics l_l_index l_l_item (ji (l_l_deltaX + l_l_diffX)) l_l_deltaY)
+                l_l_delta: (jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int l_this l_l_graphics l_l_index l_l_item (ji (l_l_deltaX + l_l_diffX)) l_l_deltaY)
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                (jm_paint_4__hOIII (ScrollCurrentSelectionForm__uget_paintable l_this) l_l_graphics l_l_index (ji (l_l_deltaX + l_l_diffX)) l_l_deltaY)
+                (jm_paint_4__hOIII__xGraphics_int_int_int (ScrollCurrentSelectionForm__uget_paintable l_this) l_l_graphics l_l_index (ji (l_l_deltaX + l_l_diffX)) l_l_deltaY)
                 if (not (jexc == 0.0)) [
                     break
                 ]

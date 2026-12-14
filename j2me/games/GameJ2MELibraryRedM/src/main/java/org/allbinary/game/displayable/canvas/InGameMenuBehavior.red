@@ -67,38 +67,28 @@ InGameMenuBehavior__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO: func [l_this l_p_allBinaryGameCanvas l_p_displayChangeEvent /local l_l_allBinaryGameCanvas l_l_displayChangeEvent] [
+InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent: func [l_this l_p_allBinaryGameCanvas l_p_displayChangeEvent /local l_l_allBinaryGameCanvas l_l_displayChangeEvent] [
     l_l_allBinaryGameCanvas: 0.0 l_l_displayChangeEvent: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
     l_l_displayChangeEvent: l_p_displayChangeEvent
-    (jm_updateMenuFromEvent_1__hO l_l_allBinaryGameCanvas l_l_displayChangeEvent)
+    (jm_updateMenuFromEvent_1__hO__xDisplayChangeEvent l_l_allBinaryGameCanvas l_l_displayChangeEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-InGameMenuBehavior__m_initSpecialPaint_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
+InGameMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
     l_l_allBinaryGameCanvas: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
-    (jm_setNonBotPaintableP_1__hO l_l_allBinaryGameCanvas (GameCanvasNonBotPaintable__new_1 l_l_allBinaryGameCanvas))
+    (jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable l_l_allBinaryGameCanvas (GameCanvasNonBotPaintable__new_1 l_l_allBinaryGameCanvas))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-InGameMenuBehavior__m_initMenu_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
-    l_l_allBinaryGameCanvas: 0.0
-    l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
-    (jm_initMenu2_0 l_l_allBinaryGameCanvas)
-    if (not (jexc == 0.0)) [
-        return 0.0
-    ]
-    return 0.0
-    0.0
-]
-InGameMenuBehavior__m_updateMenu_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
+InGameMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
     l_l_allBinaryGameCanvas: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
     (jm_initMenu2_0 l_l_allBinaryGameCanvas)
@@ -108,7 +98,17 @@ InGameMenuBehavior__m_updateMenu_1__pO: func [l_this l_p_allBinaryGameCanvas /lo
     return 0.0
     0.0
 ]
-InGameMenuBehavior__m_popupMenu_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
+InGameMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
+    l_l_allBinaryGameCanvas: 0.0
+    l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
+    (jm_initMenu2_0 l_l_allBinaryGameCanvas)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return 0.0
+    0.0
+]
+InGameMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
     l_l_allBinaryGameCanvas: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
     (jm_popupMenu2_0 l_l_allBinaryGameCanvas)
@@ -118,7 +118,7 @@ InGameMenuBehavior__m_popupMenu_1__pO: func [l_this l_p_allBinaryGameCanvas /loc
     return 0.0
     0.0
 ]
-InGameMenuBehavior__m_closeMenu_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
+InGameMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
     l_l_allBinaryGameCanvas: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
     (jm_closeMenu2_0 l_l_allBinaryGameCanvas)

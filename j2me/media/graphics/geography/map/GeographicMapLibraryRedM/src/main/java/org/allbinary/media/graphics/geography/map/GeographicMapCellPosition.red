@@ -87,7 +87,7 @@ GeographicMapCellPosition__m_getMidPoint_0: func [l_this] [
     return 0.0
     0.0
 ]
-GeographicMapCellPosition__m_setMidPoint_1__pO: func [l_this l_p_midPoint /local l_l_midPoint] [
+GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint: func [l_this l_p_midPoint /local l_l_midPoint] [
     l_l_midPoint: 0.0
     l_l_midPoint: l_p_midPoint
     (GeographicMapCellPosition__uset_midPoint l_this l_l_midPoint)

@@ -70,7 +70,7 @@ WeaponLayer__init_8: func [l_this l_p_name l_p_remoteInfo l_p_multiPlayerType l_
     ]
     (WeaponLayer__initFields l_this)
     (WeaponLayer__uset_initAnimationInterface l_this l_l_animationInterface)
-    (jm_setAnimationInterface_1__hO l_this l_l_animationInterface)
+    (jm_setAnimationInterface_1__hO__xAnimation l_this l_l_animationInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -91,10 +91,10 @@ WeaponLayer__new_8: func [l_p_name l_p_remoteInfo l_p_multiPlayerType l_p_moveme
     return l_this
     0.0
 ]
-WeaponLayer__m_setCollidableInferface_1__pO: func [l_this l_p_collidableInferface /local l_l_collidableInferface] [
+WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior: func [l_this l_p_collidableInferface /local l_l_collidableInferface] [
     l_l_collidableInferface: 0.0
     l_l_collidableInferface: l_p_collidableInferface
-    (MultiPlayerGameLayer__m_setCollidableInferface_1__hO l_this l_l_collidableInferface)
+    (MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior l_this l_l_collidableInferface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -116,14 +116,14 @@ WeaponLayer__m_initXYZ_3__pIII: func [l_this l_p_x l_p_y l_p_z /local l_l_x l_l_
     return 0.0
     0.0
 ]
-WeaponLayer__m_init_5__pOIIOO: func [l_this l_p_sourceLayerInterface l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreable /local l_l_sourceLayerInterface l_l_angle l_l_otherAngle l_l_weaponProperties l_l_scoreable] [
+WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface: func [l_this l_p_sourceLayerInterface l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreable /local l_l_sourceLayerInterface l_l_angle l_l_otherAngle l_l_weaponProperties l_l_scoreable] [
     l_l_sourceLayerInterface: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0 l_l_weaponProperties: 0.0 l_l_scoreable: 0.0
     l_l_sourceLayerInterface: l_p_sourceLayerInterface
     l_l_angle: l_p_angle
     l_l_otherAngle: l_p_otherAngle
     l_l_weaponProperties: l_p_weaponProperties
     l_l_scoreable: l_p_scoreable
-    (jm_setWeaponPropertiesP_1__hO l_this l_l_weaponProperties)
+    (jm_setWeaponPropertiesP_1__hO__xWeaponProperties l_this l_l_weaponProperties)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -135,11 +135,11 @@ WeaponLayer__m_init_5__pOIIOO: func [l_this l_p_sourceLayerInterface l_p_angle l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setOwnerLayerInterface_1__hO l_this l_l_sourceLayerInterface)
+    (jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer l_this l_l_sourceLayerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_init_1__hO (WeaponLayer__uget_collidableWeaponBehavior l_this) l_l_sourceLayerInterface)
+    (jm_init_1__hO__xAllBinaryLayer (WeaponLayer__uget_collidableWeaponBehavior l_this) l_l_sourceLayerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -159,7 +159,7 @@ WeaponLayer__m_init_5__pOIIOO: func [l_this l_p_sourceLayerInterface l_p_angle l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_init_3__hUII (WeaponLayer__uget_movement l_this) (jm_getSpeed_0 l_l_weaponProperties) l_l_angle l_l_otherAngle)
+    (jm_init_3__hUII__xBasicDecimal_int_int (WeaponLayer__uget_movement l_this) (jm_getSpeed_0 l_l_weaponProperties) l_l_angle l_l_otherAngle)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -178,7 +178,7 @@ WeaponLayer__m_setGroupInterfaces_0: func [l_this /local l_l_basicGroupFactory] 
             return 0.0
         ]
     ] [
-        (jm_setGroupInterface_1__hU l_this (jm_getGroupInterface_0 (WeaponLayer__uget_sourceLayerInterface l_this)))
+        (jm_setGroupInterface_1__hU__xGroupA l_this (jm_getGroupInterface_0 (WeaponLayer__uget_sourceLayerInterface l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -186,7 +186,7 @@ WeaponLayer__m_setGroupInterfaces_0: func [l_this /local l_l_basicGroupFactory] 
     return 0.0
     0.0
 ]
-WeaponLayer__m_processTick_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_indexedAnimationInterface l_l_currentFrame l_l_collidableWeaponBehavior] [
+WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_indexedAnimationInterface l_l_currentFrame l_l_collidableWeaponBehavior] [
     l_l_allBinaryLayerManager: 0.0 l_l_indexedAnimationInterface: 0.0 l_l_currentFrame: 0.0 l_l_collidableWeaponBehavior: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     if ((either (all [((jm_isExhausted_0 l_this) <> 0.0) ((jnot (jm_isDestroyed_0 l_this)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
@@ -319,7 +319,7 @@ WeaponLayer__m_getInitDamage_0: func [l_this] [
     return 0.0
     0.0
 ]
-WeaponLayer__m_setAnimationInterface_1__pO: func [l_this l_p_animationInterface /local l_l_animationInterface] [
+WeaponLayer__m_setAnimationInterface_1__pO__xAnimation: func [l_this l_p_animationInterface /local l_l_animationInterface] [
     l_l_animationInterface: 0.0
     l_l_animationInterface: l_p_animationInterface
     (WeaponLayer__uset_animationInterface l_this l_l_animationInterface)
@@ -336,7 +336,7 @@ WeaponLayer__m_getInitAnimationInterfaceP_0: func [l_this] [
     return 0.0
     0.0
 ]
-WeaponLayer__m_setInitAnimationInterfaceP_1__pO: func [l_this l_p_initAnimationInterface /local l_l_initAnimationInterface] [
+WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation: func [l_this l_p_initAnimationInterface /local l_l_initAnimationInterface] [
     l_l_initAnimationInterface: 0.0
     l_l_initAnimationInterface: l_p_initAnimationInterface
     (WeaponLayer__uset_initAnimationInterface l_this l_l_initAnimationInterface)
@@ -353,35 +353,35 @@ WeaponLayer__m_getOwnerLayerInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-WeaponLayer__m_setOwnerLayerInterface_1__pO: func [l_this l_p_sourceLayerInterface /local l_l_sourceLayerInterface] [
+WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer: func [l_this l_p_sourceLayerInterface /local l_l_sourceLayerInterface] [
     l_l_sourceLayerInterface: 0.0
     l_l_sourceLayerInterface: l_p_sourceLayerInterface
     (WeaponLayer__uset_sourceLayerInterface l_this l_l_sourceLayerInterface)
     return 0.0
     0.0
 ]
-WeaponLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition] [
+WeaponLayer__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition] [
     l_l_graphics: 0.0 l_l_viewPosition: 0.0
     l_l_graphics: l_p_graphics
     l_l_viewPosition: (jm_getViewPosition_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paintXY_3__hOII (WeaponLayer__uget_animationInterface l_this) l_l_graphics (ji ((jm_getX_0 l_l_viewPosition) - (jm_getHalfWidth_0 l_this))) (ji ((jm_getY_0 l_l_viewPosition) - (jm_getHalfHeight_0 l_this))))
+    (jm_paintXY_3__hOII__xGraphics_int_int (WeaponLayer__uget_animationInterface l_this) l_l_graphics (ji ((jm_getX_0 l_l_viewPosition) - (jm_getHalfWidth_0 l_this))) (ji ((jm_getY_0 l_l_viewPosition) - (jm_getHalfHeight_0 l_this))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-WeaponLayer__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition] [
+WeaponLayer__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition] [
     l_l_graphics: 0.0 l_l_viewPosition: 0.0
     l_l_graphics: l_p_graphics
     l_l_viewPosition: (jm_getViewPosition_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paintThreedXYZ_4__hOIII (WeaponLayer__uget_animationInterface l_this) l_l_graphics (ji ((jm_getX_0 l_l_viewPosition) - (jm_getHalfWidth_0 l_this))) (ji ((jm_getY_0 l_l_viewPosition) - (jm_getHalfHeight_0 l_this))) (ji ((jm_getZ_0 l_l_viewPosition) - (jm_getHalfDepth_0 l_this))))
+    (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (WeaponLayer__uget_animationInterface l_this) l_l_graphics (ji ((jm_getX_0 l_l_viewPosition) - (jm_getHalfWidth_0 l_this))) (ji ((jm_getY_0 l_l_viewPosition) - (jm_getHalfHeight_0 l_this))) (ji ((jm_getZ_0 l_l_viewPosition) - (jm_getHalfDepth_0 l_this))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -393,7 +393,7 @@ WeaponLayer__m_getMovement_0: func [l_this] [
     return 0.0
     0.0
 ]
-WeaponLayer__m_setMovement_1__pO: func [l_this l_p_movement /local l_l_movement] [
+WeaponLayer__m_setMovement_1__pO__xMovement: func [l_this l_p_movement /local l_l_movement] [
     l_l_movement: 0.0
     l_l_movement: l_p_movement
     (WeaponLayer__uset_movement l_this l_l_movement)
@@ -416,7 +416,7 @@ WeaponLayer__m_getMultiPlayerType_0: func [l_this] [
     return 0.0
     0.0
 ]
-WeaponLayer__m_setWeaponPropertiesP_1__pO: func [l_this l_p_weaponProperties /local l_l_weaponProperties] [
+WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties: func [l_this l_p_weaponProperties /local l_l_weaponProperties] [
     l_l_weaponProperties: 0.0
     l_l_weaponProperties: l_p_weaponProperties
     (WeaponLayer__uset_weaponProperties l_this l_l_weaponProperties)
@@ -433,10 +433,10 @@ WeaponLayer__m_implmentsTickableInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-WeaponLayer__m_set_1__pO: func [l_this l_p_gl /local l_l_gl] [
+WeaponLayer__m_set_1__pO__xGL: func [l_this l_p_gl /local l_l_gl] [
     l_l_gl: 0.0
     l_l_gl: l_p_gl
-    (jm_set_1__hO (WeaponLayer__uget_initAnimationInterface l_this) l_l_gl)
+    (jm_set_1__hO__xGL (WeaponLayer__uget_initAnimationInterface l_this) l_l_gl)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -55,7 +55,7 @@ AbFileInputStream__s_createFromAbFile_1__pO: func [l_p_file /local l_l_file] [
     l_l_file: 0.0
     (AbFileInputStream__clinit)
     l_l_file: l_p_file
-    return (AbFileInputStream__new_1 (jm_getPath_0 (AbFileNativeUtil__s_get_1__hO l_l_file)))
+    return (AbFileInputStream__new_1 (jm_getPath_0 (AbFileNativeUtil__s_get_1__hO__xAbFile l_l_file)))
     return 0.0
     0.0
 ]

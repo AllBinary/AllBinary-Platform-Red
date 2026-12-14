@@ -147,7 +147,7 @@ WeaponProperties__init_5: func [l_this l_p_reloadTime l_p_targetingTime l_p_spee
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setSpeed_1__hO l_this (BasicDecimal__new_1 l_l_speed))
+    (jm_setSpeed_1__hO__xBasicDecimal l_this (BasicDecimal__new_1 l_l_speed))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -209,7 +209,7 @@ WeaponProperties__m_getSpeed_0: func [l_this] [
     return 0.0
     0.0
 ]
-WeaponProperties__m_setSpeed_1__pO: func [l_this l_p_speed /local l_l_speed] [
+WeaponProperties__m_setSpeed_1__pO__xBasicDecimal: func [l_this l_p_speed /local l_l_speed] [
     l_l_speed: 0.0
     l_l_speed: l_p_speed
     (WeaponProperties__uset_speed l_this l_l_speed)

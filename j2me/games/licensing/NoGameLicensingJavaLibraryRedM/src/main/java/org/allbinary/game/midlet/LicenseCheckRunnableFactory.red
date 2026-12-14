@@ -48,7 +48,7 @@ LicenseCheckRunnableFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-LicenseCheckRunnableFactory__m_getInstance_1__pO: func [l_this l_p_specialDemoGameMidlet /local l_l_specialDemoGameMidlet] [
+LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet: func [l_this l_p_specialDemoGameMidlet /local l_l_specialDemoGameMidlet] [
     l_l_specialDemoGameMidlet: 0.0
     l_l_specialDemoGameMidlet: l_p_specialDemoGameMidlet
     return (NullABRunnable__s_getInstance_0)

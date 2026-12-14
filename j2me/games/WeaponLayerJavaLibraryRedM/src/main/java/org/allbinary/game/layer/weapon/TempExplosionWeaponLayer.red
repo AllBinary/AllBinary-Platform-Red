@@ -52,7 +52,7 @@ TempExplosionWeaponLayer__new_6: func [l_p_name l_p_movement l_p_animationInterf
     return l_this
     0.0
 ]
-TempExplosionWeaponLayer__m_processTick_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
+TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
     l_l_allBinaryLayerManager: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     if ((jm_isTime_1__hL (TempExplosionWeaponLayer__uget_timeDelayHelper l_this) (jgetf_startTime (GameTickTimeDelayHelperFactory__s_getInstance_0))) <> 0.0) [
@@ -65,7 +65,7 @@ TempExplosionWeaponLayer__m_processTick_1__pO: func [l_this l_p_allBinaryLayerMa
             return 0.0
         ]
     ]
-    (SimpleWeaponLayer__m_processTick_1__hO l_this l_l_allBinaryLayerManager)
+    (SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager l_this l_l_allBinaryLayerManager)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

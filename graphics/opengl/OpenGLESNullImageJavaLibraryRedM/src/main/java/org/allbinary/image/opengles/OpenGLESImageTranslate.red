@@ -67,20 +67,20 @@ OpenGLESImageTranslate__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-OpenGLESImageTranslate__m_translate_4__pOODD: func [l_this l_p_gl l_p_openGLESImage l_p_x l_p_y /local l_l_gl l_l_openGLESImage l_l_x l_l_y] [
+OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float: func [l_this l_p_gl l_p_openGLESImage l_p_x l_p_y /local l_l_gl l_l_openGLESImage l_l_x l_l_y] [
     l_l_gl: 0.0 l_l_openGLESImage: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_gl: l_p_gl
     l_l_openGLESImage: l_p_openGLESImage
     l_l_x: l_p_x
     l_l_y: l_p_y
-    (jm_translate_3__hODD (jgetf_imageProcessor l_l_openGLESImage) l_l_gl l_l_x l_l_y)
+    (jm_translate_3__hODD__xGL10_float_float (jgetf_imageProcessor l_l_openGLESImage) l_l_gl l_l_x l_l_y)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-OpenGLESImageTranslate__m_translate2_2__pOO: func [l_this l_p_gl l_p_openGLESImage /local l_l_gl l_l_openGLESImage] [
+OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage: func [l_this l_p_gl l_p_openGLESImage /local l_l_gl l_l_openGLESImage] [
     l_l_gl: 0.0 l_l_openGLESImage: 0.0
     l_l_gl: l_p_gl
     l_l_openGLESImage: l_p_openGLESImage

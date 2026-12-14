@@ -70,7 +70,7 @@ BasicGeographicMapExtractedPathsCacheFactory__m_init_2__pII: func [l_this l_p_ma
             if (not ((either (l_l_index >= (BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths l_this)) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
-            (jm_add_1__hO (BasicGeographicMapExtractedPathsCacheFactory__uget_list l_this) (BasicArrayListS__new_1 l_l_maxPaths))
+            (jm_add_1__hO__xBasicArrayListS (BasicGeographicMapExtractedPathsCacheFactory__uget_list l_this) (BasicArrayListS__new_1 l_l_maxPaths))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -93,7 +93,7 @@ BasicGeographicMapExtractedPathsCacheFactory__m_getPaths_0: func [l_this] [
     return 0.0
     0.0
 ]
-BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO: func [l_this l_p_list /local l_l_list l_l_index l_jfirst_N67035] [
+BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list l_l_index l_jfirst_N67035] [
     l_l_list: 0.0 l_l_index: 0.0 l_jfirst_N67035: 0.0
     l_l_list: l_p_list
     l_l_index: (ji ((jm_size_0 l_l_list) - 1.0))
@@ -106,7 +106,7 @@ BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO: func [l_this l_p_
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_release_1__hO (BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0) (jm_get_1__hI l_l_list l_l_index))
+        (jm_release_1__hO__xBasicArrayList (BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0) (jm_get_1__hI l_l_list l_l_index))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -118,7 +118,7 @@ BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO: func [l_this l_p_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_add_1__hO (BasicGeographicMapExtractedPathsCacheFactory__uget_list l_this) l_l_list)
+    (jm_add_1__hO__xBasicArrayList (BasicGeographicMapExtractedPathsCacheFactory__uget_list l_this) l_l_list)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

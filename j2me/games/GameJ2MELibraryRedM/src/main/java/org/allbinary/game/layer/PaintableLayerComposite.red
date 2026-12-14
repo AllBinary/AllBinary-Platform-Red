@@ -53,7 +53,7 @@ PaintableLayerComposite__new_1: func [l_p_paintableArray /local l_this] [
     return l_this
     0.0
 ]
-PaintableLayerComposite__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_index l_jfirst_N67620] [
+PaintableLayerComposite__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_index l_jfirst_N67620] [
     l_l_graphics: 0.0 l_l_index: 0.0 l_jfirst_N67620: 0.0
     l_l_graphics: l_p_graphics
     l_l_index: (jr_alen (PaintableLayerComposite__uget_paintableArray l_this))
@@ -63,7 +63,7 @@ PaintableLayerComposite__m_paint_1__pO: func [l_this l_p_graphics /local l_l_gra
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_paint_1__hO (jr_aget (PaintableLayerComposite__uget_paintableArray l_this) l_l_index) l_l_graphics)
+        (jm_paint_1__hO__xGraphics (jr_aget (PaintableLayerComposite__uget_paintableArray l_this) l_l_index) l_l_graphics)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -74,7 +74,7 @@ PaintableLayerComposite__m_paint_1__pO: func [l_this l_p_graphics /local l_l_gra
     return 0.0
     0.0
 ]
-PaintableLayerComposite__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_paintableInterface l_l_index l_jfirst_N67830] [
+PaintableLayerComposite__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_paintableInterface l_l_index l_jfirst_N67830] [
     l_l_graphics: 0.0 l_l_paintableInterface: 0.0 l_l_index: 0.0 l_jfirst_N67830: 0.0
     l_l_graphics: l_p_graphics
     l_l_paintableInterface: 0.0
@@ -89,7 +89,7 @@ PaintableLayerComposite__m_paintThreed_1__pO: func [l_this l_p_graphics /local l
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_paintThreed_1__hO l_l_paintableInterface l_l_graphics)
+        (jm_paintThreed_1__hO__xGraphics l_l_paintableInterface l_l_graphics)
         if (not (jexc == 0.0)) [
             break
         ]

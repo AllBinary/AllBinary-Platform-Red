@@ -71,14 +71,14 @@ ImageCache__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-ImageCache__m_addListener_1__pO: func [l_this l_p_renderer /local l_l_renderer] [
+ImageCache__m_addListener_1__pO__xAny: func [l_this l_p_renderer /local l_l_renderer] [
     l_l_renderer: 0.0
     l_l_renderer: l_p_renderer
     return 0.0
     0.0
 ]
-ImageCache__m_getIndex_1__pO: func [l_this l_p_key /local l_l_key l_l_gdResources l_l_resourceStringArray l_l_size l_l_index l_jfirst_N75331] [
-    l_l_key: 0.0 l_l_gdResources: 0.0 l_l_resourceStringArray: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N75331: 0.0
+ImageCache__m_getIndex_1__pO__xAny: func [l_this l_p_key /local l_l_key l_l_gdResources l_l_resourceStringArray l_l_size l_l_index l_jfirst_N75556] [
+    l_l_key: 0.0 l_l_gdResources: 0.0 l_l_resourceStringArray: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N75556: 0.0
     l_l_key: l_p_key
     l_l_gdResources: (GDResources__s_getInstance_0)
     if (not (jexc == 0.0)) [
@@ -87,12 +87,12 @@ ImageCache__m_getIndex_1__pO: func [l_this l_p_key /local l_l_key l_l_gdResource
     l_l_resourceStringArray: (jgetf_resourceStringArray l_l_gdResources)
     l_l_size: (jr_alen l_l_resourceStringArray)
     l_l_index: 0.0
-    l_jfirst_N75331: 1.0
+    l_jfirst_N75556: 1.0
     forever [
-        if (not (l_jfirst_N75331 <> 0.0)) [
+        if (not (l_jfirst_N75556 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N75331: 0.0
+        l_jfirst_N75556: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -103,7 +103,7 @@ ImageCache__m_getIndex_1__pO: func [l_this l_p_key /local l_l_key l_l_gdResource
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_putF_3__hSOS (ImageCache__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_1d069fa4ad133694"))) (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_key))) l_this (jgetf_RUN (ImageCache__uget_commonStrings l_this)))
+    (jm_putF_3__hSOS (ImageCache__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_1d069fa4ad133694"))) (jm_toString_1__hO__xAny (StringUtil__s_getInstance_0) l_l_key))) l_this (jgetf_RUN (ImageCache__uget_commonStrings l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -154,7 +154,7 @@ ImageCache__m_get_3__pSII: func [l_this l_p_caller l_p_width l_p_height /local l
                 ]
                 (ImageCache__uset_nextIndex l_this (ji ((ImageCache__uget_nextIndex l_this) + 1.0)))
             ]
-            (jm_add_1__hO (jr_aget (ImageCache__uget_listOfList l_this) l_l_foundIndex) l_l_image)
+            (jm_add_1__hO__xImage (jr_aget (ImageCache__uget_listOfList l_this) l_l_foundIndex) l_l_image)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -164,10 +164,10 @@ ImageCache__m_get_3__pSII: func [l_this l_p_caller l_p_width l_p_height /local l
     return 0.0
     0.0
 ]
-ImageCache__m_getWithKey_1__pO: func [l_this l_p_key /local l_l_key l_l_image l_l_resourceUtil l_l_resourceInputStream l_l_e] [
+ImageCache__m_getWithKey_1__pO__xAny: func [l_this l_p_key /local l_l_key l_l_image l_l_resourceUtil l_l_resourceInputStream l_l_e] [
     l_l_key: 0.0 l_l_image: 0.0 l_l_resourceUtil: 0.0 l_l_resourceInputStream: 0.0 l_l_e: 0.0
     l_l_key: l_p_key
-    l_l_image: (jm_getImage_1__hO l_this l_l_key)
+    l_l_image: (jm_getImage_1__hO__xAny l_this l_l_key)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -176,18 +176,18 @@ ImageCache__m_getWithKey_1__pO: func [l_this l_p_key /local l_l_key l_l_image l_
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        l_l_resourceInputStream: (jm_getResourceAsStream_1__hO l_l_resourceUtil l_l_key)
+        l_l_resourceInputStream: (jm_getResourceAsStream_1__hO__xString l_l_resourceUtil l_l_key)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
         if ((either (l_l_resourceInputStream == 0.0) [1.0] [0.0]) <> 0.0) [
-            (jthrow (RuntimeException__new_1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_04e16b5a80285ce1"))) (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_key)))))
+            (jthrow (RuntimeException__new_1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_04e16b5a80285ce1"))) (jm_toString_1__hO__xAny (StringUtil__s_getInstance_0) l_l_key)))))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ]
         forever [
-            l_l_image: (jm_createImageFromInputStream_2__hOO l_this l_l_key l_l_resourceInputStream)
+            l_l_image: (jm_createImageFromInputStream_2__hOO__xAny_InputStream l_this l_l_key l_l_resourceInputStream)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -200,7 +200,7 @@ ImageCache__m_getWithKey_1__pO: func [l_this l_p_key /local l_l_key l_l_image l_
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            (jm_putF_3__hSOS (ImageCache__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_4ee0cde53ce6d175"))) (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_resourceInputStream))) l_this (jgetf_GET (ImageCache__uget_commonStrings l_this)))
+            (jm_putF_3__hSOS (ImageCache__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_4ee0cde53ce6d175"))) (jm_toString_1__hO__xInputStream (StringUtil__s_getInstance_0) l_l_resourceInputStream))) l_this (jgetf_GET (ImageCache__uget_commonStrings l_this)))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -220,7 +220,7 @@ ImageCache__m_getWithKey_1__pO: func [l_this l_p_key /local l_l_key l_l_image l_
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            l_l_image: (jm_createImageFromInputStream_2__hOO l_this l_l_key l_l_resourceInputStream)
+            l_l_image: (jm_createImageFromInputStream_2__hOO__xAny_InputStream l_this l_l_key l_l_resourceInputStream)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -235,7 +235,7 @@ ImageCache__m_getWithKey_1__pO: func [l_this l_p_key /local l_l_key l_l_image l_
                 return 0.0
             ]
         ]
-        (jm_put_2__hOO (ImageCache__uget_hashtable l_this) l_l_key l_l_image)
+        (jm_put_2__hOO__xAny_Image (ImageCache__uget_hashtable l_this) l_l_key l_l_image)
         if (not (jexc == 0.0)) [
             return 0.0
         ]

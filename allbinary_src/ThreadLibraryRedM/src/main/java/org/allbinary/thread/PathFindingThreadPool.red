@@ -72,33 +72,33 @@ PathFindingThreadPool__new_3: func [l_p_poolName l_p_numThreads l_p_priority /lo
     return l_this
     0.0
 ]
-PathFindingThreadPool__m_runTaskWithPriority_1__pO: func [l_this l_p_task /local l_l_task] [
+PathFindingThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable: func [l_this l_p_task /local l_l_task] [
     l_l_task: 0.0
     l_l_task: l_p_task
-    (ThreadPool__m_runTaskWithPriority_1__hO l_this l_l_task)
+    (ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable l_this l_l_task)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-PathFindingThreadPool__m_runTask_1__pO: func [l_this l_p_task /local l_l_task] [
+PathFindingThreadPool__m_runTask_1__pO__xRunnable: func [l_this l_p_task /local l_l_task] [
     l_l_task: 0.0
     l_l_task: l_p_task
-    (ThreadPool__m_runTask_1__hO l_this l_l_task)
+    (ThreadPool__m_runTask_1__hO__xRunnable l_this l_l_task)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-PathFindingThreadPool__m_startTask_1__pO: func [l_this l_p_task /local l_l_task] [
+PathFindingThreadPool__m_startTask_1__pO__xRunnable: func [l_this l_p_task /local l_l_task] [
     l_l_task: 0.0
     l_l_task: l_p_task
     return 0.0
     0.0
 ]
-PathFindingThreadPool__m_completedTask_1__pO: func [l_this l_p_task /local l_l_task] [
+PathFindingThreadPool__m_completedTask_1__pO__xRunnable: func [l_this l_p_task /local l_l_task] [
     l_l_task: 0.0
     l_l_task: l_p_task
     return 0.0

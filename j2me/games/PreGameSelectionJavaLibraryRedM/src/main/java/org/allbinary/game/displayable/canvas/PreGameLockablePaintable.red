@@ -58,14 +58,14 @@ PreGameLockablePaintable__new_2: func [l_p_paintableForm l_p_lockedIndex /local 
     return l_this
     0.0
 ]
-PreGameLockablePaintable__m_paint_4__pOIII: func [l_this l_p_graphics l_p_currentIndex l_p_x l_p_y /local l_l_graphics l_l_currentIndex l_l_x l_l_y] [
+PreGameLockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int: func [l_this l_p_graphics l_p_currentIndex l_p_x l_p_y /local l_l_graphics l_l_currentIndex l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_currentIndex: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_currentIndex: l_p_currentIndex
     l_l_x: l_p_x
     l_l_y: l_p_y
     if ((either (all [((jm_isLocked_0 (LockedUtil__s_getInstance_0)) <> 0.0) ((either ((jm_getSelectedIndex_0 (jm_getPaintableForm_0 l_this)) >= (jm_getLockedIndex_0 l_this)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-        (jm_paintXY_3__hOII (jm_getAnimation_0 l_this) l_l_graphics (ji ((jm_getDx_0 (jm_getPaintableForm_0 l_this)) - (PreGameLockablePaintable__uget_halfWidth l_this))) (ji ((jm_getDy_0 (jm_getPaintableForm_0 l_this)) + 34.0)))
+        (jm_paintXY_3__hOII__xGraphics_int_int (jm_getAnimation_0 l_this) l_l_graphics (ji ((jm_getDx_0 (jm_getPaintableForm_0 l_this)) - (PreGameLockablePaintable__uget_halfWidth l_this))) (ji ((jm_getDy_0 (jm_getPaintableForm_0 l_this)) + 34.0)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]

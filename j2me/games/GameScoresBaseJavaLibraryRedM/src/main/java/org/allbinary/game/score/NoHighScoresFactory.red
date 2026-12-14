@@ -77,7 +77,7 @@ NoHighScoresFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-NoHighScoresFactory__m_fetchHighScores_2__pOO: func [l_this l_p_gameInfo l_p_highScoresResultsListener /local l_l_gameInfo l_l_highScoresResultsListener] [
+NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener: func [l_this l_p_gameInfo l_p_highScoresResultsListener /local l_l_gameInfo l_l_highScoresResultsListener] [
     l_l_gameInfo: 0.0 l_l_highScoresResultsListener: 0.0
     l_l_gameInfo: l_p_gameInfo
     l_l_highScoresResultsListener: l_p_highScoresResultsListener

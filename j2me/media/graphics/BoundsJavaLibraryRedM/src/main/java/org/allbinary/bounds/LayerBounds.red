@@ -62,13 +62,13 @@ LayerBounds__m_getRectangleP_0: func [l_this] [
     return 0.0
     0.0
 ]
-LayerBounds__m_visit_1__pO: func [l_this l_p_boundsVisitorInterface /local l_l_boundsVisitorInterface] [
+LayerBounds__m_visit_1__pO__xBoundsVisitorInterface: func [l_this l_p_boundsVisitorInterface /local l_l_boundsVisitorInterface] [
     l_l_boundsVisitorInterface: 0.0
     l_l_boundsVisitorInterface: l_p_boundsVisitorInterface
     return 0.0
     0.0
 ]
-LayerBounds__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
@@ -78,7 +78,7 @@ LayerBounds__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObjec
     return 0.0
     0.0
 ]
-LayerBounds__m_onBoundsChangeEvent_1__pO: func [l_this l_p_boundsChangeEvent /local l_l_boundsChangeEvent] [
+LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent: func [l_this l_p_boundsChangeEvent /local l_l_boundsChangeEvent] [
     l_l_boundsChangeEvent: 0.0
     l_l_boundsChangeEvent: l_p_boundsChangeEvent
     (LayerBounds__uset_rectangle l_this (jm_getRectangle_0 l_l_boundsChangeEvent))

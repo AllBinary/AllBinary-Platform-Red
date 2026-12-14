@@ -88,7 +88,7 @@ VectorInfo__m_getPoints_0: func [l_this] [
     return 0.0
     0.0
 ]
-VectorInfo__m_setPoints_1__pA: func [l_this l_p_points /local l_l_points] [
+VectorInfo__m_setPoints_1__pA__xintAA: func [l_this l_p_points /local l_l_points] [
     l_l_points: 0.0
     l_l_points: l_p_points
     (VectorInfo__uset_points l_this l_l_points)

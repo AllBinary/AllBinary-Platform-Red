@@ -44,11 +44,11 @@ Line__init_2: func [l_this l_p_p1 l_p_p2 /local l_l_p1 l_l_p2] [
         return 0.0
     ]
     (Line__uset_p2 l_this (Line__uget_p1 l_this))
-    (jm_setP1_1__hO l_this l_l_p1)
+    (jm_setP1_1__hO__xGPoint l_this l_l_p1)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setP2_1__hO l_this l_l_p2)
+    (jm_setP2_1__hO__xGPoint l_this l_l_p2)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -103,7 +103,7 @@ Line__m_getP2_0: func [l_this] [
     return 0.0
     0.0
 ]
-Line__m_setP1_1__pO: func [l_this l_p_p1 /local l_l_p1] [
+Line__m_setP1_1__pO__xGPoint: func [l_this l_p_p1 /local l_l_p1] [
     l_l_p1: 0.0
     l_l_p1: l_p_p1
     (Line__uset_p1 l_this l_l_p1)
@@ -114,7 +114,7 @@ Line__m_setP1_1__pO: func [l_this l_p_p1 /local l_l_p1] [
     return 0.0
     0.0
 ]
-Line__m_setP2_1__pO: func [l_this l_p_p2 /local l_l_p2] [
+Line__m_setP2_1__pO__xGPoint: func [l_this l_p_p2 /local l_l_p2] [
     l_l_p2: 0.0
     l_l_p2: l_p_p2
     (Line__uset_p2 l_this l_l_p2)

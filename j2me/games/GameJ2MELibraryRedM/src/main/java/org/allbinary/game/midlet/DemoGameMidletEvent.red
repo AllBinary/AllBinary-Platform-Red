@@ -54,17 +54,17 @@ DemoGameMidletEvent__new_2: func [l_p_anyType l_p_demoGameMidletState /local l_t
     return l_this
     0.0
 ]
-DemoGameMidletEvent__m_init_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+DemoGameMidletEvent__m_init_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
-    (jm_setSource_1__hO l_this l_l_anyType)
+    (jm_setSource_1__hO__xAny l_this l_l_anyType)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-DemoGameMidletEvent__m_setDemoGameMidletState_1__pO: func [l_this l_p_demoGameMidletState /local l_l_demoGameMidletState] [
+DemoGameMidletEvent__m_setDemoGameMidletState_1__pO__xDemoGameMidletState: func [l_this l_p_demoGameMidletState /local l_l_demoGameMidletState] [
     l_l_demoGameMidletState: 0.0
     l_l_demoGameMidletState: l_p_demoGameMidletState
     (DemoGameMidletEvent__uset_demoGameMidletState l_this l_l_demoGameMidletState)

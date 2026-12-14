@@ -48,8 +48,8 @@ AllAnimationsEverywhereTileMapPlacementVisitor__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA: func [l_this l_p_lastMap l_p_mapData /local l_l_lastMap l_l_mapData l_l_size l_l_size2 l_l_index l_jfirst_N67621 l_l_index2 l_jfirst_N67629] [
-    l_l_lastMap: 0.0 l_l_mapData: 0.0 l_l_size: 0.0 l_l_size2: 0.0 l_l_index: 0.0 l_jfirst_N67621: 0.0 l_l_index2: 0.0 l_jfirst_N67629: 0.0
+AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA: func [l_this l_p_lastMap l_p_mapData /local l_l_lastMap l_l_mapData l_l_size l_l_size2 l_l_index l_jfirst_N67648 l_l_index2 l_jfirst_N67656] [
+    l_l_lastMap: 0.0 l_l_mapData: 0.0 l_l_size: 0.0 l_l_size2: 0.0 l_l_index: 0.0 l_jfirst_N67648: 0.0 l_l_index2: 0.0 l_jfirst_N67656: 0.0
     l_l_lastMap: l_p_lastMap
     l_l_mapData: l_p_mapData
     l_l_size: (jr_alen l_l_mapData)
@@ -58,22 +58,22 @@ AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA: func [l_this l_p
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N67621: 1.0
+    l_jfirst_N67648: 1.0
     forever [
-        if (not (l_jfirst_N67621 <> 0.0)) [
+        if (not (l_jfirst_N67648 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N67621: 0.0
+        l_jfirst_N67648: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_index2: 0.0
-        l_jfirst_N67629: 1.0
+        l_jfirst_N67656: 1.0
         forever [
-            if (not (l_jfirst_N67629 <> 0.0)) [
+            if (not (l_jfirst_N67656 <> 0.0)) [
                 l_l_index2: (ji (l_l_index2 + 7.0))
             ]
-            l_jfirst_N67629: 0.0
+            l_jfirst_N67656: 0.0
             if (not ((either (l_l_index2 < l_l_size2) [1.0] [0.0]) <> 0.0)) [
                 break
             ]

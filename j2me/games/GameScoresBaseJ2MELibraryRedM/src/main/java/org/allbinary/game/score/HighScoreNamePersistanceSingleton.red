@@ -104,7 +104,7 @@ HighScoreNamePersistanceSingleton__m_clear_0: func [l_this] [
     return 0.0
     0.0
 ]
-HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO: func [l_this l_p_abeClientInformation l_p_gameInfo /local l_l_abeClientInformation l_l_gameInfo l_l_size l_l_index l_jfirst_N72793 l_l_integer] [
+HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo: func [l_this l_p_abeClientInformation l_p_gameInfo /local l_l_abeClientInformation l_l_gameInfo l_l_size l_l_index l_jfirst_N72793 l_l_integer] [
     l_l_abeClientInformation: 0.0 l_l_gameInfo: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N72793: 0.0 l_l_integer: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     l_l_gameInfo: l_p_gameInfo
@@ -126,7 +126,7 @@ HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO: func [l_this l_p_abeClien
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_delete_3__hOOI l_this l_l_abeClientInformation l_l_gameInfo (jm_intValue_0 l_l_integer))
+        (jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int l_this l_l_abeClientInformation l_l_gameInfo (jm_intValue_0 l_l_integer))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -141,14 +141,14 @@ HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO: func [l_this l_p_abeClien
     return 0.0
     0.0
 ]
-HighScoreNamePersistanceSingleton__m_getRecordId_1__pO: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
+HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
     l_l_abeClientInformation: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
-    return (jm_getRecordId_2__hOS (HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil l_this) l_l_abeClientInformation (HighScoreNamePersistanceSingleton__uget_RECORD_ID l_this))
+    return (jm_getRecordId_2__hOS__xAbeClientInformationInterface_String (HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil l_this) l_l_abeClientInformation (HighScoreNamePersistanceSingleton__uget_RECORD_ID l_this))
     return 0.0
     0.0
 ]
-HighScoreNamePersistanceSingleton__m_delete_3__pOOI: func [l_this l_p_abeClientInformation l_p_gameInfo l_p_deleteId /local l_l_abeClientInformation l_l_gameInfo l_l_deleteId l_l_recordStore l_l_e l_jsave_N73241] [
+HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int: func [l_this l_p_abeClientInformation l_p_gameInfo l_p_deleteId /local l_l_abeClientInformation l_l_gameInfo l_l_deleteId l_l_recordStore l_l_e l_jsave_N73241] [
     l_l_abeClientInformation: 0.0 l_l_gameInfo: 0.0 l_l_deleteId: 0.0 l_l_recordStore: 0.0 l_l_e: 0.0 l_jsave_N73241: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     l_l_gameInfo: l_p_gameInfo
@@ -159,7 +159,7 @@ HighScoreNamePersistanceSingleton__m_delete_3__pOOI: func [l_this l_p_abeClientI
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_recordStore: (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO l_this l_l_abeClientInformation) 1.0)
+        l_l_recordStore: (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO__xAbeClientInformationInterface l_this l_l_abeClientInformation) 1.0)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -203,7 +203,7 @@ HighScoreNamePersistanceSingleton__m_getIds_0: func [l_this] [
     return 0.0
     0.0
 ]
-HighScoreNamePersistanceSingleton__m_load_2__pOO: func [l_this l_p_abeClientInformation l_p_gameInfo /local l_l_abeClientInformation l_l_gameInfo l_l_recordStore l_l_LOADING_ID l_l_recordEnum l_l_smallIntegerSingletonFactory l_l_recordAsBytes l_l_byteArrayInputStream l_l_inputStream l_l_id l_l_e l_jsave_N73788] [
+HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo: func [l_this l_p_abeClientInformation l_p_gameInfo /local l_l_abeClientInformation l_l_gameInfo l_l_recordStore l_l_LOADING_ID l_l_recordEnum l_l_smallIntegerSingletonFactory l_l_recordAsBytes l_l_byteArrayInputStream l_l_inputStream l_l_id l_l_e l_jsave_N73788] [
     l_l_abeClientInformation: 0.0 l_l_gameInfo: 0.0 l_l_recordStore: 0.0 l_l_LOADING_ID: 0.0 l_l_recordEnum: 0.0 l_l_smallIntegerSingletonFactory: 0.0 l_l_recordAsBytes: 0.0 l_l_byteArrayInputStream: 0.0 l_l_inputStream: 0.0 l_l_id: 0.0 l_l_e: 0.0 l_jsave_N73788: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     l_l_gameInfo: l_p_gameInfo
@@ -211,7 +211,7 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO: func [l_this l_p_abeClientInfo
     forever [
         if ((either ((HighScoreNamePersistanceSingleton__uget_name l_this) == (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
             l_l_LOADING_ID: (jr_str (jr_lit "jls_4d41178d8c7b5adc"))
-            l_l_recordStore: (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO l_this l_l_abeClientInformation) 1.0)
+            l_l_recordStore: (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO__xAbeClientInformationInterface l_this l_l_abeClientInformation) 1.0)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -235,7 +235,7 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO: func [l_this l_p_abeClientInfo
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                l_l_recordAsBytes: (jm_getRecord_2__hOI (HighScoreNamePersistanceSingleton__uget_tsUtil l_this) l_l_recordStore l_l_id)
+                l_l_recordAsBytes: (jm_getRecord_2__hOI__xRecordStore_int (HighScoreNamePersistanceSingleton__uget_tsUtil l_this) l_l_recordStore l_l_id)
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -256,7 +256,7 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO: func [l_this l_p_abeClientInfo
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                (jm_add_1__hU (HighScoreNamePersistanceSingleton__uget_nameBasicArrayList l_this) (jm_getAt_1__hI l_l_smallIntegerSingletonFactory l_l_id))
+                (jm_add_1__hU__xInteger (HighScoreNamePersistanceSingleton__uget_nameBasicArrayList l_this) (jm_getAt_1__hI l_l_smallIntegerSingletonFactory l_l_id))
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -270,7 +270,7 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO: func [l_this l_p_abeClientInfo
     if (all [(not (jexc == 0.0)) ((jr_catch jcid_Exception) <> 0.0)]) [
         l_l_e: jexc
         jexc: 0.0
-        (jm_save_3__hOOS l_this l_l_abeClientInformation l_l_gameInfo (HighScoreNamePersistanceSingleton__uget_name l_this))
+        (jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String l_this l_l_abeClientInformation l_l_gameInfo (HighScoreNamePersistanceSingleton__uget_name l_this))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -315,7 +315,7 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO: func [l_this l_p_abeClientInfo
     return 0.0
     0.0
 ]
-HighScoreNamePersistanceSingleton__m_save_3__pOOS: func [l_this l_p_abeClientInformation l_p_gameInfo l_p_name /local l_l_abeClientInformation l_l_gameInfo l_l_name l_l_recordStore l_l_byteArrayOutputStream l_l_outputStream l_l_savedGameBytes l_l_e l_jsave_N75197] [
+HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String: func [l_this l_p_abeClientInformation l_p_gameInfo l_p_name /local l_l_abeClientInformation l_l_gameInfo l_l_name l_l_recordStore l_l_byteArrayOutputStream l_l_outputStream l_l_savedGameBytes l_l_e l_jsave_N75197] [
     l_l_abeClientInformation: 0.0 l_l_gameInfo: 0.0 l_l_name: 0.0 l_l_recordStore: 0.0 l_l_byteArrayOutputStream: 0.0 l_l_outputStream: 0.0 l_l_savedGameBytes: 0.0 l_l_e: 0.0 l_jsave_N75197: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     l_l_gameInfo: l_p_gameInfo
@@ -326,7 +326,7 @@ HighScoreNamePersistanceSingleton__m_save_3__pOOS: func [l_this l_p_abeClientInf
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_recordStore: (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO l_this l_l_abeClientInformation) 1.0)
+        l_l_recordStore: (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO__xAbeClientInformationInterface l_this l_l_abeClientInformation) 1.0)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -346,7 +346,7 @@ HighScoreNamePersistanceSingleton__m_save_3__pOOS: func [l_this l_p_abeClientInf
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_addRecord_3__hAII l_l_recordStore l_l_savedGameBytes 0.0 (jr_alen l_l_savedGameBytes))
+        (jm_addRecord_3__hAII__xbyteA_int_int l_l_recordStore l_l_savedGameBytes 0.0 (jr_alen l_l_savedGameBytes))
         if (not (jexc == 0.0)) [
             break
         ]

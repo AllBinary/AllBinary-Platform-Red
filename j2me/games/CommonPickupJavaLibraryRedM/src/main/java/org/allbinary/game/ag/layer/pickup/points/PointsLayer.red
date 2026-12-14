@@ -53,13 +53,13 @@ PointsLayer__new_1: func [l_p_points /local l_this] [
     return l_this
     0.0
 ]
-PointsLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+PointsLayer__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0
     0.0
 ]
-PointsLayer__m_visit_1__pO: func [l_this l_p_scoreableInterface /local l_l_scoreableInterface] [
+PointsLayer__m_visit_1__pO__xScoreableInterface: func [l_this l_p_scoreableInterface /local l_l_scoreableInterface] [
     l_l_scoreableInterface: 0.0
     l_l_scoreableInterface: l_p_scoreableInterface
     (jm_addPoints_1__hI l_l_scoreableInterface (PointsLayer__uget_points l_this))

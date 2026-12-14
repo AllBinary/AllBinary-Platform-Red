@@ -67,52 +67,52 @@ RTSLayer2LogHelper__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-RTSLayer2LogHelper__m_steeringUp_1__pO: func [l_this l_p_pathFindingLayerInterface /local l_l_pathFindingLayerInterface] [
+RTSLayer2LogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface: func [l_this l_p_pathFindingLayerInterface /local l_l_pathFindingLayerInterface] [
     l_l_pathFindingLayerInterface: 0.0
     l_l_pathFindingLayerInterface: l_p_pathFindingLayerInterface
     return 0.0
     0.0
 ]
-RTSLayer2LogHelper__m_steeringFireOrStop_1__pO: func [l_this l_p_pathFindingLayerInterface /local l_l_pathFindingLayerInterface] [
+RTSLayer2LogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface: func [l_this l_p_pathFindingLayerInterface /local l_l_pathFindingLayerInterface] [
     l_l_pathFindingLayerInterface: 0.0
     l_l_pathFindingLayerInterface: l_p_pathFindingLayerInterface
     return 0.0
     0.0
 ]
-RTSLayer2LogHelper__m_buildingAbove_1__pO: func [l_this l_p_pathFindingLayerInterface /local l_l_pathFindingLayerInterface] [
+RTSLayer2LogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface: func [l_this l_p_pathFindingLayerInterface /local l_l_pathFindingLayerInterface] [
     l_l_pathFindingLayerInterface: 0.0
     l_l_pathFindingLayerInterface: l_p_pathFindingLayerInterface
     return 0.0
     0.0
 ]
-RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI: func [l_this l_p_pathFindingLayerInterface l_p_angle /local l_l_pathFindingLayerInterface l_l_angle] [
+RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int: func [l_this l_p_pathFindingLayerInterface l_p_angle /local l_l_pathFindingLayerInterface l_l_angle] [
     l_l_pathFindingLayerInterface: 0.0 l_l_angle: 0.0
     l_l_pathFindingLayerInterface: l_p_pathFindingLayerInterface
     l_l_angle: l_p_angle
     return 0.0
     0.0
 ]
-RTSLayer2LogHelper__m_buildingChaseRight_2__pOI: func [l_this l_p_pathFindingLayerInterface l_p_angle /local l_l_pathFindingLayerInterface l_l_angle] [
+RTSLayer2LogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int: func [l_this l_p_pathFindingLayerInterface l_p_angle /local l_l_pathFindingLayerInterface l_l_angle] [
     l_l_pathFindingLayerInterface: 0.0 l_l_angle: 0.0
     l_l_pathFindingLayerInterface: l_p_pathFindingLayerInterface
     l_l_angle: l_p_angle
     return 0.0
     0.0
 ]
-RTSLayer2LogHelper__m_buildingDown_1__pO: func [l_this l_p_pathFindingLayerInterface /local l_l_pathFindingLayerInterface] [
+RTSLayer2LogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface: func [l_this l_p_pathFindingLayerInterface /local l_l_pathFindingLayerInterface] [
     l_l_pathFindingLayerInterface: 0.0
     l_l_pathFindingLayerInterface: l_p_pathFindingLayerInterface
     return 0.0
     0.0
 ]
-RTSLayer2LogHelper__m_buildingChaseDown_2__pOI: func [l_this l_p_pathFindingLayerInterface l_p_angle /local l_l_pathFindingLayerInterface l_l_angle] [
+RTSLayer2LogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int: func [l_this l_p_pathFindingLayerInterface l_p_angle /local l_l_pathFindingLayerInterface l_l_angle] [
     l_l_pathFindingLayerInterface: 0.0 l_l_angle: 0.0
     l_l_pathFindingLayerInterface: l_p_pathFindingLayerInterface
     l_l_angle: l_p_angle
     return 0.0
     0.0
 ]
-RTSLayer2LogHelper__m_buildingChaseUp_2__pOI: func [l_this l_p_pathFindingLayerInterface l_p_angle /local l_l_pathFindingLayerInterface l_l_angle] [
+RTSLayer2LogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int: func [l_this l_p_pathFindingLayerInterface l_p_angle /local l_l_pathFindingLayerInterface l_l_angle] [
     l_l_pathFindingLayerInterface: 0.0 l_l_angle: 0.0
     l_l_pathFindingLayerInterface: l_p_pathFindingLayerInterface
     l_l_angle: l_p_angle

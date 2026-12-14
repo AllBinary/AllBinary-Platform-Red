@@ -61,7 +61,7 @@ PathFindingNodeCostInfoFactoryBase__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL: func [l_this l_p_geographicMapInterface l_p_comingFromGeographicMapCellPosition l_p_geographicMapCellPosition l_p_costFromStart l_p_costToEnd /local l_l_geographicMapInterface l_l_comingFromGeographicMapCellPosition l_l_geographicMapCellPosition l_l_costFromStart l_l_costToEnd] [
+PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long: func [l_this l_p_geographicMapInterface l_p_comingFromGeographicMapCellPosition l_p_geographicMapCellPosition l_p_costFromStart l_p_costToEnd /local l_l_geographicMapInterface l_l_comingFromGeographicMapCellPosition l_l_geographicMapCellPosition l_l_costFromStart l_l_costToEnd] [
     l_l_geographicMapInterface: 0.0 l_l_comingFromGeographicMapCellPosition: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_costFromStart: 0.0 l_l_costToEnd: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
     l_l_comingFromGeographicMapCellPosition: l_p_comingFromGeographicMapCellPosition
@@ -75,7 +75,7 @@ PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL: func [l_this l_p_geograp
     return 0.0
     0.0
 ]
-PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO: func [l_this l_p_geographicMapInterface l_p_comingFromGeographicMapCellPosition l_p_geographicMapCellPosition /local l_l_geographicMapInterface l_l_comingFromGeographicMapCellPosition l_l_geographicMapCellPosition] [
+PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition: func [l_this l_p_geographicMapInterface l_p_comingFromGeographicMapCellPosition l_p_geographicMapCellPosition /local l_l_geographicMapInterface l_l_comingFromGeographicMapCellPosition l_l_geographicMapCellPosition] [
     l_l_geographicMapInterface: 0.0 l_l_comingFromGeographicMapCellPosition: 0.0 l_l_geographicMapCellPosition: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
     l_l_comingFromGeographicMapCellPosition: l_p_comingFromGeographicMapCellPosition

@@ -48,7 +48,7 @@ OpenGLImageUtilBase__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-OpenGLImageUtilBase__m_paint_3__pOOI: func [l_this l_p_alphaBitmap l_p_originalBitmap l_p_index /local l_l_alphaBitmap l_l_originalBitmap l_l_index] [
+OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int: func [l_this l_p_alphaBitmap l_p_originalBitmap l_p_index /local l_l_alphaBitmap l_l_originalBitmap l_l_index] [
     l_l_alphaBitmap: 0.0 l_l_originalBitmap: 0.0 l_l_index: 0.0
     l_l_alphaBitmap: l_p_alphaBitmap
     l_l_originalBitmap: l_p_originalBitmap
@@ -60,7 +60,7 @@ OpenGLImageUtilBase__m_paint_3__pOOI: func [l_this l_p_alphaBitmap l_p_originalB
     return 0.0
     0.0
 ]
-OpenGLImageUtilBase__m_paint_4__pOOIO: func [l_this l_p_colorBitmap l_p_originalBitmap l_p_alpha l_p_basicColor /local l_l_colorBitmap l_l_originalBitmap l_l_alpha l_l_basicColor] [
+OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor: func [l_this l_p_colorBitmap l_p_originalBitmap l_p_alpha l_p_basicColor /local l_l_colorBitmap l_l_originalBitmap l_l_alpha l_l_basicColor] [
     l_l_colorBitmap: 0.0 l_l_originalBitmap: 0.0 l_l_alpha: 0.0 l_l_basicColor: 0.0
     l_l_colorBitmap: l_p_colorBitmap
     l_l_originalBitmap: l_p_originalBitmap
@@ -83,7 +83,7 @@ OpenGLImageUtilBase__m_createImage_1__pS: func [l_this l_p_name /local l_l_name]
     return 0.0
     0.0
 ]
-OpenGLImageUtilBase__m_createImageFromInputStream_1__pO: func [l_this l_p_inputStream /local l_l_inputStream] [
+OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream: func [l_this l_p_inputStream /local l_l_inputStream] [
     l_l_inputStream: 0.0
     l_l_inputStream: l_p_inputStream
     (jthrow (RuntimeException__new_0))

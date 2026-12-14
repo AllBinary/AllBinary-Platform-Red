@@ -83,11 +83,11 @@ BasicCrypt__new_1: func [l_p_keyAsString /local l_this] [
     return l_this
     0.0
 ]
-BasicCrypt__m_encrypt_1__pA: func [l_this l_p_array /local l_l_array l_l_e] [
+BasicCrypt__m_encrypt_1__pA__xbyteA: func [l_this l_p_array /local l_l_array l_l_e] [
     l_l_array: 0.0 l_l_e: 0.0
     l_l_array: l_p_array
     forever [
-        return (jm_mutilate_1__hA l_this l_l_array)
+        return (jm_mutilate_1__hA__xbyteA l_this l_l_array)
         break
     ]
     if (all [(not (jexc == 0.0)) ((jr_catch jcid_Exception) <> 0.0)]) [
@@ -105,11 +105,11 @@ BasicCrypt__m_encrypt_1__pA: func [l_this l_p_array /local l_l_array l_l_e] [
     return 0.0
     0.0
 ]
-BasicCrypt__m_decrypt_1__pA: func [l_this l_p_array /local l_l_array l_l_e] [
+BasicCrypt__m_decrypt_1__pA__xbyteA: func [l_this l_p_array /local l_l_array l_l_e] [
     l_l_array: 0.0 l_l_e: 0.0
     l_l_array: l_p_array
     forever [
-        return (jm_mutilate_1__hA l_this l_l_array)
+        return (jm_mutilate_1__hA__xbyteA l_this l_l_array)
         break
     ]
     if (all [(not (jexc == 0.0)) ((jr_catch jcid_Exception) <> 0.0)]) [
@@ -127,7 +127,7 @@ BasicCrypt__m_decrypt_1__pA: func [l_this l_p_array /local l_l_array l_l_e] [
     return 0.0
     0.0
 ]
-BasicCrypt__m_mutilate_1__pA: func [l_this l_p_array /local l_l_array l_l_value l_l_index l_jfirst_N67760] [
+BasicCrypt__m_mutilate_1__pA__xbyteA: func [l_this l_p_array /local l_l_array l_l_value l_l_index l_jfirst_N67760] [
     l_l_array: 0.0 l_l_value: 0.0 l_l_index: 0.0 l_jfirst_N67760: 0.0
     l_l_array: l_p_array
     l_l_value: 0.0
@@ -145,7 +145,7 @@ BasicCrypt__m_mutilate_1__pA: func [l_this l_p_array /local l_l_array l_l_value 
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_array: (jm_xor_2__hAI (BasicCrypt__uget_byteUtil l_this) l_l_array l_l_value)
+        l_l_array: (jm_xor_2__hAI__xbyteA_byte (BasicCrypt__uget_byteUtil l_this) l_l_array l_l_value)
         if (not (jexc == 0.0)) [
             break
         ]

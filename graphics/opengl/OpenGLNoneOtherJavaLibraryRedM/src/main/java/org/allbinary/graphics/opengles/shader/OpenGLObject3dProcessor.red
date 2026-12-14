@@ -39,14 +39,14 @@ OpenGLObject3dProcessor__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-OpenGLObject3dProcessor__m_process_2__pOO: func [l_this l_p_gl l_p_object3d /local l_l_gl l_l_object3d] [
+OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any: func [l_this l_p_gl l_p_object3d /local l_l_gl l_l_object3d] [
     l_l_gl: 0.0 l_l_object3d: 0.0
     l_l_gl: l_p_gl
     l_l_object3d: l_p_object3d
     return 0.0
     0.0
 ]
-OpenGLObject3dProcessor__m_process_3__pOOI: func [l_this l_p_gl l_p_object3d l_p_index /local l_l_gl l_l_object3d l_l_index] [
+OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int: func [l_this l_p_gl l_p_object3d l_p_index /local l_l_gl l_l_object3d l_l_index] [
     l_l_gl: 0.0 l_l_object3d: 0.0 l_l_index: 0.0
     l_l_gl: l_p_gl
     l_l_object3d: l_p_object3d

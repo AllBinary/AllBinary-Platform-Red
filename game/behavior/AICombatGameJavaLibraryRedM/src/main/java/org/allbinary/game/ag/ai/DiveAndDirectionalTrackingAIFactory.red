@@ -48,12 +48,12 @@ DiveAndDirectionalTrackingAIFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO: func [l_this l_p_hashtable l_p_ownerLayerInterface l_p_gameInput /local l_l_hashtable l_l_ownerLayerInterface l_l_gameInput l_l_visitorCanBeNull l_l_hashtable2 l_l_artificialIntelligenceInterface] [
+DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput: func [l_this l_p_hashtable l_p_ownerLayerInterface l_p_gameInput /local l_l_hashtable l_l_ownerLayerInterface l_l_gameInput l_l_visitorCanBeNull l_l_hashtable2 l_l_artificialIntelligenceInterface] [
     l_l_hashtable: 0.0 l_l_ownerLayerInterface: 0.0 l_l_gameInput: 0.0 l_l_visitorCanBeNull: 0.0 l_l_hashtable2: 0.0 l_l_artificialIntelligenceInterface: 0.0
     l_l_hashtable: l_p_hashtable
     l_l_ownerLayerInterface: l_p_ownerLayerInterface
     l_l_gameInput: l_p_gameInput
-    l_l_visitorCanBeNull: (jm_get_1__hO l_l_hashtable (BasicAI__sget_AI_VISITOR))
+    l_l_visitorCanBeNull: (jm_get_1__hO__xAny l_l_hashtable (BasicAI__sget_AI_VISITOR))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -71,7 +71,7 @@ DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO: func [l_this l_p_has
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_artificialIntelligenceInterface: (jm_getInstance_3__hOOO (BasicRandomAIFactory__new_0) l_l_hashtable2 l_l_ownerLayerInterface l_l_gameInput)
+    l_l_artificialIntelligenceInterface: (jm_getInstance_3__hOOO__xABHashtable_AllBinaryLayer_GameInput (BasicRandomAIFactory__new_0) l_l_hashtable2 l_l_ownerLayerInterface l_l_gameInput)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

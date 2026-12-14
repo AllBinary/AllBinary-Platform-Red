@@ -57,7 +57,7 @@ GameKeyFromMotionGestureEventListener__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-GameKeyFromMotionGestureEventListener__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+GameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
@@ -67,7 +67,7 @@ GameKeyFromMotionGestureEventListener__m_onEvent_1__pO: func [l_this l_p_eventOb
     return 0.0
     0.0
 ]
-GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO: func [l_this l_p_completeMotionGestureInputEvent /local l_l_completeMotionGestureInputEvent l_l_gameKeyCompleteMotionGestureInputEvent l_l_gameKeyEvent l_l_e l_l_commonStrings] [
+GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent: func [l_this l_p_completeMotionGestureInputEvent /local l_l_completeMotionGestureInputEvent l_l_gameKeyCompleteMotionGestureInputEvent l_l_gameKeyEvent l_l_e l_l_commonStrings] [
     l_l_completeMotionGestureInputEvent: 0.0 l_l_gameKeyCompleteMotionGestureInputEvent: 0.0 l_l_gameKeyEvent: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_completeMotionGestureInputEvent: l_p_completeMotionGestureInputEvent
     forever [
@@ -85,7 +85,7 @@ GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO
             ]
             (GameKeyFromMotionGestureEventListener__uset_previousGameKeyEvent l_this l_l_gameKeyEvent)
             if ((either (all [((either (not (l_l_gameKeyEvent == 0.0)) [1.0] [0.0]) <> 0.0) ((either (not (l_l_gameKeyEvent == (GameKeyEvent__sget_NONE))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-                (jm_fireEvent_1__hO (DownGameKeyEventHandler__s_getInstance_0) l_l_gameKeyEvent)
+                (jm_fireEvent_1__hO__xGameKeyEvent (DownGameKeyEventHandler__s_getInstance_0) l_l_gameKeyEvent)
                 if (not (jexc == 0.0)) [
                     break
                 ]

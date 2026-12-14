@@ -57,8 +57,8 @@ CommandTextItemArrayFactory__new_1: func [l_p_visitorInterface /local l_this] [
     return l_this
     0.0
 ]
-CommandTextItemArrayFactory__m_getInstance_3__pOOO: func [l_this l_p_vector l_p_backgroundBasicColor l_p_foregroundBasicColor /local l_l_vector l_l_backgroundBasicColor l_l_foregroundBasicColor l_l_vectorUtil l_l_size l_l_textItem l_l_priorityLimit l_l_displayInfo l_l_isLargeEnoughDisplayForBigMenu l_l_command l_l_index l_jfirst_N73682 l_l_aBoolean l_l_textItemArray l_l_size2 l_jfirst_N74217] [
-    l_l_vector: 0.0 l_l_backgroundBasicColor: 0.0 l_l_foregroundBasicColor: 0.0 l_l_vectorUtil: 0.0 l_l_size: 0.0 l_l_textItem: 0.0 l_l_priorityLimit: 0.0 l_l_displayInfo: 0.0 l_l_isLargeEnoughDisplayForBigMenu: 0.0 l_l_command: 0.0 l_l_index: 0.0 l_jfirst_N73682: 0.0 l_l_aBoolean: 0.0 l_l_textItemArray: 0.0 l_l_size2: 0.0 l_jfirst_N74217: 0.0
+CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor: func [l_this l_p_vector l_p_backgroundBasicColor l_p_foregroundBasicColor /local l_l_vector l_l_backgroundBasicColor l_l_foregroundBasicColor l_l_vectorUtil l_l_size l_l_textItem l_l_priorityLimit l_l_displayInfo l_l_isLargeEnoughDisplayForBigMenu l_l_command l_l_index l_jfirst_N73899 l_l_aBoolean l_l_textItemArray l_l_size2 l_jfirst_N74434] [
+    l_l_vector: 0.0 l_l_backgroundBasicColor: 0.0 l_l_foregroundBasicColor: 0.0 l_l_vectorUtil: 0.0 l_l_size: 0.0 l_l_textItem: 0.0 l_l_priorityLimit: 0.0 l_l_displayInfo: 0.0 l_l_isLargeEnoughDisplayForBigMenu: 0.0 l_l_command: 0.0 l_l_index: 0.0 l_jfirst_N73899: 0.0 l_l_aBoolean: 0.0 l_l_textItemArray: 0.0 l_l_size2: 0.0 l_jfirst_N74434: 0.0
     l_l_vector: l_p_vector
     l_l_backgroundBasicColor: l_p_backgroundBasicColor
     l_l_foregroundBasicColor: l_p_foregroundBasicColor
@@ -66,7 +66,7 @@ CommandTextItemArrayFactory__m_getInstance_3__pOOO: func [l_this l_p_vector l_p_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_size: (jm_getSize_1__hO l_l_vectorUtil l_l_vector)
+    l_l_size: (jm_getSize_1__hO__xAny l_l_vectorUtil l_l_vector)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -89,21 +89,21 @@ CommandTextItemArrayFactory__m_getInstance_3__pOOO: func [l_this l_p_vector l_p_
     ]
     l_l_command: 0.0
     l_l_index: 0.0
-    l_jfirst_N73682: 1.0
+    l_jfirst_N73899: 1.0
     forever [
-        if (not (l_jfirst_N73682 <> 0.0)) [
+        if (not (l_jfirst_N73899 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N73682: 0.0
+        l_jfirst_N73899: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        l_l_command: (jm_elementAt_2__hOI l_l_vectorUtil l_l_vector l_l_index)
+        l_l_command: (jm_elementAt_2__hOI__xAny_int l_l_vectorUtil l_l_vector l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
         if ((either ((jm_getPriority_0 l_l_command) < l_l_priorityLimit) [1.0] [0.0]) <> 0.0) [
-            l_l_aBoolean: (jm_visit_1__hO (CommandTextItemArrayFactory__uget_visitorInterface l_this) l_l_command)
+            l_l_aBoolean: (jm_visit_1__hO__xCommand (CommandTextItemArrayFactory__uget_visitorInterface l_this) l_l_command)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -112,7 +112,7 @@ CommandTextItemArrayFactory__m_getInstance_3__pOOO: func [l_this l_p_vector l_p_
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                (jm_add_1__hO (CommandTextItemArrayFactory__uget_list l_this) l_l_textItem)
+                (jm_add_1__hO__xCommandTextItem (CommandTextItemArrayFactory__uget_list l_this) l_l_textItem)
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -128,12 +128,12 @@ CommandTextItemArrayFactory__m_getInstance_3__pOOO: func [l_this l_p_vector l_p_
     ]
     l_l_size2: (jr_alen l_l_textItemArray)
     l_l_index: 0.0
-    l_jfirst_N74217: 1.0
+    l_jfirst_N74434: 1.0
     forever [
-        if (not (l_jfirst_N74217 <> 0.0)) [
+        if (not (l_jfirst_N74434 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N74217: 0.0
+        l_jfirst_N74434: 0.0
         if (not ((either (l_l_index < l_l_size2) [1.0] [0.0]) <> 0.0)) [
             break
         ]

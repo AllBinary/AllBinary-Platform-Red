@@ -72,8 +72,8 @@ CamelCaseUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-CamelCaseUtil__m_getAsCamelCase_2__pSO: func [l_this l_p_string l_p_stringBuilder /local l_l_string l_l_stringBuilder l_l_stringValidationUtil l_l_list l_l_tokenizer l_l_size l_l_word l_l_i l_jfirst_N68086] [
-    l_l_string: 0.0 l_l_stringBuilder: 0.0 l_l_stringValidationUtil: 0.0 l_l_list: 0.0 l_l_tokenizer: 0.0 l_l_size: 0.0 l_l_word: 0.0 l_l_i: 0.0 l_jfirst_N68086: 0.0
+CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker: func [l_this l_p_string l_p_stringBuilder /local l_l_string l_l_stringBuilder l_l_stringValidationUtil l_l_list l_l_tokenizer l_l_size l_l_word l_l_i l_jfirst_N69269] [
+    l_l_string: 0.0 l_l_stringBuilder: 0.0 l_l_stringValidationUtil: 0.0 l_l_list: 0.0 l_l_tokenizer: 0.0 l_l_size: 0.0 l_l_word: 0.0 l_l_i: 0.0 l_jfirst_N69269: 0.0
     l_l_string: l_p_string
     l_l_stringBuilder: l_p_stringBuilder
     l_l_stringValidationUtil: (StringValidationUtil__s_getInstance_0)
@@ -92,7 +92,7 @@ CamelCaseUtil__m_getAsCamelCase_2__pSO: func [l_this l_p_string l_p_stringBuilde
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_getTokensFromString_2__hSO l_l_tokenizer l_l_string l_l_list)
+    (jm_getTokensFromString_2__hSO__xString_BasicArrayList l_l_tokenizer l_l_string l_l_list)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -102,12 +102,12 @@ CamelCaseUtil__m_getAsCamelCase_2__pSO: func [l_this l_p_string l_p_stringBuilde
     ]
     l_l_word: 0.0
     l_l_i: 0.0
-    l_jfirst_N68086: 1.0
+    l_jfirst_N69269: 1.0
     forever [
-        if (not (l_jfirst_N68086 <> 0.0)) [
+        if (not (l_jfirst_N69269 <> 0.0)) [
             l_l_i: (ji (l_l_i + 1.0))
         ]
-        l_jfirst_N68086: 0.0
+        l_jfirst_N69269: 0.0
         if (not ((either (l_l_i < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]

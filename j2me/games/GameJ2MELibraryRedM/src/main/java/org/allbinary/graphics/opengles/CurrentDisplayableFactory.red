@@ -145,37 +145,37 @@ CurrentDisplayableFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-CurrentDisplayableFactory__m_setMyCanvas_1__pO: func [l_this l_p_displayable /local l_l_displayable] [
+CurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas: func [l_this l_p_displayable /local l_l_displayable] [
     l_l_displayable: 0.0
     l_l_displayable: l_p_displayable
     if ((jisa (jclass (CurrentDisplayableFactory__uget_displayable l_this)) jcid_MyCanvas) <> 0.0) [
-        if ((jm_hasChild_1__hO l_l_displayable (CurrentDisplayableFactory__uget_displayable l_this)) <> 0.0) [
-            (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_2e212364d0b7485d"))) (jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil l_this) l_l_displayable))) l_this (CurrentDisplayableFactory__uget_SET_DISPLAYABLE l_this))
+        if ((jm_hasChild_1__hO__xMyCanvas l_l_displayable (CurrentDisplayableFactory__uget_displayable l_this)) <> 0.0) [
+            (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_2e212364d0b7485d"))) (jm_toString_1__hO__xMyCanvas (CurrentDisplayableFactory__uget_stringUtil l_this) l_l_displayable))) l_this (CurrentDisplayableFactory__uget_SET_DISPLAYABLE l_this))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
             return 0.0
         ]
     ]
-    (jm_setDisplayable_1__hO l_this l_l_displayable)
+    (jm_setDisplayable_1__hO__xMyCanvas l_this l_l_displayable)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CurrentDisplayableFactory__m_setDisplayable_1__pO: func [l_this l_p_displayable /local l_l_displayable] [
+CurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable: func [l_this l_p_displayable /local l_l_displayable] [
     l_l_displayable: 0.0
     l_l_displayable: l_p_displayable
     (CurrentDisplayableFactory__uset_displayable l_this l_l_displayable)
-    (jm_setOpenGlReadydisplayable_1__hO l_this l_l_displayable)
+    (jm_setOpenGlReadydisplayable_1__hO__xDisplayable l_this l_l_displayable)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO: func [l_this l_p_openGlReadydisplayable /local l_l_openGlReadydisplayable] [
+CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable: func [l_this l_p_openGlReadydisplayable /local l_l_openGlReadydisplayable] [
     l_l_openGlReadydisplayable: 0.0
     l_l_openGlReadydisplayable: l_p_openGlReadydisplayable
     (CurrentDisplayableFactory__uset_openGlReadydisplayable l_this l_l_openGlReadydisplayable)
@@ -191,10 +191,10 @@ CurrentDisplayableFactory__m_getOpenGlReadydisplayable_0: func [l_this] [
     return 0.0
     0.0
 ]
-CurrentDisplayableFactory__m_setRunnable_1__pO: func [l_this l_p_runnable /local l_l_runnable] [
+CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable: func [l_this l_p_runnable /local l_l_runnable] [
     l_l_runnable: 0.0
     l_l_runnable: l_p_runnable
-    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE l_this)) (jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil l_this) l_l_runnable))) l_this (CurrentDisplayableFactory__uget_SET_RUNNABLE l_this))
+    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE l_this)) (jm_toString_1__hO__xGameRunnable (CurrentDisplayableFactory__uget_stringUtil l_this) l_l_runnable))) l_this (CurrentDisplayableFactory__uget_SET_RUNNABLE l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -205,7 +205,7 @@ CurrentDisplayableFactory__m_setRunnable_1__pO: func [l_this l_p_runnable /local
             return 0.0
         ]
     ] [
-        (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE l_this)) (jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil l_this) l_l_runnable))) l_this (CurrentDisplayableFactory__uget_SET_RUNNABLE l_this))
+        (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE l_this)) (jm_toString_1__hO__xGameRunnable (CurrentDisplayableFactory__uget_stringUtil l_this) l_l_runnable))) l_this (CurrentDisplayableFactory__uget_SET_RUNNABLE l_this))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -214,11 +214,11 @@ CurrentDisplayableFactory__m_setRunnable_1__pO: func [l_this l_p_runnable /local
     0.0
 ]
 CurrentDisplayableFactory__m_clearRunnable_0: func [l_this] [
-    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE l_this)) (jm_toString_1__hU (CurrentDisplayableFactory__uget_stringUtil l_this) (NullRunnable__s_getInstance_0)))) l_this (CurrentDisplayableFactory__uget_CLEAR_RUNNABLE l_this))
+    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE l_this)) (jm_toString_1__hU__xNullRunnable (CurrentDisplayableFactory__uget_stringUtil l_this) (NullRunnable__s_getInstance_0)))) l_this (CurrentDisplayableFactory__uget_CLEAR_RUNNABLE l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setUsedRunnable_1__hU l_this (NullWaitGameRunnable__s_getInstance_0))
+    (jm_setUsedRunnable_1__hU__xGameRunnable l_this (NullWaitGameRunnable__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -244,11 +244,11 @@ CurrentDisplayableFactory__m_update_0: func [l_this /local l_l_commonSeps l_l_fe
         return 0.0
     ]
     either ((either (all [((SWTUtil__sget_isSWT) <> 0.0) ((jnot (jm_isDefault_1__hU l_l_features (jgetf_OPENGL (OpenGLFeatureFactory__s_getInstance_0)))) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-        (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hU (jm_append_1__hS (jm_append_1__hU l_l_stringMaker (jgetf_SPACE l_l_commonSeps)) (SWTUtil__sget_SWT)) (jgetf_SPACE l_l_commonSeps)) (CurrentDisplayableFactory__uget_RUNNABLE l_this)) (jm_toString_1__hU (CurrentDisplayableFactory__uget_stringUtil l_this) (NullRunnable__s_getInstance_0)))) l_this (jgetf_UPDATE (CurrentDisplayableFactory__uget_commonStrings l_this)))
+        (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hU (jm_append_1__hS (jm_append_1__hU l_l_stringMaker (jgetf_SPACE l_l_commonSeps)) (SWTUtil__sget_SWT)) (jgetf_SPACE l_l_commonSeps)) (CurrentDisplayableFactory__uget_RUNNABLE l_this)) (jm_toString_1__hU__xNullRunnable (CurrentDisplayableFactory__uget_stringUtil l_this) (NullRunnable__s_getInstance_0)))) l_this (jgetf_UPDATE (CurrentDisplayableFactory__uget_commonStrings l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_setUsedRunnable_1__hU l_this (NullWaitGameRunnable__s_getInstance_0))
+        (jm_setUsedRunnable_1__hU__xGameRunnable l_this (NullWaitGameRunnable__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -273,11 +273,11 @@ CurrentDisplayableFactory__m_update_0: func [l_this /local l_l_commonSeps l_l_fe
                     return 0.0
                 ]
             ] [
-                (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS l_l_stringMaker (CurrentDisplayableFactory__uget_RUNNABLE l_this)) (jm_toString_1__hU (CurrentDisplayableFactory__uget_stringUtil l_this) (NullRunnable__s_getInstance_0)))) l_this (jgetf_UPDATE (CurrentDisplayableFactory__uget_commonStrings l_this)))
+                (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS l_l_stringMaker (CurrentDisplayableFactory__uget_RUNNABLE l_this)) (jm_toString_1__hU__xNullRunnable (CurrentDisplayableFactory__uget_stringUtil l_this) (NullRunnable__s_getInstance_0)))) l_this (jgetf_UPDATE (CurrentDisplayableFactory__uget_commonStrings l_this)))
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
-                (jm_setUsedRunnable_1__hU l_this (NullWaitGameRunnable__s_getInstance_0))
+                (jm_setUsedRunnable_1__hU__xGameRunnable l_this (NullWaitGameRunnable__s_getInstance_0))
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
@@ -297,10 +297,10 @@ CurrentDisplayableFactory__m_getUsedRunnable_0: func [l_this] [
     return 0.0
     0.0
 ]
-CurrentDisplayableFactory__m_setUsedRunnable_1__pO: func [l_this l_p_usedRunnable /local l_l_usedRunnable] [
+CurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable: func [l_this l_p_usedRunnable /local l_l_usedRunnable] [
     l_l_usedRunnable: 0.0
     l_l_usedRunnable: l_p_usedRunnable
-    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE l_this)) (jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil l_this) (CurrentDisplayableFactory__uget_runnable l_this))) (jgetf_COLON_SEP (CommonSeps__s_getInstance_0))) (jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil l_this) l_l_usedRunnable))) l_this (CurrentDisplayableFactory__uget_SET_USED_RUNNABLE l_this))
+    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE l_this)) (jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil l_this) (CurrentDisplayableFactory__uget_runnable l_this))) (jgetf_COLON_SEP (CommonSeps__s_getInstance_0))) (jm_toString_1__hO__xGameRunnable (CurrentDisplayableFactory__uget_stringUtil l_this) l_l_usedRunnable))) l_this (CurrentDisplayableFactory__uget_SET_USED_RUNNABLE l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

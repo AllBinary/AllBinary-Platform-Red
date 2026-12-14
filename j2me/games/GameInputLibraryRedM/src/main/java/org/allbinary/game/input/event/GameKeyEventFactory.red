@@ -134,7 +134,7 @@ GameKeyEventFactory__m_init_0: func [l_this /local l_l_nullUtil l_l_size l_l_ind
     return 0.0
     0.0
 ]
-GameKeyEventFactory__m_getInstanceForKey_2__pOI: func [l_this l_p_anyType l_p_key /local l_l_anyType l_l_key l_l_gameKeyEvent] [
+GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int: func [l_this l_p_anyType l_p_key /local l_l_anyType l_l_key l_l_gameKeyEvent] [
     l_l_anyType: 0.0 l_l_key: 0.0 l_l_gameKeyEvent: 0.0
     l_l_anyType: l_p_anyType
     l_l_key: l_p_key
@@ -146,7 +146,7 @@ GameKeyEventFactory__m_getInstanceForKey_2__pOI: func [l_this l_p_anyType l_p_ke
     return 0.0
     0.0
 ]
-GameKeyEventFactory__m_getInstanceForInput_2__pOO: func [l_this l_p_anyType l_p_input /local l_l_anyType l_l_input l_l_gameKeyEvent] [
+GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input: func [l_this l_p_anyType l_p_input /local l_l_anyType l_l_input l_l_gameKeyEvent] [
     l_l_anyType: 0.0 l_l_input: 0.0 l_l_gameKeyEvent: 0.0
     l_l_anyType: l_p_anyType
     l_l_input: l_p_input

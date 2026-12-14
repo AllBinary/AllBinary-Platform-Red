@@ -55,7 +55,7 @@ GameNotificationEvent__init_5: func [l_this l_p_anyType l_p_string l_p_seconds l
         return 0.0
     ]
     (GameNotificationEvent__uset_seconds l_this l_l_seconds)
-    (jm_setBasicColorP_1__hO l_this l_l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor l_this l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -101,7 +101,7 @@ GameNotificationEvent__m_setString_1__pS: func [l_this l_p_string /local l_l_str
     return 0.0
     0.0
 ]
-GameNotificationEvent__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
     (GameNotificationEvent__uset_basicColor l_this l_l_basicColor)

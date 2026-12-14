@@ -81,11 +81,11 @@ SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI: func [l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    return (jm_getOrCreate_1__hA l_this l_l_animationInterfaceArray)
+    return (jm_getOrCreate_1__hA__xIndexedAnimationA l_this l_l_animationInterfaceArray)
     return 0.0
     0.0
 ]
-SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA: func [l_this l_p_animationInterfaceArray /local l_l_animationInterfaceArray] [
+SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA: func [l_this l_p_animationInterfaceArray /local l_l_animationInterfaceArray] [
     l_l_animationInterfaceArray: 0.0
     l_l_animationInterfaceArray: l_p_animationInterfaceArray
     return (SimultaneousCompoundIndexAnimation__new_2 l_l_animationInterfaceArray (jm_getOrCreateInstance_0 (SimultaneousCompoundIndexAnimationInterfaceFactory__uget_animationBehaviorFactory l_this)))
@@ -97,7 +97,7 @@ SimultaneousCompoundIndexAnimationInterfaceFactory__m_getBasicAnimationInterface
     return 0.0
     0.0
 ]
-SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO: func [l_this l_p_scaleProperties /local l_l_scaleProperties] [
+SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties: func [l_this l_p_scaleProperties /local l_l_scaleProperties] [
     l_l_scaleProperties: 0.0
     l_l_scaleProperties: l_p_scaleProperties
     return 0.0

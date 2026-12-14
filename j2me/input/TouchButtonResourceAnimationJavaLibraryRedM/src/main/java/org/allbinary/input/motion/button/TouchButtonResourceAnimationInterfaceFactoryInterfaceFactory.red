@@ -60,14 +60,14 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__new_1: func [l_p_n
 TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI: func [l_this l_p_level /local l_l_level] [
     l_l_level: 0.0
     l_l_level: l_p_level
-    (jm_initImageCache_2__hUI l_this (ImageCacheFactory__s_getInstance_0) l_l_level)
+    (jm_initImageCache_2__hUI__xImageCache_int l_this (ImageCacheFactory__s_getInstance_0) l_l_level)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI: func [l_this l_p_imageCache l_p_level /local l_l_imageCache l_l_level l_l_portion l_l_loadingString l_l_index l_l_progressCanvas l_l_touchButtonBlankResource l_l_touchButtonGenericActionResource l_l_touchButtonStartResource l_l_touchButtonUpResource l_l_touchButtonDownResource l_l_touchButtonTurnLeftResource l_l_touchButtonTurnRightResource l_l_touchButtonStrafeLeftResource l_l_touchButtonStrafeRightResource l_l_touchButtonBlankResourceImage l_l_touchButtonGenericActionResourceImage l_l_touchButtonStartResourceImage l_l_touchButtonUpResourceImage l_l_touchButtonDownResourceImage l_l_touchButtonTurnLeftResourceImage l_l_touchButtonTurnRightResourceImage l_l_touchButtonStrafeLeftResourceImage l_l_touchButtonStrafeRightResourceImage l_l_nullAnimationFactory l_l_imageCompleteUtil l_l_touchButtonStartHintResource] [
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int: func [l_this l_p_imageCache l_p_level /local l_l_imageCache l_l_level l_l_portion l_l_loadingString l_l_index l_l_progressCanvas l_l_touchButtonBlankResource l_l_touchButtonGenericActionResource l_l_touchButtonStartResource l_l_touchButtonUpResource l_l_touchButtonDownResource l_l_touchButtonTurnLeftResource l_l_touchButtonTurnRightResource l_l_touchButtonStrafeLeftResource l_l_touchButtonStrafeRightResource l_l_touchButtonBlankResourceImage l_l_touchButtonGenericActionResourceImage l_l_touchButtonStartResourceImage l_l_touchButtonUpResourceImage l_l_touchButtonDownResourceImage l_l_touchButtonTurnLeftResourceImage l_l_touchButtonTurnRightResourceImage l_l_touchButtonStrafeLeftResourceImage l_l_touchButtonStrafeRightResourceImage l_l_nullAnimationFactory l_l_imageCompleteUtil l_l_touchButtonStartHintResource] [
     l_l_imageCache: 0.0 l_l_level: 0.0 l_l_portion: 0.0 l_l_loadingString: 0.0 l_l_index: 0.0 l_l_progressCanvas: 0.0 l_l_touchButtonBlankResource: 0.0 l_l_touchButtonGenericActionResource: 0.0 l_l_touchButtonStartResource: 0.0 l_l_touchButtonUpResource: 0.0 l_l_touchButtonDownResource: 0.0 l_l_touchButtonTurnLeftResource: 0.0 l_l_touchButtonTurnRightResource: 0.0 l_l_touchButtonStrafeLeftResource: 0.0 l_l_touchButtonStrafeRightResource: 0.0 l_l_touchButtonBlankResourceImage: 0.0 l_l_touchButtonGenericActionResourceImage: 0.0 l_l_touchButtonStartResourceImage: 0.0 l_l_touchButtonUpResourceImage: 0.0 l_l_touchButtonDownResourceImage: 0.0 l_l_touchButtonTurnLeftResourceImage: 0.0 l_l_touchButtonTurnRightResourceImage: 0.0 l_l_touchButtonStrafeLeftResourceImage: 0.0 l_l_touchButtonStrafeRightResourceImage: 0.0 l_l_nullAnimationFactory: 0.0 l_l_imageCompleteUtil: 0.0 l_l_touchButtonStartHintResource: 0.0
     l_l_imageCache: l_p_imageCache
     l_l_level: l_p_level
@@ -182,31 +182,15 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_waitForImage_2__hOS l_l_imageCompleteUtil l_l_touchButtonBlankResourceImage (jgetf_RESOURCE l_l_touchButtonBlankResource))
+    (jm_waitForImage_2__hOS__xImage_String l_l_imageCompleteUtil l_l_touchButtonBlankResourceImage (jgetf_RESOURCE l_l_touchButtonBlankResource))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_add_2__hSU l_this (jgetf_RESOURCE l_l_touchButtonBlankResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU l_l_touchButtonBlankResourceImage (AnimationBehaviorFactory__s_getInstance_0)))
+    (jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory l_this (jgetf_RESOURCE l_l_touchButtonBlankResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory l_l_touchButtonBlankResourceImage (AnimationBehaviorFactory__s_getInstance_0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_add_2__hSO l_this (jgetf_HINT l_l_touchButtonBlankResource) l_l_nullAnimationFactory)
-    if (not (jexc == 0.0)) [
-        return 0.0
-    ]
-    (jm_addPortion_3__hISI l_l_progressCanvas l_l_portion l_l_loadingString (ji ((l_l_index: (ji (l_l_index + 1.0))) - 1.0)))
-    if (not (jexc == 0.0)) [
-        return 0.0
-    ]
-    (jm_waitForImage_2__hOS l_l_imageCompleteUtil l_l_touchButtonGenericActionResourceImage (jgetf_RESOURCE l_l_touchButtonGenericActionResource))
-    if (not (jexc == 0.0)) [
-        return 0.0
-    ]
-    (jm_add_2__hSU l_this (jgetf_RESOURCE l_l_touchButtonGenericActionResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU l_l_touchButtonGenericActionResourceImage (AnimationBehaviorFactory__s_getInstance_0)))
-    if (not (jexc == 0.0)) [
-        return 0.0
-    ]
-    (jm_add_2__hSO l_this (jgetf_HINT l_l_touchButtonGenericActionResource) l_l_nullAnimationFactory)
+    (jm_add_2__hSO__xString_NullAnimationFactory l_this (jgetf_HINT l_l_touchButtonBlankResource) l_l_nullAnimationFactory)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -214,27 +198,15 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_waitForImage_2__hOS l_l_imageCompleteUtil l_l_touchButtonStartResourceImage (jgetf_RESOURCE l_l_touchButtonStartResource))
+    (jm_waitForImage_2__hOS__xImage_String l_l_imageCompleteUtil l_l_touchButtonGenericActionResourceImage (jgetf_RESOURCE l_l_touchButtonGenericActionResource))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_add_2__hSU l_this (jgetf_RESOURCE l_l_touchButtonStartResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU l_l_touchButtonStartResourceImage (AnimationBehaviorFactory__s_getInstance_0)))
+    (jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory l_this (jgetf_RESOURCE l_l_touchButtonGenericActionResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory l_l_touchButtonGenericActionResourceImage (AnimationBehaviorFactory__s_getInstance_0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addPortion_3__hISI l_l_progressCanvas l_l_portion l_l_loadingString (ji ((l_l_index: (ji (l_l_index + 1.0))) - 1.0)))
-    if (not (jexc == 0.0)) [
-        return 0.0
-    ]
-    (jm_waitForImage_2__hOS l_l_imageCompleteUtil l_l_touchButtonUpResourceImage (jgetf_RESOURCE l_l_touchButtonUpResource))
-    if (not (jexc == 0.0)) [
-        return 0.0
-    ]
-    (jm_add_2__hSU l_this (jgetf_RESOURCE l_l_touchButtonUpResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU l_l_touchButtonUpResourceImage (AnimationBehaviorFactory__s_getInstance_0)))
-    if (not (jexc == 0.0)) [
-        return 0.0
-    ]
-    (jm_add_2__hSO l_this (jgetf_HINT l_l_touchButtonUpResource) l_l_nullAnimationFactory)
+    (jm_add_2__hSO__xString_NullAnimationFactory l_this (jgetf_HINT l_l_touchButtonGenericActionResource) l_l_nullAnimationFactory)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -242,15 +214,11 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_waitForImage_2__hOS l_l_imageCompleteUtil l_l_touchButtonDownResourceImage (jgetf_RESOURCE l_l_touchButtonDownResource))
+    (jm_waitForImage_2__hOS__xImage_String l_l_imageCompleteUtil l_l_touchButtonStartResourceImage (jgetf_RESOURCE l_l_touchButtonStartResource))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_add_2__hSU l_this (jgetf_RESOURCE l_l_touchButtonDownResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU l_l_touchButtonDownResourceImage (AnimationBehaviorFactory__s_getInstance_0)))
-    if (not (jexc == 0.0)) [
-        return 0.0
-    ]
-    (jm_add_2__hSO l_this (jgetf_HINT l_l_touchButtonDownResource) l_l_nullAnimationFactory)
+    (jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory l_this (jgetf_RESOURCE l_l_touchButtonStartResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory l_l_touchButtonStartResourceImage (AnimationBehaviorFactory__s_getInstance_0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -258,31 +226,15 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_waitForImage_2__hOS l_l_imageCompleteUtil l_l_touchButtonTurnLeftResourceImage (jgetf_RESOURCE l_l_touchButtonTurnLeftResource))
+    (jm_waitForImage_2__hOS__xImage_String l_l_imageCompleteUtil l_l_touchButtonUpResourceImage (jgetf_RESOURCE l_l_touchButtonUpResource))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_add_2__hSU l_this (jgetf_RESOURCE l_l_touchButtonTurnLeftResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU l_l_touchButtonTurnLeftResourceImage (AnimationBehaviorFactory__s_getInstance_0)))
+    (jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory l_this (jgetf_RESOURCE l_l_touchButtonUpResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory l_l_touchButtonUpResourceImage (AnimationBehaviorFactory__s_getInstance_0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_add_2__hSO l_this (jgetf_HINT l_l_touchButtonTurnLeftResource) l_l_nullAnimationFactory)
-    if (not (jexc == 0.0)) [
-        return 0.0
-    ]
-    (jm_addPortion_3__hISI l_l_progressCanvas l_l_portion l_l_loadingString (ji ((l_l_index: (ji (l_l_index + 1.0))) - 1.0)))
-    if (not (jexc == 0.0)) [
-        return 0.0
-    ]
-    (jm_waitForImage_2__hOS l_l_imageCompleteUtil l_l_touchButtonTurnRightResourceImage (jgetf_RESOURCE l_l_touchButtonTurnRightResource))
-    if (not (jexc == 0.0)) [
-        return 0.0
-    ]
-    (jm_add_2__hSU l_this (jgetf_RESOURCE l_l_touchButtonTurnRightResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU l_l_touchButtonTurnRightResourceImage (AnimationBehaviorFactory__s_getInstance_0)))
-    if (not (jexc == 0.0)) [
-        return 0.0
-    ]
-    (jm_add_2__hSO l_this (jgetf_HINT l_l_touchButtonTurnRightResource) l_l_nullAnimationFactory)
+    (jm_add_2__hSO__xString_NullAnimationFactory l_this (jgetf_HINT l_l_touchButtonUpResource) l_l_nullAnimationFactory)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -290,15 +242,15 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_waitForImage_2__hOS l_l_imageCompleteUtil l_l_touchButtonStrafeLeftResourceImage (jgetf_RESOURCE l_l_touchButtonStrafeLeftResource))
+    (jm_waitForImage_2__hOS__xImage_String l_l_imageCompleteUtil l_l_touchButtonDownResourceImage (jgetf_RESOURCE l_l_touchButtonDownResource))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_add_2__hSU l_this (jgetf_RESOURCE l_l_touchButtonStrafeLeftResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU l_l_touchButtonStrafeLeftResourceImage (AnimationBehaviorFactory__s_getInstance_0)))
+    (jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory l_this (jgetf_RESOURCE l_l_touchButtonDownResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory l_l_touchButtonDownResourceImage (AnimationBehaviorFactory__s_getInstance_0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_add_2__hSO l_this (jgetf_HINT l_l_touchButtonStrafeLeftResource) l_l_nullAnimationFactory)
+    (jm_add_2__hSO__xString_NullAnimationFactory l_this (jgetf_HINT l_l_touchButtonDownResource) l_l_nullAnimationFactory)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -306,15 +258,63 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_waitForImage_2__hOS l_l_imageCompleteUtil l_l_touchButtonStrafeRightResourceImage (jgetf_RESOURCE l_l_touchButtonStrafeRightResource))
+    (jm_waitForImage_2__hOS__xImage_String l_l_imageCompleteUtil l_l_touchButtonTurnLeftResourceImage (jgetf_RESOURCE l_l_touchButtonTurnLeftResource))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_add_2__hSU l_this (jgetf_RESOURCE l_l_touchButtonStrafeRightResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU l_l_touchButtonStrafeRightResourceImage (AnimationBehaviorFactory__s_getInstance_0)))
+    (jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory l_this (jgetf_RESOURCE l_l_touchButtonTurnLeftResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory l_l_touchButtonTurnLeftResourceImage (AnimationBehaviorFactory__s_getInstance_0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_add_2__hSO l_this (jgetf_HINT l_l_touchButtonStrafeRightResource) l_l_nullAnimationFactory)
+    (jm_add_2__hSO__xString_NullAnimationFactory l_this (jgetf_HINT l_l_touchButtonTurnLeftResource) l_l_nullAnimationFactory)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_addPortion_3__hISI l_l_progressCanvas l_l_portion l_l_loadingString (ji ((l_l_index: (ji (l_l_index + 1.0))) - 1.0)))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_waitForImage_2__hOS__xImage_String l_l_imageCompleteUtil l_l_touchButtonTurnRightResourceImage (jgetf_RESOURCE l_l_touchButtonTurnRightResource))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory l_this (jgetf_RESOURCE l_l_touchButtonTurnRightResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory l_l_touchButtonTurnRightResourceImage (AnimationBehaviorFactory__s_getInstance_0)))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_add_2__hSO__xString_NullAnimationFactory l_this (jgetf_HINT l_l_touchButtonTurnRightResource) l_l_nullAnimationFactory)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_addPortion_3__hISI l_l_progressCanvas l_l_portion l_l_loadingString (ji ((l_l_index: (ji (l_l_index + 1.0))) - 1.0)))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_waitForImage_2__hOS__xImage_String l_l_imageCompleteUtil l_l_touchButtonStrafeLeftResourceImage (jgetf_RESOURCE l_l_touchButtonStrafeLeftResource))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory l_this (jgetf_RESOURCE l_l_touchButtonStrafeLeftResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory l_l_touchButtonStrafeLeftResourceImage (AnimationBehaviorFactory__s_getInstance_0)))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_add_2__hSO__xString_NullAnimationFactory l_this (jgetf_HINT l_l_touchButtonStrafeLeftResource) l_l_nullAnimationFactory)
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_addPortion_3__hISI l_l_progressCanvas l_l_portion l_l_loadingString (ji ((l_l_index: (ji (l_l_index + 1.0))) - 1.0)))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_waitForImage_2__hOS__xImage_String l_l_imageCompleteUtil l_l_touchButtonStrafeRightResourceImage (jgetf_RESOURCE l_l_touchButtonStrafeRightResource))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory l_this (jgetf_RESOURCE l_l_touchButtonStrafeRightResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory l_l_touchButtonStrafeRightResourceImage (AnimationBehaviorFactory__s_getInstance_0)))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    (jm_add_2__hSO__xString_NullAnimationFactory l_this (jgetf_HINT l_l_touchButtonStrafeRightResource) l_l_nullAnimationFactory)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -323,12 +323,12 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_add_2__hSU l_this (jgetf_HINT l_l_touchButtonStartResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU l_l_touchButtonStartHintResource (AnimationBehaviorFactory__s_getInstance_0)))
+        (jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory l_this (jgetf_HINT l_l_touchButtonStartResource) (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory l_l_touchButtonStartHintResource (AnimationBehaviorFactory__s_getInstance_0)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
-        (jm_add_2__hSO l_this (jgetf_HINT l_l_touchButtonStartResource) l_l_nullAnimationFactory)
+        (jm_add_2__hSO__xString_NullAnimationFactory l_this (jgetf_HINT l_l_touchButtonStartResource) l_l_nullAnimationFactory)
         if (not (jexc == 0.0)) [
             return 0.0
         ]

@@ -64,7 +64,7 @@ CommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO: func [l_p_title 
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_init_2__hOO l_l_scrollSelectionForm l_l_rectangle l_l_formType)
+        (jm_init_2__hOO__xRectangle_FormType l_l_scrollSelectionForm l_l_rectangle l_l_formType)
         if (not (jexc == 0.0)) [
             return 0.0
         ]

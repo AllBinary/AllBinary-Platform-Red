@@ -92,7 +92,7 @@ AboutPaintable__new_2: func [l_p_info l_p_developers /local l_this] [
     return l_this
     0.0
 ]
-AboutPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_infoSize l_l_index l_jfirst_N70383 l_l_size l_jfirst_N70593] [
+AboutPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_infoSize l_l_index l_jfirst_N70383 l_l_size l_jfirst_N70593] [
     l_l_graphics: 0.0 l_l_font: 0.0 l_l_infoSize: 0.0 l_l_index: 0.0 l_jfirst_N70383: 0.0 l_l_size: 0.0 l_jfirst_N70593: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -157,10 +157,10 @@ AboutPaintable__m_getPaintableArrayInstance_0: func [l_this] [
     return 0.0
     0.0
 ]
-AboutPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_halfWidth l_l_infoSize l_l_index l_jfirst_N71124 l_l_size l_jfirst_N71377] [
+AboutPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_halfWidth l_l_infoSize l_l_index l_jfirst_N71124 l_l_size l_jfirst_N71377] [
     l_l_graphics: 0.0 l_l_halfWidth: 0.0 l_l_infoSize: 0.0 l_l_index: 0.0 l_jfirst_N71124: 0.0 l_l_size: 0.0 l_jfirst_N71377: 0.0
     l_l_graphics: l_p_graphics
-    (jm_process_1__hO (AboutPaintable__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (AboutPaintable__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

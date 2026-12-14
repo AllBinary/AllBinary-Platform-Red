@@ -56,10 +56,10 @@ UpgradableWideRTSLayerPaintable__new_1: func [l_p_upgradableRTSLayerHudPaintable
     return l_this
     0.0
 ]
-UpgradableWideRTSLayerPaintable__m_update_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer] [
+UpgradableWideRTSLayerPaintable__m_update_1__pO__xRTSLayer: func [l_this l_p_rtsLayer /local l_l_rtsLayer] [
     l_l_rtsLayer: 0.0
     l_l_rtsLayer: l_p_rtsLayer
-    (RTSLayerCompositePaintable__m_update_1__hO l_this l_l_rtsLayer)
+    (RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer l_this l_l_rtsLayer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -70,7 +70,7 @@ UpgradableWideRTSLayerPaintable__m_update_1__pO: func [l_this l_p_rtsLayer /loca
     return 0.0
     0.0
 ]
-UpgradableWideRTSLayerPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+UpgradableWideRTSLayerPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     (jm_drawString_4__hOIII l_l_graphics (jm_getCost_0 l_this) (jgetf_textX (UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable l_this)) (jgetf_costY (UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable l_this)) 0.0)

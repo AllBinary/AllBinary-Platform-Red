@@ -83,7 +83,7 @@ TextNotificationUtil__s_getInstance_0: func [] [
 TextNotificationUtil__m_fireError_1__pS: func [l_this l_p_message /local l_l_message] [
     l_l_message: 0.0
     l_l_message: l_p_message
-    (jm_add_1__hU (PrimaryPlayerQueueFactory__s_getInstance_0) (ErrorSound__s_getInstance_0))
+    (jm_add_1__hU__xSound (PrimaryPlayerQueueFactory__s_getInstance_0) (ErrorSound__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -97,7 +97,7 @@ TextNotificationUtil__m_fireError_1__pS: func [l_this l_p_message /local l_l_mes
 TextNotificationUtil__m_fireNew_1__pS: func [l_this l_p_message /local l_l_message] [
     l_l_message: 0.0
     l_l_message: l_p_message
-    (jm_add_1__hU (PrimaryPlayerQueueFactory__s_getInstance_0) (SelectSound__s_getInstance_0))
+    (jm_add_1__hU__xSound (PrimaryPlayerQueueFactory__s_getInstance_0) (SelectSound__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -111,7 +111,7 @@ TextNotificationUtil__m_fireNew_1__pS: func [l_this l_p_message /local l_l_messa
 TextNotificationUtil__m_fireSuccess_1__pS: func [l_this l_p_message /local l_l_message] [
     l_l_message: 0.0
     l_l_message: l_p_message
-    (jm_add_1__hU (PrimaryPlayerQueueFactory__s_getInstance_0) (SelectSound__s_getInstance_0))
+    (jm_add_1__hU__xSound (PrimaryPlayerQueueFactory__s_getInstance_0) (SelectSound__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -129,7 +129,7 @@ TextNotificationUtil__m_fire_1__pS: func [l_this l_p_message /local l_l_message 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_fireEvent_1__hO (TextNotificationUtil__uget_gameNotificationEventHandler l_this) l_l_gameNotificationEvent)
+    (jm_fireEvent_1__hO__xGameNotificationEvent (TextNotificationUtil__uget_gameNotificationEventHandler l_this) l_l_gameNotificationEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -53,7 +53,7 @@ PaintableComposite__new_1: func [l_p_paintableArray /local l_this] [
     return l_this
     0.0
 ]
-PaintableComposite__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_index l_jfirst_N66519] [
+PaintableComposite__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_index l_jfirst_N66519] [
     l_l_graphics: 0.0 l_l_index: 0.0 l_jfirst_N66519: 0.0
     l_l_graphics: l_p_graphics
     l_l_index: (ji ((jr_alen (PaintableComposite__uget_paintableArray l_this)) - 1.0))
@@ -66,7 +66,7 @@ PaintableComposite__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_paint_1__hO (jr_aget (PaintableComposite__uget_paintableArray l_this) l_l_index) l_l_graphics)
+        (jm_paint_1__hO__xGraphics (jr_aget (PaintableComposite__uget_paintableArray l_this) l_l_index) l_l_graphics)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -77,7 +77,7 @@ PaintableComposite__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics
     return 0.0
     0.0
 ]
-PaintableComposite__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_index l_jfirst_N66722] [
+PaintableComposite__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_index l_jfirst_N66722] [
     l_l_graphics: 0.0 l_l_index: 0.0 l_jfirst_N66722: 0.0
     l_l_graphics: l_p_graphics
     l_l_index: (ji ((jr_alen (PaintableComposite__uget_paintableArray l_this)) - 1.0))
@@ -90,7 +90,7 @@ PaintableComposite__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_gr
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_paintThreed_1__hO (jr_aget (PaintableComposite__uget_paintableArray l_this) l_l_index) l_l_graphics)
+        (jm_paintThreed_1__hO__xGraphics (jr_aget (PaintableComposite__uget_paintableArray l_this) l_l_index) l_l_graphics)
         if (not (jexc == 0.0)) [
             break
         ]

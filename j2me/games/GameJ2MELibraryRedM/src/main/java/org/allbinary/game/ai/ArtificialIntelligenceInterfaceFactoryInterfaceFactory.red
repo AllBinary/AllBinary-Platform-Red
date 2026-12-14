@@ -80,10 +80,10 @@ ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0: func []
     return 0.0
     0.0
 ]
-ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO: func [l_this l_p_hashtable /local l_l_hashtable l_l_typeInteger l_l_type l_l_artificialIntelligenceInterfaceFactoryInterface] [
+ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable: func [l_this l_p_hashtable /local l_l_hashtable l_l_typeInteger l_l_type l_l_artificialIntelligenceInterfaceFactoryInterface] [
     l_l_hashtable: 0.0 l_l_typeInteger: 0.0 l_l_type: 0.0 l_l_artificialIntelligenceInterfaceFactoryInterface: 0.0
     l_l_hashtable: l_p_hashtable
-    l_l_typeInteger: (jm_get_1__hO l_l_hashtable (BasicAI__sget_ID))
+    l_l_typeInteger: (jm_get_1__hO__xAny l_l_hashtable (BasicAI__sget_ID))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -99,10 +99,10 @@ ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollect
     return 0.0
     0.0
 ]
-ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO: func [l_this l_p_artificialIntelligenceInterfaceFactoryInterface /local l_l_artificialIntelligenceInterfaceFactoryInterface] [
+ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface: func [l_this l_p_artificialIntelligenceInterfaceFactoryInterface /local l_l_artificialIntelligenceInterfaceFactoryInterface] [
     l_l_artificialIntelligenceInterfaceFactoryInterface: 0.0
     l_l_artificialIntelligenceInterfaceFactoryInterface: l_p_artificialIntelligenceInterfaceFactoryInterface
-    (jm_add_1__hO (ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list l_this) l_l_artificialIntelligenceInterfaceFactoryInterface)
+    (jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface (ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list l_this) l_l_artificialIntelligenceInterfaceFactoryInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

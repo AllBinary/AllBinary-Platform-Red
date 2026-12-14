@@ -99,7 +99,7 @@ GestureOnlyMotionRecognizer__m_processStartMotionEvent_4__pIIII: func [l_this l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_processPressedMotionEvent_3__hOII (GestureOnlyMotionRecognizer__uget_motionGestureRecognizer l_this) l_l_point l_l_deviceId l_l_modifiers)
+    (jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int (GestureOnlyMotionRecognizer__uget_motionGestureRecognizer l_this) l_l_point l_l_deviceId l_l_modifiers)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -124,7 +124,7 @@ GestureOnlyMotionRecognizer__m_processEndMotionEvent_4__pIIII: func [l_this l_p_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_processReleasedMotionEvent_3__hOII (GestureOnlyMotionRecognizer__uget_motionGestureRecognizer l_this) l_l_point l_l_deviceId l_l_modifiers)
+    (jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int (GestureOnlyMotionRecognizer__uget_motionGestureRecognizer l_this) l_l_point l_l_deviceId l_l_modifiers)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -149,7 +149,7 @@ GestureOnlyMotionRecognizer__m_processDraggedMotionEvent_4__pIIII: func [l_this 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_processDraggedMotionEvent_3__hOII (GestureOnlyMotionRecognizer__uget_motionGestureRecognizer l_this) l_l_point l_l_deviceId l_l_modifiers)
+    (jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int (GestureOnlyMotionRecognizer__uget_motionGestureRecognizer l_this) l_l_point l_l_deviceId l_l_modifiers)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

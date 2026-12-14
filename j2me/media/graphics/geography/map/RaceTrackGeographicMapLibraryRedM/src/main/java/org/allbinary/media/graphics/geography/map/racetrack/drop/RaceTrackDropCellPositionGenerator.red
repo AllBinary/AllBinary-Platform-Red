@@ -82,10 +82,10 @@ RaceTrackDropCellPositionGenerator__m_init_0: func [l_this] [
     return 0.0
     0.0
 ]
-RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition l_l_raceTrackGeographicMapCellType l_l_raceTrackGeographicMapCellTypeFactory] [
+RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition l_l_raceTrackGeographicMapCellType l_l_raceTrackGeographicMapCellTypeFactory] [
     l_l_geographicMapCellPosition: 0.0 l_l_raceTrackGeographicMapCellType: 0.0 l_l_raceTrackGeographicMapCellTypeFactory: 0.0
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
-    l_l_raceTrackGeographicMapCellType: (jm_getCellTypeAt_1__hO (RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap l_this) l_l_geographicMapCellPosition)
+    l_l_raceTrackGeographicMapCellType: (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap l_this) l_l_geographicMapCellPosition)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -97,7 +97,7 @@ RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO: func [l_this l_p_ge
     return 0.0
     0.0
 ]
-RaceTrackDropCellPositionGenerator__m_update_2__pOO: func [l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface /local l_l_allBinaryGameLayerManager l_l_geographicMapInterface l_l_baseRaceTrackGeographicMap l_l_roadGeographicMapCellHistory l_l_trackedList l_l_geographicMapCellPosition l_l_lastIndex l_l_total l_l_ahead l_l_index l_jfirst_N72918 l_l_size l_jfirst_N73353] [
+RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap: func [l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface /local l_l_allBinaryGameLayerManager l_l_geographicMapInterface l_l_baseRaceTrackGeographicMap l_l_roadGeographicMapCellHistory l_l_trackedList l_l_geographicMapCellPosition l_l_lastIndex l_l_total l_l_ahead l_l_index l_jfirst_N72918 l_l_size l_jfirst_N73353] [
     l_l_allBinaryGameLayerManager: 0.0 l_l_geographicMapInterface: 0.0 l_l_baseRaceTrackGeographicMap: 0.0 l_l_roadGeographicMapCellHistory: 0.0 l_l_trackedList: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_lastIndex: 0.0 l_l_total: 0.0 l_l_ahead: 0.0 l_l_index: 0.0 l_jfirst_N72918: 0.0 l_l_size: 0.0 l_jfirst_N73353: 0.0
     l_l_allBinaryGameLayerManager: l_p_allBinaryGameLayerManager
     l_l_geographicMapInterface: l_p_geographicMapInterface
@@ -142,10 +142,10 @@ RaceTrackDropCellPositionGenerator__m_update_2__pOO: func [l_this l_p_allBinaryG
         ]
         l_l_total: 0.0
         l_l_ahead: l_l_index
-        while [((jm_isDropAllowedAt_1__hO l_this (jm_get_1__hI l_l_trackedList l_l_ahead)) <> 0.0)] [
+        while [((jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition l_this (jm_get_1__hI l_l_trackedList l_l_ahead)) <> 0.0)] [
             l_l_total: (ji (l_l_total + 1.0))
             if ((either (l_l_total > (RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY l_this)) [1.0] [0.0]) <> 0.0) [
-                (jm_add_1__hO (RaceTrackDropCellPositionGenerator__uget_list l_this) l_l_geographicMapCellPosition)
+                (jm_add_1__hO__xGeographicMapCellPosition (RaceTrackDropCellPositionGenerator__uget_list l_this) l_l_geographicMapCellPosition)
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -177,7 +177,7 @@ RaceTrackDropCellPositionGenerator__m_update_2__pOO: func [l_this l_p_allBinaryG
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_drop_2__hOI l_this l_l_allBinaryGameLayerManager l_l_index)
+        (jm_drop_2__hOI__xAllBinaryGameLayerManager_int l_this l_l_allBinaryGameLayerManager l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -188,7 +188,7 @@ RaceTrackDropCellPositionGenerator__m_update_2__pOO: func [l_this l_p_allBinaryG
     return 0.0
     0.0
 ]
-RaceTrackDropCellPositionGenerator__m_processTick_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_index] [
+RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_index] [
     l_l_allBinaryLayerManager: 0.0 l_l_index: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     if ((jm_isTime_1__hL (RaceTrackDropCellPositionGenerator__uget_timeDelayHelper l_this) (jgetf_startTime (GameTickTimeDelayHelperFactory__s_getInstance_0))) <> 0.0) [
@@ -196,7 +196,7 @@ RaceTrackDropCellPositionGenerator__m_processTick_1__pO: func [l_this l_p_allBin
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_drop_2__hOI l_this l_l_allBinaryLayerManager l_l_index)
+        (jm_drop_2__hOI__xAllBinaryLayerManager_int l_this l_l_allBinaryLayerManager l_l_index)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -204,7 +204,7 @@ RaceTrackDropCellPositionGenerator__m_processTick_1__pO: func [l_this l_p_allBin
     return 0.0
     0.0
 ]
-RaceTrackDropCellPositionGenerator__m_drop_2__pOI: func [l_this l_p_allBinaryLayerManager l_p_index /local l_l_allBinaryLayerManager l_l_index] [
+RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int: func [l_this l_p_allBinaryLayerManager l_p_index /local l_l_allBinaryLayerManager l_l_index] [
     l_l_allBinaryLayerManager: 0.0 l_l_index: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     l_l_index: l_p_index

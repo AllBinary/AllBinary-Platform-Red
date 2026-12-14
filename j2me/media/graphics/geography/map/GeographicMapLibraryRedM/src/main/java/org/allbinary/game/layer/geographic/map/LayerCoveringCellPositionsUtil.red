@@ -72,7 +72,7 @@ LayerCoveringCellPositionsUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO: func [l_this l_p_geographicMapInterface l_p_layerInterface l_p_x l_p_y l_p_reusableList /local l_l_geographicMapInterface l_l_layerInterface l_l_x l_l_y l_l_reusableList l_l_topLeftGeographicMapCellPosition] [
+LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList: func [l_this l_p_geographicMapInterface l_p_layerInterface l_p_x l_p_y l_p_reusableList /local l_l_geographicMapInterface l_l_layerInterface l_l_x l_l_y l_l_reusableList l_l_topLeftGeographicMapCellPosition] [
     l_l_geographicMapInterface: 0.0 l_l_layerInterface: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_reusableList: 0.0 l_l_topLeftGeographicMapCellPosition: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
     l_l_layerInterface: l_p_layerInterface
@@ -83,11 +83,11 @@ LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO: func [l_this l_p_geographi
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    return (jm_getAll_4__hOOOO l_this l_l_geographicMapInterface l_l_topLeftGeographicMapCellPosition l_l_layerInterface l_l_reusableList)
+    return (jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList l_this l_l_geographicMapInterface l_l_topLeftGeographicMapCellPosition l_l_layerInterface l_l_reusableList)
     return 0.0
     0.0
 ]
-LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO: func [l_this l_p_geographicMapInterface l_p_topLeftGeographicMapCellPosition l_p_layerInterface l_p_reusableList /local l_l_geographicMapInterface l_l_topLeftGeographicMapCellPosition l_l_layerInterface l_l_reusableList l_l_columns l_l_rows] [
+LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList: func [l_this l_p_geographicMapInterface l_p_topLeftGeographicMapCellPosition l_p_layerInterface l_p_reusableList /local l_l_geographicMapInterface l_l_topLeftGeographicMapCellPosition l_l_layerInterface l_l_reusableList l_l_columns l_l_rows] [
     l_l_geographicMapInterface: 0.0 l_l_topLeftGeographicMapCellPosition: 0.0 l_l_layerInterface: 0.0 l_l_reusableList: 0.0 l_l_columns: 0.0 l_l_rows: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
     l_l_topLeftGeographicMapCellPosition: l_p_topLeftGeographicMapCellPosition
@@ -111,7 +111,7 @@ LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO: func [l_this l_p_geographicMa
     if ((either (l_l_rows == 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_rows: 1.0
     ]
-    return (jm_getAll_5__hOOIIO (LayerCoveringCellPositionsUtil__uget_cellPositionsUtil l_this) l_l_geographicMapInterface l_l_topLeftGeographicMapCellPosition l_l_columns l_l_rows l_l_reusableList)
+    return (jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList (LayerCoveringCellPositionsUtil__uget_cellPositionsUtil l_this) l_l_geographicMapInterface l_l_topLeftGeographicMapCellPosition l_l_columns l_l_rows l_l_reusableList)
     return 0.0
     0.0
 ]

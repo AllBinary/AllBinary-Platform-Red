@@ -53,7 +53,7 @@ LockableFormPaintableFactory__new_1: func [l_p_lockedIndex /local l_this] [
     return l_this
     0.0
 ]
-LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO: func [l_this l_p_paintableForm /local l_l_paintableForm] [
+LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm: func [l_this l_p_paintableForm /local l_l_paintableForm] [
     l_l_paintableForm: 0.0
     l_l_paintableForm: l_p_paintableForm
     return (LockablePaintable__new_1 (LockableFormPaintableFactory__uget_lockedIndex l_this))

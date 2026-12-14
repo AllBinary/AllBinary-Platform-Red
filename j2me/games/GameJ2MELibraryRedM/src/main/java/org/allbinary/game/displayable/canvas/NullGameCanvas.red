@@ -189,14 +189,14 @@ NullGameCanvas__m_unPause_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullGameCanvas__m_initCommands_1__pO: func [l_this l_p_cmdListener /local l_l_cmdListener] [
+NullGameCanvas__m_initCommands_1__pO__xCommandListener: func [l_this l_p_cmdListener /local l_l_cmdListener] [
     l_l_cmdListener: 0.0
     l_l_cmdListener: l_p_cmdListener
     (jm_removeAllCommands_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setCommandListener_1__hO l_this l_l_cmdListener)
+    (jm_setCommandListener_1__hO__xCommandListener l_this l_l_cmdListener)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -209,7 +209,7 @@ NullGameCanvas__m_buildGameInit_1__pZ: func [l_this l_p_isProgress /local l_l_is
     return 0.0
     0.0
 ]
-NullGameCanvas__m_draw_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+NullGameCanvas__m_draw_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0

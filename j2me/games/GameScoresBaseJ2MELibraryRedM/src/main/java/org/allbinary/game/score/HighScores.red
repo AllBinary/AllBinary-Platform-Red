@@ -65,7 +65,7 @@ HighScores__new_3: func [l_p_name l_p_heading l_p_columnTwoHeading /local l_this
     return l_this
     0.0
 ]
-HighScores__m_setList_1__pO: func [l_this l_p_orderedHighScoresList /local l_l_orderedHighScoresList] [
+HighScores__m_setList_1__pO__xBasicArrayList: func [l_this l_p_orderedHighScoresList /local l_l_orderedHighScoresList] [
     l_l_orderedHighScoresList: 0.0
     l_l_orderedHighScoresList: l_p_orderedHighScoresList
     (HighScores__uset_orderedHighScoresList l_this l_l_orderedHighScoresList)
@@ -87,10 +87,10 @@ HighScores__m_getTotal_0: func [l_this] [
     return 0.0
     0.0
 ]
-HighScores__m_addHighScore_1__pO: func [l_this l_p_newHighScore /local l_l_newHighScore] [
+HighScores__m_addHighScore_1__pO__xHighScore: func [l_this l_p_newHighScore /local l_l_newHighScore] [
     l_l_newHighScore: 0.0
     l_l_newHighScore: l_p_newHighScore
-    (jm_add_1__hO (HighScores__uget_orderedHighScoresList l_this) l_l_newHighScore)
+    (jm_add_1__hO__xHighScore (HighScores__uget_orderedHighScoresList l_this) l_l_newHighScore)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -112,7 +112,7 @@ HighScores__m_getColumnTwoHeading_0: func [l_this] [
     return 0.0
     0.0
 ]
-HighScores__m_isBestScore_1__pO: func [l_this l_p_newHighScore /local l_l_newHighScore] [
+HighScores__m_isBestScore_1__pO__xHighScore: func [l_this l_p_newHighScore /local l_l_newHighScore] [
     l_l_newHighScore: 0.0
     l_l_newHighScore: l_p_newHighScore
     return 0.0

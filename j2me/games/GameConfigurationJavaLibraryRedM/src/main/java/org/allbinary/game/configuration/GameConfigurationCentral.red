@@ -148,7 +148,7 @@ GameConfigurationCentral__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-GameConfigurationCentral__m_load_1__pO: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation l_l_commonStrings l_l_smallIntegerSingletonFactory l_l_keyValuePersistance l_l_list l_l_hashtable l_l_anyType l_l_value l_l_e] [
+GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation l_l_commonStrings l_l_smallIntegerSingletonFactory l_l_keyValuePersistance l_l_list l_l_hashtable l_l_anyType l_l_value l_l_e] [
     l_l_abeClientInformation: 0.0 l_l_commonStrings: 0.0 l_l_smallIntegerSingletonFactory: 0.0 l_l_keyValuePersistance: 0.0 l_l_list: 0.0 l_l_hashtable: 0.0 l_l_anyType: 0.0 l_l_value: 0.0 l_l_e: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     l_l_commonStrings: (CommonStrings__s_getInstance_0)
@@ -168,7 +168,7 @@ GameConfigurationCentral__m_load_1__pO: func [l_this l_p_abeClientInformation /l
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_loadAll_1__hO l_l_keyValuePersistance l_l_abeClientInformation)
+        (jm_loadAll_1__hO__xAbeClientInformationInterface l_l_keyValuePersistance l_l_abeClientInformation)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -185,11 +185,11 @@ GameConfigurationCentral__m_load_1__pO: func [l_this l_p_abeClientInformation /l
             if (not (jexc == 0.0)) [
                 break
             ]
-            l_l_value: (jm_get_1__hO l_l_hashtable l_l_anyType)
+            l_l_value: (jm_get_1__hO__xAny l_l_hashtable l_l_anyType)
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_setValue_1__hU (GameConfigurationCentral__uget_SCALE l_this) (jm_getAt_1__hI l_l_smallIntegerSingletonFactory (jm_intValue_0 (Integer__s_valueOfString_1 l_l_value))))
+            (jm_setValue_1__hU__xInteger (GameConfigurationCentral__uget_SCALE l_this) (jm_getAt_1__hI l_l_smallIntegerSingletonFactory (jm_intValue_0 (Integer__s_valueOfString_1 l_l_value))))
             if (not (jexc == 0.0)) [
                 break
             ]

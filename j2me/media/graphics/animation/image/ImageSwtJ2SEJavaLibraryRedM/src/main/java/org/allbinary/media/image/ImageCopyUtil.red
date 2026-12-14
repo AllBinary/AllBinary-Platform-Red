@@ -113,7 +113,7 @@ ImageCopyUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-ImageCopyUtil__m_createImageForRotation_1__pO: func [l_this l_p_originalImage /local l_l_originalImage l_l_image] [
+ImageCopyUtil__m_createImageForRotation_1__pO__xImage: func [l_this l_p_originalImage /local l_l_originalImage l_l_image] [
     l_l_originalImage: 0.0 l_l_image: 0.0
     l_l_originalImage: l_p_originalImage
     either ((jm_isFeature_1__hU (ImageCopyUtil__uget_features l_this) (jgetf_OPENGL (ImageCopyUtil__uget_openGLFeatureFactory l_this))) <> 0.0) [
@@ -124,12 +124,12 @@ ImageCopyUtil__m_createImageForRotation_1__pO: func [l_this l_p_originalImage /l
         ]
         return l_l_image
     ] [
-        return (jm_createImage_1__hO l_this l_l_originalImage)
+        return (jm_createImage_1__hO__xImage l_this l_l_originalImage)
     ]
     return 0.0
     0.0
 ]
-ImageCopyUtil__m_createImage_1__pO: func [l_this l_p_originalImage /local l_l_originalImage l_l_originalImage2 l_l_openGLESImage l_l_image l_l_originalMutableImage l_l_originalImmutableImage] [
+ImageCopyUtil__m_createImage_1__pO__xImage: func [l_this l_p_originalImage /local l_l_originalImage l_l_originalImage2 l_l_openGLESImage l_l_image l_l_originalMutableImage l_l_originalImmutableImage] [
     l_l_originalImage: 0.0 l_l_originalImage2: 0.0 l_l_openGLESImage: 0.0 l_l_image: 0.0 l_l_originalMutableImage: 0.0 l_l_originalImmutableImage: 0.0
     l_l_originalImage: l_p_originalImage
     if ((jnot (jm_isFeature_1__hU (ImageCopyUtil__uget_features l_this) (jgetf_POST_IMAGE_LOADING_MODIFICATION (ImageCopyUtil__uget_gameFeatureFactory l_this)))) <> 0.0) [
@@ -142,11 +142,11 @@ ImageCopyUtil__m_createImage_1__pO: func [l_this l_p_originalImage /local l_l_or
     l_l_originalImage2: l_l_originalImage
     if ((jm_isFeature_1__hU (ImageCopyUtil__uget_features l_this) (jgetf_OPENGL (ImageCopyUtil__uget_openGLFeatureFactory l_this))) <> 0.0) [
         if ((either ((jm_getType_0 l_l_originalImage) >= (OpenGLESImage__sget_TYPE)) [1.0] [0.0]) <> 0.0) [
-            l_l_openGLESImage: (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO l_l_originalImage)
+            l_l_openGLESImage: (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage l_l_originalImage)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            l_l_originalImage2: (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO l_l_openGLESImage)
+            l_l_originalImage2: (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage l_l_openGLESImage)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -155,13 +155,13 @@ ImageCopyUtil__m_createImage_1__pO: func [l_this l_p_originalImage /local l_l_or
     l_l_image: 0.0
     either ((jm_isMutable_0 l_l_originalImage2) <> 0.0) [
         l_l_originalMutableImage: l_l_originalImage2
-        l_l_image: (SwtMutableImage__new_1 (SwtDeviceComponent__s_createImage_1__hU (jm_getImageData_0 (jgetf_image l_l_originalMutableImage))))
+        l_l_image: (SwtMutableImage__new_b_1 (SwtDeviceComponent__s_createImage_1__hU (jm_getImageData_0 (jgetf_image l_l_originalMutableImage))))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
         l_l_originalImmutableImage: l_l_originalImage2
-        l_l_image: (SwtMutableImage__new_1 (SwtDeviceComponent__s_createImage_1__hU (jm_getImageData_0 (jgetf_image l_l_originalImmutableImage))))
+        l_l_image: (SwtMutableImage__new_b_1 (SwtDeviceComponent__s_createImage_1__hU (jm_getImageData_0 (jgetf_image l_l_originalImmutableImage))))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -174,7 +174,7 @@ ImageCopyUtil__m_createImage_1__pO: func [l_this l_p_originalImage /local l_l_or
     return 0.0
     0.0
 ]
-ImageCopyUtil__m_createImageWH_4__pOIIZ: func [l_this l_p_originalImage l_p_width l_p_height l_p_mutable /local l_l_originalImage l_l_width l_l_height l_l_mutable l_l_originalImage2 l_l_openGLESImage l_l_image l_l_originalMutableImage l_l_imageData2 l_l_imageData l_l_originalImmutableImage] [
+ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean: func [l_this l_p_originalImage l_p_width l_p_height l_p_mutable /local l_l_originalImage l_l_width l_l_height l_l_mutable l_l_originalImage2 l_l_openGLESImage l_l_image l_l_originalMutableImage l_l_imageData2 l_l_imageData l_l_originalImmutableImage] [
     l_l_originalImage: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_mutable: 0.0 l_l_originalImage2: 0.0 l_l_openGLESImage: 0.0 l_l_image: 0.0 l_l_originalMutableImage: 0.0 l_l_imageData2: 0.0 l_l_imageData: 0.0 l_l_originalImmutableImage: 0.0
     l_l_originalImage: l_p_originalImage
     l_l_width: l_p_width
@@ -190,14 +190,14 @@ ImageCopyUtil__m_createImageWH_4__pOIIZ: func [l_this l_p_originalImage l_p_widt
     ]
     if ((jm_isFeature_1__hU (ImageCopyUtil__uget_features l_this) (jgetf_OPENGL (ImageCopyUtil__uget_openGLFeatureFactory l_this))) <> 0.0) [
         if ((SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO (ImageCopyUtil__uget_openGLESImageExclusionUtil l_this) l_l_originalImage) <> 0.0) [
-            return (jm_createImage2_4__hOIIZ l_this l_l_originalImage l_l_width l_l_height l_l_mutable)
+            return (jm_createImage2_4__hOIIZ__xImage_int_int_boolean l_this l_l_originalImage l_l_width l_l_height l_l_mutable)
         ]
         if ((either ((jm_getType_0 l_l_originalImage) >= (OpenGLESImage__sget_TYPE)) [1.0] [0.0]) <> 0.0) [
-            l_l_openGLESImage: (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO l_l_originalImage)
+            l_l_openGLESImage: (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage l_l_originalImage)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            l_l_originalImage2: (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO l_l_openGLESImage)
+            l_l_originalImage2: (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage l_l_openGLESImage)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -215,7 +215,7 @@ ImageCopyUtil__m_createImageWH_4__pOIIZ: func [l_this l_p_originalImage l_p_widt
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            l_l_image: (SwtMutableImage__new_1 (SwtDeviceComponent__s_createImage_1__hO l_l_imageData))
+            l_l_image: (SwtMutableImage__new_b_1 (SwtDeviceComponent__s_createImage_1__hO__xImageData l_l_imageData))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -237,7 +237,7 @@ ImageCopyUtil__m_createImageWH_4__pOIIZ: func [l_this l_p_originalImage l_p_widt
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
-                l_l_image: (SwtImmutableImage__new_2 (jm_getName_0 l_l_originalImage) (SwtDeviceComponent__s_createImage_1__hO l_l_imageData))
+                l_l_image: (SwtImmutableImage__new_b_2 (jm_getName_0 l_l_originalImage) (SwtDeviceComponent__s_createImage_1__hO__xImageData l_l_imageData))
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
@@ -266,7 +266,7 @@ ImageCopyUtil__m_createImageWH_4__pOIIZ: func [l_this l_p_originalImage l_p_widt
     return 0.0
     0.0
 ]
-ImageCopyUtil__m_createImage2_4__pOIIZ: func [l_this l_p_originalImage l_p_width l_p_height l_p_mutable /local l_l_originalImage l_l_width l_l_height l_l_mutable l_l_originalImage2 l_l_image l_l_displayInfoSingleton l_l_openGLESImage l_l_openGLESImageProperties l_l_openGLWidth l_l_openGLHeight l_l_openGLESDeviceImageTranslate l_l_originalMutableImage l_l_imageData2 l_l_imageData l_l_originalImmutableImage] [
+ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean: func [l_this l_p_originalImage l_p_width l_p_height l_p_mutable /local l_l_originalImage l_l_width l_l_height l_l_mutable l_l_originalImage2 l_l_image l_l_displayInfoSingleton l_l_openGLESImage l_l_openGLESImageProperties l_l_openGLWidth l_l_openGLHeight l_l_openGLESDeviceImageTranslate l_l_originalMutableImage l_l_imageData2 l_l_imageData l_l_originalImmutableImage] [
     l_l_originalImage: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_mutable: 0.0 l_l_originalImage2: 0.0 l_l_image: 0.0 l_l_displayInfoSingleton: 0.0 l_l_openGLESImage: 0.0 l_l_openGLESImageProperties: 0.0 l_l_openGLWidth: 0.0 l_l_openGLHeight: 0.0 l_l_openGLESDeviceImageTranslate: 0.0 l_l_originalMutableImage: 0.0 l_l_imageData2: 0.0 l_l_imageData: 0.0 l_l_originalImmutableImage: 0.0
     l_l_originalImage: l_p_originalImage
     l_l_width: l_p_width
@@ -287,7 +287,7 @@ ImageCopyUtil__m_createImage2_4__pOIIZ: func [l_this l_p_originalImage l_p_width
             return 0.0
         ]
         either ((either ((jm_getType_0 l_l_originalImage) >= (OpenGLESImage__sget_TYPE)) [1.0] [0.0]) <> 0.0) [
-            l_l_openGLESImage: (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO l_l_originalImage)
+            l_l_openGLESImage: (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage l_l_originalImage)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -310,13 +310,13 @@ ImageCopyUtil__m_createImage2_4__pOIIZ: func [l_this l_p_originalImage l_p_width
                 (jsetf_scaleX2 l_l_openGLESImageProperties (jr_f32 ((jgetf_scaleX2 l_l_openGLESImageProperties) + (jr_f32 (1.0 / (jr_f32 l_l_openGLWidth))))))
                 (jsetf_scaleY2 l_l_openGLESImageProperties (jr_f32 ((jgetf_scaleY2 l_l_openGLESImageProperties) + (jr_f32 (1.0 / (jr_f32 l_l_openGLHeight))))))
             ]
-            l_l_image: (SwtOpenGLESImageBridge__s_asImage_1__hO l_l_openGLESImage)
+            l_l_image: (SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage l_l_openGLESImage)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
             l_l_image: l_l_originalImage
-            l_l_openGLESImage: (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU (SwtOpenGLESImageBridge__s_addImage_2__hOO (ImageCopyUtil__uget_openGLUtil l_this) l_l_image))
+            l_l_openGLESImage: (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU__xImage (SwtOpenGLESImageBridge__s_addImage_2__hOO (ImageCopyUtil__uget_openGLUtil l_this) l_l_image))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -367,7 +367,7 @@ ImageCopyUtil__m_createImage2_4__pOIIZ: func [l_this l_p_originalImage l_p_width
                     (jsetf_scaleY l_l_openGLESImageProperties 1.0)
                 ]
             ]
-            l_l_image: (SwtOpenGLESImageBridge__s_asImage_1__hO l_l_openGLESImage)
+            l_l_image: (SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage l_l_openGLESImage)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -384,7 +384,7 @@ ImageCopyUtil__m_createImage2_4__pOIIZ: func [l_this l_p_originalImage l_p_width
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
-                l_l_image: (SwtMutableImage__new_1 (SwtDeviceComponent__s_createImage_1__hO l_l_imageData))
+                l_l_image: (SwtMutableImage__new_b_1 (SwtDeviceComponent__s_createImage_1__hO__xImageData l_l_imageData))
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
@@ -405,7 +405,7 @@ ImageCopyUtil__m_createImage2_4__pOIIZ: func [l_this l_p_originalImage l_p_width
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
-                l_l_image: (SwtImmutableImage__new_2 (jm_getName_0 l_l_originalImage) (SwtDeviceComponent__s_createImage_1__hO l_l_imageData))
+                l_l_image: (SwtImmutableImage__new_b_2 (jm_getName_0 l_l_originalImage) (SwtDeviceComponent__s_createImage_1__hO__xImageData l_l_imageData))
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
@@ -425,8 +425,8 @@ ImageCopyUtil__m_createImage2_4__pOIIZ: func [l_this l_p_originalImage l_p_width
     return 0.0
     0.0
 ]
-ImageCopyUtil__m_createImageScale_3__pODZ: func [l_this l_p_originalImage l_p_canvasScale l_p_resize /local l_l_originalImage l_l_canvasScale l_l_resize l_l_newWidth l_l_newHeight l_l_image l_l_originalImageData l_l_mutableImage2 l_l_halfWidthDelta l_l_halfHeightDelta l_l_originalPixelArray l_l_newPixelArray l_l_width l_l_height l_l_i l_jfirst_N91548 l_l_index l_jfirst_N91698 l_l_index2 l_jfirst_N91706 l_l_originalImmutableImage l_jfirst_N90394 l_jfirst_N90544 l_jfirst_N90552] [
-    l_l_originalImage: 0.0 l_l_canvasScale: 0.0 l_l_resize: 0.0 l_l_newWidth: 0.0 l_l_newHeight: 0.0 l_l_image: 0.0 l_l_originalImageData: 0.0 l_l_mutableImage2: 0.0 l_l_halfWidthDelta: 0.0 l_l_halfHeightDelta: 0.0 l_l_originalPixelArray: 0.0 l_l_newPixelArray: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_i: 0.0 l_jfirst_N91548: 0.0 l_l_index: 0.0 l_jfirst_N91698: 0.0 l_l_index2: 0.0 l_jfirst_N91706: 0.0 l_l_originalImmutableImage: 0.0 l_jfirst_N90394: 0.0 l_jfirst_N90544: 0.0 l_jfirst_N90552: 0.0
+ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean: func [l_this l_p_originalImage l_p_canvasScale l_p_resize /local l_l_originalImage l_l_canvasScale l_l_resize l_l_newWidth l_l_newHeight l_l_image l_l_originalImageData l_l_mutableImage2 l_l_halfWidthDelta l_l_halfHeightDelta l_l_originalPixelArray l_l_newPixelArray l_l_width l_l_height l_l_i l_jfirst_N91888 l_l_index l_jfirst_N92038 l_l_index2 l_jfirst_N92046 l_l_originalImmutableImage l_jfirst_N90734 l_jfirst_N90884 l_jfirst_N90892] [
+    l_l_originalImage: 0.0 l_l_canvasScale: 0.0 l_l_resize: 0.0 l_l_newWidth: 0.0 l_l_newHeight: 0.0 l_l_image: 0.0 l_l_originalImageData: 0.0 l_l_mutableImage2: 0.0 l_l_halfWidthDelta: 0.0 l_l_halfHeightDelta: 0.0 l_l_originalPixelArray: 0.0 l_l_newPixelArray: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_i: 0.0 l_jfirst_N91888: 0.0 l_l_index: 0.0 l_jfirst_N92038: 0.0 l_l_index2: 0.0 l_jfirst_N92046: 0.0 l_l_originalImmutableImage: 0.0 l_jfirst_N90734: 0.0 l_jfirst_N90884: 0.0 l_jfirst_N90892: 0.0
     l_l_originalImage: l_p_originalImage
     l_l_canvasScale: l_p_canvasScale
     l_l_resize: l_p_resize
@@ -453,7 +453,7 @@ ImageCopyUtil__m_createImageScale_3__pODZ: func [l_this l_p_originalImage l_p_ca
             l_l_newHeight: l_l_newWidth
         ]
     ]
-    l_l_image: (jm_createImageWH_4__hOIIZ l_this l_l_originalImage l_l_newWidth l_l_newHeight 1.0)
+    l_l_image: (jm_createImageWH_4__hOIIZ__xImage_int_int_boolean l_this l_l_originalImage l_l_newWidth l_l_newHeight 1.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -488,16 +488,16 @@ ImageCopyUtil__m_createImageScale_3__pODZ: func [l_this l_p_originalImage l_p_ca
             return 0.0
         ]
         l_l_i: 0.0
-        l_jfirst_N91548: 1.0
+        l_jfirst_N91888: 1.0
         forever [
-            if (not (l_jfirst_N91548 <> 0.0)) [
+            if (not (l_jfirst_N91888 <> 0.0)) [
                 l_l_i: (ji (l_l_i + 1.0))
             ]
-            l_jfirst_N91548: 0.0
+            l_jfirst_N91888: 0.0
             if (not ((either (l_l_i < l_l_height) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
-            (jm_getPixels_5__hIIIAI l_l_originalImageData 0.0 l_l_i l_l_width l_l_originalPixelArray (ji (jr_imul l_l_i l_l_width)))
+            (jm_getPixels_5__hIIIAI__xint_int_int_intA_int l_l_originalImageData 0.0 l_l_i l_l_width l_l_originalPixelArray (ji (jr_imul l_l_i l_l_width)))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -506,22 +506,22 @@ ImageCopyUtil__m_createImageScale_3__pODZ: func [l_this l_p_originalImage l_p_ca
             return 0.0
         ]
         l_l_index: l_l_halfWidthDelta
-        l_jfirst_N91698: 1.0
+        l_jfirst_N92038: 1.0
         forever [
-            if (not (l_jfirst_N91698 <> 0.0)) [
+            if (not (l_jfirst_N92038 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N91698: 0.0
+            l_jfirst_N92038: 0.0
             if (not ((either (l_l_index < l_l_width) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_index2: l_l_halfHeightDelta
-            l_jfirst_N91706: 1.0
+            l_jfirst_N92046: 1.0
             forever [
-                if (not (l_jfirst_N91706 <> 0.0)) [
+                if (not (l_jfirst_N92046 <> 0.0)) [
                     l_l_index2: (ji (l_l_index2 + 1.0))
                 ]
-                l_jfirst_N91706: 0.0
+                l_jfirst_N92046: 0.0
                 if (not ((either (l_l_index2 < l_l_height) [1.0] [0.0]) <> 0.0)) [
                     break
                 ]
@@ -537,7 +537,7 @@ ImageCopyUtil__m_createImageScale_3__pODZ: func [l_this l_p_originalImage l_p_ca
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_setPixels_5__hIIIAI (jm_getImageData_0 (jm_getImage_0 l_l_mutableImage2)) 0.0 0.0 (jm_getWidth_0 l_l_image) l_l_newPixelArray 0.0)
+        (jm_setPixels_5__hIIIAI__xint_int_int_intA_int (jm_getImageData_0 (jm_getImage_0 l_l_mutableImage2)) 0.0 0.0 (jm_getWidth_0 l_l_image) l_l_newPixelArray 0.0)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -573,16 +573,16 @@ ImageCopyUtil__m_createImageScale_3__pODZ: func [l_this l_p_originalImage l_p_ca
             return 0.0
         ]
         l_l_i: 0.0
-        l_jfirst_N90394: 1.0
+        l_jfirst_N90734: 1.0
         forever [
-            if (not (l_jfirst_N90394 <> 0.0)) [
+            if (not (l_jfirst_N90734 <> 0.0)) [
                 l_l_i: (ji (l_l_i + 1.0))
             ]
-            l_jfirst_N90394: 0.0
+            l_jfirst_N90734: 0.0
             if (not ((either (l_l_i < l_l_height) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
-            (jm_getPixels_5__hIIIAI l_l_originalImageData 0.0 l_l_i l_l_width l_l_originalPixelArray (ji (jr_imul l_l_i l_l_width)))
+            (jm_getPixels_5__hIIIAI__xint_int_int_intA_int l_l_originalImageData 0.0 l_l_i l_l_width l_l_originalPixelArray (ji (jr_imul l_l_i l_l_width)))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -591,22 +591,22 @@ ImageCopyUtil__m_createImageScale_3__pODZ: func [l_this l_p_originalImage l_p_ca
             return 0.0
         ]
         l_l_index: l_l_halfWidthDelta
-        l_jfirst_N90544: 1.0
+        l_jfirst_N90884: 1.0
         forever [
-            if (not (l_jfirst_N90544 <> 0.0)) [
+            if (not (l_jfirst_N90884 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N90544: 0.0
+            l_jfirst_N90884: 0.0
             if (not ((either (l_l_index < l_l_width) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_index2: l_l_halfHeightDelta
-            l_jfirst_N90552: 1.0
+            l_jfirst_N90892: 1.0
             forever [
-                if (not (l_jfirst_N90552 <> 0.0)) [
+                if (not (l_jfirst_N90892 <> 0.0)) [
                     l_l_index2: (ji (l_l_index2 + 1.0))
                 ]
-                l_jfirst_N90552: 0.0
+                l_jfirst_N90892: 0.0
                 if (not ((either (l_l_index2 < l_l_height) [1.0] [0.0]) <> 0.0)) [
                     break
                 ]
@@ -622,7 +622,7 @@ ImageCopyUtil__m_createImageScale_3__pODZ: func [l_this l_p_originalImage l_p_ca
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_setPixels_5__hIIIAI (jm_getImageData_0 (jm_getImage_0 l_l_originalImmutableImage)) 0.0 0.0 (jm_getWidth_0 l_l_image) l_l_newPixelArray 0.0)
+        (jm_setPixels_5__hIIIAI__xint_int_int_intA_int (jm_getImageData_0 (jm_getImage_0 l_l_originalImmutableImage)) 0.0 0.0 (jm_getWidth_0 l_l_image) l_l_newPixelArray 0.0)
         if (not (jexc == 0.0)) [
             return 0.0
         ]

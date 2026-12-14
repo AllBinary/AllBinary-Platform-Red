@@ -105,87 +105,87 @@ BasicVelocityProperties__m_getVelocityZBasicDecimalP_0: func [l_this] [
     return 0.0
     0.0
 ]
-BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO: func [l_this l_p_magnitudeBasicDecimal l_p_direction l_p_otherDirection /local l_l_magnitudeBasicDecimal l_l_direction l_l_otherDirection l_l_angle l_l_otherAngle] [
+BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction: func [l_this l_p_magnitudeBasicDecimal l_p_direction l_p_otherDirection /local l_l_magnitudeBasicDecimal l_l_direction l_l_otherDirection l_l_angle l_l_otherAngle] [
     l_l_magnitudeBasicDecimal: 0.0 l_l_direction: 0.0 l_l_otherDirection: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0
     l_l_magnitudeBasicDecimal: l_p_magnitudeBasicDecimal
     l_l_direction: l_p_direction
     l_l_otherDirection: l_p_otherDirection
-    l_l_angle: (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil l_this) l_l_direction)
+    l_l_angle: (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil l_this) l_l_direction)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_otherAngle: (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil l_this) l_l_otherDirection)
+    l_l_otherAngle: (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil l_this) l_l_otherDirection)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setVelocityWithBigDecimal_3__hOOO l_this l_l_magnitudeBasicDecimal l_l_angle l_l_otherAngle)
+    (jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle l_this l_l_magnitudeBasicDecimal l_l_angle l_l_otherAngle)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO: func [l_this l_p_magnitude l_p_direction l_p_otherDirection /local l_l_magnitude l_l_direction l_l_otherDirection l_l_angle l_l_otherAngle] [
+BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction: func [l_this l_p_magnitude l_p_direction l_p_otherDirection /local l_l_magnitude l_l_direction l_l_otherDirection l_l_angle l_l_otherAngle] [
     l_l_magnitude: 0.0 l_l_direction: 0.0 l_l_otherDirection: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0
     l_l_magnitude: l_p_magnitude
     l_l_direction: l_p_direction
     l_l_otherDirection: l_p_otherDirection
-    l_l_angle: (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil l_this) l_l_direction)
+    l_l_angle: (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil l_this) l_l_direction)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_otherAngle: (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil l_this) l_l_otherDirection)
+    l_l_otherAngle: (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil l_this) l_l_otherDirection)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setVelocity_3__hLOO l_this l_l_magnitude l_l_angle l_l_otherAngle)
+    (jm_setVelocity_3__hLOO__xlong_Angle_Angle l_this l_l_magnitude l_l_angle l_l_otherAngle)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO: func [l_this l_p_magnitudeBasicDecimal l_p_direction l_p_otherDirection /local l_l_magnitudeBasicDecimal l_l_direction l_l_otherDirection l_l_angle l_l_otherAngle] [
+BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction: func [l_this l_p_magnitudeBasicDecimal l_p_direction l_p_otherDirection /local l_l_magnitudeBasicDecimal l_l_direction l_l_otherDirection l_l_angle l_l_otherAngle] [
     l_l_magnitudeBasicDecimal: 0.0 l_l_direction: 0.0 l_l_otherDirection: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0
     l_l_magnitudeBasicDecimal: l_p_magnitudeBasicDecimal
     l_l_direction: l_p_direction
     l_l_otherDirection: l_p_otherDirection
-    l_l_angle: (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil l_this) l_l_direction)
+    l_l_angle: (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil l_this) l_l_direction)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_otherAngle: (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil l_this) l_l_otherDirection)
+    l_l_otherAngle: (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil l_this) l_l_otherDirection)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addVelocityWithBigDecimal_3__hOOO l_this l_l_magnitudeBasicDecimal l_l_angle l_l_otherAngle)
+    (jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle l_this l_l_magnitudeBasicDecimal l_l_angle l_l_otherAngle)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO: func [l_this l_p_magnitude l_p_direction l_p_otherDirection /local l_l_magnitude l_l_direction l_l_otherDirection l_l_angle l_l_otherAngle] [
+BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction: func [l_this l_p_magnitude l_p_direction l_p_otherDirection /local l_l_magnitude l_l_direction l_l_otherDirection l_l_angle l_l_otherAngle] [
     l_l_magnitude: 0.0 l_l_direction: 0.0 l_l_otherDirection: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0
     l_l_magnitude: l_p_magnitude
     l_l_direction: l_p_direction
     l_l_otherDirection: l_p_otherDirection
-    l_l_angle: (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil l_this) l_l_direction)
+    l_l_angle: (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil l_this) l_l_direction)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_otherAngle: (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil l_this) l_l_otherDirection)
+    l_l_otherAngle: (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil l_this) l_l_otherDirection)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addVelocity_3__hLOO l_this l_l_magnitude l_l_angle l_l_otherAngle)
+    (jm_addVelocity_3__hLOO__xlong_Angle_Angle l_this l_l_magnitude l_l_angle l_l_otherAngle)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO: func [l_this l_p_magnitudeBasicDecimal l_p_angle l_p_otherAngle /local l_l_magnitudeBasicDecimal l_l_angle l_l_otherAngle l_l_magnitude] [
+BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle: func [l_this l_p_magnitudeBasicDecimal l_p_angle l_p_otherAngle /local l_l_magnitudeBasicDecimal l_l_angle l_l_otherAngle l_l_magnitude] [
     l_l_magnitudeBasicDecimal: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0 l_l_magnitude: 0.0
     l_l_magnitudeBasicDecimal: l_p_magnitudeBasicDecimal
     l_l_angle: l_p_angle
@@ -194,14 +194,14 @@ BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO: func [l_this l_p_m
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setVelocity_3__hLOO l_this l_l_magnitude l_l_angle l_l_otherAngle)
+    (jm_setVelocity_3__hLOO__xlong_Angle_Angle l_this l_l_magnitude l_l_angle l_l_otherAngle)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO: func [l_this l_p_magnitudeBasicDecimal l_p_angle l_p_otherAngle /local l_l_magnitudeBasicDecimal l_l_angle l_l_otherAngle l_l_magnitude] [
+BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle: func [l_this l_p_magnitudeBasicDecimal l_p_angle l_p_otherAngle /local l_l_magnitudeBasicDecimal l_l_angle l_l_otherAngle l_l_magnitude] [
     l_l_magnitudeBasicDecimal: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0 l_l_magnitude: 0.0
     l_l_magnitudeBasicDecimal: l_p_magnitudeBasicDecimal
     l_l_angle: l_p_angle
@@ -210,14 +210,14 @@ BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO: func [l_this l_p_m
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addVelocity_3__hLOO l_this l_l_magnitude l_l_angle l_l_otherAngle)
+    (jm_addVelocity_3__hLOO__xlong_Angle_Angle l_this l_l_magnitude l_l_angle l_l_otherAngle)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BasicVelocityProperties__m_setVelocity_3__pLOO: func [l_this l_p_magnitude l_p_angle l_p_otherAngle /local l_l_magnitude l_l_angle l_l_otherAngle] [
+BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle: func [l_this l_p_magnitude l_p_angle l_p_otherAngle /local l_l_magnitude l_l_angle l_l_otherAngle] [
     l_l_magnitude: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0
     l_l_magnitude: l_p_magnitude
     l_l_angle: l_p_angle
@@ -229,7 +229,7 @@ BasicVelocityProperties__m_setVelocity_3__pLOO: func [l_this l_p_magnitude l_p_a
     return 0.0
     0.0
 ]
-BasicVelocityProperties__m_addVelocity_3__pLOO: func [l_this l_p_magnitude l_p_angle l_p_otherAngle /local l_l_magnitude l_l_angle l_l_otherAngle] [
+BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle: func [l_this l_p_magnitude l_p_angle l_p_otherAngle /local l_l_magnitude l_l_angle l_l_otherAngle] [
     l_l_magnitude: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0
     l_l_magnitude: l_p_magnitude
     l_l_angle: l_p_angle

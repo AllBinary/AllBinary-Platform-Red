@@ -75,7 +75,7 @@ PathAnimation__new_2: func [l_p_pathFindingLayer l_p_linePathAnimation /local l_
     return l_this
     0.0
 ]
-PathAnimation__m_setAllBinaryGameLayerManager_1__pO: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager] [
+PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager] [
     l_l_allBinaryGameLayerManager: 0.0
     l_l_allBinaryGameLayerManager: l_p_allBinaryGameLayerManager
     (PathAnimation__uset_allBinaryGameLayerManagerP l_this l_l_allBinaryGameLayerManager)
@@ -86,8 +86,8 @@ PathAnimation__m_nextFrame_0: func [l_this] [
     return 0.0
     0.0
 ]
-PathAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_waypointBehaviorBase l_l_geographicMapCellHistory l_l_list l_l_size l_l_geographicMapCompositeInterface l_l_geographicMapInterface l_l_tiledLayer l_l_geographicMapCellPosition l_l_nextPoint l_l_point l_l_start l_l_index l_jfirst_N76923 l_l_e] [
-    l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_waypointBehaviorBase: 0.0 l_l_geographicMapCellHistory: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_geographicMapCompositeInterface: 0.0 l_l_geographicMapInterface: 0.0 l_l_tiledLayer: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_nextPoint: 0.0 l_l_point: 0.0 l_l_start: 0.0 l_l_index: 0.0 l_jfirst_N76923: 0.0 l_l_e: 0.0
+PathAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_waypointBehaviorBase l_l_geographicMapCellHistory l_l_list l_l_size l_l_geographicMapCompositeInterface l_l_geographicMapInterface l_l_tiledLayer l_l_geographicMapCellPosition l_l_nextPoint l_l_point l_l_start l_l_index l_jfirst_N76938 l_l_e] [
+    l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_waypointBehaviorBase: 0.0 l_l_geographicMapCellHistory: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_geographicMapCompositeInterface: 0.0 l_l_geographicMapInterface: 0.0 l_l_tiledLayer: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_nextPoint: 0.0 l_l_point: 0.0 l_l_start: 0.0 l_l_index: 0.0 l_jfirst_N76938: 0.0 l_l_e: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
     l_l_y: l_p_y
@@ -124,12 +124,12 @@ PathAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l
                 l_l_point: 0.0
                 l_l_start: (ji (l_l_size - 2.0))
                 l_l_index: 0.0
-                l_jfirst_N76923: 1.0
+                l_jfirst_N76938: 1.0
                 forever [
-                    if (not (l_jfirst_N76923 <> 0.0)) [
+                    if (not (l_jfirst_N76938 <> 0.0)) [
                         l_l_index: (ji (l_l_index + 1.0))
                     ]
-                    l_jfirst_N76923: 0.0
+                    l_jfirst_N76938: 0.0
                     if (not ((either (l_l_index < (ji (l_l_size - 1.0))) [1.0] [0.0]) <> 0.0)) [
                         break
                     ]
@@ -143,7 +143,7 @@ PathAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l
                             break
                         ]
                     ] [
-                        either ((jm_isVisited_1__hO l_l_geographicMapCellHistory l_l_geographicMapCellPosition) <> 0.0) [
+                        either ((jm_isVisited_1__hO__xGeographicMapCellPosition l_l_geographicMapCellHistory l_l_geographicMapCellPosition) <> 0.0) [
                             (jm_setBasicColorP_1__hO l_this (PathAnimation__uget_endColor l_this))
                             if (not (jexc == 0.0)) [
                                 break
@@ -179,7 +179,7 @@ PathAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l
                     if (not (jexc == 0.0)) [
                         break
                     ]
-                    (jm_paint_4__hOOOO (PathAnimation__uget_linePathAnimation l_this) l_l_graphics l_l_point l_l_nextPoint l_l_tiledLayer)
+                    (jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer (PathAnimation__uget_linePathAnimation l_this) l_l_graphics l_l_point l_l_nextPoint l_l_tiledLayer)
                     if (not (jexc == 0.0)) [
                         break
                     ]

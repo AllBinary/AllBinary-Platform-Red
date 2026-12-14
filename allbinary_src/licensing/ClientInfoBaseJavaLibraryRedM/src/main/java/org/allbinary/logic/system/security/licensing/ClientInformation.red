@@ -170,7 +170,7 @@ ClientInformation__m_toHashtable_0: func [l_this /local l_l_abeClientInformation
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_put_2__hSU l_l_clientInfoHashtable (jgetf_OSVERSION l_l_abeClientInformationData) (jm_getVersion_0 l_l_genericOperatingSystem))
+    (jm_put_2__hSU__xString_String l_l_clientInfoHashtable (jgetf_OSVERSION l_l_abeClientInformationData) (jm_getVersion_0 l_l_genericOperatingSystem))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -178,7 +178,7 @@ ClientInformation__m_toHashtable_0: func [l_this /local l_l_abeClientInformation
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_hardwareInterface: (jm_getInstance_1__hO (SystemHardwareFactory__s_getInstance_0) l_l_genericOperatingSystem)
+    l_l_hardwareInterface: (jm_getInstance_1__hO__xGenericOperatingSystem (SystemHardwareFactory__s_getInstance_0) l_l_genericOperatingSystem)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -205,8 +205,8 @@ ClientInformation__m_isSameId_1__pS: func [l_this l_p_alicenseId /local l_l_alic
     return 0.0
     0.0
 ]
-ClientInformation__m_isLargerOrDifferentServerList_1__pO: func [l_this l_p_list /local l_l_list l_l_size l_l_currentSize l_l_index l_jfirst_N89900 l_l_newServerName l_l_index2 l_jfirst_N89982 l_l_nextOldServerName] [
-    l_l_list: 0.0 l_l_size: 0.0 l_l_currentSize: 0.0 l_l_index: 0.0 l_jfirst_N89900: 0.0 l_l_newServerName: 0.0 l_l_index2: 0.0 l_jfirst_N89982: 0.0 l_l_nextOldServerName: 0.0
+ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list l_l_size l_l_currentSize l_l_index l_jfirst_N89949 l_l_newServerName l_l_index2 l_jfirst_N90031 l_l_nextOldServerName] [
+    l_l_list: 0.0 l_l_size: 0.0 l_l_currentSize: 0.0 l_l_index: 0.0 l_jfirst_N89949: 0.0 l_l_newServerName: 0.0 l_l_index2: 0.0 l_jfirst_N90031: 0.0 l_l_nextOldServerName: 0.0
     l_l_list: l_p_list
     l_l_size: (ji ((jm_size_0 l_l_list) - 1.0))
     if (not (jexc == 0.0)) [
@@ -220,12 +220,12 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO: func [l_this l_p_list 
         return 1.0
     ]
     l_l_index: l_l_size
-    l_jfirst_N89900: 1.0
+    l_jfirst_N89949: 1.0
     forever [
-        if (not (l_jfirst_N89900 <> 0.0)) [
+        if (not (l_jfirst_N89949 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N89900: 0.0
+        l_jfirst_N89949: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -234,12 +234,12 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO: func [l_this l_p_list 
             break
         ]
         l_l_index2: l_l_currentSize
-        l_jfirst_N89982: 1.0
+        l_jfirst_N90031: 1.0
         forever [
-            if (not (l_jfirst_N89982 <> 0.0)) [
+            if (not (l_jfirst_N90031 <> 0.0)) [
                 l_l_index2: (ji (l_l_index2 - 1.0))
             ]
-            l_jfirst_N89982: 0.0
+            l_jfirst_N90031: 0.0
             if (not ((either (l_l_index2 >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -274,7 +274,7 @@ ClientInformation__m_isHardSale_0: func [l_this] [
     return 0.0
     0.0
 ]
-ClientInformation__m_setOperatingSystemInterface_1__pO: func [l_this l_p_operatingSystemInterface /local l_l_operatingSystemInterface] [
+ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem: func [l_this l_p_operatingSystemInterface /local l_l_operatingSystemInterface] [
     l_l_operatingSystemInterface: 0.0
     l_l_operatingSystemInterface: l_p_operatingSystemInterface
     (ClientInformation__uset_operatingSystemInterface l_this l_l_operatingSystemInterface)
@@ -288,7 +288,7 @@ ClientInformation__m_setLicenseId_1__pS: func [l_this l_p_licenseId /local l_l_l
     return 0.0
     0.0
 ]
-ClientInformation__m_setLicenseServers_1__pO: func [l_this l_p_licenseServers /local l_l_licenseServers] [
+ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList: func [l_this l_p_licenseServers /local l_l_licenseServers] [
     l_l_licenseServers: 0.0
     l_l_licenseServers: l_p_licenseServers
     (ClientInformation__uset_licenseServers l_this l_l_licenseServers)

@@ -113,17 +113,17 @@ MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI: func [l_this l_p_range /lo
     return 0.0
     0.0
 ]
-MyRandomFactory__m_shuffle_1__pA: func [l_this l_p_intArray /local l_l_intArray] [
+MyRandomFactory__m_shuffle_1__pA__xintA: func [l_this l_p_intArray /local l_l_intArray] [
     l_l_intArray: 0.0
     l_l_intArray: l_p_intArray
-    (jm_shuffleTotal_2__hAI l_this l_l_intArray (ji (jr_imul (jr_alen l_l_intArray) 7.0)))
+    (jm_shuffleTotal_2__hAI__xintA_int l_this l_l_intArray (ji (jr_imul (jr_alen l_l_intArray) 7.0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-MyRandomFactory__m_shuffleTotal_2__pAI: func [l_this l_p_intArray l_p_shuffleTotal /local l_l_intArray l_l_shuffleTotal l_l_size l_l_randomIndex l_l_randomIndex2 l_l_value l_l_index l_jfirst_N68038] [
+MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int: func [l_this l_p_intArray l_p_shuffleTotal /local l_l_intArray l_l_shuffleTotal l_l_size l_l_randomIndex l_l_randomIndex2 l_l_value l_l_index l_jfirst_N68038] [
     l_l_intArray: 0.0 l_l_shuffleTotal: 0.0 l_l_size: 0.0 l_l_randomIndex: 0.0 l_l_randomIndex2: 0.0 l_l_value: 0.0 l_l_index: 0.0 l_jfirst_N68038: 0.0
     l_l_intArray: l_p_intArray
     l_l_shuffleTotal: l_p_shuffleTotal
@@ -168,18 +168,18 @@ MyRandomFactory__m_shuffleTotal_2__pAI: func [l_this l_p_intArray l_p_shuffleTot
     return 0.0
     0.0
 ]
-MyRandomFactory__m_shuffle2_2__pAA: func [l_this l_p_intArray l_p_intArray2 /local l_l_intArray l_l_intArray2] [
+MyRandomFactory__m_shuffle2_2__pAA__xintA_intA: func [l_this l_p_intArray l_p_intArray2 /local l_l_intArray l_l_intArray2] [
     l_l_intArray: 0.0 l_l_intArray2: 0.0
     l_l_intArray: l_p_intArray
     l_l_intArray2: l_p_intArray2
-    (jm_shuffle2Total_3__hAAI l_this l_l_intArray l_l_intArray2 (ji (jr_imul (jr_alen l_l_intArray) 7.0)))
+    (jm_shuffle2Total_3__hAAI__xintA_intA_int l_this l_l_intArray l_l_intArray2 (ji (jr_imul (jr_alen l_l_intArray) 7.0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-MyRandomFactory__m_shuffle2Total_3__pAAI: func [l_this l_p_intArray l_p_intArray2 l_p_shuffleTotal /local l_l_intArray l_l_intArray2 l_l_shuffleTotal l_l_size l_l_randomIndex l_l_randomIndex2 l_l_value l_l_value2 l_l_index l_jfirst_N68683] [
+MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int: func [l_this l_p_intArray l_p_intArray2 l_p_shuffleTotal /local l_l_intArray l_l_intArray2 l_l_shuffleTotal l_l_size l_l_randomIndex l_l_randomIndex2 l_l_value l_l_value2 l_l_index l_jfirst_N68683] [
     l_l_intArray: 0.0 l_l_intArray2: 0.0 l_l_shuffleTotal: 0.0 l_l_size: 0.0 l_l_randomIndex: 0.0 l_l_randomIndex2: 0.0 l_l_value: 0.0 l_l_value2: 0.0 l_l_index: 0.0 l_jfirst_N68683: 0.0
     l_l_intArray: l_p_intArray
     l_l_intArray2: l_p_intArray2
@@ -312,7 +312,7 @@ MyRandomFactory__s_main_1__pA: func [l_p_args /local l_l_args l_l_randomFactory 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_shuffle2_2__hAA l_l_randomFactory l_l_intArray l_l_intArray2)
+    (jm_shuffle2_2__hAA__xintA_intA l_l_randomFactory l_l_intArray l_l_intArray2)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

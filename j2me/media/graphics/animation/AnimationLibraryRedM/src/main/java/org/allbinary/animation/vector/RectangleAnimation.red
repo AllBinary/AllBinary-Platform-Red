@@ -42,7 +42,7 @@ RectangleAnimation__init_3: func [l_this l_p_width l_p_height l_p_basicColor /lo
     (RectangleAnimation__initFields l_this)
     (RectangleAnimation__uset_width l_this l_l_width)
     (RectangleAnimation__uset_height l_this l_l_height)
-    (jm_setBasicColorP_1__hO l_this l_l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor l_this l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -64,7 +64,7 @@ RectangleAnimation__m_nextFrame_0: func [l_this] [
     return 0.0
     0.0
 ]
-RectangleAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
+RectangleAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
@@ -99,10 +99,10 @@ RectangleAnimation__m_getBasicColorP_0: func [l_this] [
     return 0.0
     0.0
 ]
-RectangleAnimation__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+RectangleAnimation__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
-    (Animation__m_setBasicColorP_1__hO l_this l_l_basicColor)
+    (Animation__m_setBasicColorP_1__hO__xBasicColor l_this l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

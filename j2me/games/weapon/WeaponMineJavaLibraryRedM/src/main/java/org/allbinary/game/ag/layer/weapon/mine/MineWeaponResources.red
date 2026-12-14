@@ -81,7 +81,7 @@ MineWeaponResources__init_0: func [l_this /local l_l_ROOT l_l_SMALL l_l_MEDIUM l
     l_l_SIZE_FIVE: l_l_SMALL
     l_l_SIZE_SIX: l_l_SMALL
     l_l_SIZE: (jr_arrayOfL (reduce [l_l_SMALL l_l_MEDIUM l_l_SIZE_FOUR l_l_SIZE_FIVE l_l_SIZE_SIX]))
-    (BasicGameResources__m_init_2__hSA l_this l_l_ROOT l_l_SIZE)
+    (BasicGameResources__m_init_2__hSA__xString_StringA l_this l_l_ROOT l_l_SIZE)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

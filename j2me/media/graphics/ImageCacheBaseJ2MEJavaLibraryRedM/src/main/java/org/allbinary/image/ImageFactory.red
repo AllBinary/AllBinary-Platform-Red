@@ -83,11 +83,11 @@ ImageFactory__m_createImage_3__pSII: func [l_this l_p_caller l_p_width l_p_heigh
     return 0.0
     0.0
 ]
-ImageFactory__m_createImageFromInputStream_2__pOO: func [l_this l_p_key l_p_inputStream /local l_l_key l_l_inputStream l_l_image] [
+ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream: func [l_this l_p_key l_p_inputStream /local l_l_key l_l_inputStream l_l_image] [
     l_l_key: 0.0 l_l_inputStream: 0.0 l_l_image: 0.0
     l_l_key: l_p_key
     l_l_inputStream: l_p_inputStream
-    l_l_image: (jm_createImageFromInputStream_1__hO (MIDPUtil__s_getInstance_0) l_l_inputStream)
+    l_l_image: (jm_createImageFromInputStream_1__hO__xInputStream (MIDPUtil__s_getInstance_0) l_l_inputStream)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -95,10 +95,10 @@ ImageFactory__m_createImageFromInputStream_2__pOO: func [l_this l_p_key l_p_inpu
     return 0.0
     0.0
 ]
-ImageFactory__m_createImageFromInputStream_1__pO: func [l_this l_p_inputStream /local l_l_inputStream] [
+ImageFactory__m_createImageFromInputStream_1__pO__xInputStream: func [l_this l_p_inputStream /local l_l_inputStream] [
     l_l_inputStream: 0.0
     l_l_inputStream: l_p_inputStream
-    return (jm_createImageFromInputStream_1__hO (MIDPUtil__s_getInstance_0) l_l_inputStream)
+    return (jm_createImageFromInputStream_1__hO__xInputStream (MIDPUtil__s_getInstance_0) l_l_inputStream)
     return 0.0
     0.0
 ]

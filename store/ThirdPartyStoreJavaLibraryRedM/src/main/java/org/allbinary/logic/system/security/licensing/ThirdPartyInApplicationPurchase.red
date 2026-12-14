@@ -48,14 +48,14 @@ ThirdPartyInApplicationPurchase__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-ThirdPartyInApplicationPurchase__m_isPurchased_1__pO: func [l_this l_p_lockableFeature /local l_l_lockableFeature] [
+ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature: func [l_this l_p_lockableFeature /local l_l_lockableFeature] [
     l_l_lockableFeature: 0.0
     l_l_lockableFeature: l_p_lockableFeature
     return 0.0
     return 0.0
     0.0
 ]
-ThirdPartyInApplicationPurchase__m_onCreate_2__pOO: func [l_this l_p_anyType l_p_stateObject /local l_l_anyType l_l_stateObject] [
+ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any: func [l_this l_p_anyType l_p_stateObject /local l_l_anyType l_l_stateObject] [
     l_l_anyType: 0.0 l_l_stateObject: 0.0
     l_l_anyType: l_p_anyType
     l_l_stateObject: l_p_stateObject
@@ -70,7 +70,7 @@ ThirdPartyInApplicationPurchase__m_onStart_0: func [l_this] [
     return 0.0
     0.0
 ]
-ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO: func [l_this l_p_requestCode l_p_resultCode l_p_dataObject /local l_l_requestCode l_l_resultCode l_l_dataObject] [
+ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any: func [l_this l_p_requestCode l_p_resultCode l_p_dataObject /local l_l_requestCode l_l_resultCode l_l_dataObject] [
     l_l_requestCode: 0.0 l_l_resultCode: 0.0 l_l_dataObject: 0.0
     l_l_requestCode: l_p_requestCode
     l_l_resultCode: l_p_resultCode
@@ -78,7 +78,7 @@ ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO: func [l_this l_p_re
     return 0.0
     0.0
 ]
-ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
     return 0.0
@@ -88,7 +88,7 @@ ThirdPartyInApplicationPurchase__m_onStop_0: func [l_this] [
     return 0.0
     0.0
 ]
-ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO: func [l_this l_p_lockableFeature /local l_l_lockableFeature] [
+ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature: func [l_this l_p_lockableFeature /local l_l_lockableFeature] [
     l_l_lockableFeature: 0.0
     l_l_lockableFeature: l_p_lockableFeature
     return 0.0
@@ -98,7 +98,7 @@ ThirdPartyInApplicationPurchase__m_requestReceipts_0: func [l_this] [
     return 0.0
     0.0
 ]
-ThirdPartyInApplicationPurchase__m_add_1__pO: func [l_this l_p_lockableFeature /local l_l_lockableFeature] [
+ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature: func [l_this l_p_lockableFeature /local l_l_lockableFeature] [
     l_l_lockableFeature: 0.0
     l_l_lockableFeature: l_p_lockableFeature
     return 0.0

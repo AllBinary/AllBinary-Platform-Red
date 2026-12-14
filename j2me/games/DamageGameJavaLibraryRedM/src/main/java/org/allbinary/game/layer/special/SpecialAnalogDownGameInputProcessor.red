@@ -51,7 +51,7 @@ SpecialAnalogDownGameInputProcessor__new_1: func [l_p_collidableDestroyableDamag
     return l_this
     0.0
 ]
-SpecialAnalogDownGameInputProcessor__m_processAnalog_3__pOOI: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent l_p_yAnalogValue /local l_l_allbinaryLayerManager l_l_gameKeyEvent l_l_yAnalogValue] [
+SpecialAnalogDownGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent l_p_yAnalogValue /local l_l_allbinaryLayerManager l_l_gameKeyEvent l_l_yAnalogValue] [
     l_l_allbinaryLayerManager: 0.0 l_l_gameKeyEvent: 0.0 l_l_yAnalogValue: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent

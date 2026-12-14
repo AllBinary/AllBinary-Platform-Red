@@ -72,7 +72,7 @@ ShaderInitializer__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-ShaderInitializer__m_init_3__pOAA: func [l_this l_p_gl l_p_shader l_p_attributeArray /local l_l_gl l_l_shader l_l_attributeArray] [
+ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA: func [l_this l_p_gl l_p_shader l_p_attributeArray /local l_l_gl l_l_shader l_l_attributeArray] [
     l_l_gl: 0.0 l_l_shader: 0.0 l_l_attributeArray: 0.0
     l_l_gl: l_p_gl
     l_l_shader: l_p_shader

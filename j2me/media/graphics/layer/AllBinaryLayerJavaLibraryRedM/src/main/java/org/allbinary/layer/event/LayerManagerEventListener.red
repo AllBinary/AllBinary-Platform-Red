@@ -48,19 +48,19 @@ LayerManagerEventListener__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-LayerManagerEventListener__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     return 0.0
     0.0
 ]
-LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO: func [l_this l_p_layerManagerEvent /local l_l_layerManagerEvent] [
+LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent: func [l_this l_p_layerManagerEvent /local l_l_layerManagerEvent] [
     l_l_layerManagerEvent: 0.0
     l_l_layerManagerEvent: l_p_layerManagerEvent
     return 0.0
     0.0
 ]
-LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO: func [l_this l_p_layerManagerEvent /local l_l_layerManagerEvent] [
+LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent: func [l_this l_p_layerManagerEvent /local l_l_layerManagerEvent] [
     l_l_layerManagerEvent: 0.0
     l_l_layerManagerEvent: l_p_layerManagerEvent
     return 0.0

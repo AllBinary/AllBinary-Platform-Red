@@ -121,7 +121,7 @@ Tokenizer__m_getInsideSep_1__pS: func [l_this l_p_string /local l_l_string l_l_t
     return 0.0
     0.0
 ]
-Tokenizer__m_getTokensFromString_2__pSO: func [l_this l_p_string l_p_tokenVector /local l_l_string l_l_tokenVector l_l_index l_l_end] [
+Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList: func [l_this l_p_string l_p_tokenVector /local l_l_string l_l_tokenVector l_l_index l_l_end] [
     l_l_string: 0.0 l_l_tokenVector: 0.0 l_l_index: 0.0 l_l_end: 0.0
     l_l_string: l_p_string
     l_l_tokenVector: l_p_tokenVector
@@ -156,8 +156,8 @@ Tokenizer__m_getTokensFromString_2__pSO: func [l_this l_p_string l_p_tokenVector
     return 0.0
     0.0
 ]
-Tokenizer__m_getTokens_1__pO: func [l_this l_p_stringVector /local l_l_stringVector l_l_tokenHashtable l_l_string l_l_end l_l_size l_l_index l_jfirst_N69647] [
-    l_l_stringVector: 0.0 l_l_tokenHashtable: 0.0 l_l_string: 0.0 l_l_end: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N69647: 0.0
+Tokenizer__m_getTokens_1__pO__xBasicArrayList: func [l_this l_p_stringVector /local l_l_stringVector l_l_tokenHashtable l_l_string l_l_end l_l_size l_l_index l_jfirst_N70873] [
+    l_l_stringVector: 0.0 l_l_tokenHashtable: 0.0 l_l_string: 0.0 l_l_end: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N70873: 0.0
     l_l_stringVector: l_p_stringVector
     l_l_tokenHashtable: (jm_createHashtable_0 (StdUtil__s_getInstance_0))
     if (not (jexc == 0.0)) [
@@ -173,12 +173,12 @@ Tokenizer__m_getTokens_1__pO: func [l_this l_p_stringVector /local l_l_stringVec
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N69647: 1.0
+    l_jfirst_N70873: 1.0
     forever [
-        if (not (l_jfirst_N69647 <> 0.0)) [
+        if (not (l_jfirst_N70873 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N69647: 0.0
+        l_jfirst_N70873: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]

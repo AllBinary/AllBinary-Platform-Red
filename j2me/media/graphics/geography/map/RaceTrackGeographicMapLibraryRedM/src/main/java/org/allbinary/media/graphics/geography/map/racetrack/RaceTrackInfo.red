@@ -72,7 +72,7 @@ RaceTrackInfo__m_getId_0: func [l_this] [
     return 0.0
     0.0
 ]
-RaceTrackInfo__m_setId_1__pO: func [l_this l_p_id /local l_l_id] [
+RaceTrackInfo__m_setId_1__pO__xInteger: func [l_this l_p_id /local l_l_id] [
     l_l_id: 0.0
     l_l_id: l_p_id
     (RaceTrackInfo__uset_id l_this l_l_id)
@@ -132,7 +132,7 @@ RaceTrackInfo__m_getForegroundBasicColor_0: func [l_this] [
     return 0.0
     0.0
 ]
-RaceTrackInfo__m_setForegroundBasicColor_1__pO: func [l_this l_p_foregroundBasicColor /local l_l_foregroundBasicColor] [
+RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor: func [l_this l_p_foregroundBasicColor /local l_l_foregroundBasicColor] [
     l_l_foregroundBasicColor: 0.0
     l_l_foregroundBasicColor: l_p_foregroundBasicColor
     (RaceTrackInfo__uset_foregroundBasicColor l_this l_l_foregroundBasicColor)
@@ -144,7 +144,7 @@ RaceTrackInfo__m_getBackgroundBasicColor_0: func [l_this] [
     return 0.0
     0.0
 ]
-RaceTrackInfo__m_setBackgroundBasicColor_1__pO: func [l_this l_p_backgroundBasicColor /local l_l_backgroundBasicColor] [
+RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor: func [l_this l_p_backgroundBasicColor /local l_l_backgroundBasicColor] [
     l_l_backgroundBasicColor: 0.0
     l_l_backgroundBasicColor: l_p_backgroundBasicColor
     (RaceTrackInfo__uset_backgroundBasicColor l_this l_l_backgroundBasicColor)
@@ -156,7 +156,7 @@ RaceTrackInfo__m_getRaceTrackFrictionProperties_0: func [l_this] [
     return 0.0
     0.0
 ]
-RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO: func [l_this l_p_raceTrackFrictionProperties /local l_l_raceTrackFrictionProperties] [
+RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties: func [l_this l_p_raceTrackFrictionProperties /local l_l_raceTrackFrictionProperties] [
     l_l_raceTrackFrictionProperties: 0.0
     l_l_raceTrackFrictionProperties: l_p_raceTrackFrictionProperties
     (RaceTrackInfo__uset_raceTrackFrictionProperties l_this l_l_raceTrackFrictionProperties)

@@ -91,7 +91,7 @@ LicenseInitInfoUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-LicenseInitInfoUtil__m_write_1__pO: func [l_this l_p_initData /local l_l_initData] [
+LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo: func [l_this l_p_initData /local l_l_initData] [
     l_l_initData: 0.0
     l_l_initData: l_p_initData
     return 0.0

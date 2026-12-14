@@ -97,14 +97,14 @@ NullAnimationFactory__m_getInstance_1__pI: func [l_this l_p_instanceId /local l_
     return 0.0
     0.0
 ]
-NullAnimationFactory__m_getInstanceAnimation_1__pO: func [l_this l_p_animationInterface /local l_l_animationInterface] [
+NullAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation: func [l_this l_p_animationInterface /local l_l_animationInterface] [
     l_l_animationInterface: 0.0
     l_l_animationInterface: l_p_animationInterface
     return (NullAnimationFactory__uget_NULL_ANIMATION l_this)
     return 0.0
     0.0
 ]
-NullAnimationFactory__m_setInitialScale_1__pO: func [l_this l_p_scaleProperties /local l_l_scaleProperties] [
+NullAnimationFactory__m_setInitialScale_1__pO__xScaleProperties: func [l_this l_p_scaleProperties /local l_l_scaleProperties] [
     l_l_scaleProperties: 0.0
     l_l_scaleProperties: l_p_scaleProperties
     return 0.0
@@ -136,7 +136,7 @@ NullAnimationFactory_1__new_1: func [l_p_jouter /local l_this] [
     return l_this
     0.0
 ]
-NullAnimationFactory_1__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
+NullAnimationFactory_1__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x

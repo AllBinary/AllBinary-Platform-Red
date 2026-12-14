@@ -73,8 +73,8 @@ FeaturedResourceRelativeRelationshipFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO: func [l_this l_p_resource l_p_layer /local l_l_resource l_l_layer l_l_featureReleaseList l_l_size l_l_index l_jfirst_N69844 l_l_featureInterface l_l_list] [
-    l_l_resource: 0.0 l_l_layer: 0.0 l_l_featureReleaseList: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N69844: 0.0 l_l_featureInterface: 0.0 l_l_list: 0.0
+FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer: func [l_this l_p_resource l_p_layer /local l_l_resource l_l_layer l_l_featureReleaseList l_l_size l_l_index l_jfirst_N69859 l_l_featureInterface l_l_list] [
+    l_l_resource: 0.0 l_l_layer: 0.0 l_l_featureReleaseList: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N69859: 0.0 l_l_featureInterface: 0.0 l_l_list: 0.0
     l_l_resource: l_p_resource
     l_l_layer: l_p_layer
     l_l_featureReleaseList: (jm_getList_0 l_this)
@@ -86,12 +86,12 @@ FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pS
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N69844: 1.0
+    l_jfirst_N69859: 1.0
     forever [
-        if (not (l_jfirst_N69844 <> 0.0)) [
+        if (not (l_jfirst_N69859 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N69844: 0.0
+        l_jfirst_N69859: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -105,7 +105,7 @@ FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pS
                 break
             ]
             if ((either (not (l_l_list == (jm_getImmutableInstance_0 (FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil l_this)))) [1.0] [0.0]) <> 0.0) [
-                return (jm_duplicate_2__hOO l_this l_l_list l_l_layer)
+                return (jm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer l_this l_l_list l_l_layer)
             ]
         ]
     ]
@@ -119,8 +119,8 @@ FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pS
     return 0.0
     0.0
 ]
-FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO: func [l_this l_p_list l_p_layer /local l_l_list l_l_layer l_l_pointFactory l_l_newList l_l_size l_l_index l_jfirst_N70436 l_l_relativeRelationship] [
-    l_l_list: 0.0 l_l_layer: 0.0 l_l_pointFactory: 0.0 l_l_newList: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N70436: 0.0 l_l_relativeRelationship: 0.0
+FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList_AllBinaryLayer: func [l_this l_p_list l_p_layer /local l_l_list l_l_layer l_l_pointFactory l_l_newList l_l_size l_l_index l_jfirst_N70451 l_l_relativeRelationship] [
+    l_l_list: 0.0 l_l_layer: 0.0 l_l_pointFactory: 0.0 l_l_newList: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N70451: 0.0 l_l_relativeRelationship: 0.0
     l_l_list: l_p_list
     l_l_layer: l_p_layer
     l_l_pointFactory: (PointFactory__s_getInstance_0)
@@ -136,12 +136,12 @@ FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO: func [l_this l_
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N70436: 1.0
+    l_jfirst_N70451: 1.0
     forever [
-        if (not (l_jfirst_N70436 <> 0.0)) [
+        if (not (l_jfirst_N70451 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N70436: 0.0
+        l_jfirst_N70451: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -149,7 +149,7 @@ FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO: func [l_this l_
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_add_1__hO l_l_newList (RelativeLayerRelationship__new_3 l_l_layer (jm_createXY_2__hII l_l_pointFactory (jm_getX_0 l_l_relativeRelationship) (jm_getY_0 l_l_relativeRelationship)) (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0))))
+        (jm_add_1__hO__xRelativeLayerRelationship l_l_newList (RelativeLayerRelationship__new_3 l_l_layer (jm_createXY_2__hII l_l_pointFactory (jm_getX_0 l_l_relativeRelationship) (jm_getY_0 l_l_relativeRelationship)) (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0))))
         if (not (jexc == 0.0)) [
             break
         ]

@@ -446,7 +446,7 @@ DisplayInfoSingleton__m_add_1__pS: func [l_this l_p_reason /local l_l_reason l_l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_putF_3__hOOS (DisplayInfoSingleton__uget_logUtil l_this) (jm_toStringAppend_1__hO l_this l_l_stringMaker) l_this (DisplayInfoSingleton__uget_FIRE_METHOD_NAME l_this))
+    (jm_putF_3__hOOS (DisplayInfoSingleton__uget_logUtil l_this) (jm_toStringAppend_1__hO__xStringMaker l_this l_l_stringMaker) l_this (DisplayInfoSingleton__uget_FIRE_METHOD_NAME l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -525,7 +525,7 @@ DisplayInfoSingleton__m_processForced_0: func [l_this /local l_l_swtJOGLProcesso
     return 0.0
     0.0
 ]
-DisplayInfoSingleton__m_update_2__pOS: func [l_this l_p_displayable l_p_reason /local l_l_displayable l_l_reason l_l_aLastWidth l_l_aLastHeight l_l_aFullWidth l_l_aFullHeight l_l_stringMaker l_l_features l_l_openGLFeatureFactory l_l_operatingSystemInterface] [
+DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String: func [l_this l_p_displayable l_p_reason /local l_l_displayable l_l_reason l_l_aLastWidth l_l_aLastHeight l_l_aFullWidth l_l_aFullHeight l_l_stringMaker l_l_features l_l_openGLFeatureFactory l_l_operatingSystemInterface] [
     l_l_displayable: 0.0 l_l_reason: 0.0 l_l_aLastWidth: 0.0 l_l_aLastHeight: 0.0 l_l_aFullWidth: 0.0 l_l_aFullHeight: 0.0 l_l_stringMaker: 0.0 l_l_features: 0.0 l_l_openGLFeatureFactory: 0.0 l_l_operatingSystemInterface: 0.0
     l_l_displayable: l_p_displayable
     l_l_reason: l_p_reason
@@ -693,11 +693,11 @@ DisplayInfoSingleton__m_toString_0: func [l_this /local l_l_stringBuffer] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    return (jm_toStringAppend_1__hO l_this l_l_stringBuffer)
+    return (jm_toStringAppend_1__hO__xStringMaker l_this l_l_stringBuffer)
     return 0.0
     0.0
 ]
-DisplayInfoSingleton__m_toStringAppend_1__pO: func [l_this l_p_stringBuffer /local l_l_stringBuffer] [
+DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker: func [l_this l_p_stringBuffer /local l_l_stringBuffer] [
     l_l_stringBuffer: 0.0
     l_l_stringBuffer: l_p_stringBuffer
     (jm_append_1__hS l_l_stringBuffer (DisplayInfoSingleton__uget_DISPLAY_INFO l_this))
@@ -881,7 +881,7 @@ DisplayInfoSingleton__m_setCustom_2__pII: func [l_this l_p_width l_p_height /loc
     return 0.0
     0.0
 ]
-DisplayInfoSingleton__m_setScalableListener_1__pO: func [l_this l_p_scalableListener /local l_l_scalableListener] [
+DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable: func [l_this l_p_scalableListener /local l_l_scalableListener] [
     l_l_scalableListener: 0.0
     l_l_scalableListener: l_p_scalableListener
     (DisplayInfoSingleton__uset_scalableListener l_this l_l_scalableListener)

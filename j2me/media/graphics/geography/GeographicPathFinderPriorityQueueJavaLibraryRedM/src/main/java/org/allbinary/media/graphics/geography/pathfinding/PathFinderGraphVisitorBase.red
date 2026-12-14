@@ -48,7 +48,7 @@ PathFinderGraphVisitorBase__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-PathFinderGraphVisitorBase__m_visit_3__pOOO: func [l_this l_p_graph l_p_startPathFindingNodeList l_p_endPathFindingNodeList /local l_l_graph l_l_startPathFindingNodeList l_l_endPathFindingNodeList] [
+PathFinderGraphVisitorBase__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList: func [l_this l_p_graph l_p_startPathFindingNodeList l_p_endPathFindingNodeList /local l_l_graph l_l_startPathFindingNodeList l_l_endPathFindingNodeList] [
     l_l_graph: 0.0 l_l_startPathFindingNodeList: 0.0 l_l_endPathFindingNodeList: 0.0
     l_l_graph: l_p_graph
     l_l_startPathFindingNodeList: l_p_startPathFindingNodeList
@@ -60,7 +60,7 @@ PathFinderGraphVisitorBase__m_visit_3__pOOO: func [l_this l_p_graph l_p_startPat
     return 0.0
     0.0
 ]
-PathFinderGraphVisitorBase__m_fixPath_3__pOOO: func [l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_pathList /local l_l_startPathFindingNodeList l_l_endPathFindingNodeList l_l_pathList] [
+PathFinderGraphVisitorBase__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList: func [l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_pathList /local l_l_startPathFindingNodeList l_l_endPathFindingNodeList l_l_pathList] [
     l_l_startPathFindingNodeList: 0.0 l_l_endPathFindingNodeList: 0.0 l_l_pathList: 0.0
     l_l_startPathFindingNodeList: l_p_startPathFindingNodeList
     l_l_endPathFindingNodeList: l_p_endPathFindingNodeList
@@ -72,7 +72,7 @@ PathFinderGraphVisitorBase__m_fixPath_3__pOOO: func [l_this l_p_startPathFinding
     return 0.0
     0.0
 ]
-PathFinderGraphVisitorBase__m_isValid_1__pO: func [l_this l_p_graphPath /local l_l_graphPath] [
+PathFinderGraphVisitorBase__m_isValid_1__pO__xAny: func [l_this l_p_graphPath /local l_l_graphPath] [
     l_l_graphPath: 0.0
     l_l_graphPath: l_p_graphPath
     (jthrow (RuntimeException__new_0))
@@ -82,7 +82,7 @@ PathFinderGraphVisitorBase__m_isValid_1__pO: func [l_this l_p_graphPath /local l
     return 0.0
     0.0
 ]
-PathFinderGraphVisitorBase__m_getInvalidReason_1__pO: func [l_this l_p_graphPath /local l_l_graphPath] [
+PathFinderGraphVisitorBase__m_getInvalidReason_1__pO__xAny: func [l_this l_p_graphPath /local l_l_graphPath] [
     l_l_graphPath: 0.0
     l_l_graphPath: l_p_graphPath
     (jthrow (RuntimeException__new_0))

@@ -69,7 +69,7 @@ AbstractArrayListPool__m_clear_0: func [l_this] [
     return 0.0
     0.0
 ]
-AbstractArrayListPool__m_remove_1__pO: func [l_this l_p_key /local l_l_key] [
+AbstractArrayListPool__m_remove_1__pO__xAny: func [l_this l_p_key /local l_l_key] [
     l_l_key: 0.0
     l_l_key: l_p_key
     (jthrow (Exception__new_1 (jgetf_NOT_IMPLEMENTED (AbstractArrayListPool__uget_commonStrings l_this))))
@@ -79,17 +79,17 @@ AbstractArrayListPool__m_remove_1__pO: func [l_this l_p_key /local l_l_key] [
     return 0.0
     0.0
 ]
-AbstractArrayListPool__m_add_1__pO: func [l_this l_p_cacheableInterface /local l_l_cacheableInterface] [
+AbstractArrayListPool__m_add_1__pO__xCacheableInterface: func [l_this l_p_cacheableInterface /local l_l_cacheableInterface] [
     l_l_cacheableInterface: 0.0
     l_l_cacheableInterface: l_p_cacheableInterface
-    (jm_add_1__hO (AbstractArrayListPool__uget_buffers l_this) l_l_cacheableInterface)
+    (jm_add_1__hO__xCacheableInterface (AbstractArrayListPool__uget_buffers l_this) l_l_cacheableInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-AbstractArrayListPool__m_addArray_1__pA: func [l_this l_p_cacheableInterfaces /local l_l_cacheableInterfaces l_l_index l_jfirst_N67341] [
+AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA: func [l_this l_p_cacheableInterfaces /local l_l_cacheableInterfaces l_l_index l_jfirst_N67341] [
     l_l_cacheableInterfaces: 0.0 l_l_index: 0.0 l_jfirst_N67341: 0.0
     l_l_cacheableInterfaces: l_p_cacheableInterfaces
     l_l_index: 0.0

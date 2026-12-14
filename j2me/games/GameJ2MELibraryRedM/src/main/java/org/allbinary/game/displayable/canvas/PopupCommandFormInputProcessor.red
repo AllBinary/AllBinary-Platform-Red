@@ -62,10 +62,10 @@ PopupCommandFormInputProcessor__m_processInput_1__pI: func [l_this l_p_key /loca
     return 0.0
     0.0
 ]
-PopupCommandFormInputProcessor__m_processMotionInput_1__pO: func [l_this l_p_motionGestureEvent /local l_l_motionGestureEvent] [
+PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent: func [l_this l_p_motionGestureEvent /local l_l_motionGestureEvent] [
     l_l_motionGestureEvent: 0.0
     l_l_motionGestureEvent: l_p_motionGestureEvent
-    (CommandFormInputProcessor__m_processMotionInput_1__hO l_this l_l_motionGestureEvent)
+    (CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent l_this l_l_motionGestureEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

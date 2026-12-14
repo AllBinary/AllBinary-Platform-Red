@@ -53,21 +53,21 @@ BaseDropCellPositionGenerator__m_getName_0: func [l_this] [
     return 0.0
     0.0
 ]
-BaseDropCellPositionGenerator__m_update_2__pOO: func [l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface /local l_l_allBinaryGameLayerManager l_l_geographicMapInterface] [
+BaseDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap: func [l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface /local l_l_allBinaryGameLayerManager l_l_geographicMapInterface] [
     l_l_allBinaryGameLayerManager: 0.0 l_l_geographicMapInterface: 0.0
     l_l_allBinaryGameLayerManager: l_p_allBinaryGameLayerManager
     l_l_geographicMapInterface: l_p_geographicMapInterface
     return 0.0
     0.0
 ]
-BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
+BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
     l_l_geographicMapCellPosition: 0.0
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
     return 1.0
     return 0.0
     0.0
 ]
-BaseDropCellPositionGenerator__m_processTick_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
+BaseDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
     l_l_allBinaryLayerManager: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     return 0.0

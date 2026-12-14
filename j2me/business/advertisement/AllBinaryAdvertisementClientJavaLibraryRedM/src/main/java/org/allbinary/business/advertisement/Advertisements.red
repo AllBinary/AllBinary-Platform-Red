@@ -61,11 +61,11 @@ Advertisements__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-Advertisements__m_addPage_1__pO: func [l_this l_p_advertisementProcessorInterface /local l_l_advertisementProcessorInterface] [
+Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface: func [l_this l_p_advertisementProcessorInterface /local l_l_advertisementProcessorInterface] [
     l_l_advertisementProcessorInterface: 0.0
     l_l_advertisementProcessorInterface: l_p_advertisementProcessorInterface
-    if ((jnot (jm_contains_1__hO (Advertisements__uget_pageList l_this) l_l_advertisementProcessorInterface)) <> 0.0) [
-        (jm_add_1__hO (Advertisements__uget_pageList l_this) l_l_advertisementProcessorInterface)
+    if ((jnot (jm_contains_1__hO__xAdvertisementProcessorInterface (Advertisements__uget_pageList l_this) l_l_advertisementProcessorInterface)) <> 0.0) [
+        (jm_add_1__hO__xAdvertisementProcessorInterface (Advertisements__uget_pageList l_this) l_l_advertisementProcessorInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -145,11 +145,11 @@ Advertisements__m_stopAllPage_0: func [l_this /local l_l_index l_jfirst_N67521 l
     return 0.0
     0.0
 ]
-Advertisements__m_addBanner_1__pO: func [l_this l_p_advertisementProcessorInterface /local l_l_advertisementProcessorInterface] [
+Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface: func [l_this l_p_advertisementProcessorInterface /local l_l_advertisementProcessorInterface] [
     l_l_advertisementProcessorInterface: 0.0
     l_l_advertisementProcessorInterface: l_p_advertisementProcessorInterface
-    if ((jnot (jm_contains_1__hO (Advertisements__uget_bannerList l_this) l_l_advertisementProcessorInterface)) <> 0.0) [
-        (jm_add_1__hO (Advertisements__uget_bannerList l_this) l_l_advertisementProcessorInterface)
+    if ((jnot (jm_contains_1__hO__xAdvertisementProcessorInterface (Advertisements__uget_bannerList l_this) l_l_advertisementProcessorInterface)) <> 0.0) [
+        (jm_add_1__hO__xAdvertisementProcessorInterface (Advertisements__uget_bannerList l_this) l_l_advertisementProcessorInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]

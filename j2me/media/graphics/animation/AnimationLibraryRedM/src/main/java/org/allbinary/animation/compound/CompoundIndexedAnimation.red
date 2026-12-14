@@ -105,7 +105,7 @@ CompoundIndexedAnimation__m_previousFrame_0: func [l_this /local l_l_indexedAnim
     return 0.0
     0.0
 ]
-CompoundIndexedAnimation__m_setSequence_1__pA: func [l_this l_p_sequence /local l_l_sequence] [
+CompoundIndexedAnimation__m_setSequence_1__pA__xintA: func [l_this l_p_sequence /local l_l_sequence] [
     l_l_sequence: 0.0
     l_l_sequence: l_p_sequence
     return 0.0
@@ -124,25 +124,25 @@ CompoundIndexedAnimation__m_nextFrame_0: func [l_this] [
     return 0.0
     0.0
 ]
-CompoundIndexedAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
+CompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
     l_l_y: l_p_y
-    (jm_paintXY_3__hOII (jr_aget (CompoundIndexedAnimation__uget_animationInterfaceArray l_this) (jm_getIndex_0 (CompoundIndexedAnimation__uget_circularIndexUtil l_this))) l_l_graphics l_l_x l_l_y)
+    (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (CompoundIndexedAnimation__uget_animationInterfaceArray l_this) (jm_getIndex_0 (CompoundIndexedAnimation__uget_circularIndexUtil l_this))) l_l_graphics l_l_x l_l_y)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII: func [l_this l_p_graphics l_p_x l_p_y l_p_z /local l_l_graphics l_l_x l_l_y l_l_z] [
+CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int: func [l_this l_p_graphics l_p_x l_p_y l_p_z /local l_l_graphics l_l_x l_l_y l_l_z] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
     l_l_y: l_p_y
     l_l_z: l_p_z
-    (jm_paintThreedXYZ_4__hOIII (jr_aget (CompoundIndexedAnimation__uget_animationInterfaceArray l_this) (jm_getIndex_0 (CompoundIndexedAnimation__uget_circularIndexUtil l_this))) l_l_graphics l_l_x l_l_y l_l_z)
+    (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (jr_aget (CompoundIndexedAnimation__uget_animationInterfaceArray l_this) (jm_getIndex_0 (CompoundIndexedAnimation__uget_circularIndexUtil l_this))) l_l_graphics l_l_x l_l_y l_l_z)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -211,14 +211,14 @@ CompoundIndexedAnimation__m_getAnimationInterfaceArray_0: func [l_this] [
     return 0.0
     0.0
 ]
-CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA: func [l_this l_p_animationInterfaceArray /local l_l_animationInterfaceArray] [
+CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA: func [l_this l_p_animationInterfaceArray /local l_l_animationInterfaceArray] [
     l_l_animationInterfaceArray: 0.0
     l_l_animationInterfaceArray: l_p_animationInterfaceArray
     (CompoundIndexedAnimation__uset_animationInterfaceArray l_this l_l_animationInterfaceArray)
     return 0.0
     0.0
 ]
-CompoundIndexedAnimation__m_set_1__pO: func [l_this l_p_gl /local l_l_gl l_l_index l_jfirst_N70214] [
+CompoundIndexedAnimation__m_set_1__pO__xGL: func [l_this l_p_gl /local l_l_gl l_l_index l_jfirst_N70214] [
     l_l_gl: 0.0 l_l_index: 0.0 l_jfirst_N70214: 0.0
     l_l_gl: l_p_gl
     l_l_index: (jr_alen (CompoundIndexedAnimation__uget_animationInterfaceArray l_this))
@@ -228,7 +228,7 @@ CompoundIndexedAnimation__m_set_1__pO: func [l_this l_p_gl /local l_l_gl l_l_ind
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_set_1__hO (jr_aget (CompoundIndexedAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_gl)
+        (jm_set_1__hO__xGL (jr_aget (CompoundIndexedAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_gl)
         if (not (jexc == 0.0)) [
             break
         ]

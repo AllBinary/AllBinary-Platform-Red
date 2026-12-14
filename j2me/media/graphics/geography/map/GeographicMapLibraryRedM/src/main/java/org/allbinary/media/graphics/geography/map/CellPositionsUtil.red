@@ -76,7 +76,7 @@ CellPositionsUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-CellPositionsUtil__m_getAll_5__pOOIIO: func [l_this l_p_geographicMapInterface l_p_topRightGeographicMapCellPosition l_p_columns l_p_rows l_p_reusableList /local l_l_geographicMapInterface l_l_topRightGeographicMapCellPosition l_l_columns l_l_rows l_l_reusableList l_l_geographicMapCellPositionFactory l_l_lastColumn l_l_lastRow l_l_rowIndex l_jfirst_N69417 l_l_columnIndex l_jfirst_N69425 l_l_geographicMapCellPosition] [
+CellPositionsUtil__m_getAll_5__pOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList: func [l_this l_p_geographicMapInterface l_p_topRightGeographicMapCellPosition l_p_columns l_p_rows l_p_reusableList /local l_l_geographicMapInterface l_l_topRightGeographicMapCellPosition l_l_columns l_l_rows l_l_reusableList l_l_geographicMapCellPositionFactory l_l_lastColumn l_l_lastRow l_l_rowIndex l_jfirst_N69417 l_l_columnIndex l_jfirst_N69425 l_l_geographicMapCellPosition] [
     l_l_geographicMapInterface: 0.0 l_l_topRightGeographicMapCellPosition: 0.0 l_l_columns: 0.0 l_l_rows: 0.0 l_l_reusableList: 0.0 l_l_geographicMapCellPositionFactory: 0.0 l_l_lastColumn: 0.0 l_l_lastRow: 0.0 l_l_rowIndex: 0.0 l_jfirst_N69417: 0.0 l_l_columnIndex: 0.0 l_jfirst_N69425: 0.0 l_l_geographicMapCellPosition: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
     l_l_topRightGeographicMapCellPosition: l_p_topRightGeographicMapCellPosition
@@ -126,7 +126,7 @@ CellPositionsUtil__m_getAll_5__pOOIIO: func [l_this l_p_geographicMapInterface l
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_add_1__hO l_l_reusableList l_l_geographicMapCellPosition)
+            (jm_add_1__hO__xGeographicMapCellPosition l_l_reusableList l_l_geographicMapCellPosition)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -142,7 +142,7 @@ CellPositionsUtil__m_getAll_5__pOOIIO: func [l_this l_p_geographicMapInterface l
     return 0.0
     0.0
 ]
-CellPositionsUtil__m_getAllSurrounding_3__pOOO: func [l_this l_p_geographicMapInterface l_p_occupyList l_p_reusableList /local l_l_geographicMapInterface l_l_occupyList l_l_reusableList l_l_index l_jfirst_N69957 l_l_layerGeographicMapCellPosition l_l_surroundingGeographicMapCellPositionList l_l_index2 l_jfirst_N70113 l_l_geographicMapCellPosition] [
+CellPositionsUtil__m_getAllSurrounding_3__pOOO__xBasicGeographicMap_BasicArrayList_BasicArrayList: func [l_this l_p_geographicMapInterface l_p_occupyList l_p_reusableList /local l_l_geographicMapInterface l_l_occupyList l_l_reusableList l_l_index l_jfirst_N69957 l_l_layerGeographicMapCellPosition l_l_surroundingGeographicMapCellPositionList l_l_index2 l_jfirst_N70113 l_l_geographicMapCellPosition] [
     l_l_geographicMapInterface: 0.0 l_l_occupyList: 0.0 l_l_reusableList: 0.0 l_l_index: 0.0 l_jfirst_N69957: 0.0 l_l_layerGeographicMapCellPosition: 0.0 l_l_surroundingGeographicMapCellPositionList: 0.0 l_l_index2: 0.0 l_jfirst_N70113: 0.0 l_l_geographicMapCellPosition: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
     l_l_occupyList: l_p_occupyList
@@ -183,8 +183,8 @@ CellPositionsUtil__m_getAllSurrounding_3__pOOO: func [l_this l_p_geographicMapIn
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either (all [((jnot (jm_contains_1__hO l_l_reusableList l_l_geographicMapCellPosition)) <> 0.0) ((jnot (jm_contains_1__hO l_l_occupyList l_l_geographicMapCellPosition)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-                (jm_add_1__hO l_l_reusableList l_l_geographicMapCellPosition)
+            if ((either (all [((jnot (jm_contains_1__hO__xGeographicMapCellPosition l_l_reusableList l_l_geographicMapCellPosition)) <> 0.0) ((jnot (jm_contains_1__hO__xGeographicMapCellPosition l_l_occupyList l_l_geographicMapCellPosition)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                (jm_add_1__hO__xGeographicMapCellPosition l_l_reusableList l_l_geographicMapCellPosition)
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -201,7 +201,7 @@ CellPositionsUtil__m_getAllSurrounding_3__pOOO: func [l_this l_p_geographicMapIn
     return 0.0
     0.0
 ]
-CellPositionsUtil__m_getAllSurroundingAt_3__pOOO: func [l_this l_p_geographicMapInterface l_p_layerGeographicMapCellPosition l_p_reusableSurroundingList /local l_l_geographicMapInterface l_l_layerGeographicMapCellPosition l_l_reusableSurroundingList l_l_geographicMapCellPositionFactory l_l_tiledLayer l_l_row l_l_column l_l_index l_jfirst_N70967 l_l_geographicMapCellPosition] [
+CellPositionsUtil__m_getAllSurroundingAt_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_BasicArrayList: func [l_this l_p_geographicMapInterface l_p_layerGeographicMapCellPosition l_p_reusableSurroundingList /local l_l_geographicMapInterface l_l_layerGeographicMapCellPosition l_l_reusableSurroundingList l_l_geographicMapCellPositionFactory l_l_tiledLayer l_l_row l_l_column l_l_index l_jfirst_N70967 l_l_geographicMapCellPosition] [
     l_l_geographicMapInterface: 0.0 l_l_layerGeographicMapCellPosition: 0.0 l_l_reusableSurroundingList: 0.0 l_l_geographicMapCellPositionFactory: 0.0 l_l_tiledLayer: 0.0 l_l_row: 0.0 l_l_column: 0.0 l_l_index: 0.0 l_jfirst_N70967: 0.0 l_l_geographicMapCellPosition: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
     l_l_layerGeographicMapCellPosition: l_p_layerGeographicMapCellPosition
@@ -243,7 +243,7 @@ CellPositionsUtil__m_getAllSurroundingAt_3__pOOO: func [l_this l_p_geographicMap
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_add_1__hO l_l_reusableSurroundingList l_l_geographicMapCellPosition)
+            (jm_add_1__hO__xGeographicMapCellPosition l_l_reusableSurroundingList l_l_geographicMapCellPosition)
             if (not (jexc == 0.0)) [
                 break
             ]

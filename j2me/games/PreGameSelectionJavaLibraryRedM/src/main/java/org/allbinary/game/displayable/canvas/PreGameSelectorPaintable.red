@@ -76,18 +76,18 @@ PreGameSelectorPaintable__m_update_0: func [l_this /local l_l_displayInfo] [
     return 0.0
     0.0
 ]
-PreGameSelectorPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+PreGameSelectorPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     (jm_setColor_1__hI l_l_graphics (jm_intValue_0 (jgetf_WHITE (BasicColorFactory__s_getInstance_0))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_3__hOSI (PreGameSelectorPaintable__uget_canvasDrawLineString l_this) l_l_graphics (PreGameSelectorPaintable__uget_title l_this) 0.0)
+    (jm_paint_3__hOSI__xGraphics_String_int (PreGameSelectorPaintable__uget_canvasDrawLineString l_this) l_l_graphics (PreGameSelectorPaintable__uget_title l_this) 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (jm_getPreGameSelectionForm_0 l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (jm_getPreGameSelectionForm_0 l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

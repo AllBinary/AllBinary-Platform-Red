@@ -75,8 +75,8 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS: func [l
     return 0.0
     0.0
 ]
-FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII: func [l_this l_p_resource l_p_x l_p_y /local l_l_resource l_l_x l_l_y l_l_pointFactory l_l_list l_l_scale l_l_size l_l_index l_jfirst_N69182 l_l_featureInterface l_l_rectangle] [
-    l_l_resource: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_pointFactory: 0.0 l_l_list: 0.0 l_l_scale: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N69182: 0.0 l_l_featureInterface: 0.0 l_l_rectangle: 0.0
+FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII: func [l_this l_p_resource l_p_x l_p_y /local l_l_resource l_l_x l_l_y l_l_pointFactory l_l_list l_l_scale l_l_size l_l_index l_jfirst_N69194 l_l_featureInterface l_l_rectangle] [
+    l_l_resource: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_pointFactory: 0.0 l_l_list: 0.0 l_l_scale: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N69194: 0.0 l_l_featureInterface: 0.0 l_l_rectangle: 0.0
     l_l_resource: l_p_resource
     l_l_x: l_p_x
     l_l_y: l_p_y
@@ -97,12 +97,12 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII: fun
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N69182: 1.0
+    l_jfirst_N69194: 1.0
     forever [
-        if (not (l_jfirst_N69182 <> 0.0)) [
+        if (not (l_jfirst_N69194 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N69182: 0.0
+        l_jfirst_N69194: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -144,8 +144,8 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_get_1__pS: func [l_this l_p
     return 0.0
     0.0
 ]
-FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceFactoryInstance_1__pS: func [l_this l_p_resource /local l_l_resource l_l_list l_l_resourceTypeAvailableList l_l_size l_l_featureInterface l_l_animationInterfaceFactoryInterface l_l_index l_jfirst_N70174 l_l_NO_ANIMATION_AVAILABLE_FROM l_l_FOR_FACTORIES l_l_FOR_RESOURCE l_l_HAS_KEY l_l_RESOURCES_LABEL l_l_stringBuffer l_l_size2 l_jfirst_N71419 l_jfirst_N71660 l_jfirst_N70538 l_l_result] [
-    l_l_resource: 0.0 l_l_list: 0.0 l_l_resourceTypeAvailableList: 0.0 l_l_size: 0.0 l_l_featureInterface: 0.0 l_l_animationInterfaceFactoryInterface: 0.0 l_l_index: 0.0 l_jfirst_N70174: 0.0 l_l_NO_ANIMATION_AVAILABLE_FROM: 0.0 l_l_FOR_FACTORIES: 0.0 l_l_FOR_RESOURCE: 0.0 l_l_HAS_KEY: 0.0 l_l_RESOURCES_LABEL: 0.0 l_l_stringBuffer: 0.0 l_l_size2: 0.0 l_jfirst_N71419: 0.0 l_jfirst_N71660: 0.0 l_jfirst_N70538: 0.0 l_l_result: 0.0
+FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceFactoryInstance_1__pS: func [l_this l_p_resource /local l_l_resource l_l_list l_l_resourceTypeAvailableList l_l_size l_l_featureInterface l_l_animationInterfaceFactoryInterface l_l_index l_jfirst_N70186 l_l_NO_ANIMATION_AVAILABLE_FROM l_l_FOR_FACTORIES l_l_FOR_RESOURCE l_l_HAS_KEY l_l_RESOURCES_LABEL l_l_stringBuffer l_l_size2 l_jfirst_N71431 l_jfirst_N71672 l_jfirst_N70550 l_l_result] [
+    l_l_resource: 0.0 l_l_list: 0.0 l_l_resourceTypeAvailableList: 0.0 l_l_size: 0.0 l_l_featureInterface: 0.0 l_l_animationInterfaceFactoryInterface: 0.0 l_l_index: 0.0 l_jfirst_N70186: 0.0 l_l_NO_ANIMATION_AVAILABLE_FROM: 0.0 l_l_FOR_FACTORIES: 0.0 l_l_FOR_RESOURCE: 0.0 l_l_HAS_KEY: 0.0 l_l_RESOURCES_LABEL: 0.0 l_l_stringBuffer: 0.0 l_l_size2: 0.0 l_jfirst_N71431: 0.0 l_jfirst_N71672: 0.0 l_jfirst_N70550: 0.0 l_l_result: 0.0
     l_l_resource: l_p_resource
     l_l_list: (jm_getList_0 l_this)
     if (not (jexc == 0.0)) [
@@ -162,12 +162,12 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
     l_l_featureInterface: 0.0
     l_l_animationInterfaceFactoryInterface: 0.0
     l_l_index: 0.0
-    l_jfirst_N70174: 1.0
+    l_jfirst_N70186: 1.0
     forever [
-        if (not (l_jfirst_N70174 <> 0.0)) [
+        if (not (l_jfirst_N70186 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N70174: 0.0
+        l_jfirst_N70186: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -176,7 +176,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
             break
         ]
         if ((jm_isFeature_0 l_l_featureInterface) <> 0.0) [
-            (jm_add_1__hO l_l_resourceTypeAvailableList l_l_featureInterface)
+            (jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface l_l_resourceTypeAvailableList l_l_featureInterface)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -227,12 +227,12 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
             return 0.0
         ]
         l_l_index: 0.0
-        l_jfirst_N71419: 1.0
+        l_jfirst_N71431: 1.0
         forever [
-            if (not (l_jfirst_N71419 <> 0.0)) [
+            if (not (l_jfirst_N71431 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N71419: 0.0
+            l_jfirst_N71431: 0.0
             if (not ((either (l_l_index < l_l_size2) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -257,12 +257,12 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
             return 0.0
         ]
         l_l_index: 0.0
-        l_jfirst_N71660: 1.0
+        l_jfirst_N71672: 1.0
         forever [
-            if (not (l_jfirst_N71660 <> 0.0)) [
+            if (not (l_jfirst_N71672 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N71660: 0.0
+            l_jfirst_N71672: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -275,7 +275,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
                 break
             ]
             if ((jm_isFeature_0 l_l_featureInterface) <> 0.0) [
-                (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_featureInterface))
+                (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface (StringUtil__s_getInstance_0) l_l_featureInterface))
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -306,12 +306,12 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
             return 0.0
         ]
         l_l_index: 0.0
-        l_jfirst_N70538: 1.0
+        l_jfirst_N70550: 1.0
         forever [
-            if (not (l_jfirst_N70538 <> 0.0)) [
+            if (not (l_jfirst_N70550 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N70538: 0.0
+            l_jfirst_N70550: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]

@@ -114,7 +114,7 @@ CommandForm__new_4: func [l_p_commandListener l_p_formTitle l_p_backgrounBasicCo
     return l_this
     0.0
 ]
-CommandForm__m_initCommands_1__pO: func [l_this l_p_cmdListener /local l_l_cmdListener] [
+CommandForm__m_initCommands_1__pO__xCommandListener: func [l_this l_p_cmdListener /local l_l_cmdListener] [
     l_l_cmdListener: 0.0
     l_l_cmdListener: l_p_cmdListener
     return 0.0
@@ -149,37 +149,37 @@ CommandForm__m_getSourceId_0: func [l_this] [
     return 0.0
     0.0
 ]
-CommandForm__m_addCommand_1__pO: func [l_this l_p_command /local l_l_command] [
+CommandForm__m_addCommand_1__pO__xCommand: func [l_this l_p_command /local l_l_command] [
     l_l_command: 0.0
     l_l_command: l_p_command
-    (jm_push_1__hO (CommandForm__uget_commandStack l_this) l_l_command)
+    (jm_push_1__hO__xCommand (CommandForm__uget_commandStack l_this) l_l_command)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (Form__m_addCommand_1__hO l_this l_l_command)
+    (Form__m_addCommand_1__hO__xCommand l_this l_l_command)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CommandForm__m_removeAllCommands_0: func [l_this /local l_l_size l_l_index l_jfirst_N77903] [
-    l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N77903: 0.0
+CommandForm__m_removeAllCommands_0: func [l_this /local l_l_size l_l_index l_jfirst_N78666] [
+    l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N78666: 0.0
     l_l_size: (jm_size_0 (CommandForm__uget_commandStack l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N77903: 1.0
+    l_jfirst_N78666: 1.0
     forever [
-        if (not (l_jfirst_N77903 <> 0.0)) [
+        if (not (l_jfirst_N78666 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N77903: 0.0
+        l_jfirst_N78666: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (Form__m_removeCommand_1__hO l_this (jm_pop_0 (CommandForm__uget_commandStack l_this)))
+        (Form__m_removeCommand_1__hO__xCommand l_this (jm_pop_0 (CommandForm__uget_commandStack l_this)))
         if (not (jexc == 0.0)) [
             break
         ]

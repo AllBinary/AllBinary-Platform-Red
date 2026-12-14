@@ -72,7 +72,7 @@ BasicLayerPlacement__m_getLayerType_0: func [l_this] [
     return 0.0
     0.0
 ]
-BasicLayerPlacement__m_setLayerType_1__pO: func [l_this l_p_layerType /local l_l_layerType] [
+BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType: func [l_this l_p_layerType /local l_l_layerType] [
     l_l_layerType: 0.0
     l_l_layerType: l_p_layerType
     (BasicLayerPlacement__uset_layerType l_this l_l_layerType)

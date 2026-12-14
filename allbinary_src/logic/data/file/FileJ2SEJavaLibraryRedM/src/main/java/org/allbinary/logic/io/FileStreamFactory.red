@@ -82,11 +82,11 @@ FileStreamFactory__m_getFileInputStreamInstance_2__pSS: func [l_this l_p_path l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_file: (AbFile__s_createAbFileFromAbPath_1__hO l_l_FILEABPATH)
+    l_l_file: (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath l_l_FILEABPATH)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    return (AbFileInputStream__s_createFromAbFile_1__hO l_l_file)
+    return (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile l_l_file)
     return 0.0
     0.0
 ]
@@ -98,7 +98,7 @@ FileStreamFactory__m_getFileOutputStreamInstance_2__pSS: func [l_this l_p_path l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_file: (AbFile__s_createAbFileFromAbPath_1__hO l_l_FILEABPATH)
+    l_l_file: (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath l_l_FILEABPATH)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -112,7 +112,7 @@ FileStreamFactory__m_getFileOutputStreamInstance_2__pSS: func [l_this l_p_path l
             return 0.0
         ]
     ]
-    return (AbFileOutputStream__s_createFromAbFile_1__hO l_l_file)
+    return (AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile l_l_file)
     return 0.0
     0.0
 ]
@@ -124,7 +124,7 @@ FileStreamFactory__m_delete_2__pSS: func [l_this l_p_path l_p_fileName /local l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_file: (AbFile__s_createAbFileFromAbPath_1__hO l_l_FILEABPATH)
+    l_l_file: (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath l_l_FILEABPATH)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

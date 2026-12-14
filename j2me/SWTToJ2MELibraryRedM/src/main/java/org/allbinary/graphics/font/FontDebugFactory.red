@@ -67,11 +67,11 @@ FontDebugFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-FontDebugFactory__m_setFont_2__pOO: func [l_this l_p_font l_p_graphics /local l_l_font l_l_graphics] [
+FontDebugFactory__m_setFont_2__pOO__xFont_Graphics: func [l_this l_p_font l_p_graphics /local l_l_font l_l_graphics] [
     l_l_font: 0.0 l_l_graphics: 0.0
     l_l_font: l_p_font
     l_l_graphics: l_p_graphics
-    (jm_setFont_1__hO l_l_graphics l_l_font)
+    (jm_setFont_1__hO__xFont l_l_graphics l_l_font)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

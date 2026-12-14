@@ -61,7 +61,7 @@ BoundBounceAI__new_4: func [l_p_ownerLayerInterface l_p_gameInput l_p_layerBound
     return l_this
     0.0
 ]
-BoundBounceAI__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_rectange] [
+BoundBounceAI__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_rectange] [
     l_l_graphics: 0.0 l_l_rectange: 0.0
     l_l_graphics: l_p_graphics
     l_l_rectange: (jm_getRectangleP_0 (BoundBounceAI__uget_layerBounds l_this))
@@ -75,7 +75,7 @@ BoundBounceAI__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_
     return 0.0
     0.0
 ]
-BoundBounceAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
+BoundBounceAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
     l_l_allBinaryLayerManager: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     (jm_visit_1__hO (BoundBounceAI__uget_layerBounds l_this) (BoundBounceAI__uget_boundsVisitorInterface l_this))

@@ -69,7 +69,7 @@ MineLayerCircularStaticPool__s_init_1__pO: func [l_p_viewPositionFactoryInterfac
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_initAllBinaryLayerCircularPool_2__hOI (MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL) (MineLayerFactory__new_1 l_l_viewPositionFactoryInterface) 20.0)
+    (jm_initAllBinaryLayerCircularPool_2__hOI__xMineLayerFactory_int (MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL) (MineLayerFactory__new_1 l_l_viewPositionFactoryInterface) 20.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

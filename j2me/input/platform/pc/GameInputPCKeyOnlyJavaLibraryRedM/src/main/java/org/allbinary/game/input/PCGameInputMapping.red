@@ -49,7 +49,7 @@ PCGameInputMapping__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-PCGameInputMapping__m_init_1__pO: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
+PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
     l_l_abeClientInformation: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     (jm_putF_3__hSOS (PCGameInputMapping__uget_logUtil l_this) (jgetf_START (PCGameInputMapping__uget_commonStrings l_this)) l_this (jgetf_INIT (PCGameInputMapping__uget_commonStrings l_this)))
@@ -60,7 +60,7 @@ PCGameInputMapping__m_init_1__pO: func [l_this l_p_abeClientInformation /local l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (PersistentInputMapping__m_init_1__hO l_this l_l_abeClientInformation)
+    (PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface l_this l_l_abeClientInformation)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -69,7 +69,7 @@ PCGameInputMapping__m_init_1__pO: func [l_this l_p_abeClientInformation /local l
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_save_1__hO l_this l_l_abeClientInformation)
+        (jm_save_1__hO__xAbeClientInformationInterface l_this l_l_abeClientInformation)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -77,7 +77,7 @@ PCGameInputMapping__m_init_1__pO: func [l_this l_p_abeClientInformation /local l
     return 0.0
     0.0
 ]
-PCGameInputMapping__m_isDelete_1__pO: func [l_this l_p_input /local l_l_input] [
+PCGameInputMapping__m_isDelete_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
     either ((either (l_l_input == (jgetf_DEL (PCKeyFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
@@ -88,7 +88,7 @@ PCGameInputMapping__m_isDelete_1__pO: func [l_this l_p_input /local l_l_input] [
     return 0.0
     0.0
 ]
-PCGameInputMapping__m_isSystemInput_1__pO: func [l_this l_p_input /local l_l_input] [
+PCGameInputMapping__m_isSystemInput_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
     return 0.0

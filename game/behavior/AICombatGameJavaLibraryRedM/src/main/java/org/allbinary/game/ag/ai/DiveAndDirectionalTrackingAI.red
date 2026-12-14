@@ -121,7 +121,7 @@ DiveAndDirectionalTrackingAI__new_4: func [l_p_ownerLayerInterface l_p_artificia
     return l_this
     0.0
 ]
-DiveAndDirectionalTrackingAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
+DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
     l_l_allBinaryLayerManager: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     if ((jm_isBeyondTarget_0 l_this) <> 0.0) [
@@ -135,7 +135,7 @@ DiveAndDirectionalTrackingAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayer
         ]
     ]
     either ((jnot (DiveAndDirectionalTrackingAI__uget_diveP l_this)) <> 0.0) [
-        (jm_target_1__hO l_this l_l_allBinaryLayerManager)
+        (jm_target_1__hO__xAllBinaryLayerManager l_this l_l_allBinaryLayerManager)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -169,7 +169,7 @@ DiveAndDirectionalTrackingAI__m_init_0: func [l_this] [
     return 0.0
     0.0
 ]
-DiveAndDirectionalTrackingAI__m_target_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_lastTrackingEvent l_l_layerInterface l_l_ownerLayerInterface l_l_groupArray l_l_ownerGroupArray l_l_x l_l_y l_l_yDistance l_l_xDistance l_l_directionFactory] [
+DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_lastTrackingEvent l_l_layerInterface l_l_ownerLayerInterface l_l_groupArray l_l_ownerGroupArray l_l_x l_l_y l_l_yDistance l_l_xDistance l_l_directionFactory] [
     l_l_allBinaryLayerManager: 0.0 l_l_lastTrackingEvent: 0.0 l_l_layerInterface: 0.0 l_l_ownerLayerInterface: 0.0 l_l_groupArray: 0.0 l_l_ownerGroupArray: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_yDistance: 0.0 l_l_xDistance: 0.0 l_l_directionFactory: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     if ((either ((jm_size_0 (DiveAndDirectionalTrackingAI__uget_list l_this)) == 0.0) [1.0] [0.0]) <> 0.0) [
@@ -255,7 +255,7 @@ DiveAndDirectionalTrackingAI__m_target_1__pO: func [l_this l_p_allBinaryLayerMan
                     return 0.0
                 ]
             ] [
-                (jm_processAI_1__hO (DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface l_this) l_l_allBinaryLayerManager)
+                (jm_processAI_1__hO__xAllBinaryLayerManager (DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface l_this) l_l_allBinaryLayerManager)
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
@@ -466,7 +466,7 @@ DiveAndDirectionalTrackingAI__m_isBeyondTarget_0: func [l_this] [
     return 0.0
     0.0
 ]
-DiveAndDirectionalTrackingAI__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
@@ -476,17 +476,17 @@ DiveAndDirectionalTrackingAI__m_onEvent_1__pO: func [l_this l_p_eventObject /loc
     return 0.0
     0.0
 ]
-DiveAndDirectionalTrackingAI__m_onMovement_1__pO: func [l_this l_p_trackingEvent /local l_l_trackingEvent] [
+DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent: func [l_this l_p_trackingEvent /local l_l_trackingEvent] [
     l_l_trackingEvent: 0.0
     l_l_trackingEvent: l_p_trackingEvent
-    (jm_add_1__hO (DiveAndDirectionalTrackingAI__uget_list l_this) l_l_trackingEvent)
+    (jm_add_1__hO__xTrackingEvent (DiveAndDirectionalTrackingAI__uget_list l_this) l_l_trackingEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO: func [l_this l_p_destroyedEvent /local l_l_destroyedEvent] [
+DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent: func [l_this l_p_destroyedEvent /local l_l_destroyedEvent] [
     l_l_destroyedEvent: 0.0
     l_l_destroyedEvent: l_p_destroyedEvent
     if ((either ((jm_getOwnerLayerInterface_0 l_this) == (jm_getLayerInterface_0 l_l_destroyedEvent)) [1.0] [0.0]) <> 0.0) [
@@ -502,7 +502,7 @@ DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO: func [l_this l_p_destroyedEve
     return 0.0
     0.0
 ]
-DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO: func [l_this l_p_lastDirection /local l_l_lastDirection l_l_value] [
+DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection: func [l_this l_p_lastDirection /local l_l_lastDirection l_l_value] [
     l_l_lastDirection: 0.0 l_l_value: 0.0
     l_l_lastDirection: l_p_lastDirection
     (DiveAndDirectionalTrackingAI__uset_lastDirection l_this l_l_lastDirection)

@@ -62,7 +62,7 @@ NoCompleteMotionGestureInputEventListener__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
@@ -72,7 +72,7 @@ NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO: func [l_this l_p_eve
     return 0.0
     0.0
 ]
-NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO: func [l_this l_p_completeMotionGestureInputEvent /local l_l_completeMotionGestureInputEvent] [
+NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent: func [l_this l_p_completeMotionGestureInputEvent /local l_l_completeMotionGestureInputEvent] [
     l_l_completeMotionGestureInputEvent: 0.0
     l_l_completeMotionGestureInputEvent: l_p_completeMotionGestureInputEvent
     return 0.0

@@ -73,7 +73,7 @@ AnalogControllerHelper__new_1: func [l_p_reduceTimeFactor /local l_this] [
     return l_this
     0.0
 ]
-AnalogControllerHelper__m_right_2__pOI: func [l_this l_p_collidableDestroyableDamageableLayer l_p_xAnalogValue /local l_l_collidableDestroyableDamageableLayer l_l_xAnalogValue] [
+AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int: func [l_this l_p_collidableDestroyableDamageableLayer l_p_xAnalogValue /local l_l_collidableDestroyableDamageableLayer l_l_xAnalogValue] [
     l_l_collidableDestroyableDamageableLayer: 0.0 l_l_xAnalogValue: 0.0
     l_l_collidableDestroyableDamageableLayer: l_p_collidableDestroyableDamageableLayer
     l_l_xAnalogValue: l_p_xAnalogValue
@@ -87,7 +87,7 @@ AnalogControllerHelper__m_right_2__pOI: func [l_this l_p_collidableDestroyableDa
     return 0.0
     0.0
 ]
-AnalogControllerHelper__m_left_2__pOI: func [l_this l_p_collidableDestroyableDamageableLayer l_p_xAnalogValue /local l_l_collidableDestroyableDamageableLayer l_l_xAnalogValue] [
+AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int: func [l_this l_p_collidableDestroyableDamageableLayer l_p_xAnalogValue /local l_l_collidableDestroyableDamageableLayer l_l_xAnalogValue] [
     l_l_collidableDestroyableDamageableLayer: 0.0 l_l_xAnalogValue: 0.0
     l_l_collidableDestroyableDamageableLayer: l_p_collidableDestroyableDamageableLayer
     l_l_xAnalogValue: l_p_xAnalogValue
@@ -101,7 +101,7 @@ AnalogControllerHelper__m_left_2__pOI: func [l_this l_p_collidableDestroyableDam
     return 0.0
     0.0
 ]
-AnalogControllerHelper__m_up_2__pOI: func [l_this l_p_collidableDestroyableDamageableLayer l_p_xAnalogValue /local l_l_collidableDestroyableDamageableLayer l_l_xAnalogValue] [
+AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int: func [l_this l_p_collidableDestroyableDamageableLayer l_p_xAnalogValue /local l_l_collidableDestroyableDamageableLayer l_l_xAnalogValue] [
     l_l_collidableDestroyableDamageableLayer: 0.0 l_l_xAnalogValue: 0.0
     l_l_collidableDestroyableDamageableLayer: l_p_collidableDestroyableDamageableLayer
     l_l_xAnalogValue: l_p_xAnalogValue
@@ -115,7 +115,7 @@ AnalogControllerHelper__m_up_2__pOI: func [l_this l_p_collidableDestroyableDamag
     return 0.0
     0.0
 ]
-AnalogControllerHelper__m_down_2__pOI: func [l_this l_p_collidableDestroyableDamageableLayer l_p_xAnalogValue /local l_l_collidableDestroyableDamageableLayer l_l_xAnalogValue] [
+AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int: func [l_this l_p_collidableDestroyableDamageableLayer l_p_xAnalogValue /local l_l_collidableDestroyableDamageableLayer l_l_xAnalogValue] [
     l_l_collidableDestroyableDamageableLayer: 0.0 l_l_xAnalogValue: 0.0
     l_l_collidableDestroyableDamageableLayer: l_p_collidableDestroyableDamageableLayer
     l_l_xAnalogValue: l_p_xAnalogValue

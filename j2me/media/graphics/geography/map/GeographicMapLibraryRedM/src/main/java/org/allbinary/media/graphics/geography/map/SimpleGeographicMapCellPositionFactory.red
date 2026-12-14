@@ -61,7 +61,7 @@ SimpleGeographicMapCellPositionFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII: func [l_this l_p_geographicMapInterface l_p_i_column l_p_i_row l_p_columns l_p_rows l_p_width l_p_height /local l_l_geographicMapInterface l_l_i_column l_l_i_row l_l_columns l_l_rows l_l_width l_l_height] [
+SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int: func [l_this l_p_geographicMapInterface l_p_i_column l_p_i_row l_p_columns l_p_rows l_p_width l_p_height /local l_l_geographicMapInterface l_l_i_column l_l_i_row l_l_columns l_l_rows l_l_width l_l_height] [
     l_l_geographicMapInterface: 0.0 l_l_i_column: 0.0 l_l_i_row: 0.0 l_l_columns: 0.0 l_l_rows: 0.0 l_l_width: 0.0 l_l_height: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
     l_l_i_column: l_p_i_column

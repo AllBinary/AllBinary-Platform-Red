@@ -42,7 +42,7 @@ BasicPaintablesCanvas__init_4: func [l_this l_p_cmdListener l_p_name l_p_allBina
     ]
     (BasicPaintablesCanvas__initFields l_this)
     (BasicPaintablesCanvas__uset_paintableArray l_this l_l_paintableArray)
-    (BasicPaintablesCanvas__uset_colorFillPaintable l_this (jm_getInstance_2__hUZ (ColorFillPaintableFactory__s_getInstance_0) (jm_getBackgroundBasicColor_0 l_l_allBinaryGameLayerManager) 0.0))
+    (BasicPaintablesCanvas__uset_colorFillPaintable l_this (jm_getInstance_2__hUZ__xBasicColor_boolean (ColorFillPaintableFactory__s_getInstance_0) (jm_getBackgroundBasicColor_0 l_l_allBinaryGameLayerManager) 0.0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -60,10 +60,10 @@ BasicPaintablesCanvas__new_4: func [l_p_cmdListener l_p_name l_p_allBinaryGameLa
     return l_this
     0.0
 ]
-BasicPaintablesCanvas__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_index l_jfirst_N78999] [
-    l_l_graphics: 0.0 l_l_index: 0.0 l_jfirst_N78999: 0.0
+BasicPaintablesCanvas__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_index l_jfirst_N79104] [
+    l_l_graphics: 0.0 l_l_index: 0.0 l_jfirst_N79104: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paint_1__hO (BasicPaintablesCanvas__uget_colorFillPaintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (BasicPaintablesCanvas__uget_colorFillPaintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -72,16 +72,16 @@ BasicPaintablesCanvas__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graph
         return 0.0
     ]
     l_l_index: (ji ((jr_alen (BasicPaintablesCanvas__uget_paintableArray l_this)) - 1.0))
-    l_jfirst_N78999: 1.0
+    l_jfirst_N79104: 1.0
     forever [
-        if (not (l_jfirst_N78999 <> 0.0)) [
+        if (not (l_jfirst_N79104 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N78999: 0.0
+        l_jfirst_N79104: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_paint_1__hO (jr_aget (BasicPaintablesCanvas__uget_paintableArray l_this) l_l_index) l_l_graphics)
+        (jm_paint_1__hO__xGraphics (jr_aget (BasicPaintablesCanvas__uget_paintableArray l_this) l_l_index) l_l_graphics)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -89,7 +89,7 @@ BasicPaintablesCanvas__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graph
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (GameCommandCanvas__m_paint_1__hO l_this l_l_graphics)
+    (GameCommandCanvas__m_paint_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -52,8 +52,8 @@ DemoCanvasBasicStartInputProcessor__new_2: func [l_p_gameKeyEventList l_p_gameCa
     return l_this
     0.0
 ]
-DemoCanvasBasicStartInputProcessor__m_processInputList_0: func [l_this /local l_l_list l_l_size l_l_gameKeyEvent l_l_index l_jfirst_N76742] [
-    l_l_list: 0.0 l_l_size: 0.0 l_l_gameKeyEvent: 0.0 l_l_index: 0.0 l_jfirst_N76742: 0.0
+DemoCanvasBasicStartInputProcessor__m_processInputList_0: func [l_this /local l_l_list l_l_size l_l_gameKeyEvent l_l_index l_jfirst_N76820] [
+    l_l_list: 0.0 l_l_size: 0.0 l_l_gameKeyEvent: 0.0 l_l_index: 0.0 l_jfirst_N76820: 0.0
     l_l_list: (jm_getGameKeyEventList_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
@@ -64,12 +64,12 @@ DemoCanvasBasicStartInputProcessor__m_processInputList_0: func [l_this /local l_
     ]
     l_l_gameKeyEvent: 0.0
     l_l_index: 0.0
-    l_jfirst_N76742: 1.0
+    l_jfirst_N76820: 1.0
     forever [
-        if (not (l_jfirst_N76742 <> 0.0)) [
+        if (not (l_jfirst_N76820 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N76742: 0.0
+        l_jfirst_N76820: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -77,7 +77,7 @@ DemoCanvasBasicStartInputProcessor__m_processInputList_0: func [l_this /local l_
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_putF_3__hSOS (DemoCanvasBasicStartInputProcessor__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_a4f2ceaccb466e7b"))) (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_gameKeyEvent))) l_this (jgetf_PROCESS_INPUT (GameInputStrings__s_getInstance_0)))
+        (jm_putF_3__hSOS (DemoCanvasBasicStartInputProcessor__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_a4f2ceaccb466e7b"))) (jm_toString_1__hO__xGameKeyEvent (StringUtil__s_getInstance_0) l_l_gameKeyEvent))) l_this (jgetf_PROCESS_INPUT (GameInputStrings__s_getInstance_0)))
         if (not (jexc == 0.0)) [
             break
         ]

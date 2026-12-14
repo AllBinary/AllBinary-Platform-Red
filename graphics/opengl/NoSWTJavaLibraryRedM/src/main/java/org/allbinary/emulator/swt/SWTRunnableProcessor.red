@@ -67,7 +67,7 @@ SWTRunnableProcessor__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-SWTRunnableProcessor__m_process_1__pO: func [l_this l_p_display /local l_l_display] [
+SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay: func [l_this l_p_display /local l_l_display] [
     l_l_display: 0.0
     l_l_display: l_p_display
     return 0.0

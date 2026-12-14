@@ -67,10 +67,10 @@ DataOutputStreamFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-DataOutputStreamFactory__m_getInstanceForAbFile_1__pO: func [l_this l_p_file /local l_l_file l_l_idFileOutputStream l_l_idOutData] [
+DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile: func [l_this l_p_file /local l_l_file l_l_idFileOutputStream l_l_idOutData] [
     l_l_file: 0.0 l_l_idFileOutputStream: 0.0 l_l_idOutData: 0.0
     l_l_file: l_p_file
-    l_l_idFileOutputStream: (AbFileOutputStream__s_createFromAbFile_1__hO l_l_file)
+    l_l_idFileOutputStream: (AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile l_l_file)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

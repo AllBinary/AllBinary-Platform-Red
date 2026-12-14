@@ -67,7 +67,7 @@ NoHardwareComponent__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-NoHardwareComponent__m_compareTo_1__pO: func [l_this l_p_componentInterface /local l_l_componentInterface] [
+NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface: func [l_this l_p_componentInterface /local l_l_componentInterface] [
     l_l_componentInterface: 0.0
     l_l_componentInterface: l_p_componentInterface
     if ((either (l_this == l_l_componentInterface) [1.0] [0.0]) <> 0.0) [

@@ -53,7 +53,7 @@ ReleaseHelper__new_1: func [l_p_touchButtonRecognizer /local l_this] [
     return l_this
     0.0
 ]
-ReleaseHelper__m_release_2__pOI: func [l_this l_p_touchButtonInput l_p_deviceId /local l_l_touchButtonInput l_l_deviceId l_l_nextTouchButtonInput l_l_gameKeyEvent l_l_index l_jfirst_N67207] [
+ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int: func [l_this l_p_touchButtonInput l_p_deviceId /local l_l_touchButtonInput l_l_deviceId l_l_nextTouchButtonInput l_l_gameKeyEvent l_l_index l_jfirst_N67207] [
     l_l_touchButtonInput: 0.0 l_l_deviceId: 0.0 l_l_nextTouchButtonInput: 0.0 l_l_gameKeyEvent: 0.0 l_l_index: 0.0 l_jfirst_N67207: 0.0
     l_l_touchButtonInput: l_p_touchButtonInput
     l_l_deviceId: l_p_deviceId
@@ -77,11 +77,11 @@ ReleaseHelper__m_release_2__pOI: func [l_this l_p_touchButtonInput l_p_deviceId 
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_fireEvent_1__hO (jgetf_upGameKeyEventHandler (ReleaseHelper__uget_touchButtonRecognizer l_this)) l_l_gameKeyEvent)
+        (jm_fireEvent_1__hO__xGameKeyEvent (jgetf_upGameKeyEventHandler (ReleaseHelper__uget_touchButtonRecognizer l_this)) l_l_gameKeyEvent)
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (jgetf_upGameKeyEventHandler (ReleaseHelper__uget_touchButtonRecognizer l_this)) l_l_deviceId) l_l_gameKeyEvent)
+        (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (jgetf_upGameKeyEventHandler (ReleaseHelper__uget_touchButtonRecognizer l_this)) l_l_deviceId) l_l_gameKeyEvent)
         if (not (jexc == 0.0)) [
             break
         ]

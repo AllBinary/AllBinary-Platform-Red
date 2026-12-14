@@ -61,7 +61,7 @@ PlatformBitmapBaseFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-PlatformBitmapBaseFactory__m_createBitmap_1__pO: func [l_this l_p_image /local l_l_image] [
+PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage: func [l_this l_p_image /local l_l_image] [
     l_l_image: 0.0
     l_l_image: l_p_image
     (jthrow (RuntimeException__new_0))

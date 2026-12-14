@@ -62,24 +62,24 @@ RTSLayerInfoPaintable__m_update_0: func [l_this] [
     return 0.0
     0.0
 ]
-RTSLayerInfoPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+RTSLayerInfoPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paint_1__hO (RTSLayerInfoPaintable__uget_initUpdatePaintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (RTSLayerInfoPaintable__uget_initUpdatePaintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO: func [l_this l_p_hudPaintable /local l_l_hudPaintable] [
+RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO__xInitUpdatePaintable: func [l_this l_p_hudPaintable /local l_l_hudPaintable] [
     l_l_hudPaintable: 0.0
     l_l_hudPaintable: l_p_hudPaintable
     (RTSLayerInfoPaintable__uset_initUpdatePaintable l_this l_l_hudPaintable)
     return 0.0
     0.0
 ]
-RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO: func [l_this l_p_hudPaintable /local l_l_hudPaintable] [
+RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO__xSelectionHudPaintable: func [l_this l_p_hudPaintable /local l_l_hudPaintable] [
     l_l_hudPaintable: 0.0
     l_l_hudPaintable: l_p_hudPaintable
     (jm_updateSelectionInfo_0 l_l_hudPaintable)

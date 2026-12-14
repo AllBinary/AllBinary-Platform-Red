@@ -53,13 +53,13 @@ VerticalItemIndexDx__new_1: func [l_p_scrollCurrentSelectionForm /local l_this] 
     return l_this
     0.0
 ]
-VerticalItemIndexDx__m_getDx_4__pIOII: func [l_this l_p_index l_p_item l_p_dx l_p_dy /local l_l_index l_l_item l_l_dx l_l_dy] [
+VerticalItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int: func [l_this l_p_index l_p_item l_p_dx l_p_dy /local l_l_index l_l_item l_l_dx l_l_dy] [
     l_l_index: 0.0 l_l_item: 0.0 l_l_dx: 0.0 l_l_dy: 0.0
     l_l_index: l_p_index
     l_l_item: l_p_item
     l_l_dx: l_p_dx
     l_l_dy: l_p_dy
-    return (jm_getXVerticalForm_4__hIOII (VerticalItemIndexDx__uget_scrollCurrentSelectionForm l_this) l_l_index l_l_item l_l_dx l_l_dy)
+    return (jm_getXVerticalForm_4__hIOII__xint_ABCustomItem_int_int (VerticalItemIndexDx__uget_scrollCurrentSelectionForm l_this) l_l_index l_l_item l_l_dx l_l_dy)
     return 0.0
     0.0
 ]

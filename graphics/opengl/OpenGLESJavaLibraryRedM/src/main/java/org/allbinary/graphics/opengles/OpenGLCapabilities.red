@@ -174,7 +174,7 @@ OpenGLCapabilities__m_requireInitialization_0: func [l_this] [
     return 0.0
     0.0
 ]
-OpenGLCapabilities__m_initCapabilities_1__pO: func [l_this l_p_gl /local l_l_gl l_l_METHOD_NAME l_l_features l_l_openGLFeatureFactory l_l_openGLImageSpecificFactory l_l_stringBuffer l_l_GL_SHADING_LANGUAGE_VERSION l_l_startIndex l_l_e l_l_commonStrings l_l_stringUtil l_l_maxTextureSizeArray] [
+OpenGLCapabilities__m_initCapabilities_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl l_l_METHOD_NAME l_l_features l_l_openGLFeatureFactory l_l_openGLImageSpecificFactory l_l_stringBuffer l_l_GL_SHADING_LANGUAGE_VERSION l_l_startIndex l_l_e l_l_commonStrings l_l_stringUtil l_l_maxTextureSizeArray] [
     l_l_gl: 0.0 l_l_METHOD_NAME: 0.0 l_l_features: 0.0 l_l_openGLFeatureFactory: 0.0 l_l_openGLImageSpecificFactory: 0.0 l_l_stringBuffer: 0.0 l_l_GL_SHADING_LANGUAGE_VERSION: 0.0 l_l_startIndex: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0 l_l_stringUtil: 0.0 l_l_maxTextureSizeArray: 0.0
     l_l_gl: l_p_gl
     l_l_METHOD_NAME: (jr_str (jr_lit "jls_bbe89c68f33dede6"))
@@ -326,7 +326,7 @@ OpenGLCapabilities__m_initCapabilities_1__pO: func [l_this l_p_gl /local l_l_gl 
         ]
         either ((jm_isDefault_1__hU l_l_features (jgetf_OPENGL_AUTO_SELECT l_l_openGLFeatureFactory)) <> 0.0) [
             either ((OpenGLCapabilities__uget_vertexBufferObjectSupport l_this) <> 0.0) [
-                (jm_setImageFactory_1__hO l_l_openGLImageSpecificFactory (OpenGLESGL11VBOImageFactory__new_0))
+                (jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory l_l_openGLImageSpecificFactory (OpenGLESGL11VBOImageFactory__new_0))
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -347,7 +347,7 @@ OpenGLCapabilities__m_initCapabilities_1__pO: func [l_this l_p_gl /local l_l_gl 
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                (jm_setImageFactory_1__hO l_l_openGLImageSpecificFactory (OpenGLESGL10ImageFactory__new_0))
+                (jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory l_l_openGLImageSpecificFactory (OpenGLESGL10ImageFactory__new_0))
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -365,7 +365,7 @@ OpenGLCapabilities__m_initCapabilities_1__pO: func [l_this l_p_gl /local l_l_gl 
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_setImageFactory_1__hO l_l_openGLImageSpecificFactory (OpenGLESGL10ImageFactory__new_0))
+            (jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory l_l_openGLImageSpecificFactory (OpenGLESGL10ImageFactory__new_0))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -374,7 +374,7 @@ OpenGLCapabilities__m_initCapabilities_1__pO: func [l_this l_p_gl /local l_l_gl 
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_glGetIntegerv_3__hIAI l_l_gl (GL10__sget_GL_MAX_TEXTURE_SIZE) l_l_maxTextureSizeArray 0.0)
+        (jm_glGetIntegerv_3__hIAI__xint_intA_int l_l_gl (GL10__sget_GL_MAX_TEXTURE_SIZE) l_l_maxTextureSizeArray 0.0)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -403,7 +403,7 @@ OpenGLCapabilities__m_initCapabilities_1__pO: func [l_this l_p_gl /local l_l_gl 
     return 0.0
     0.0
 ]
-OpenGLCapabilities__m_isExtension_1__pO: func [l_this l_p_gameFeature /local l_l_gameFeature l_l_index] [
+OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature: func [l_this l_p_gameFeature /local l_l_gameFeature l_l_index] [
     l_l_gameFeature: 0.0 l_l_index: 0.0
     l_l_gameFeature: l_p_gameFeature
     l_l_index: (jm_indexOf_1__hS (OpenGLCapabilities__uget_glExtensions l_this) (jm_getName_0 l_l_gameFeature))
@@ -509,8 +509,8 @@ OpenGLCapabilities__m_isTextureSizeValid_1__pI: func [l_this l_p_widthAndHeight 
     return 0.0
     0.0
 ]
-OpenGLCapabilities__m_toString_0: func [l_this /local l_l_commonSeps l_l_stringBuffer l_l_tokenizer l_l_list l_l_size l_l_index l_jfirst_N79144 l_l_e l_l_commonStrings] [
-    l_l_commonSeps: 0.0 l_l_stringBuffer: 0.0 l_l_tokenizer: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N79144: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
+OpenGLCapabilities__m_toString_0: func [l_this /local l_l_commonSeps l_l_stringBuffer l_l_tokenizer l_l_list l_l_size l_l_index l_jfirst_N80327 l_l_e l_l_commonStrings] [
+    l_l_commonSeps: 0.0 l_l_stringBuffer: 0.0 l_l_tokenizer: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N80327: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_commonSeps: (CommonSeps__s_getInstance_0)
     if (not (jexc == 0.0)) [
         return 0.0
@@ -600,7 +600,7 @@ OpenGLCapabilities__m_toString_0: func [l_this /local l_l_commonSeps l_l_stringB
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_list: (jm_getTokensFromString_2__hSO l_l_tokenizer (OpenGLCapabilities__uget_glExtensions l_this) (BasicArrayListD__new_0))
+        l_l_list: (jm_getTokensFromString_2__hSO__xString_BasicArrayListD l_l_tokenizer (OpenGLCapabilities__uget_glExtensions l_this) (BasicArrayListD__new_0))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -609,12 +609,12 @@ OpenGLCapabilities__m_toString_0: func [l_this /local l_l_commonSeps l_l_stringB
             break
         ]
         l_l_index: 0.0
-        l_jfirst_N79144: 1.0
+        l_jfirst_N80327: 1.0
         forever [
-            if (not (l_jfirst_N79144 <> 0.0)) [
+            if (not (l_jfirst_N80327 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N79144: 0.0
+            l_jfirst_N80327: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]

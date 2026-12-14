@@ -65,7 +65,7 @@ TileLayerPositionIntoViewPositionUtil__s_init_2__pOO: func [l_p_gameCanvasInterf
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setTiledLayer_1__hO l_l_viewPosition l_l_tiledLayer)
+    (jm_setTiledLayer_1__hO__xAllBinaryTiledLayer l_l_viewPosition l_l_tiledLayer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -135,7 +135,7 @@ StringUtil__m_count_2__pSC: func [l_this l_p_string l_p_aChar /local l_l_string 
     return 0.0
     0.0
 ]
-StringUtil__m_toString_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+StringUtil__m_toString_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
     either ((either (not (l_l_anyType == 0.0)) [1.0] [0.0]) <> 0.0) [

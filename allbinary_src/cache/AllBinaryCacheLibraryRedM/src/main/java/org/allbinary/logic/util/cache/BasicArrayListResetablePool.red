@@ -55,7 +55,7 @@ BasicArrayListResetablePool__m_clear_0: func [l_this] [
     return 0.0
     0.0
 ]
-BasicArrayListResetablePool__m_remove_1__pO: func [l_this l_p_key /local l_l_key l_l_size] [
+BasicArrayListResetablePool__m_remove_1__pO__xAny: func [l_this l_p_key /local l_l_key l_l_size] [
     l_l_key: 0.0 l_l_size: 0.0
     l_l_key: l_p_key
     l_l_size: (jm_size_0 (BasicArrayListResetablePool__uget_buffers l_this))
@@ -65,7 +65,7 @@ BasicArrayListResetablePool__m_remove_1__pO: func [l_this l_p_key /local l_l_key
     either ((either (l_l_size > 0.0) [1.0] [0.0]) <> 0.0) [
         return (jm_removeAt_1__hI (BasicArrayListResetablePool__uget_buffers l_this) (ji (l_l_size - 1.0)))
     ] [
-        return (jm_getInstance_1__hO (BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface l_this) l_l_key)
+        return (jm_getInstance_1__hO__xAny (BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface l_this) l_l_key)
     ]
     return 0.0
     0.0

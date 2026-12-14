@@ -52,7 +52,7 @@ AdvancedRTSLayerFormFactory__init_2: func [l_this l_p_label l_p_itemArrayFactory
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_scrollSelectionForm: (RTSScrollSelectionFormFactory__s_getInstance_2__hSA l_l_label l_l_items)
+        l_l_scrollSelectionForm: (RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA l_l_label l_l_items)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -88,7 +88,7 @@ AdvancedRTSLayerFormFactory__new_2: func [l_p_label l_p_itemArrayFactoryInterfac
     return l_this
     0.0
 ]
-AdvancedRTSLayerFormFactory__m_getInstance_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer] [
+AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer: func [l_this l_p_rtsLayer /local l_l_rtsLayer] [
     l_l_rtsLayer: 0.0
     l_l_rtsLayer: l_p_rtsLayer
     return (AdvancedRTSLayerFormFactory__uget_scrollSelectionForm l_this)

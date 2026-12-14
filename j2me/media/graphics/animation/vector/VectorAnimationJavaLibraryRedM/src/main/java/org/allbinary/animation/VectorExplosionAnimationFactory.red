@@ -48,7 +48,7 @@ VectorExplosionAnimationFactory__init_2: func [l_this l_p_basicColor l_p_animati
     ]
     (VectorExplosionAnimationFactory__initFields l_this)
     (VectorExplosionAnimationFactory__uset_animationBehaviorFactory l_this l_l_animationBehaviorFactory)
-    (jm_setBasicColorP_1__hO l_this l_l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor l_this l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -66,7 +66,7 @@ VectorExplosionAnimationFactory__new_2: func [l_p_basicColor l_p_animationBehavi
     return l_this
     0.0
 ]
-VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO: func [l_this l_p_animationInterface /local l_l_animationInterface l_l_vectorRotationAnimationInterface l_l_frame l_l_framePoints l_l_points] [
+VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation: func [l_this l_p_animationInterface /local l_l_animationInterface l_l_vectorRotationAnimationInterface l_l_frame l_l_framePoints l_l_points] [
     l_l_animationInterface: 0.0 l_l_vectorRotationAnimationInterface: 0.0 l_l_frame: 0.0 l_l_framePoints: 0.0 l_l_points: 0.0
     l_l_animationInterface: l_p_animationInterface
     l_l_vectorRotationAnimationInterface: l_l_animationInterface
@@ -86,7 +86,7 @@ VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO: func [l_this l_p_
     return 0.0
     0.0
 ]
-VectorExplosionAnimationFactory__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
     (VectorExplosionAnimationFactory__uset_basicColor l_this l_l_basicColor)

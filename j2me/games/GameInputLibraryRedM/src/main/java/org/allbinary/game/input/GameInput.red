@@ -67,14 +67,14 @@ GameInput__new_2: func [l_p_gameKeyEventList l_p_removalGameKeyEventList /local 
     return l_this
     0.0
 ]
-GameInput__m_add_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
+GameInput__m_add_1__pO__xGameKeyEvent: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
     l_l_gameKeyEvent: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
-    if ((either (all [((GameInput__uget_isRemoveDuplicateKeyPresses l_this) <> 0.0) ((jm_contains_1__hO (GameInput__uget_gameKeyEventList l_this) l_l_gameKeyEvent) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if ((either (all [((GameInput__uget_isRemoveDuplicateKeyPresses l_this) <> 0.0) ((jm_contains_1__hO__xGameKeyEvent (GameInput__uget_gameKeyEventList l_this) l_l_gameKeyEvent) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
         return 0.0
     ]
     either ((either (not (l_l_gameKeyEvent == 0.0)) [1.0] [0.0]) <> 0.0) [
-        (jm_add_1__hO (GameInput__uget_gameKeyEventList l_this) l_l_gameKeyEvent)
+        (jm_add_1__hO__xGameKeyEvent (GameInput__uget_gameKeyEventList l_this) l_l_gameKeyEvent)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -87,20 +87,20 @@ GameInput__m_add_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
     return 0.0
     0.0
 ]
-GameInput__m_addForRemoval_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
+GameInput__m_addForRemoval_1__pO__xGameKeyEvent: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
     l_l_gameKeyEvent: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
-    (jm_add_1__hO (GameInput__uget_removalGameKeyEventList l_this) l_l_gameKeyEvent)
+    (jm_add_1__hO__xGameKeyEvent (GameInput__uget_removalGameKeyEventList l_this) l_l_gameKeyEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GameInput__m_isForRemoval_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
+GameInput__m_isForRemoval_1__pO__xGameKeyEvent: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
     l_l_gameKeyEvent: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
-    return (jm_contains_1__hO (GameInput__uget_removalGameKeyEventList l_this) l_l_gameKeyEvent)
+    return (jm_contains_1__hO__xGameKeyEvent (GameInput__uget_removalGameKeyEventList l_this) l_l_gameKeyEvent)
     return 0.0
     0.0
 ]

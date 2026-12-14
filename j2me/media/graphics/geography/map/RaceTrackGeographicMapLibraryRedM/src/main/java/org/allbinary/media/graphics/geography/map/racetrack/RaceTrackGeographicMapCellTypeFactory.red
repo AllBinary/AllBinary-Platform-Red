@@ -109,7 +109,7 @@ RaceTrackGeographicMapCellTypeFactory__m_getEmptyType_0: func [l_this] [
     return 0.0
     0.0
 ]
-RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO: func [l_this l_p_cellType /local l_l_cellType] [
+RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType: func [l_this l_p_cellType /local l_l_cellType] [
     l_l_cellType: 0.0
     l_l_cellType: l_p_cellType
     if ((either (all [((either (not (l_l_cellType == (RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE l_this))) [1.0] [0.0]) <> 0.0) ((either (not (l_l_cellType == (RaceTrackGeographicMapCellTypeFactory__uget_EASY_CELL_TYPE l_this))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [

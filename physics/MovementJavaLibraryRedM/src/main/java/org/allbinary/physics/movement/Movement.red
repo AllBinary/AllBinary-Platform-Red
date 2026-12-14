@@ -49,7 +49,7 @@ Movement__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-Movement__m_init_3__pOII: func [l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle /local l_l_speedBasicDecimal l_l_angle l_l_otherAngle] [
+Movement__m_init_3__pOII__xBasicDecimal_int_int: func [l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle /local l_l_speedBasicDecimal l_l_angle l_l_otherAngle] [
     l_l_speedBasicDecimal: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0
     l_l_speedBasicDecimal: l_p_speedBasicDecimal
     l_l_angle: l_p_angle
@@ -57,7 +57,7 @@ Movement__m_init_3__pOII: func [l_this l_p_speedBasicDecimal l_p_angle l_p_other
     return 0.0
     0.0
 ]
-Movement__m_process_1__pO: func [l_this l_p_layer /local l_l_layer] [
+Movement__m_process_1__pO__xAllBinaryGameLayer: func [l_this l_p_layer /local l_l_layer] [
     l_l_layer: 0.0
     l_l_layer: l_p_layer
     return 0.0

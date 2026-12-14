@@ -52,15 +52,15 @@ Aggression__init_3: func [l_this l_p_ram l_p_projectile l_p_drops /local l_l_ram
         return 0.0
     ]
     (Aggression__initFields l_this)
-    (jm_setRam_1__hO l_this l_l_ram)
+    (jm_setRam_1__hO__xInteger l_this l_l_ram)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setProjectile_1__hO l_this l_l_projectile)
+    (jm_setProjectile_1__hO__xInteger l_this l_l_projectile)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setDrops_1__hO l_this l_l_drops)
+    (jm_setDrops_1__hO__xInteger l_this l_l_drops)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -83,7 +83,7 @@ Aggression__m_getRam_0: func [l_this] [
     return 0.0
     0.0
 ]
-Aggression__m_setRam_1__pO: func [l_this l_p_ram /local l_l_ram] [
+Aggression__m_setRam_1__pO__xInteger: func [l_this l_p_ram /local l_l_ram] [
     l_l_ram: 0.0
     l_l_ram: l_p_ram
     (Aggression__uset_ram l_this l_l_ram)
@@ -95,7 +95,7 @@ Aggression__m_getProjectile_0: func [l_this] [
     return 0.0
     0.0
 ]
-Aggression__m_setProjectile_1__pO: func [l_this l_p_projectile /local l_l_projectile] [
+Aggression__m_setProjectile_1__pO__xInteger: func [l_this l_p_projectile /local l_l_projectile] [
     l_l_projectile: 0.0
     l_l_projectile: l_p_projectile
     (Aggression__uset_projectile l_this l_l_projectile)
@@ -107,7 +107,7 @@ Aggression__m_getDrops_0: func [l_this] [
     return 0.0
     0.0
 ]
-Aggression__m_setDrops_1__pO: func [l_this l_p_drops /local l_l_drops] [
+Aggression__m_setDrops_1__pO__xInteger: func [l_this l_p_drops /local l_l_drops] [
     l_l_drops: 0.0
     l_l_drops: l_p_drops
     (Aggression__uset_drops l_this l_l_drops)

@@ -58,14 +58,14 @@ FixedPoint__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-FixedPoint__m_toFixed_1__pD: func [l_this l_p_val /local l_l_val] [
+FixedPoint__m_toFixed_1__pD__xdouble: func [l_this l_p_val /local l_l_val] [
     l_l_val: 0.0
     l_l_val: l_p_val
     return (jr_d2i (l_l_val * 65536.0))
     return 0.0
     0.0
 ]
-FixedPoint__m_toFixed_1__pD: func [l_this l_p_val /local l_l_val] [
+FixedPoint__m_toFixed_1__pD__xfloat: func [l_this l_p_val /local l_l_val] [
     l_l_val: 0.0
     l_l_val: l_p_val
     return (jr_d2i (jr_f32 (l_l_val * 65536.0)))

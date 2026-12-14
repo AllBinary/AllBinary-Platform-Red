@@ -43,7 +43,7 @@ PreciseConstantVelocityMovement__new_2: func [l_p_basicDecimal l_p_velocityPrope
     return l_this
     0.0
 ]
-PreciseConstantVelocityMovement__m_init_3__pOII: func [l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle /local l_l_speedBasicDecimal l_l_angle l_l_otherAngle] [
+PreciseConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int: func [l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle /local l_l_speedBasicDecimal l_l_angle l_l_otherAngle] [
     l_l_speedBasicDecimal: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0
     l_l_speedBasicDecimal: l_p_speedBasicDecimal
     l_l_angle: l_p_angle
@@ -51,7 +51,7 @@ PreciseConstantVelocityMovement__m_init_3__pOII: func [l_this l_p_speedBasicDeci
     return 0.0
     0.0
 ]
-PreciseConstantVelocityMovement__m_process_1__pO: func [l_this l_p_layer /local l_l_layer l_l_mathUtil l_l_velocityProperties] [
+PreciseConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer: func [l_this l_p_layer /local l_l_layer l_l_mathUtil l_l_velocityProperties] [
     l_l_layer: 0.0 l_l_mathUtil: 0.0 l_l_velocityProperties: 0.0
     l_l_layer: l_p_layer
     l_l_mathUtil: (MathUtil__s_getInstance_0)

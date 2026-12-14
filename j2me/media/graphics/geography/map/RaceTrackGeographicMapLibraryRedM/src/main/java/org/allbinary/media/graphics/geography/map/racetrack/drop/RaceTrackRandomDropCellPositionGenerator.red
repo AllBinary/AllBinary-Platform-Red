@@ -89,11 +89,11 @@ RaceTrackRandomDropCellPositionGenerator__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO: func [l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface /local l_l_allBinaryGameLayerManager l_l_geographicMapInterface l_l_tiledLayer] [
+RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap: func [l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface /local l_l_allBinaryGameLayerManager l_l_geographicMapInterface l_l_tiledLayer] [
     l_l_allBinaryGameLayerManager: 0.0 l_l_geographicMapInterface: 0.0 l_l_tiledLayer: 0.0
     l_l_allBinaryGameLayerManager: l_p_allBinaryGameLayerManager
     l_l_geographicMapInterface: l_p_geographicMapInterface
-    (RaceTrackDropCellPositionGenerator__m_update_2__hOO l_this l_l_allBinaryGameLayerManager l_l_geographicMapInterface)
+    (RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap l_this l_l_allBinaryGameLayerManager l_l_geographicMapInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -112,7 +112,7 @@ RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO: func [l_this l_p_allB
     return 0.0
     0.0
 ]
-RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI: func [l_this l_p_allBinaryLayerManager l_p_index /local l_l_allBinaryLayerManager l_l_index l_l_geographicMapCellPosition l_l_point l_l_randomCell l_l_row l_l_column l_l_x l_l_y l_l_pickedUpLayerInterfaceFactory l_l_tiledLayer l_l_pickupLayer] [
+RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int: func [l_this l_p_allBinaryLayerManager l_p_index /local l_l_allBinaryLayerManager l_l_index l_l_geographicMapCellPosition l_l_point l_l_randomCell l_l_row l_l_column l_l_x l_l_y l_l_pickedUpLayerInterfaceFactory l_l_tiledLayer l_l_pickupLayer] [
     l_l_allBinaryLayerManager: 0.0 l_l_index: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_point: 0.0 l_l_randomCell: 0.0 l_l_row: 0.0 l_l_column: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_pickedUpLayerInterfaceFactory: 0.0 l_l_tiledLayer: 0.0 l_l_pickupLayer: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     l_l_index: l_p_index
@@ -152,11 +152,11 @@ RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI: func [l_this l_p_allBin
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_pickupLayer: (jm_getInstanceXYZ_4__hOIII (PickupLayerCircularStaticPool__s_getInstance_0) l_l_pickedUpLayerInterfaceFactory l_l_x l_l_y (ji ((jm_getZP_0 l_l_tiledLayer) + 3.0)))
+    l_l_pickupLayer: (jm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int (PickupLayerCircularStaticPool__s_getInstance_0) l_l_pickedUpLayerInterfaceFactory l_l_x l_l_y (ji ((jm_getZP_0 l_l_tiledLayer) + 3.0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setTiledLayer_1__hO l_l_pickupLayer l_l_tiledLayer)
+    (jm_setTiledLayer_1__hO__xAllBinaryTiledLayer l_l_pickupLayer l_l_tiledLayer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

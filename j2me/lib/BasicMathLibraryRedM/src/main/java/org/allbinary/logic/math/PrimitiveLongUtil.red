@@ -55,7 +55,7 @@ PrimitiveLongUtil__s_createPowerOfTen_1__pI: func [l_p_powerOfTen /local l_l_pow
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_put_4__hSOSO l_l_logUtil (jgetf_EXCEPTION l_l_commonStrings) l_l_primitiveLongUtil (jgetf_CONSTRUCTOR l_l_commonStrings) (Exception__new_1 (jr_str (jr_lit "jls_5562642738f2d11f"))))
+        (jm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception l_l_logUtil (jgetf_EXCEPTION l_l_commonStrings) l_l_primitiveLongUtil (jgetf_CONSTRUCTOR l_l_commonStrings) (Exception__new_1 (jr_str (jr_lit "jls_5562642738f2d11f"))))
         if (not (jexc == 0.0)) [
             return 0.0
         ]

@@ -94,7 +94,7 @@ ViewPosition__m_getZ2_0: func [l_this] [
     return 0.0
     0.0
 ]
-ViewPosition__m_setAllbinaryLayer_1__pO: func [l_this l_p_allbinaryLayer /local l_l_allbinaryLayer] [
+ViewPosition__m_setAllbinaryLayer_1__pO__xAny: func [l_this l_p_allbinaryLayer /local l_l_allbinaryLayer] [
     l_l_allbinaryLayer: 0.0
     l_l_allbinaryLayer: l_p_allbinaryLayer
     (ViewPosition__uset_allbinaryLayer l_this l_l_allbinaryLayer)

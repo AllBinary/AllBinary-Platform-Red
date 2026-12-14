@@ -75,7 +75,7 @@ OnDemandResources__m_init_0: func [l_this] [
     return 0.0
     0.0
 ]
-OnDemandResources__m_initAt_5__pOOISI: func [l_this l_p_imageCache l_p_resourceAnimationInterfaceFactoryInterfaceFactory l_p_portion l_p_loadingString l_p_index /local l_l_imageCache l_l_resourceAnimationInterfaceFactoryInterfaceFactory l_l_portion l_l_loadingString l_l_index] [
+OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int: func [l_this l_p_imageCache l_p_resourceAnimationInterfaceFactoryInterfaceFactory l_p_portion l_p_loadingString l_p_index /local l_l_imageCache l_l_resourceAnimationInterfaceFactoryInterfaceFactory l_l_portion l_l_loadingString l_l_index] [
     l_l_imageCache: 0.0 l_l_resourceAnimationInterfaceFactoryInterfaceFactory: 0.0 l_l_portion: 0.0 l_l_loadingString: 0.0 l_l_index: 0.0
     l_l_imageCache: l_p_imageCache
     l_l_resourceAnimationInterfaceFactoryInterfaceFactory: l_p_resourceAnimationInterfaceFactoryInterfaceFactory

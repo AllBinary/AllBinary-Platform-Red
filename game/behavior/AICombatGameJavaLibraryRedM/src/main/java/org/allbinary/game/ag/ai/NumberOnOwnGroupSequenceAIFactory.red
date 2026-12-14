@@ -53,8 +53,8 @@ NumberOnOwnGroupSequenceAIFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO: func [l_this l_p_hashtable l_p_artificialIntelligenceInterface l_p_ownerLayerInterface l_p_gameInput /local l_l_hashtable l_l_artificialIntelligenceInterface l_l_ownerLayerInterface l_l_gameInput l_l_integerArray l_l_list l_l_index l_jfirst_N71220 l_l_integerCanBeNull l_l_stringBuffer l_l_commonStrings l_l_numberOnSameTeam l_jfirst_N71984] [
-    l_l_hashtable: 0.0 l_l_artificialIntelligenceInterface: 0.0 l_l_ownerLayerInterface: 0.0 l_l_gameInput: 0.0 l_l_integerArray: 0.0 l_l_list: 0.0 l_l_index: 0.0 l_jfirst_N71220: 0.0 l_l_integerCanBeNull: 0.0 l_l_stringBuffer: 0.0 l_l_commonStrings: 0.0 l_l_numberOnSameTeam: 0.0 l_jfirst_N71984: 0.0
+NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput: func [l_this l_p_hashtable l_p_artificialIntelligenceInterface l_p_ownerLayerInterface l_p_gameInput /local l_l_hashtable l_l_artificialIntelligenceInterface l_l_ownerLayerInterface l_l_gameInput l_l_integerArray l_l_list l_l_index l_jfirst_N71278 l_l_integerCanBeNull l_l_stringBuffer l_l_commonStrings l_l_numberOnSameTeam l_jfirst_N72042] [
+    l_l_hashtable: 0.0 l_l_artificialIntelligenceInterface: 0.0 l_l_ownerLayerInterface: 0.0 l_l_gameInput: 0.0 l_l_integerArray: 0.0 l_l_list: 0.0 l_l_index: 0.0 l_jfirst_N71278: 0.0 l_l_integerCanBeNull: 0.0 l_l_stringBuffer: 0.0 l_l_commonStrings: 0.0 l_l_numberOnSameTeam: 0.0 l_jfirst_N72042: 0.0
     l_l_hashtable: l_p_hashtable
     l_l_artificialIntelligenceInterface: l_p_artificialIntelligenceInterface
     l_l_ownerLayerInterface: l_p_ownerLayerInterface
@@ -68,23 +68,23 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO: func [l_this l_p_hash
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N71220: 1.0
+    l_jfirst_N71278: 1.0
     forever [
-        if (not (l_jfirst_N71220 <> 0.0)) [
+        if (not (l_jfirst_N71278 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N71220: 0.0
+        l_jfirst_N71278: 0.0
         if (not ((either (l_l_index < (jr_alen l_l_integerArray)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        l_l_integerCanBeNull: (jm_get_1__hO l_l_hashtable (jr_aget l_l_integerArray l_l_index))
+        l_l_integerCanBeNull: (jm_get_1__hO__xAny l_l_hashtable (jr_aget l_l_integerArray l_l_index))
         if (not (jexc == 0.0)) [
             break
         ]
         if ((either (l_l_integerCanBeNull == 0.0) [1.0] [0.0]) <> 0.0) [
             break
         ]
-        (jm_add_1__hO l_l_list l_l_integerCanBeNull)
+        (jm_add_1__hO__xAny l_l_list l_l_integerCanBeNull)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -141,12 +141,12 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO: func [l_this l_p_hash
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N71984: 1.0
+    l_jfirst_N72042: 1.0
     forever [
-        if (not (l_jfirst_N71984 <> 0.0)) [
+        if (not (l_jfirst_N72042 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N71984: 0.0
+        l_jfirst_N72042: 0.0
         if (not ((either (l_l_index < (jr_alen l_l_numberOnSameTeam)) [1.0] [0.0]) <> 0.0)) [
             break
         ]

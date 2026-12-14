@@ -82,7 +82,7 @@ GameConfiguration__init_4: func [l_this l_p_name l_p_defaultValue l_p_minValue l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setDefaultValue_1__hO l_this l_l_defaultValue)
+    (jm_setDefaultValue_1__hO__xInteger l_this l_l_defaultValue)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -90,11 +90,11 @@ GameConfiguration__init_4: func [l_this l_p_name l_p_defaultValue l_p_minValue l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setMinValue_1__hO l_this l_l_minValue)
+    (jm_setMinValue_1__hO__xInteger l_this l_l_minValue)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setMaxValue_1__hO l_this l_l_maxValue)
+    (jm_setMaxValue_1__hO__xInteger l_this l_l_maxValue)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -116,13 +116,13 @@ GameConfiguration__new_4: func [l_p_name l_p_defaultValue l_p_minValue l_p_maxVa
     return l_this
     0.0
 ]
-GameConfiguration__m_setValue_1__pO: func [l_this l_p_value /local l_l_value l_l_oldValue] [
+GameConfiguration__m_setValue_1__pO__xInteger: func [l_this l_p_value /local l_l_value l_l_oldValue] [
     l_l_value: 0.0 l_l_oldValue: 0.0
     l_l_value: l_p_value
     if ((either (not ((GameConfiguration__uget_value l_this) == l_l_value)) [1.0] [0.0]) <> 0.0) [
         l_l_oldValue: (GameConfiguration__uget_value l_this)
         (GameConfiguration__uset_value l_this l_l_value)
-        (jm_fireEvent_1__hO (GameFeatureEventHandler__s_getInstance_0) (GameFeatureEvent__new_2 l_this (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (GameConfiguration__uget_name l_this)) (jr_str (jr_lit "jls_c76950d2e53b2665"))) (jm_intValue_0 l_l_oldValue)) (jr_str (jr_lit "jls_f26fca850d38662b"))) (jm_intValue_0 (GameConfiguration__uget_value l_this))))))
+        (jm_fireEvent_1__hO__xGameFeatureEvent (GameFeatureEventHandler__s_getInstance_0) (GameFeatureEvent__new_2 l_this (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (GameConfiguration__uget_name l_this)) (jr_str (jr_lit "jls_c76950d2e53b2665"))) (jm_intValue_0 l_l_oldValue)) (jr_str (jr_lit "jls_f26fca850d38662b"))) (jm_intValue_0 (GameConfiguration__uget_value l_this))))))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -135,7 +135,7 @@ GameConfiguration__m_getValue_0: func [l_this] [
     return 0.0
     0.0
 ]
-GameConfiguration__m_setMaxValue_1__pO: func [l_this l_p_maxValue /local l_l_maxValue] [
+GameConfiguration__m_setMaxValue_1__pO__xInteger: func [l_this l_p_maxValue /local l_l_maxValue] [
     l_l_maxValue: 0.0
     l_l_maxValue: l_p_maxValue
     (GameConfiguration__uset_maxValue l_this l_l_maxValue)
@@ -147,7 +147,7 @@ GameConfiguration__m_getMaxValue_0: func [l_this] [
     return 0.0
     0.0
 ]
-GameConfiguration__m_setMinValue_1__pO: func [l_this l_p_minValue /local l_l_minValue] [
+GameConfiguration__m_setMinValue_1__pO__xInteger: func [l_this l_p_minValue /local l_l_minValue] [
     l_l_minValue: 0.0
     l_l_minValue: l_p_minValue
     (GameConfiguration__uset_minValue l_this l_l_minValue)
@@ -171,7 +171,7 @@ GameConfiguration__m_getName_0: func [l_this] [
     return 0.0
     0.0
 ]
-GameConfiguration__m_setDefaultValue_1__pO: func [l_this l_p_defaultValue /local l_l_defaultValue] [
+GameConfiguration__m_setDefaultValue_1__pO__xInteger: func [l_this l_p_defaultValue /local l_l_defaultValue] [
     l_l_defaultValue: 0.0
     l_l_defaultValue: l_p_defaultValue
     (GameConfiguration__uset_defaultValue l_this l_l_defaultValue)
@@ -249,7 +249,7 @@ GameConfiguration__m_toString_0: func [l_this /local l_l_stringBuffer] [
     return 0.0
     0.0
 ]
-GameConfiguration__m_setModifiable_1__pO: func [l_this l_p_modifiable /local l_l_modifiable] [
+GameConfiguration__m_setModifiable_1__pO__xBoolean: func [l_this l_p_modifiable /local l_l_modifiable] [
     l_l_modifiable: 0.0
     l_l_modifiable: l_p_modifiable
     (GameConfiguration__uset_modifiable l_this l_l_modifiable)

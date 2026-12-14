@@ -61,7 +61,7 @@ NullRecordFilter__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-NullRecordFilter__m_matches_1__pA: func [l_this l_p_candidate /local l_l_candidate] [
+NullRecordFilter__m_matches_1__pA__xbyteA: func [l_this l_p_candidate /local l_l_candidate] [
     l_l_candidate: 0.0
     l_l_candidate: l_p_candidate
     return 1.0

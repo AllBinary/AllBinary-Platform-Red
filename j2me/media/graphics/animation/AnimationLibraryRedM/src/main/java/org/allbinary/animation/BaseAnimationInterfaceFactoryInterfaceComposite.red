@@ -65,14 +65,14 @@ BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterfaceFac
     return 0.0
     0.0
 ]
-BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA: func [l_this l_p_basicAnimationInterfaceFactoryInterfaceArray /local l_l_basicAnimationInterfaceFactoryInterfaceArray] [
+BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA: func [l_this l_p_basicAnimationInterfaceFactoryInterfaceArray /local l_l_basicAnimationInterfaceFactoryInterfaceArray] [
     l_l_basicAnimationInterfaceFactoryInterfaceArray: 0.0
     l_l_basicAnimationInterfaceFactoryInterfaceArray: l_p_basicAnimationInterfaceFactoryInterfaceArray
     (BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray l_this l_l_basicAnimationInterfaceFactoryInterfaceArray)
     return 0.0
     0.0
 ]
-BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO: func [l_this l_p_scaleProperties /local l_l_scaleProperties] [
+BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties: func [l_this l_p_scaleProperties /local l_l_scaleProperties] [
     l_l_scaleProperties: 0.0
     l_l_scaleProperties: l_p_scaleProperties
     return 0.0

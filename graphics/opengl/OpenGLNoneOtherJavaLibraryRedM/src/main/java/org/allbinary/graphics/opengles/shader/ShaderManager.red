@@ -82,7 +82,7 @@ ShaderManager__new_2: func [l_p_GL_VERTEX_SHADER l_p_GL_FRAGMENT_SHADER /local l
     return l_this
     0.0
 ]
-ShaderManager__m_load_4__pOSAI: func [l_this l_p_gl l_p_resource l_p_shaderAsStringArray l_p_shaderType /local l_l_gl l_l_resource l_l_shaderAsStringArray l_l_shaderType] [
+ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int: func [l_this l_p_gl l_p_resource l_p_shaderAsStringArray l_p_shaderType /local l_l_gl l_l_resource l_l_shaderAsStringArray l_l_shaderType] [
     l_l_gl: 0.0 l_l_resource: 0.0 l_l_shaderAsStringArray: 0.0 l_l_shaderType: 0.0
     l_l_gl: l_p_gl
     l_l_resource: l_p_resource
@@ -92,7 +92,7 @@ ShaderManager__m_load_4__pOSAI: func [l_this l_p_gl l_p_resource l_p_shaderAsStr
     return 0.0
     0.0
 ]
-ShaderManager__m_loadShader_4__pOSOI: func [l_this l_p_gl l_p_resource l_p_stringList l_p_shaderType /local l_l_gl l_l_resource l_l_stringList l_l_shaderType] [
+ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int: func [l_this l_p_gl l_p_resource l_p_stringList l_p_shaderType /local l_l_gl l_l_resource l_l_stringList l_l_shaderType] [
     l_l_gl: 0.0 l_l_resource: 0.0 l_l_stringList: 0.0 l_l_shaderType: 0.0
     l_l_gl: l_p_gl
     l_l_resource: l_p_resource

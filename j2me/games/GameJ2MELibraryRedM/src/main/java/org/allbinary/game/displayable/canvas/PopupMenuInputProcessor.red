@@ -68,7 +68,7 @@ PopupMenuInputProcessor__new_4: func [l_p_gameKeyEventList l_p_playerInputId l_p
     return l_this
     0.0
 ]
-PopupMenuInputProcessor__m_init_1__pO: func [l_this l_p_rectangle /local l_l_rectangle] [
+PopupMenuInputProcessor__m_init_1__pO__xRectangle: func [l_this l_p_rectangle /local l_l_rectangle] [
     l_l_rectangle: 0.0
     l_l_rectangle: l_p_rectangle
     (PopupMenuInputProcessor__uset_rectangle l_this l_l_rectangle)
@@ -93,8 +93,8 @@ PopupMenuInputProcessor__m_processInput_1__pI: func [l_this l_p_key /local l_l_k
     return 0.0
     0.0
 ]
-PopupMenuInputProcessor__m_processInputList_0: func [l_this /local l_l_motionInputsIndex l_l_list l_l_size l_l_key l_l_gameKeyEvent l_l_index l_jfirst_N82819 l_l_e] [
-    l_l_motionInputsIndex: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_key: 0.0 l_l_gameKeyEvent: 0.0 l_l_index: 0.0 l_jfirst_N82819: 0.0 l_l_e: 0.0
+PopupMenuInputProcessor__m_processInputList_0: func [l_this /local l_l_motionInputsIndex l_l_list l_l_size l_l_key l_l_gameKeyEvent l_l_index l_jfirst_N82909 l_l_e] [
+    l_l_motionInputsIndex: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_key: 0.0 l_l_gameKeyEvent: 0.0 l_l_index: 0.0 l_jfirst_N82909: 0.0 l_l_e: 0.0
     forever [
         l_l_motionInputsIndex: (jm_processMotionInputs_0 l_this)
         if (not (jexc == 0.0)) [
@@ -111,12 +111,12 @@ PopupMenuInputProcessor__m_processInputList_0: func [l_this /local l_l_motionInp
         l_l_key: 0.0
         l_l_gameKeyEvent: 0.0
         l_l_index: 0.0
-        l_jfirst_N82819: 1.0
+        l_jfirst_N82909: 1.0
         forever [
-            if (not (l_jfirst_N82819 <> 0.0)) [
+            if (not (l_jfirst_N82909 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N82819: 0.0
+            l_jfirst_N82909: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -174,7 +174,7 @@ PopupMenuInputProcessor__m_processMotionInputs_0: func [l_this /local l_l_lastIn
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_processMotionInput_1__hO l_this l_l_motionGestureEvent)
+        (jm_processMotionInput_1__hO__xMotionGestureEvent l_this l_l_motionGestureEvent)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -187,7 +187,7 @@ PopupMenuInputProcessor__m_processMotionInputs_0: func [l_this /local l_l_lastIn
     return 0.0
     0.0
 ]
-PopupMenuInputProcessor__m_processMotionInput_1__pO: func [l_this l_p_motionGestureEvent /local l_l_motionGestureEvent l_l_touchMotionGestureFactory l_l_motionGestureInput l_l_point l_l_rectPoint l_l_gameCanvas] [
+PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent: func [l_this l_p_motionGestureEvent /local l_l_motionGestureEvent l_l_touchMotionGestureFactory l_l_motionGestureInput l_l_point l_l_rectPoint l_l_gameCanvas] [
     l_l_motionGestureEvent: 0.0 l_l_touchMotionGestureFactory: 0.0 l_l_motionGestureInput: 0.0 l_l_point: 0.0 l_l_rectPoint: 0.0 l_l_gameCanvas: 0.0
     l_l_motionGestureEvent: l_p_motionGestureEvent
     if ((either (l_l_motionGestureEvent == 0.0) [1.0] [0.0]) <> 0.0) [

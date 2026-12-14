@@ -72,21 +72,21 @@ ThreadFactoryUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO: func [l_this l_p_runnable /local l_l_runnable] [
+ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface: func [l_this l_p_runnable /local l_l_runnable] [
     l_l_runnable: 0.0
     l_l_runnable: l_p_runnable
-    return (jm_getInstanceType_2__hOI l_this l_l_runnable (jm_getType_0 l_l_runnable))
+    return (jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int l_this l_l_runnable (jm_getType_0 l_l_runnable))
     return 0.0
     0.0
 ]
-ThreadFactoryUtil__m_getInstanceForRunnable_1__pO: func [l_this l_p_runnable /local l_l_runnable] [
+ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable: func [l_this l_p_runnable /local l_l_runnable] [
     l_l_runnable: 0.0
     l_l_runnable: l_p_runnable
-    return (jm_getInstanceType_2__hOI l_this l_l_runnable (jm_getType_0 l_l_runnable))
+    return (jm_getInstanceType_2__hOI__xABRunnable_int l_this l_l_runnable (jm_getType_0 l_l_runnable))
     return 0.0
     0.0
 ]
-ThreadFactoryUtil__m_getInstanceType_2__pOI: func [l_this l_p_runnable l_p_type /local l_l_runnable l_l_type l_l_commonStrings l_l_demoGameSingleThreadStartRunnable l_l_primaryThreadPool l_l_thread] [
+ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int: func [l_this l_p_runnable l_p_type /local l_l_runnable l_l_type l_l_commonStrings l_l_demoGameSingleThreadStartRunnable l_l_primaryThreadPool l_l_thread] [
     l_l_runnable: 0.0 l_l_type: 0.0 l_l_commonStrings: 0.0 l_l_demoGameSingleThreadStartRunnable: 0.0 l_l_primaryThreadPool: 0.0 l_l_thread: 0.0
     l_l_runnable: l_p_runnable
     l_l_type: l_p_type
@@ -100,7 +100,7 @@ ThreadFactoryUtil__m_getInstanceType_2__pOI: func [l_this l_p_runnable l_p_type 
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_f3b8e0761c17e851"))) (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_runnable))) l_this (jgetf_CONSTRUCTOR l_l_commonStrings))
+            (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_f3b8e0761c17e851"))) (jm_toString_1__hO__xRunnable (StringUtil__s_getInstance_0) l_l_runnable))) l_this (jgetf_CONSTRUCTOR l_l_commonStrings))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -108,12 +108,12 @@ ThreadFactoryUtil__m_getInstanceType_2__pOI: func [l_this l_p_runnable l_p_type 
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            (jm_runTask_1__hO l_l_primaryThreadPool l_l_demoGameSingleThreadStartRunnable)
+            (jm_runTask_1__hO__xRunnableCanvasSingleThreadStartRunnable l_l_primaryThreadPool l_l_demoGameSingleThreadStartRunnable)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
-            (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_5d7dbc3ff0239ef0"))) (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_runnable))) l_this (jgetf_CONSTRUCTOR l_l_commonStrings))
+            (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_5d7dbc3ff0239ef0"))) (jm_toString_1__hO__xRunnable (StringUtil__s_getInstance_0) l_l_runnable))) l_this (jgetf_CONSTRUCTOR l_l_commonStrings))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -121,7 +121,7 @@ ThreadFactoryUtil__m_getInstanceType_2__pOI: func [l_this l_p_runnable l_p_type 
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            (jm_runTask_1__hO l_l_primaryThreadPool l_l_runnable)
+            (jm_runTask_1__hO__xRunnable l_l_primaryThreadPool l_l_runnable)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -139,7 +139,7 @@ ThreadFactoryUtil__m_getInstanceType_2__pOI: func [l_this l_p_runnable l_p_type 
     return 0.0
     0.0
 ]
-ThreadFactoryUtil__m_start_1__pO: func [l_this l_p_thread /local l_l_thread] [
+ThreadFactoryUtil__m_start_1__pO__xThread: func [l_this l_p_thread /local l_l_thread] [
     l_l_thread: 0.0
     l_l_thread: l_p_thread
     (jm_start_0 l_l_thread)

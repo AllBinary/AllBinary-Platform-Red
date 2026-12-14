@@ -66,7 +66,7 @@ PacePatrolAI__new_3: func [l_p_hashtable l_p_ownerLayerInterface l_p_gameInput /
     return l_this
     0.0
 ]
-PacePatrolAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_direction l_l_directionFactory] [
+PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_direction l_l_directionFactory] [
     l_l_allBinaryLayerManager: 0.0 l_l_direction: 0.0 l_l_directionFactory: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     (jm_update_0 l_this)
@@ -120,8 +120,8 @@ PacePatrolAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l
     return 0.0
     0.0
 ]
-PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0: func [l_this /local l_l_directionFactory l_l_ownerLayerInterface l_l_direction l_l_lastTrackingEvent l_l_lastTrackingLayerInterface l_l_directionCompositeInterface l_l_size l_l_index l_jfirst_N79276 l_l_x l_l_y l_l_yDistance l_l_xDistance l_l_absXDistance l_l_absYDistance] [
-    l_l_directionFactory: 0.0 l_l_ownerLayerInterface: 0.0 l_l_direction: 0.0 l_l_lastTrackingEvent: 0.0 l_l_lastTrackingLayerInterface: 0.0 l_l_directionCompositeInterface: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N79276: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_yDistance: 0.0 l_l_xDistance: 0.0 l_l_absXDistance: 0.0 l_l_absYDistance: 0.0
+PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0: func [l_this /local l_l_directionFactory l_l_ownerLayerInterface l_l_direction l_l_lastTrackingEvent l_l_lastTrackingLayerInterface l_l_directionCompositeInterface l_l_size l_l_index l_jfirst_N79412 l_l_x l_l_y l_l_yDistance l_l_xDistance l_l_absXDistance l_l_absYDistance] [
+    l_l_directionFactory: 0.0 l_l_ownerLayerInterface: 0.0 l_l_direction: 0.0 l_l_lastTrackingEvent: 0.0 l_l_lastTrackingLayerInterface: 0.0 l_l_directionCompositeInterface: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N79412: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_yDistance: 0.0 l_l_xDistance: 0.0 l_l_absXDistance: 0.0 l_l_absYDistance: 0.0
     l_l_directionFactory: (DirectionFactory__s_getInstance_0)
     if (not (jexc == 0.0)) [
         return 0.0
@@ -139,12 +139,12 @@ PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0: func [l_this /local l_l_
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N79276: 1.0
+    l_jfirst_N79412: 1.0
     forever [
-        if (not (l_jfirst_N79276 <> 0.0)) [
+        if (not (l_jfirst_N79412 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N79276: 0.0
+        l_jfirst_N79412: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -207,7 +207,7 @@ PacePatrolAI__m_disable_0: func [l_this] [
     return 0.0
     0.0
 ]
-PacePatrolAI__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+PacePatrolAI__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
@@ -217,14 +217,14 @@ PacePatrolAI__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObje
     return 0.0
     0.0
 ]
-PacePatrolAI__m_onMovement_1__pO: func [l_this l_p_trackingEvent /local l_l_trackingEvent] [
+PacePatrolAI__m_onMovement_1__pO__xTrackingEvent: func [l_this l_p_trackingEvent /local l_l_trackingEvent] [
     l_l_trackingEvent: 0.0
     l_l_trackingEvent: l_p_trackingEvent
     (jm_clear_0 (PacePatrolAI__uget_trackingList l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_add_1__hO (PacePatrolAI__uget_trackingList l_this) l_l_trackingEvent)
+    (jm_add_1__hO__xTrackingEvent (PacePatrolAI__uget_trackingList l_this) l_l_trackingEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

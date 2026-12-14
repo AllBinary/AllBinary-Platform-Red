@@ -85,10 +85,10 @@ CurrentlyPressedTouchButtonSingleton__m_removeAt_1__pI: func [l_this l_p_index /
     return 0.0
     0.0
 ]
-CurrentlyPressedTouchButtonSingleton__m_remove_1__pO: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput] [
+CurrentlyPressedTouchButtonSingleton__m_remove_1__pO__xTouchButtonInput: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput] [
     l_l_touchButtonInput: 0.0
     l_l_touchButtonInput: l_p_touchButtonInput
-    return (jm_remove_1__hO (CurrentlyPressedTouchButtonSingleton__uget_list l_this) l_l_touchButtonInput)
+    return (jm_remove_1__hO__xTouchButtonInput (CurrentlyPressedTouchButtonSingleton__uget_list l_this) l_l_touchButtonInput)
     return 0.0
     0.0
 ]
@@ -99,17 +99,17 @@ CurrentlyPressedTouchButtonSingleton__m_get_1__pI: func [l_this l_p_index /local
     return 0.0
     0.0
 ]
-CurrentlyPressedTouchButtonSingleton__m_contains_1__pO: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput] [
+CurrentlyPressedTouchButtonSingleton__m_contains_1__pO__xTouchButtonInput: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput] [
     l_l_touchButtonInput: 0.0
     l_l_touchButtonInput: l_p_touchButtonInput
-    return (jm_contains_1__hO (CurrentlyPressedTouchButtonSingleton__uget_list l_this) l_l_touchButtonInput)
+    return (jm_contains_1__hO__xTouchButtonInput (CurrentlyPressedTouchButtonSingleton__uget_list l_this) l_l_touchButtonInput)
     return 0.0
     0.0
 ]
-CurrentlyPressedTouchButtonSingleton__m_add_1__pO: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput] [
+CurrentlyPressedTouchButtonSingleton__m_add_1__pO__xTouchButtonInput: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput] [
     l_l_touchButtonInput: 0.0
     l_l_touchButtonInput: l_p_touchButtonInput
-    (jm_add_1__hO (CurrentlyPressedTouchButtonSingleton__uget_list l_this) l_l_touchButtonInput)
+    (jm_add_1__hO__xTouchButtonInput (CurrentlyPressedTouchButtonSingleton__uget_list l_this) l_l_touchButtonInput)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -76,7 +76,7 @@ GameNotificationHud__new_4: func [l_p_location l_p_direction l_p_bufferZone l_p_
     return l_this
     0.0
 ]
-GameNotificationHud__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
@@ -86,7 +86,7 @@ GameNotificationHud__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_ev
     return 0.0
     0.0
 ]
-GameNotificationHud__m_onGameNotificationEvent_1__pO: func [l_this l_p_gameNotificationEvent /local l_l_gameNotificationEvent] [
+GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent: func [l_this l_p_gameNotificationEvent /local l_l_gameNotificationEvent] [
     l_l_gameNotificationEvent: 0.0
     l_l_gameNotificationEvent: l_p_gameNotificationEvent
     if ((either (not ((GameNotificationHud__uget_lastGameNotificationEvent l_this) == l_l_gameNotificationEvent)) [1.0] [0.0]) <> 0.0) [
@@ -96,14 +96,14 @@ GameNotificationHud__m_onGameNotificationEvent_1__pO: func [l_this l_p_gameNotif
             return 0.0
         ]
     ]
-    (jm_add_4__hSUUU l_this (jm_getString_0 l_l_gameNotificationEvent) (jm_getSeconds_0 l_l_gameNotificationEvent) (jm_getBasicColorP_0 l_l_gameNotificationEvent) (jm_getPermanent_0 l_l_gameNotificationEvent))
+    (jm_add_4__hSUUU__xString_Integer_BasicColor_Boolean l_this (jm_getString_0 l_l_gameNotificationEvent) (jm_getSeconds_0 l_l_gameNotificationEvent) (jm_getBasicColorP_0 l_l_gameNotificationEvent) (jm_getPermanent_0 l_l_gameNotificationEvent))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GameNotificationHud__m_add_4__pSOOO: func [l_this l_p_string l_p_seconds l_p_basicColor l_p_permanent /local l_l_string l_l_seconds l_l_basicColor l_l_permanent] [
+GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean: func [l_this l_p_string l_p_seconds l_p_basicColor l_p_permanent /local l_l_string l_l_seconds l_l_basicColor l_l_permanent] [
     l_l_string: 0.0 l_l_seconds: 0.0 l_l_basicColor: 0.0 l_l_permanent: 0.0
     l_l_string: l_p_string
     l_l_seconds: l_p_seconds
@@ -116,7 +116,7 @@ GameNotificationHud__m_processTick_0: func [l_this] [
     return 0.0
     0.0
 ]
-GameNotificationHud__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+GameNotificationHud__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0

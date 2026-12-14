@@ -103,11 +103,11 @@ GameCanvasInputProcessor__m_keyPressedByDevice_2__pII: func [l_this l_p_keyCode 
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_fireEvent_1__hO (GameCanvasInputProcessor__uget_downGameKeyEventHandler l_this) l_l_gameKeyEvent)
+            (jm_fireEvent_1__hO__xGameKeyEvent (GameCanvasInputProcessor__uget_downGameKeyEventHandler l_this) l_l_gameKeyEvent)
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (GameCanvasInputProcessor__uget_downGameKeyEventHandler l_this) l_l_deviceId) l_l_gameKeyEvent)
+            (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (GameCanvasInputProcessor__uget_downGameKeyEventHandler l_this) l_l_deviceId) l_l_gameKeyEvent)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -121,11 +121,11 @@ GameCanvasInputProcessor__m_keyPressedByDevice_2__pII: func [l_this l_p_keyCode 
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_fireEventI_1__hO (GameCanvasInputProcessor__uget_downKeyEventHandler l_this) l_l_keyCodeAsInteger)
+        (jm_fireEventI_1__hO__xInteger (GameCanvasInputProcessor__uget_downKeyEventHandler l_this) l_l_keyCodeAsInteger)
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_fireEventI_1__hO (jm_getInstanceForDevice_1__hI (GameCanvasInputProcessor__uget_downKeyEventHandler l_this) l_l_deviceId) l_l_keyCodeAsInteger)
+        (jm_fireEventI_1__hO__xInteger (jm_getInstanceForDevice_1__hI (GameCanvasInputProcessor__uget_downKeyEventHandler l_this) l_l_deviceId) l_l_keyCodeAsInteger)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -145,40 +145,40 @@ GameCanvasInputProcessor__m_keyPressedByDevice_2__pII: func [l_this l_p_keyCode 
     return 0.0
     0.0
 ]
-GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII: func [l_this l_p_canvas l_p_keyCode l_p_deviceId /local l_l_canvas l_l_keyCode l_l_deviceId] [
+GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int: func [l_this l_p_canvas l_p_keyCode l_p_deviceId /local l_l_canvas l_l_keyCode l_l_deviceId] [
     l_l_canvas: 0.0 l_l_keyCode: 0.0 l_l_deviceId: 0.0
     l_l_canvas: l_p_canvas
     l_l_keyCode: l_p_keyCode
     l_l_deviceId: l_p_deviceId
-    (jm_removeGameKeyEvent_4__hOIIZ l_this l_l_canvas l_l_keyCode l_l_deviceId 0.0)
+    (jm_removeGameKeyEvent_4__hOIIZ__xCanvas_int_int_boolean l_this l_l_canvas l_l_keyCode l_l_deviceId 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ: func [l_this l_p_canvas l_p_keyCode l_p_deviceId l_p_repeated /local l_l_canvas l_l_keyCode l_l_deviceId l_l_repeated l_l_gameKey l_l_gameKeyEventSourceInterface l_l_gameKeyEvent l_l_e] [
+GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean: func [l_this l_p_canvas l_p_keyCode l_p_deviceId l_p_repeated /local l_l_canvas l_l_keyCode l_l_deviceId l_l_repeated l_l_gameKey l_l_gameKeyEventSourceInterface l_l_gameKeyEvent l_l_e] [
     l_l_canvas: 0.0 l_l_keyCode: 0.0 l_l_deviceId: 0.0 l_l_repeated: 0.0 l_l_gameKey: 0.0 l_l_gameKeyEventSourceInterface: 0.0 l_l_gameKeyEvent: 0.0 l_l_e: 0.0
     l_l_canvas: l_p_canvas
     l_l_keyCode: l_p_keyCode
     l_l_deviceId: l_p_deviceId
     l_l_repeated: l_p_repeated
     forever [
-        l_l_gameKey: (jm_getInstanceForCanvas_2__hOI (GameCanvasInputProcessor__uget_inputToGameKeyMapping l_this) l_l_canvas l_l_keyCode)
+        l_l_gameKey: (jm_getInstanceForCanvas_2__hOI__xCanvas_int (GameCanvasInputProcessor__uget_inputToGameKeyMapping l_this) l_l_canvas l_l_keyCode)
         if (not (jexc == 0.0)) [
             break
         ]
         either ((either (not (l_l_gameKey == (GameCanvasInputProcessor__uget_NONE l_this))) [1.0] [0.0]) <> 0.0) [
             l_l_gameKeyEventSourceInterface: l_l_canvas
-            l_l_gameKeyEvent: (jm_getInstanceForInput_2__hOO (GameCanvasInputProcessor__uget_gameKeyEventFactory l_this) l_l_gameKeyEventSourceInterface l_l_gameKey)
+            l_l_gameKeyEvent: (jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey (GameCanvasInputProcessor__uget_gameKeyEventFactory l_this) l_l_gameKeyEventSourceInterface l_l_gameKey)
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_fireEvent_1__hO (GameCanvasInputProcessor__uget_upGameKeyEventHandler l_this) l_l_gameKeyEvent)
+            (jm_fireEvent_1__hO__xGameKeyEvent (GameCanvasInputProcessor__uget_upGameKeyEventHandler l_this) l_l_gameKeyEvent)
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (GameCanvasInputProcessor__uget_upGameKeyEventHandler l_this) l_l_deviceId) l_l_gameKeyEvent)
+            (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (GameCanvasInputProcessor__uget_upGameKeyEventHandler l_this) l_l_deviceId) l_l_gameKeyEvent)
             if (not (jexc == 0.0)) [
                 break
             ]

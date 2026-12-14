@@ -55,16 +55,16 @@ GameAdState__new_1: func [l_p_adConfiguration /local l_this] [
     return l_this
     0.0
 ]
-GameAdState__m_onVirtualKeyboardEvent_1__pO: func [l_this l_p_virtualKeyboardEvent /local l_l_virtualKeyboardEvent] [
+GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent: func [l_this l_p_virtualKeyboardEvent /local l_l_virtualKeyboardEvent] [
     l_l_virtualKeyboardEvent: 0.0
     l_l_virtualKeyboardEvent: l_p_virtualKeyboardEvent
     return 0.0
     0.0
 ]
-GameAdState__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+GameAdState__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
-    (GameAdStateBase__m_onEvent_1__hO l_this l_l_eventObject)
+    (GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject l_this l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

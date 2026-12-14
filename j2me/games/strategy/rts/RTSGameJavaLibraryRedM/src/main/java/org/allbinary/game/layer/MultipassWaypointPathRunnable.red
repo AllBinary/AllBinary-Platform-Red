@@ -200,7 +200,7 @@ MultipassWaypointPathRunnable__m_processFirstRunnable_0: func [l_this /local l_l
                 break
             ]
         ]
-        (MultipassWaypointPathRunnable__uset_pathFindingInfo l_this (jm_getPathFindingInfo_1__hO (jm_getWaypoint_0 (jm_getWaypointBehavior_0 (MultipassWaypointPathRunnable__uget_targetPathFindingLayer l_this))) l_l_geographicMapCellPosition))
+        (MultipassWaypointPathRunnable__uset_pathFindingInfo l_this (jm_getPathFindingInfo_1__hO__xGeographicMapCellPosition (jm_getWaypoint_0 (jm_getWaypointBehavior_0 (MultipassWaypointPathRunnable__uget_targetPathFindingLayer l_this))) l_l_geographicMapCellPosition))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -334,7 +334,7 @@ MultipassWaypointPathRunnable__m_processEndRunnable_0: func [l_this /local l_l_w
     return 0.0
     0.0
 ]
-; jclass FirstRunnable extends WaypointPathRunnableBase
+; jclass FirstRunnable extends ARunnable
 ; jfield FirstRunnable jouter multipassWaypointPathRunnable
 ; jouter FirstRunnable MultipassWaypointPathRunnable
 FirstRunnable__sinit: 0.0
@@ -343,7 +343,7 @@ FirstRunnable__clinit: func [] [
         return 0.0
     ]
     FirstRunnable__sinit: 1.0
-    (WaypointPathRunnableBase__clinit)
+    (ARunnable__clinit)
     return 0.0
     0.0
 ]
@@ -351,38 +351,39 @@ FirstRunnable__initFields: func [l_this] [
     return 0.0
     0.0
 ]
-MultipassWaypointPathRunnable__init_1: func [l_this l_p_multipassWaypointPathRunnable /local l_l_multipassWaypointPathRunnable] [
+FirstRunnable__init_2: func [l_this l_p_jouter l_p_multipassWaypointPathRunnable /local l_l_multipassWaypointPathRunnable] [
     l_l_multipassWaypointPathRunnable: 0.0
+    (FirstRunnable__uset_jouter l_this l_p_jouter)
     l_l_multipassWaypointPathRunnable: l_p_multipassWaypointPathRunnable
-    (WaypointPathRunnableBase__init_0 l_this)
+    (ARunnable__init_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (MultipassWaypointPathRunnable__initFields l_this)
-    (MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable l_this l_l_multipassWaypointPathRunnable)
+    (FirstRunnable__initFields l_this)
+    (FirstRunnable__uset_multipassWaypointPathRunnable l_this l_l_multipassWaypointPathRunnable)
     return 0.0
     0.0
 ]
-MultipassWaypointPathRunnable__new_1: func [l_p_multipassWaypointPathRunnable /local l_this] [
+FirstRunnable__new_2: func [l_p_jouter l_p_multipassWaypointPathRunnable /local l_this] [
     l_this: 0.0
-    (MultipassWaypointPathRunnable__clinit)
-    l_this: (jnew jcid_MultipassWaypointPathRunnable jsize_MultipassWaypointPathRunnable)
-    (MultipassWaypointPathRunnable__init_1 l_this l_p_multipassWaypointPathRunnable)
+    (FirstRunnable__clinit)
+    l_this: (jnew jcid_FirstRunnable jsize_FirstRunnable)
+    (FirstRunnable__init_2 l_this l_p_jouter l_p_multipassWaypointPathRunnable)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return l_this
     0.0
 ]
-MultipassWaypointPathRunnable__m_run_0: func [l_this] [
-    (jm_processFirstRunnable_0 (MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable l_this))
+FirstRunnable__m_run_0: func [l_this] [
+    (jm_processFirstRunnable_0 (FirstRunnable__uget_multipassWaypointPathRunnable l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-; jclass SecondRunnable extends WaypointPathRunnableBase
+; jclass SecondRunnable extends ARunnable
 ; jfield SecondRunnable jouter multipassWaypointPathRunnable
 ; jouter SecondRunnable MultipassWaypointPathRunnable
 SecondRunnable__sinit: 0.0
@@ -391,7 +392,7 @@ SecondRunnable__clinit: func [] [
         return 0.0
     ]
     SecondRunnable__sinit: 1.0
-    (WaypointPathRunnableBase__clinit)
+    (ARunnable__clinit)
     return 0.0
     0.0
 ]
@@ -399,38 +400,39 @@ SecondRunnable__initFields: func [l_this] [
     return 0.0
     0.0
 ]
-MultipassWaypointPathRunnable__init_1: func [l_this l_p_multipassWaypointPathRunnable /local l_l_multipassWaypointPathRunnable] [
+SecondRunnable__init_2: func [l_this l_p_jouter l_p_multipassWaypointPathRunnable /local l_l_multipassWaypointPathRunnable] [
     l_l_multipassWaypointPathRunnable: 0.0
+    (SecondRunnable__uset_jouter l_this l_p_jouter)
     l_l_multipassWaypointPathRunnable: l_p_multipassWaypointPathRunnable
-    (WaypointPathRunnableBase__init_0 l_this)
+    (ARunnable__init_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (MultipassWaypointPathRunnable__initFields l_this)
-    (MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable l_this l_l_multipassWaypointPathRunnable)
+    (SecondRunnable__initFields l_this)
+    (SecondRunnable__uset_multipassWaypointPathRunnable l_this l_l_multipassWaypointPathRunnable)
     return 0.0
     0.0
 ]
-MultipassWaypointPathRunnable__new_1: func [l_p_multipassWaypointPathRunnable /local l_this] [
+SecondRunnable__new_2: func [l_p_jouter l_p_multipassWaypointPathRunnable /local l_this] [
     l_this: 0.0
-    (MultipassWaypointPathRunnable__clinit)
-    l_this: (jnew jcid_MultipassWaypointPathRunnable jsize_MultipassWaypointPathRunnable)
-    (MultipassWaypointPathRunnable__init_1 l_this l_p_multipassWaypointPathRunnable)
+    (SecondRunnable__clinit)
+    l_this: (jnew jcid_SecondRunnable jsize_SecondRunnable)
+    (SecondRunnable__init_2 l_this l_p_jouter l_p_multipassWaypointPathRunnable)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return l_this
     0.0
 ]
-MultipassWaypointPathRunnable__m_run_0: func [l_this] [
-    (jm_processSecondRunnable_0 (MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable l_this))
+SecondRunnable__m_run_0: func [l_this] [
+    (jm_processSecondRunnable_0 (SecondRunnable__uget_multipassWaypointPathRunnable l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-; jclass EndRunnable extends WaypointPathRunnableBase
+; jclass EndRunnable extends ARunnable
 ; jfield EndRunnable jouter multipassWaypointPathRunnable
 ; jouter EndRunnable MultipassWaypointPathRunnable
 EndRunnable__sinit: 0.0
@@ -439,7 +441,7 @@ EndRunnable__clinit: func [] [
         return 0.0
     ]
     EndRunnable__sinit: 1.0
-    (WaypointPathRunnableBase__clinit)
+    (ARunnable__clinit)
     return 0.0
     0.0
 ]
@@ -447,31 +449,32 @@ EndRunnable__initFields: func [l_this] [
     return 0.0
     0.0
 ]
-MultipassWaypointPathRunnable__init_1: func [l_this l_p_multipassWaypointPathRunnable /local l_l_multipassWaypointPathRunnable] [
+EndRunnable__init_2: func [l_this l_p_jouter l_p_multipassWaypointPathRunnable /local l_l_multipassWaypointPathRunnable] [
     l_l_multipassWaypointPathRunnable: 0.0
+    (EndRunnable__uset_jouter l_this l_p_jouter)
     l_l_multipassWaypointPathRunnable: l_p_multipassWaypointPathRunnable
-    (WaypointPathRunnableBase__init_0 l_this)
+    (ARunnable__init_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (MultipassWaypointPathRunnable__initFields l_this)
-    (MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable l_this l_l_multipassWaypointPathRunnable)
+    (EndRunnable__initFields l_this)
+    (EndRunnable__uset_multipassWaypointPathRunnable l_this l_l_multipassWaypointPathRunnable)
     return 0.0
     0.0
 ]
-MultipassWaypointPathRunnable__new_1: func [l_p_multipassWaypointPathRunnable /local l_this] [
+EndRunnable__new_2: func [l_p_jouter l_p_multipassWaypointPathRunnable /local l_this] [
     l_this: 0.0
-    (MultipassWaypointPathRunnable__clinit)
-    l_this: (jnew jcid_MultipassWaypointPathRunnable jsize_MultipassWaypointPathRunnable)
-    (MultipassWaypointPathRunnable__init_1 l_this l_p_multipassWaypointPathRunnable)
+    (EndRunnable__clinit)
+    l_this: (jnew jcid_EndRunnable jsize_EndRunnable)
+    (EndRunnable__init_2 l_this l_p_jouter l_p_multipassWaypointPathRunnable)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return l_this
     0.0
 ]
-MultipassWaypointPathRunnable__m_run_0: func [l_this] [
-    (jm_processEndRunnable_0 (MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable l_this))
+EndRunnable__m_run_0: func [l_this] [
+    (jm_processEndRunnable_0 (EndRunnable__uget_multipassWaypointPathRunnable l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

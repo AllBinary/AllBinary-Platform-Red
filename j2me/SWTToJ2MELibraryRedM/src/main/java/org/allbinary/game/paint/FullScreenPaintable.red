@@ -72,7 +72,7 @@ FullScreenPaintable__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-FullScreenPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+FullScreenPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -94,10 +94,10 @@ FullScreenPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local
     return 0.0
     0.0
 ]
-FullScreenPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_halfWidth l_l_height] [
+FullScreenPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_halfWidth l_l_height] [
     l_l_graphics: 0.0 l_l_halfWidth: 0.0 l_l_height: 0.0
     l_l_graphics: l_p_graphics
-    (jm_process_1__hO (FullScreenPaintable__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (FullScreenPaintable__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

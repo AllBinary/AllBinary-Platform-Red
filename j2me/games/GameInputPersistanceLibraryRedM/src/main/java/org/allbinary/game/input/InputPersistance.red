@@ -60,12 +60,12 @@ InputPersistance__new_1: func [l_p_name /local l_this] [
     return l_this
     0.0
 ]
-InputPersistance__m_loadAll_1__pO: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation l_l_recordStore l_l_recordEnum l_l_gameActionInputId l_l_inputId l_l_gameActionInput l_l_input l_l_hashtable l_l_gameKeyFactory l_l_stringBuffer l_l_inputFactory l_l_smallIntegerSingletonFactory l_l_stdUtil l_l_recordAsBytes l_l_byteArrayInputStream l_l_inputStream l_l_id l_l_value l_l_gameActionInputIdAsString l_l_e l_jsave_N72849] [
-    l_l_abeClientInformation: 0.0 l_l_recordStore: 0.0 l_l_recordEnum: 0.0 l_l_gameActionInputId: 0.0 l_l_inputId: 0.0 l_l_gameActionInput: 0.0 l_l_input: 0.0 l_l_hashtable: 0.0 l_l_gameKeyFactory: 0.0 l_l_stringBuffer: 0.0 l_l_inputFactory: 0.0 l_l_smallIntegerSingletonFactory: 0.0 l_l_stdUtil: 0.0 l_l_recordAsBytes: 0.0 l_l_byteArrayInputStream: 0.0 l_l_inputStream: 0.0 l_l_id: 0.0 l_l_value: 0.0 l_l_gameActionInputIdAsString: 0.0 l_l_e: 0.0 l_jsave_N72849: 0.0
+InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation l_l_recordStore l_l_recordEnum l_l_gameActionInputId l_l_inputId l_l_gameActionInput l_l_input l_l_hashtable l_l_gameKeyFactory l_l_stringBuffer l_l_inputFactory l_l_smallIntegerSingletonFactory l_l_stdUtil l_l_recordAsBytes l_l_byteArrayInputStream l_l_inputStream l_l_id l_l_value l_l_gameActionInputIdAsString l_l_e l_jsave_N72892] [
+    l_l_abeClientInformation: 0.0 l_l_recordStore: 0.0 l_l_recordEnum: 0.0 l_l_gameActionInputId: 0.0 l_l_inputId: 0.0 l_l_gameActionInput: 0.0 l_l_input: 0.0 l_l_hashtable: 0.0 l_l_gameKeyFactory: 0.0 l_l_stringBuffer: 0.0 l_l_inputFactory: 0.0 l_l_smallIntegerSingletonFactory: 0.0 l_l_stdUtil: 0.0 l_l_recordAsBytes: 0.0 l_l_byteArrayInputStream: 0.0 l_l_inputStream: 0.0 l_l_id: 0.0 l_l_value: 0.0 l_l_gameActionInputIdAsString: 0.0 l_l_e: 0.0 l_jsave_N72892: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     l_l_recordStore: (NullRecordStore__sget_NULL_RECORD_STORE)
     forever [
-        l_l_recordStore: (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO l_this l_l_abeClientInformation) 1.0)
+        l_l_recordStore: (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface l_this l_l_abeClientInformation) 1.0)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -114,7 +114,7 @@ InputPersistance__m_loadAll_1__pO: func [l_this l_p_abeClientInformation /local 
             if (not (jexc == 0.0)) [
                 break
             ]
-            l_l_recordAsBytes: (jm_getRecord_2__hOI (InputPersistance__uget_tsUtil l_this) l_l_recordStore l_l_id)
+            l_l_recordAsBytes: (jm_getRecord_2__hOI__xRecordStore_int (InputPersistance__uget_tsUtil l_this) l_l_recordStore l_l_id)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -214,7 +214,7 @@ InputPersistance__m_loadAll_1__pO: func [l_this l_p_abeClientInformation /local 
                         ]
                     ] [
                     ]
-                    (jm_put_2__hOO l_l_hashtable l_l_input l_l_gameActionInput)
+                    (jm_put_2__hOO__xInput_Input l_l_hashtable l_l_input l_l_gameActionInput)
                     if (not (jexc == 0.0)) [
                         break
                     ]
@@ -222,11 +222,11 @@ InputPersistance__m_loadAll_1__pO: func [l_this l_p_abeClientInformation /local 
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                (jm_add_1__hO (InputPersistance__uget_valueList l_this) l_l_hashtable)
+                (jm_add_1__hO__xABHashtable (InputPersistance__uget_valueList l_this) l_l_hashtable)
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                (jm_add_1__hU (InputPersistance__uget_idList l_this) (jm_getAt_1__hI l_l_smallIntegerSingletonFactory l_l_id))
+                (jm_add_1__hU__xInteger (InputPersistance__uget_idList l_this) (jm_getAt_1__hI l_l_smallIntegerSingletonFactory l_l_id))
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -246,7 +246,7 @@ InputPersistance__m_loadAll_1__pO: func [l_this l_p_abeClientInformation /local 
             return 0.0
         ]
     ]
-    l_jsave_N72849: jexc
+    l_jsave_N72892: jexc
     jexc: 0.0
     if ((either (not (l_l_recordStore == 0.0)) [1.0] [0.0]) <> 0.0) [
         (PreLogUtil__s_put_3__hSOS (jgetf_CLOSING_RECORDSTORE (InputPersistance__uget_persistanceStrings l_this)) l_this (jgetf_LOAD_ALL (InputPersistance__uget_persistanceStrings l_this)))
@@ -259,7 +259,7 @@ InputPersistance__m_loadAll_1__pO: func [l_this l_p_abeClientInformation /local 
         ]
     ]
     if (jexc == 0.0) [
-        jexc: l_jsave_N72849
+        jexc: l_jsave_N72892
     ]
     if (not (jexc == 0.0)) [
         return 0.0
@@ -267,8 +267,8 @@ InputPersistance__m_loadAll_1__pO: func [l_this l_p_abeClientInformation /local 
     return 0.0
     0.0
 ]
-InputPersistance__m_save_2__pOO: func [l_this l_p_abeClientInformation l_p_hashtable /local l_l_abeClientInformation l_l_hashtable l_l_recordStore l_l_stringBuffer l_l_byteArrayOutputStream l_l_outputStream l_l_gameActionInput l_l_list l_l_input l_l_savedGameBytes l_l_commonSeps l_l_smallIntegerSingletonFactory l_l_inputObjectArray l_l_size l_l_index l_jfirst_N76155 l_l_index2 l_jfirst_N76292 l_l_gameActionInputIdAsString l_l_inputIdAsString l_l_e l_jsave_N75367] [
-    l_l_abeClientInformation: 0.0 l_l_hashtable: 0.0 l_l_recordStore: 0.0 l_l_stringBuffer: 0.0 l_l_byteArrayOutputStream: 0.0 l_l_outputStream: 0.0 l_l_gameActionInput: 0.0 l_l_list: 0.0 l_l_input: 0.0 l_l_savedGameBytes: 0.0 l_l_commonSeps: 0.0 l_l_smallIntegerSingletonFactory: 0.0 l_l_inputObjectArray: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N76155: 0.0 l_l_index2: 0.0 l_jfirst_N76292: 0.0 l_l_gameActionInputIdAsString: 0.0 l_l_inputIdAsString: 0.0 l_l_e: 0.0 l_jsave_N75367: 0.0
+InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable: func [l_this l_p_abeClientInformation l_p_hashtable /local l_l_abeClientInformation l_l_hashtable l_l_recordStore l_l_stringBuffer l_l_byteArrayOutputStream l_l_outputStream l_l_gameActionInput l_l_list l_l_input l_l_savedGameBytes l_l_commonSeps l_l_smallIntegerSingletonFactory l_l_inputObjectArray l_l_size l_l_index l_jfirst_N76198 l_l_index2 l_jfirst_N76335 l_l_gameActionInputIdAsString l_l_inputIdAsString l_l_e l_jsave_N75410] [
+    l_l_abeClientInformation: 0.0 l_l_hashtable: 0.0 l_l_recordStore: 0.0 l_l_stringBuffer: 0.0 l_l_byteArrayOutputStream: 0.0 l_l_outputStream: 0.0 l_l_gameActionInput: 0.0 l_l_list: 0.0 l_l_input: 0.0 l_l_savedGameBytes: 0.0 l_l_commonSeps: 0.0 l_l_smallIntegerSingletonFactory: 0.0 l_l_inputObjectArray: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N76198: 0.0 l_l_index2: 0.0 l_jfirst_N76335: 0.0 l_l_gameActionInputIdAsString: 0.0 l_l_inputIdAsString: 0.0 l_l_e: 0.0 l_jsave_N75410: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     l_l_hashtable: l_p_hashtable
     l_l_recordStore: (NullRecordStore__sget_NULL_RECORD_STORE)
@@ -277,11 +277,11 @@ InputPersistance__m_save_2__pOO: func [l_this l_p_abeClientInformation l_p_hasht
         if (not (jexc == 0.0)) [
             break
         ]
-        (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS l_l_stringBuffer (jgetf_SAVING (InputPersistance__uget_persistanceStrings l_this))) (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_hashtable))) l_this (jgetf_SAVE (InputPersistance__uget_commonStrings l_this)))
+        (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS l_l_stringBuffer (jgetf_SAVING (InputPersistance__uget_persistanceStrings l_this))) (jm_toString_1__hO__xABHashtable (StringUtil__s_getInstance_0) l_l_hashtable))) l_this (jgetf_SAVE (InputPersistance__uget_commonStrings l_this)))
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_recordStore: (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO l_this l_l_abeClientInformation) 1.0)
+        l_l_recordStore: (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface l_this l_l_abeClientInformation) 1.0)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -305,18 +305,18 @@ InputPersistance__m_save_2__pOO: func [l_this l_p_abeClientInformation l_p_hasht
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_inputObjectArray: (jm_getKeysAsArray_1__hO (InputPersistance__uget_hashtableUtil l_this) l_l_hashtable)
+        l_l_inputObjectArray: (jm_getKeysAsArray_1__hO__xABHashtable (InputPersistance__uget_hashtableUtil l_this) l_l_hashtable)
         if (not (jexc == 0.0)) [
             break
         ]
         l_l_size: (jr_alen l_l_inputObjectArray)
         l_l_index: 0.0
-        l_jfirst_N76155: 1.0
+        l_jfirst_N76198: 1.0
         forever [
-            if (not (l_jfirst_N76155 <> 0.0)) [
+            if (not (l_jfirst_N76198 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N76155: 0.0
+            l_jfirst_N76198: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -324,17 +324,17 @@ InputPersistance__m_save_2__pOO: func [l_this l_p_abeClientInformation l_p_hasht
             if (not (jexc == 0.0)) [
                 break
             ]
-            l_l_list: (jm_get_1__hO l_l_hashtable (jr_aget l_l_inputObjectArray l_l_index))
+            l_l_list: (jm_get_1__hO__xAny l_l_hashtable (jr_aget l_l_inputObjectArray l_l_index))
             if (not (jexc == 0.0)) [
                 break
             ]
             l_l_index2: 0.0
-            l_jfirst_N76292: 1.0
+            l_jfirst_N76335: 1.0
             forever [
-                if (not (l_jfirst_N76292 <> 0.0)) [
+                if (not (l_jfirst_N76335 <> 0.0)) [
                     l_l_index2: (ji (l_l_index2 + 1.0))
                 ]
-                l_jfirst_N76292: 0.0
+                l_jfirst_N76335: 0.0
                 if (not ((either (l_l_index2 < (jm_size_0 l_l_list)) [1.0] [0.0]) <> 0.0)) [
                     break
                 ]
@@ -374,7 +374,7 @@ InputPersistance__m_save_2__pOO: func [l_this l_p_abeClientInformation l_p_hasht
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_addRecord_3__hAII l_l_recordStore l_l_savedGameBytes 0.0 (jr_alen l_l_savedGameBytes))
+        (jm_addRecord_3__hAII__xbyteA_int_int l_l_recordStore l_l_savedGameBytes 0.0 (jr_alen l_l_savedGameBytes))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -388,7 +388,7 @@ InputPersistance__m_save_2__pOO: func [l_this l_p_abeClientInformation l_p_hasht
             return 0.0
         ]
     ]
-    l_jsave_N75367: jexc
+    l_jsave_N75410: jexc
     jexc: 0.0
     if ((either (not (l_l_recordStore == 0.0)) [1.0] [0.0]) <> 0.0) [
         (PreLogUtil__s_put_3__hSOS (jgetf_CLOSING_RECORDSTORE (InputPersistance__uget_persistanceStrings l_this)) l_this (jgetf_SAVE (InputPersistance__uget_commonStrings l_this)))
@@ -401,7 +401,7 @@ InputPersistance__m_save_2__pOO: func [l_this l_p_abeClientInformation l_p_hasht
         ]
     ]
     if (jexc == 0.0) [
-        jexc: l_jsave_N75367
+        jexc: l_jsave_N75410
     ]
     if (not (jexc == 0.0)) [
         return 0.0

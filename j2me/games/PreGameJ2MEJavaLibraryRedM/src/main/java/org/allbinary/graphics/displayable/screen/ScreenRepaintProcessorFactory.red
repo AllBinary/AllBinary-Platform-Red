@@ -68,7 +68,7 @@ ScreenRepaintProcessorFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-ScreenRepaintProcessorFactory__m_create_1__pO: func [l_this l_p_displayable /local l_l_displayable] [
+ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable: func [l_this l_p_displayable /local l_l_displayable] [
     l_l_displayable: 0.0
     l_l_displayable: l_p_displayable
     either ((jnot (J2MEUtil__s_isJ2ME_0)) <> 0.0) [

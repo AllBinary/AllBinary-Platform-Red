@@ -60,14 +60,14 @@ SingletonAnimationInterfaceFactory__m_getInstance_1__pI: func [l_this l_p_instan
     return 0.0
     0.0
 ]
-SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO: func [l_this l_p_animationInterface /local l_l_animationInterface] [
+SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation: func [l_this l_p_animationInterface /local l_l_animationInterface] [
     l_l_animationInterface: 0.0
     l_l_animationInterface: l_p_animationInterface
     return (SingletonAnimationInterfaceFactory__uget_animationInterface l_this)
     return 0.0
     0.0
 ]
-SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO: func [l_this l_p_scaleProperties /local l_l_scaleProperties] [
+SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties: func [l_this l_p_scaleProperties /local l_l_scaleProperties] [
     l_l_scaleProperties: 0.0
     l_l_scaleProperties: l_p_scaleProperties
     return 0.0

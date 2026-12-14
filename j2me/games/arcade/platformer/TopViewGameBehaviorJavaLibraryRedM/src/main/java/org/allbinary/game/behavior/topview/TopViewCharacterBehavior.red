@@ -48,7 +48,7 @@ TopViewCharacterBehavior__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO: func [l_this l_p_layer l_p_direction l_p_x l_p_y l_p_geographicMapInterfaceArray l_p_geographicMapCellPosition /local l_l_layer l_l_direction l_l_x l_l_y l_l_geographicMapInterfaceArray l_l_geographicMapCellPosition] [
+TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition: func [l_this l_p_layer l_p_direction l_p_x l_p_y l_p_geographicMapInterfaceArray l_p_geographicMapCellPosition /local l_l_layer l_l_direction l_l_x l_l_y l_l_geographicMapInterfaceArray l_l_geographicMapCellPosition] [
     l_l_layer: 0.0 l_l_direction: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_geographicMapInterfaceArray: 0.0 l_l_geographicMapCellPosition: 0.0
     l_l_layer: l_p_layer
     l_l_direction: l_p_direction
@@ -59,7 +59,7 @@ TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO: func [l_this l_p_layer l_p_
     return 0.0
     0.0
 ]
-TopViewCharacterBehavior__m_terrainMove_4__pOAII: func [l_this l_p_layer l_p_geographicMapInterfaceArray l_p_x l_p_y /local l_l_layer l_l_geographicMapInterfaceArray l_l_x l_l_y] [
+TopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int: func [l_this l_p_layer l_p_geographicMapInterfaceArray l_p_x l_p_y /local l_l_layer l_l_geographicMapInterfaceArray l_l_x l_l_y] [
     l_l_layer: 0.0 l_l_geographicMapInterfaceArray: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_layer: l_p_layer
     l_l_geographicMapInterfaceArray: l_p_geographicMapInterfaceArray
@@ -68,19 +68,19 @@ TopViewCharacterBehavior__m_terrainMove_4__pOAII: func [l_this l_p_layer l_p_geo
     return 0.0
     0.0
 ]
-TopViewCharacterBehavior__m_hasSolidBlock_2__pAA: func [l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray /local l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_size l_l_basicTopViewGeographicMapCellTypeFactory l_l_index l_jfirst_N70375] [
-    l_l_geographicMapInterfaceArray: 0.0 l_l_geographicMapCellTypeArray: 0.0 l_l_size: 0.0 l_l_basicTopViewGeographicMapCellTypeFactory: 0.0 l_l_index: 0.0 l_jfirst_N70375: 0.0
+TopViewCharacterBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA: func [l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray /local l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_size l_l_basicTopViewGeographicMapCellTypeFactory l_l_index l_jfirst_N70390] [
+    l_l_geographicMapInterfaceArray: 0.0 l_l_geographicMapCellTypeArray: 0.0 l_l_size: 0.0 l_l_basicTopViewGeographicMapCellTypeFactory: 0.0 l_l_index: 0.0 l_jfirst_N70390: 0.0
     l_l_geographicMapInterfaceArray: l_p_geographicMapInterfaceArray
     l_l_geographicMapCellTypeArray: l_p_geographicMapCellTypeArray
     l_l_size: (jr_alen l_l_geographicMapInterfaceArray)
     l_l_basicTopViewGeographicMapCellTypeFactory: 0.0
     l_l_index: 0.0
-    l_jfirst_N70375: 1.0
+    l_jfirst_N70390: 1.0
     forever [
-        if (not (l_jfirst_N70375 <> 0.0)) [
+        if (not (l_jfirst_N70390 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N70375: 0.0
+        l_jfirst_N70390: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]

@@ -49,7 +49,7 @@ ResolveCompleteMotionGestureListener__init_0: func [l_this /local l_l_commonStri
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addListener_1__hO (CompleteMotionGestureInputEventHandler__s_getInstance_0) (GameKeyFromMotionGestureEventListener__new_0))
+    (jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener (CompleteMotionGestureInputEventHandler__s_getInstance_0) (GameKeyFromMotionGestureEventListener__new_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -67,7 +67,7 @@ ResolveCompleteMotionGestureListener__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO: func [l_this l_p_list /local l_l_list l_l_configuration l_l_commandActionsList l_l_size l_l_index l_jfirst_N69522 l_l_association l_l_completeMotionGestureInputEvent] [
+ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list l_l_configuration l_l_commandActionsList l_l_size l_l_index l_jfirst_N69522 l_l_association l_l_completeMotionGestureInputEvent] [
     l_l_list: 0.0 l_l_configuration: 0.0 l_l_commandActionsList: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N69522: 0.0 l_l_association: 0.0 l_l_completeMotionGestureInputEvent: 0.0
     l_l_list: l_p_list
     l_l_configuration: (MotionGestureConfigurationFactory__s_getInstance_0)
@@ -96,12 +96,12 @@ ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO: func [l_
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either ((jm_isMotionGestureArrayEquals_1__hO l_l_association l_l_list) == 1.0) [1.0] [0.0]) <> 0.0) [
+        if ((either ((jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList l_l_association l_l_list) == 1.0) [1.0] [0.0]) <> 0.0) [
             l_l_completeMotionGestureInputEvent: (jm_getCommandAction_0 l_l_association)
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_fireEvent_1__hO (CompleteMotionGestureInputEventHandler__s_getInstance_0) l_l_completeMotionGestureInputEvent)
+            (jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent (CompleteMotionGestureInputEventHandler__s_getInstance_0) l_l_completeMotionGestureInputEvent)
             if (not (jexc == 0.0)) [
                 break
             ]

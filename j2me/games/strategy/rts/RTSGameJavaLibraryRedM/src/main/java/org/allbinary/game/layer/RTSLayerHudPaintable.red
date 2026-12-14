@@ -77,10 +77,10 @@ RTSLayerHudPaintable__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-RTSLayerHudPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
-    (SelectionHudPaintable__m_updateMeasurement_1__hO l_this l_l_graphics)
+    (SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -119,21 +119,21 @@ RTSLayerHudPaintable__m_updateSelectionInfo_0: func [l_this /local l_l_partInter
     return 0.0
     0.0
 ]
-RTSLayerHudPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_size l_l_index l_jfirst_N77858] [
-    l_l_graphics: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N77858: 0.0
+RTSLayerHudPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_size l_l_index l_jfirst_N77873] [
+    l_l_graphics: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N77873: 0.0
     l_l_graphics: l_p_graphics
-    (SelectionHudPaintable__m_paint_1__hO l_this l_l_graphics)
+    (SelectionHudPaintable__m_paint_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_size: (jr_alen (RTSLayerHudPaintable__uget_weaponProperties l_this))
     l_l_index: 0.0
-    l_jfirst_N77858: 1.0
+    l_jfirst_N77873: 1.0
     forever [
-        if (not (l_jfirst_N77858 <> 0.0)) [
+        if (not (l_jfirst_N77873 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N77858: 0.0
+        l_jfirst_N77873: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -148,7 +148,7 @@ RTSLayerHudPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphi
     return 0.0
     0.0
 ]
-RTSLayerHudPaintable__m_setRtsLayer_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer] [
+RTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer: func [l_this l_p_rtsLayer /local l_l_rtsLayer] [
     l_l_rtsLayer: 0.0
     l_l_rtsLayer: l_p_rtsLayer
     (RTSLayerHudPaintable__uset_rtsLayer l_this l_l_rtsLayer)

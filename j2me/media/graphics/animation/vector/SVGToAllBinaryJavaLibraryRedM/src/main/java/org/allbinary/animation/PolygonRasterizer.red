@@ -53,7 +53,7 @@ PolygonRasterizer__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-PolygonRasterizer__m_getPixelBuffer_6__pSAAAII: func [l_this l_p_svgPath l_p_pathX l_p_pathY l_p_pixelBuffer l_p_width l_p_height /local l_l_svgPath l_l_pathX l_l_pathY l_l_pixelBuffer l_l_width l_l_height l_l_pointCount l_l_i l_jfirst_N66157] [
+PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int: func [l_this l_p_svgPath l_p_pathX l_p_pathY l_p_pixelBuffer l_p_width l_p_height /local l_l_svgPath l_l_pathX l_l_pathY l_l_pixelBuffer l_l_width l_l_height l_l_pointCount l_l_i l_jfirst_N66157] [
     l_l_svgPath: 0.0 l_l_pathX: 0.0 l_l_pathY: 0.0 l_l_pixelBuffer: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_pointCount: 0.0 l_l_i: 0.0 l_jfirst_N66157: 0.0
     l_l_svgPath: l_p_svgPath
     l_l_pathX: l_p_pathX
@@ -61,7 +61,7 @@ PolygonRasterizer__m_getPixelBuffer_6__pSAAAII: func [l_this l_p_svgPath l_p_pat
     l_l_pixelBuffer: l_p_pixelBuffer
     l_l_width: l_p_width
     l_l_height: l_p_height
-    l_l_pointCount: (PathParser__s_parsePath_4__hSAAI l_l_svgPath l_l_pathX l_l_pathY (jr_alen l_l_pathX))
+    l_l_pointCount: (PathParser__s_parsePath_4__hSAAI__xString_intA_intA_int l_l_svgPath l_l_pathX l_l_pathY (jr_alen l_l_pathX))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -83,7 +83,7 @@ PolygonRasterizer__m_getPixelBuffer_6__pSAAAII: func [l_this l_p_svgPath l_p_pat
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_fillPolygon_7__hAAIAIII (PolygonRasterizer__s_getInstance_0) l_l_pathX l_l_pathY l_l_pointCount l_l_pixelBuffer l_l_width l_l_height (ji 4294902015.0))
+    (jm_fillPolygon_7__hAAIAIII__xintA_intA_int_intA_int_int_int (PolygonRasterizer__s_getInstance_0) l_l_pathX l_l_pathY l_l_pointCount l_l_pixelBuffer l_l_width l_l_height (ji 4294902015.0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -91,7 +91,7 @@ PolygonRasterizer__m_getPixelBuffer_6__pSAAAII: func [l_this l_p_svgPath l_p_pat
     return 0.0
     0.0
 ]
-PolygonRasterizer__m_fillPolygon_7__pAAIAIII: func [l_this l_p_polyX l_p_polyY l_p_numPoints l_p_buffer l_p_width l_p_height l_p_colorRGB /local l_l_polyX l_l_polyY l_l_numPoints l_l_buffer l_l_width l_l_height l_l_colorRGB l_l_fixedPoint l_l_x l_l_y l_l_minY l_l_maxY l_l_i l_jfirst_N66767 l_l_scanlineX l_l_scanY l_jfirst_N67285 l_l_intersectCount l_jfirst_N67320 l_l_next l_l_x1 l_l_y1 l_l_x2 l_l_y2 l_l_interX l_jfirst_N67922 l_l_j l_jfirst_N67930 l_l_temp l_jfirst_N68281 l_l_startX l_l_endX l_l_rowOffset l_l_pixelX l_jfirst_N68566] [
+PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int: func [l_this l_p_polyX l_p_polyY l_p_numPoints l_p_buffer l_p_width l_p_height l_p_colorRGB /local l_l_polyX l_l_polyY l_l_numPoints l_l_buffer l_l_width l_l_height l_l_colorRGB l_l_fixedPoint l_l_x l_l_y l_l_minY l_l_maxY l_l_i l_jfirst_N66767 l_l_scanlineX l_l_scanY l_jfirst_N67285 l_l_intersectCount l_jfirst_N67320 l_l_next l_l_x1 l_l_y1 l_l_x2 l_l_y2 l_l_interX l_jfirst_N67922 l_l_j l_jfirst_N67930 l_l_temp l_jfirst_N68281 l_l_startX l_l_endX l_l_rowOffset l_l_pixelX l_jfirst_N68566] [
     l_l_polyX: 0.0 l_l_polyY: 0.0 l_l_numPoints: 0.0 l_l_buffer: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_colorRGB: 0.0 l_l_fixedPoint: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_minY: 0.0 l_l_maxY: 0.0 l_l_i: 0.0 l_jfirst_N66767: 0.0 l_l_scanlineX: 0.0 l_l_scanY: 0.0 l_jfirst_N67285: 0.0 l_l_intersectCount: 0.0 l_jfirst_N67320: 0.0 l_l_next: 0.0 l_l_x1: 0.0 l_l_y1: 0.0 l_l_x2: 0.0 l_l_y2: 0.0 l_l_interX: 0.0 l_jfirst_N67922: 0.0 l_l_j: 0.0 l_jfirst_N67930: 0.0 l_l_temp: 0.0 l_jfirst_N68281: 0.0 l_l_startX: 0.0 l_l_endX: 0.0 l_l_rowOffset: 0.0 l_l_pixelX: 0.0 l_jfirst_N68566: 0.0
     l_l_polyX: l_p_polyX
     l_l_polyY: l_p_polyY
@@ -305,7 +305,7 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII: func [l_this l_p_polyX l_p_polyY l
     return 0.0
     0.0
 ]
-PolygonRasterizer__m_main_1__pA: func [l_this l_p_args /local l_l_args l_l_width l_l_height l_l_pathX l_l_pathY l_l_pixelBuffer l_l_svgPath] [
+PolygonRasterizer__m_main_1__pA__xStringA: func [l_this l_p_args /local l_l_args l_l_width l_l_height l_l_pathX l_l_pathY l_l_pixelBuffer l_l_svgPath] [
     l_l_args: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_pathX: 0.0 l_l_pathY: 0.0 l_l_pixelBuffer: 0.0 l_l_svgPath: 0.0
     l_l_args: l_p_args
     l_l_width: 100.0
@@ -323,7 +323,7 @@ PolygonRasterizer__m_main_1__pA: func [l_this l_p_args /local l_l_args l_l_width
         return 0.0
     ]
     l_l_svgPath: (jr_str (jr_lit "jls_a672600a2b3c2d68"))
-    (jm_getPixelBuffer_6__hSAAAII (PolygonRasterizer__s_getInstance_0) l_l_svgPath l_l_pathX l_l_pathY l_l_pixelBuffer l_l_width l_l_height)
+    (jm_getPixelBuffer_6__hSAAAII__xString_intA_intA_intA_int_int (PolygonRasterizer__s_getInstance_0) l_l_svgPath l_l_pathX l_l_pathY l_l_pixelBuffer l_l_width l_l_height)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

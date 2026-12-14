@@ -65,7 +65,7 @@ BaseChangedGameFeatureListener__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-BaseChangedGameFeatureListener__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_NOT_IMPLEMENTED (CommonStrings__s_getInstance_0)) l_this)
@@ -75,14 +75,14 @@ BaseChangedGameFeatureListener__m_onEvent_1__pO: func [l_this l_p_eventObject /l
     return 0.0
     0.0
 ]
-BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO: func [l_this l_p_gameFeatureEvent /local l_l_gameFeatureEvent] [
+BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent: func [l_this l_p_gameFeatureEvent /local l_l_gameFeatureEvent] [
     l_l_gameFeatureEvent: 0.0
     l_l_gameFeatureEvent: l_p_gameFeatureEvent
     (jm_putF_3__hSOS (BaseChangedGameFeatureListener__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_GAME_FEATURE_CHANGED (BaseChangedGameFeatureListener__uget_gameFeatureUtil l_this))) (jm_getWhatChanged_0 l_l_gameFeatureEvent))) l_this (jgetf_ON_GAME_FEATURE_CHANGE (BaseChangedGameFeatureListener__uget_gameFeatureUtil l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_add_1__hU (BaseChangedGameFeatureListener__uget_list l_this) (jm_getGameOption_0 l_l_gameFeatureEvent))
+    (jm_add_1__hU__xAny (BaseChangedGameFeatureListener__uget_list l_this) (jm_getGameOption_0 l_l_gameFeatureEvent))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -93,20 +93,20 @@ BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO: func [l_this l_p_ga
     return 0.0
     0.0
 ]
-BaseChangedGameFeatureListener__m_add_1__pO: func [l_this l_p_gameFeature /local l_l_gameFeature] [
+BaseChangedGameFeatureListener__m_add_1__pO__xFeature: func [l_this l_p_gameFeature /local l_l_gameFeature] [
     l_l_gameFeature: 0.0
     l_l_gameFeature: l_p_gameFeature
-    (jm_add_1__hO (BaseChangedGameFeatureListener__uget_list l_this) l_l_gameFeature)
+    (jm_add_1__hO__xFeature (BaseChangedGameFeatureListener__uget_list l_this) l_l_gameFeature)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BaseChangedGameFeatureListener__m_remove_1__pO: func [l_this l_p_gameFeature /local l_l_gameFeature] [
+BaseChangedGameFeatureListener__m_remove_1__pO__xFeature: func [l_this l_p_gameFeature /local l_l_gameFeature] [
     l_l_gameFeature: 0.0
     l_l_gameFeature: l_p_gameFeature
-    (jm_remove_1__hO (BaseChangedGameFeatureListener__uget_list l_this) l_l_gameFeature)
+    (jm_remove_1__hO__xFeature (BaseChangedGameFeatureListener__uget_list l_this) l_l_gameFeature)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -126,10 +126,10 @@ BaseChangedGameFeatureListener__m_setChanged_1__pZ: func [l_this l_p_initialized
     return 0.0
     0.0
 ]
-BaseChangedGameFeatureListener__m_isChangedFeature_1__pO: func [l_this l_p_gameFeature /local l_l_gameFeature l_l_isChanged l_l_stringBuffer] [
+BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature: func [l_this l_p_gameFeature /local l_l_gameFeature l_l_isChanged l_l_stringBuffer] [
     l_l_gameFeature: 0.0 l_l_isChanged: 0.0 l_l_stringBuffer: 0.0
     l_l_gameFeature: l_p_gameFeature
-    l_l_isChanged: (jm_contains_1__hO (BaseChangedGameFeatureListener__uget_list l_this) l_l_gameFeature)
+    l_l_isChanged: (jm_contains_1__hO__xFeature (BaseChangedGameFeatureListener__uget_list l_this) l_l_gameFeature)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -141,7 +141,7 @@ BaseChangedGameFeatureListener__m_isChangedFeature_1__pO: func [l_this l_p_gameF
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_gameFeature))
+    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO__xFeature (StringUtil__s_getInstance_0) l_l_gameFeature))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -149,7 +149,7 @@ BaseChangedGameFeatureListener__m_isChangedFeature_1__pO: func [l_this l_p_gameF
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_appendboolean_1__hZ l_l_stringBuffer (jm_isFeature_1__hO (Features__s_getInstance_0) l_l_gameFeature))
+    (jm_appendboolean_1__hZ l_l_stringBuffer (jm_isFeature_1__hO__xFeature (Features__s_getInstance_0) l_l_gameFeature))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

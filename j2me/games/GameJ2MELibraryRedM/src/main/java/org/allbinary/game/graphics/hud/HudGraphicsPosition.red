@@ -60,7 +60,7 @@ HudGraphicsPosition__init_2: func [l_this l_p_point l_p_anchor /local l_l_point 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setPoint_1__hO l_this l_l_point)
+    (jm_setPoint_1__hO__xGPoint l_this l_l_point)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -95,7 +95,7 @@ HudGraphicsPosition__m_getPoint_0: func [l_this] [
     return 0.0
     0.0
 ]
-HudGraphicsPosition__m_setPoint_1__pO: func [l_this l_p_point /local l_l_point] [
+HudGraphicsPosition__m_setPoint_1__pO__xGPoint: func [l_this l_p_point /local l_l_point] [
     l_l_point: 0.0
     l_l_point: l_p_point
     (HudGraphicsPosition__uset_point l_this l_l_point)

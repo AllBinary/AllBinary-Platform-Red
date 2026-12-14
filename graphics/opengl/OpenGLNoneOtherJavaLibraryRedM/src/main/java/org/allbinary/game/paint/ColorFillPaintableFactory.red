@@ -67,7 +67,7 @@ ColorFillPaintableFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-ColorFillPaintableFactory__m_getInstance_2__pOZ: func [l_this l_p_basicColor l_p_forThreedCanvas /local l_l_basicColor l_l_forThreedCanvas l_l_operatingSystem] [
+ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean: func [l_this l_p_basicColor l_p_forThreedCanvas /local l_l_basicColor l_l_forThreedCanvas l_l_operatingSystem] [
     l_l_basicColor: 0.0 l_l_forThreedCanvas: 0.0 l_l_operatingSystem: 0.0
     l_l_basicColor: l_p_basicColor
     l_l_forThreedCanvas: l_p_forThreedCanvas

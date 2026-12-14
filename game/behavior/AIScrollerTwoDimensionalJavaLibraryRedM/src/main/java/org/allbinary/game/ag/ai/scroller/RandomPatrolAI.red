@@ -70,7 +70,7 @@ RandomPatrolAI__m_updateRandomDistance_0: func [l_this] [
     return 0.0
     0.0
 ]
-RandomPatrolAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
+RandomPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
     l_l_allBinaryLayerManager: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     (BasePatrolAI__m_update_0 l_this)

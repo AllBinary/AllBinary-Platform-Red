@@ -62,8 +62,8 @@ FlockingAI__new_3: func [l_p_hashtable l_p_ownerLayerInterface l_p_gameInput /lo
     return l_this
     0.0
 ]
-FlockingAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_maxDistance l_l_farAllbinaryLayer l_l_groupLayerManagerListener l_l_list l_l_size l_l_allBinaryLayer l_l_ownerLayerInterface l_l_index l_jfirst_N80771 l_l_distance] [
-    l_l_allBinaryLayerManager: 0.0 l_l_maxDistance: 0.0 l_l_farAllbinaryLayer: 0.0 l_l_groupLayerManagerListener: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_allBinaryLayer: 0.0 l_l_ownerLayerInterface: 0.0 l_l_index: 0.0 l_jfirst_N80771: 0.0 l_l_distance: 0.0
+FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_maxDistance l_l_farAllbinaryLayer l_l_groupLayerManagerListener l_l_list l_l_size l_l_allBinaryLayer l_l_ownerLayerInterface l_l_index l_jfirst_N80907 l_l_distance] [
+    l_l_allBinaryLayerManager: 0.0 l_l_maxDistance: 0.0 l_l_farAllbinaryLayer: 0.0 l_l_groupLayerManagerListener: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_allBinaryLayer: 0.0 l_l_ownerLayerInterface: 0.0 l_l_index: 0.0 l_jfirst_N80907: 0.0 l_l_distance: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     l_l_maxDistance: 0.0
     l_l_farAllbinaryLayer: (AllBinaryLayer__sget_NULL_ALLBINARY_LAYER)
@@ -82,12 +82,12 @@ FlockingAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l
     l_l_allBinaryLayer: 0.0
     l_l_ownerLayerInterface: 0.0
     l_l_index: 0.0
-    l_jfirst_N80771: 1.0
+    l_jfirst_N80907: 1.0
     forever [
-        if (not (l_jfirst_N80771 <> 0.0)) [
+        if (not (l_jfirst_N80907 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N80771: 0.0
+        l_jfirst_N80907: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -96,7 +96,7 @@ FlockingAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l
             break
         ]
         if ((either (not ((jm_getType_0 l_l_allBinaryLayer) == (WeaponLayer__s_getStaticType_0))) [1.0] [0.0]) <> 0.0) [
-            l_l_distance: (jm_getXYDistance_1__hO l_this l_l_allBinaryLayer)
+            l_l_distance: (jm_getXYDistance_1__hO__xAllBinaryLayer l_this l_l_allBinaryLayer)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -150,7 +150,7 @@ FlockingAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l
     return 0.0
     0.0
 ]
-FlockingAI__m_getXYDistance_1__pO: func [l_this l_p_allBinaryLayer /local l_l_allBinaryLayer l_l_ownerLayerInterface l_l_xTotalDistance l_l_yTotalDistance l_l_mathUtil l_l_totalDistance] [
+FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer: func [l_this l_p_allBinaryLayer /local l_l_allBinaryLayer l_l_ownerLayerInterface l_l_xTotalDistance l_l_yTotalDistance l_l_mathUtil l_l_totalDistance] [
     l_l_allBinaryLayer: 0.0 l_l_ownerLayerInterface: 0.0 l_l_xTotalDistance: 0.0 l_l_yTotalDistance: 0.0 l_l_mathUtil: 0.0 l_l_totalDistance: 0.0
     l_l_allBinaryLayer: l_p_allBinaryLayer
     l_l_ownerLayerInterface: (jm_getOwnerLayerInterface_0 l_this)

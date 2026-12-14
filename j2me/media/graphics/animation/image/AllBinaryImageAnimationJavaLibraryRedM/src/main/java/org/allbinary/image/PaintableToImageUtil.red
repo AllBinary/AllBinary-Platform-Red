@@ -75,7 +75,7 @@ PaintableToImageUtil__s_getImage_3__pOII: func [l_p_paintableInterface l_p_width
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO l_l_paintableInterface l_l_graphics)
+    (jm_paint_1__hO__xGraphics l_l_paintableInterface l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

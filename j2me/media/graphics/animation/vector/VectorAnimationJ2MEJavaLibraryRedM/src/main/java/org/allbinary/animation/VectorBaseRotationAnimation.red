@@ -45,11 +45,11 @@ VectorBaseRotationAnimation__init_4: func [l_this l_p_angleInfo l_p_currentPoint
         return 0.0
     ]
     (VectorBaseRotationAnimation__initFields l_this)
-    (jm_setPoints_1__hA l_this l_l_currentPoints)
+    (jm_setPoints_1__hA__xintAAA l_this l_l_currentPoints)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hO l_this l_l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor l_this l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -108,7 +108,7 @@ VectorBaseRotationAnimation__m_getSize_0: func [l_this] [
     return 0.0
     0.0
 ]
-VectorBaseRotationAnimation__m_setSequence_1__pA: func [l_this l_p_sequence /local l_l_sequence] [
+VectorBaseRotationAnimation__m_setSequence_1__pA__xintA: func [l_this l_p_sequence /local l_l_sequence] [
     l_l_sequence: 0.0
     l_l_sequence: l_p_sequence
     return 0.0
@@ -119,7 +119,7 @@ VectorBaseRotationAnimation__m_getSequence_0: func [l_this] [
     return 0.0
     0.0
 ]
-VectorBaseRotationAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_nextPointX l_l_nextPointY l_l_nextPoint l_l_point l_l_currentPointsFrame l_l_size l_l_index l_l_e] [
+VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_nextPointX l_l_nextPointY l_l_nextPoint l_l_point l_l_currentPointsFrame l_l_size l_l_index l_l_e] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_nextPointX: 0.0 l_l_nextPointY: 0.0 l_l_nextPoint: 0.0 l_l_point: 0.0 l_l_currentPointsFrame: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_l_e: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
@@ -191,7 +191,7 @@ VectorBaseRotationAnimation__m_getPoints_1__pI: func [l_this l_p_frame /local l_
     return 0.0
     0.0
 ]
-VectorBaseRotationAnimation__m_setPoints_1__pA: func [l_this l_p_currentPoints /local l_l_currentPoints] [
+VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA: func [l_this l_p_currentPoints /local l_l_currentPoints] [
     l_l_currentPoints: 0.0
     l_l_currentPoints: l_p_currentPoints
     (VectorBaseRotationAnimation__uset_currentPoints l_this l_l_currentPoints)
@@ -207,10 +207,10 @@ VectorBaseRotationAnimation__m_getBasicColorP_0: func [l_this] [
     return 0.0
     0.0
 ]
-VectorBaseRotationAnimation__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
-    (RotationAnimation__m_setBasicColorP_1__hO l_this l_l_basicColor)
+    (RotationAnimation__m_setBasicColorP_1__hO__xBasicColor l_this l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -49,7 +49,7 @@ VectorRotationAnimationInterfaceFactory__init_3: func [l_this l_p_currentPoints 
     ]
     (VectorRotationAnimationInterfaceFactory__initFields l_this)
     (VectorRotationAnimationInterfaceFactory__uset_currentPoints l_this l_l_currentPoints)
-    (jm_setBasicColorP_1__hO l_this l_l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor l_this l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -75,7 +75,7 @@ VectorRotationAnimationInterfaceFactory__m_getInstance_1__pI: func [l_this l_p_i
     return 0.0
     0.0
 ]
-VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
     (VectorRotationAnimationInterfaceFactory__uset_basicColor l_this l_l_basicColor)
@@ -87,7 +87,7 @@ VectorRotationAnimationInterfaceFactory__m_getBasicColorP_0: func [l_this] [
     return 0.0
     0.0
 ]
-VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO: func [l_this l_p_scaleProperties /local l_l_scaleProperties] [
+VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties: func [l_this l_p_scaleProperties /local l_l_scaleProperties] [
     l_l_scaleProperties: 0.0
     l_l_scaleProperties: l_p_scaleProperties
     return 0.0

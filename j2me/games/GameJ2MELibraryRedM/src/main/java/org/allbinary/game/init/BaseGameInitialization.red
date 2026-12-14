@@ -90,12 +90,12 @@ BaseGameInitialization__m_initKey_1__pI: func [l_this l_p_portion /local l_l_por
     return 0.0
     0.0
 ]
-BaseGameInitialization__m_initKeyMapping_2__pOI: func [l_this l_p_abeClientInformation l_p_portion /local l_l_abeClientInformation l_l_portion] [
+BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int: func [l_this l_p_abeClientInformation l_p_portion /local l_l_abeClientInformation l_l_portion] [
     l_l_abeClientInformation: 0.0 l_l_portion: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     l_l_portion: l_p_portion
     if ((jm_isChangedFeature_1__hU (ChangedGameFeatureListener__s_getInstance_0) (jgetf_INPUT_MAPPING (InputFeatureFactory__s_getInstance_0))) <> 0.0) [
-        (jm_init_1__hO (jm_getPersistentInputMappingInstance_0 (PlatformInputMappingFactory__s_getInstance_0)) l_l_abeClientInformation)
+        (jm_init_1__hO__xAbeClientInformationInterface (jm_getPersistentInputMappingInstance_0 (PlatformInputMappingFactory__s_getInstance_0)) l_l_abeClientInformation)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -111,7 +111,7 @@ BaseGameInitialization__m_initKeyMapping_2__pOI: func [l_this l_p_abeClientInfor
     return 0.0
     0.0
 ]
-BaseGameInitialization__m_init_3__pOOI: func [l_this l_p_abeClientInformation l_p_commandListener l_p_level /local l_l_abeClientInformation l_l_commandListener l_l_level l_l_resourceLoadingLevelFactory l_l_localPortion l_l_progressCanvas] [
+BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int: func [l_this l_p_abeClientInformation l_p_commandListener l_p_level /local l_l_abeClientInformation l_l_commandListener l_l_level l_l_resourceLoadingLevelFactory l_l_localPortion l_l_progressCanvas] [
     l_l_abeClientInformation: 0.0 l_l_commandListener: 0.0 l_l_level: 0.0 l_l_resourceLoadingLevelFactory: 0.0 l_l_localPortion: 0.0 l_l_progressCanvas: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     l_l_commandListener: l_p_commandListener
@@ -133,7 +133,7 @@ BaseGameInitialization__m_init_3__pOOI: func [l_this l_p_abeClientInformation l_
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_initKeyMapping_2__hOI l_this l_l_abeClientInformation (jm_getPortion_0 l_this))
+        (jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int l_this l_l_abeClientInformation (jm_getPortion_0 l_this))
         if (not (jexc == 0.0)) [
             return 0.0
         ]

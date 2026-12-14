@@ -77,28 +77,28 @@ PathUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-PathUtil__m_getExtensionWithAbFilePath_1__pO: func [l_this l_p_abFilePath /local l_l_abFilePath] [
+PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath: func [l_this l_p_abFilePath /local l_l_abFilePath] [
     l_l_abFilePath: 0.0
     l_l_abFilePath: l_p_abFilePath
     return (jm_getExtension_1__hS (PathUtil__uget_abPathData l_this) (jm_toString_0 l_l_abFilePath))
     return 0.0
     0.0
 ]
-PathUtil__m_getExtensionWithAbPath_1__pO: func [l_this l_p_abPath /local l_l_abPath] [
+PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath: func [l_this l_p_abPath /local l_l_abPath] [
     l_l_abPath: 0.0
     l_l_abPath: l_p_abPath
     return (jm_getExtension_1__hS (PathUtil__uget_abPathData l_this) (jm_toString_0 l_l_abPath))
     return 0.0
     0.0
 ]
-PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO: func [l_this l_p_abFilePath /local l_l_abFilePath] [
+PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath: func [l_this l_p_abFilePath /local l_l_abFilePath] [
     l_l_abFilePath: 0.0
     l_l_abFilePath: l_p_abFilePath
     return (jm_getWithoutExtension_1__hS l_this (jm_toString_0 l_l_abFilePath))
     return 0.0
     0.0
 ]
-PathUtil__m_getWithoutExtensionWithAbPath_1__pO: func [l_this l_p_abPath /local l_l_abPath] [
+PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath: func [l_this l_p_abPath /local l_l_abPath] [
     l_l_abPath: 0.0
     l_l_abPath: l_p_abPath
     return (jm_getWithoutExtension_1__hS l_this (jm_toString_0 l_l_abPath))

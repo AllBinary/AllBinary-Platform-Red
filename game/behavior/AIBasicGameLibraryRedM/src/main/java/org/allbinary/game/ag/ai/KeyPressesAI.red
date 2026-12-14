@@ -34,8 +34,8 @@ KeyPressesAI__initFields: func [l_this] [
     return 0.0
     0.0
 ]
-KeyPressesAI__init_3: func [l_this l_p_hashtable l_p_ownerLayerInterface l_p_gameInput /local l_l_hashtable l_l_ownerLayerInterface l_l_gameInput l_l_objectArray l_l_size l_l_index l_jfirst_N71134] [
-    l_l_hashtable: 0.0 l_l_ownerLayerInterface: 0.0 l_l_gameInput: 0.0 l_l_objectArray: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71134: 0.0
+KeyPressesAI__init_3: func [l_this l_p_hashtable l_p_ownerLayerInterface l_p_gameInput /local l_l_hashtable l_l_ownerLayerInterface l_l_gameInput l_l_objectArray l_l_size l_l_index l_jfirst_N71192] [
+    l_l_hashtable: 0.0 l_l_ownerLayerInterface: 0.0 l_l_gameInput: 0.0 l_l_objectArray: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71192: 0.0
     l_l_hashtable: l_p_hashtable
     l_l_ownerLayerInterface: l_p_ownerLayerInterface
     l_l_gameInput: l_p_gameInput
@@ -48,22 +48,22 @@ KeyPressesAI__init_3: func [l_this l_p_hashtable l_p_ownerLayerInterface l_p_gam
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_objectArray: (jm_getKeysAsArray_1__hO (HashtableUtil__s_getInstance_0) l_l_hashtable)
+    l_l_objectArray: (jm_getKeysAsArray_1__hO__xABHashtable (HashtableUtil__s_getInstance_0) l_l_hashtable)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_size: (jr_alen l_l_objectArray)
     l_l_index: 0.0
-    l_jfirst_N71134: 1.0
+    l_jfirst_N71192: 1.0
     forever [
-        if (not (l_jfirst_N71134 <> 0.0)) [
+        if (not (l_jfirst_N71192 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N71134: 0.0
+        l_jfirst_N71192: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jr_aset (KeyPressesAI__uget_keys l_this) l_l_index (jm_get_1__hO l_l_hashtable (jr_aget l_l_objectArray l_l_index)))
+        (jr_aset (KeyPressesAI__uget_keys l_this) l_l_index (jm_get_1__hO__xAny l_l_hashtable (jr_aget l_l_objectArray l_l_index)))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -85,17 +85,17 @@ KeyPressesAI__new_3: func [l_p_hashtable l_p_ownerLayerInterface l_p_gameInput /
     return l_this
     0.0
 ]
-KeyPressesAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_index l_jfirst_N71417] [
-    l_l_allBinaryLayerManager: 0.0 l_l_index: 0.0 l_jfirst_N71417: 0.0
+KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_index l_jfirst_N71475] [
+    l_l_allBinaryLayerManager: 0.0 l_l_index: 0.0 l_jfirst_N71475: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     if ((KeyPressesAI__uget_on l_this) <> 0.0) [
         l_l_index: 0.0
-        l_jfirst_N71417: 1.0
+        l_jfirst_N71475: 1.0
         forever [
-            if (not (l_jfirst_N71417 <> 0.0)) [
+            if (not (l_jfirst_N71475 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N71417: 0.0
+            l_jfirst_N71475: 0.0
             if (not ((either (l_l_index < (jr_alen (KeyPressesAI__uget_keys l_this))) [1.0] [0.0]) <> 0.0)) [
                 break
             ]

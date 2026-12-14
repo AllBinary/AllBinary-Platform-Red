@@ -60,11 +60,11 @@ ImmediateCommandFormInputProcessor__new_4: func [l_p_gameKeyEventList l_p_player
     return l_this
     0.0
 ]
-ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent l_l_e] [
+ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent l_l_e] [
     l_l_gameKeyEvent: 0.0 l_l_e: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
     forever [
-        (CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO l_this l_l_gameKeyEvent)
+        (CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent l_this l_l_gameKeyEvent)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -94,11 +94,11 @@ ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO: func [l_this l_
     return 0.0
     0.0
 ]
-ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent l_l_e] [
+ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent l_l_e] [
     l_l_gameKeyEvent: 0.0 l_l_e: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
     forever [
-        (CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO l_this l_l_gameKeyEvent)
+        (CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent l_this l_l_gameKeyEvent)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -128,11 +128,11 @@ ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO: func [l_this l_p
     return 0.0
     0.0
 ]
-ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent l_l_e] [
+ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent l_l_e] [
     l_l_gameKeyEvent: 0.0 l_l_e: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
     forever [
-        (CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO l_this l_l_gameKeyEvent)
+        (CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent l_this l_l_gameKeyEvent)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -162,11 +162,11 @@ ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO: func [l_this l_p_g
     return 0.0
     0.0
 ]
-ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO: func [l_this l_p_motionGestureEvent /local l_l_motionGestureEvent l_l_e] [
+ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent: func [l_this l_p_motionGestureEvent /local l_l_motionGestureEvent l_l_e] [
     l_l_motionGestureEvent: 0.0 l_l_e: 0.0
     l_l_motionGestureEvent: l_p_motionGestureEvent
     forever [
-        (CommandFormInputProcessor__m_onMotionGestureEvent_1__hO l_this l_l_motionGestureEvent)
+        (CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent l_this l_l_motionGestureEvent)
         if (not (jexc == 0.0)) [
             break
         ]

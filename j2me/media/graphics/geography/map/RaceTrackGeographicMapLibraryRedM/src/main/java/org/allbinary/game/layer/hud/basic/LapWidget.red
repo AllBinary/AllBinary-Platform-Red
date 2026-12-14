@@ -68,7 +68,7 @@ LapWidget__new_3: func [l_p_location l_p_direction l_p_basicColor /local l_this]
     return l_this
     0.0
 ]
-LapWidget__m_update_1__pO: func [l_this l_p_lapInfo /local l_l_lapInfo l_l_stringBuffer] [
+LapWidget__m_update_1__pO__xLapInfo: func [l_this l_p_lapInfo /local l_l_lapInfo l_l_stringBuffer] [
     l_l_lapInfo: 0.0 l_l_stringBuffer: 0.0
     l_l_lapInfo: l_p_lapInfo
     l_l_stringBuffer: (StringMaker__new_0)
@@ -102,10 +102,10 @@ LapWidget__m_update_1__pO: func [l_this l_p_lapInfo /local l_l_lapInfo l_l_strin
     return 0.0
     0.0
 ]
-LapWidget__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+LapWidget__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (BasicHud__m_paintString_2__hOS l_this l_l_graphics (LapWidget__uget_string l_this))
+    (BasicHud__m_paintString_2__hOS__xGraphics_String l_this l_l_graphics (LapWidget__uget_string l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

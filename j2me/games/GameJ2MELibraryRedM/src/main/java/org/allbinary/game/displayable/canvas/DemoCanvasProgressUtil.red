@@ -52,7 +52,7 @@ DemoCanvasProgressUtil__s_showProgress_1__pO: func [l_p_demoCanvas /local l_l_de
     l_l_demoCanvas: 0.0
     (DemoCanvasProgressUtil__clinit)
     l_l_demoCanvas: l_p_demoCanvas
-    (DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ l_l_demoCanvas 0.0)
+    (DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean l_l_demoCanvas 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -84,11 +84,11 @@ DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ: func [l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setDefaultPaintableInterface_1__hO l_l_demoCanvas (PaintableComposite__new_1 l_l_paintableArray))
+    (jm_setDefaultPaintableInterface_1__hO__xPaintableComposite l_l_demoCanvas (PaintableComposite__new_1 l_l_paintableArray))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setPaintableInterface_1__hU l_l_demoCanvas (jm_getDefaultPaintableInterface_0 l_l_demoCanvas))
+    (jm_setPaintableInterface_1__hU__xPaintable l_l_demoCanvas (jm_getDefaultPaintableInterface_0 l_l_demoCanvas))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

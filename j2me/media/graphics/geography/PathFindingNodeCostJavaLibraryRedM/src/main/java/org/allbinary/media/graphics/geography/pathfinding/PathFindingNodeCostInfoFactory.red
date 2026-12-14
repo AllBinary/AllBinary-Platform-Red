@@ -56,27 +56,27 @@ PathFindingNodeCostInfoFactory__new_1: func [l_p_max /local l_this] [
     return l_this
     0.0
 ]
-PathFindingNodeCostInfoFactory__m_create_5__pOOOLL: func [l_this l_p_geographicMapInterface l_p_goingToGeographicMapCellPosition l_p_geographicMapCellPosition l_p_costFromStart l_p_costToEnd /local l_l_geographicMapInterface l_l_goingToGeographicMapCellPosition l_l_geographicMapCellPosition l_l_costFromStart l_l_costToEnd] [
+PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long: func [l_this l_p_geographicMapInterface l_p_goingToGeographicMapCellPosition l_p_geographicMapCellPosition l_p_costFromStart l_p_costToEnd /local l_l_geographicMapInterface l_l_goingToGeographicMapCellPosition l_l_geographicMapCellPosition l_l_costFromStart l_l_costToEnd] [
     l_l_geographicMapInterface: 0.0 l_l_goingToGeographicMapCellPosition: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_costFromStart: 0.0 l_l_costToEnd: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
     l_l_goingToGeographicMapCellPosition: l_p_goingToGeographicMapCellPosition
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
     l_l_costFromStart: l_p_costFromStart
     l_l_costToEnd: l_p_costToEnd
-    (jm_getInstance_4__hOOLL l_this l_l_goingToGeographicMapCellPosition l_l_geographicMapCellPosition l_l_costFromStart l_l_costToEnd)
+    (jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long l_this l_l_goingToGeographicMapCellPosition l_l_geographicMapCellPosition l_l_costFromStart l_l_costToEnd)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL: func [l_this l_p_goingToGeographicMapCellPosition l_p_geographicMapCellPosition l_p_costFromStart l_p_costToEnd /local l_l_goingToGeographicMapCellPosition l_l_geographicMapCellPosition l_l_costFromStart l_l_costToEnd l_l_pathFindingNodeCostInfo] [
+PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long: func [l_this l_p_goingToGeographicMapCellPosition l_p_geographicMapCellPosition l_p_costFromStart l_p_costToEnd /local l_l_goingToGeographicMapCellPosition l_l_geographicMapCellPosition l_l_costFromStart l_l_costToEnd l_l_pathFindingNodeCostInfo] [
     l_l_goingToGeographicMapCellPosition: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_costFromStart: 0.0 l_l_costToEnd: 0.0 l_l_pathFindingNodeCostInfo: 0.0
     l_l_goingToGeographicMapCellPosition: l_p_goingToGeographicMapCellPosition
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
     l_l_costFromStart: l_p_costFromStart
     l_l_costToEnd: l_p_costToEnd
-    l_l_pathFindingNodeCostInfo: (jm_getInstance_2__hOO l_this l_l_goingToGeographicMapCellPosition l_l_geographicMapCellPosition)
+    l_l_pathFindingNodeCostInfo: (jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition l_this l_l_goingToGeographicMapCellPosition l_l_geographicMapCellPosition)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -111,7 +111,7 @@ PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL: func [l_this l_p_goingTo
     return 0.0
     0.0
 ]
-PathFindingNodeCostInfoFactory__m_getInstance_2__pOO: func [l_this l_p_goingToFromGeographicMapCellPosition l_p_geographicMapCellPosition /local l_l_goingToFromGeographicMapCellPosition l_l_geographicMapCellPosition] [
+PathFindingNodeCostInfoFactory__m_getInstance_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition: func [l_this l_p_goingToFromGeographicMapCellPosition l_p_geographicMapCellPosition /local l_l_goingToFromGeographicMapCellPosition l_l_geographicMapCellPosition] [
     l_l_goingToFromGeographicMapCellPosition: 0.0 l_l_geographicMapCellPosition: 0.0
     l_l_goingToFromGeographicMapCellPosition: l_p_goingToFromGeographicMapCellPosition
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
@@ -119,12 +119,12 @@ PathFindingNodeCostInfoFactory__m_getInstance_2__pOO: func [l_this l_p_goingToFr
     return 0.0
     0.0
 ]
-PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO: func [l_this l_p_geographicMapInterface l_p_comingFromGeographicMapCellPosition l_p_geographicMapCellPosition /local l_l_geographicMapInterface l_l_comingFromGeographicMapCellPosition l_l_geographicMapCellPosition] [
+PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition: func [l_this l_p_geographicMapInterface l_p_comingFromGeographicMapCellPosition l_p_geographicMapCellPosition /local l_l_geographicMapInterface l_l_comingFromGeographicMapCellPosition l_l_geographicMapCellPosition] [
     l_l_geographicMapInterface: 0.0 l_l_comingFromGeographicMapCellPosition: 0.0 l_l_geographicMapCellPosition: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
     l_l_comingFromGeographicMapCellPosition: l_p_comingFromGeographicMapCellPosition
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
-    return (jgetf_totalCostP (jm_getInstance_2__hOO l_this l_l_comingFromGeographicMapCellPosition l_l_geographicMapCellPosition))
+    return (jgetf_totalCostP (jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition l_this l_l_comingFromGeographicMapCellPosition l_l_geographicMapCellPosition))
     return 0.0
     0.0
 ]

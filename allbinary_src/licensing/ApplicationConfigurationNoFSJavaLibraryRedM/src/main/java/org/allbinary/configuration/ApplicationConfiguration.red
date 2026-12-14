@@ -124,7 +124,7 @@ ApplicationConfiguration__m_write_0: func [l_this] [
     return 0.0
     0.0
 ]
-ApplicationConfiguration__m_update_1__pO: func [l_this l_p_gameFeature /local l_l_gameFeature l_l_features] [
+ApplicationConfiguration__m_update_1__pO__xFeature: func [l_this l_p_gameFeature /local l_l_gameFeature l_l_features] [
     l_l_gameFeature: 0.0 l_l_features: 0.0
     l_l_gameFeature: l_p_gameFeature
     if ((either (l_l_gameFeature == (jgetf_FULL_SCREEN (MainFeatureFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
@@ -132,7 +132,7 @@ ApplicationConfiguration__m_update_1__pO: func [l_this l_p_gameFeature /local l_
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        either ((jm_isFeature_1__hO l_l_features l_l_gameFeature) <> 0.0) [
+        either ((jm_isFeature_1__hO__xFeature l_l_features l_l_gameFeature) <> 0.0) [
             if ((jnot (jm_isFullscreen_0 l_this)) <> 0.0) [
                 (jm_setFullscreen_1__hZ l_this 1.0)
                 if (not (jexc == 0.0)) [

@@ -48,7 +48,7 @@ HighScoresCanvasNoInputProcessorFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO: func [l_this l_p_highScoresCanvas /local l_l_highScoresCanvas] [
+HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas: func [l_this l_p_highScoresCanvas /local l_l_highScoresCanvas] [
     l_l_highScoresCanvas: 0.0
     l_l_highScoresCanvas: l_p_highScoresCanvas
     return (HighScoresCanvasInputProcessor__new_1 l_l_highScoresCanvas)

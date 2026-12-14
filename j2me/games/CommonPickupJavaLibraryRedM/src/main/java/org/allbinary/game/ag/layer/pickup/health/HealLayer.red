@@ -49,13 +49,13 @@ HealLayer__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-HealLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+HealLayer__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0
     0.0
 ]
-HealLayer__m_visit_1__pO: func [l_this l_p_healthInterface /local l_l_healthInterface] [
+HealLayer__m_visit_1__pO__xHealthInterface: func [l_this l_p_healthInterface /local l_l_healthInterface] [
     l_l_healthInterface: 0.0
     l_l_healthInterface: l_p_healthInterface
     either ((jm_isAlive_0 l_l_healthInterface) <> 0.0) [

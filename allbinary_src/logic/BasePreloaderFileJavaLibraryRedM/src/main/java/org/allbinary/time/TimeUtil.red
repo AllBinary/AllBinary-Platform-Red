@@ -80,7 +80,7 @@ TimeUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-TimeUtil__m_setCalendar_5__pOSSSS: func [l_this l_p_calendar l_p_yearString l_p_monthString l_p_dayString l_p_hourString /local l_l_calendar l_l_yearString l_l_monthString l_l_dayString l_l_hourString l_l_year l_l_month l_l_day l_l_hour] [
+TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String: func [l_this l_p_calendar l_p_yearString l_p_monthString l_p_dayString l_p_hourString /local l_l_calendar l_l_yearString l_l_monthString l_l_dayString l_l_hourString l_l_year l_l_month l_l_day l_l_hour] [
     l_l_calendar: 0.0 l_l_yearString: 0.0 l_l_monthString: 0.0 l_l_dayString: 0.0 l_l_hourString: 0.0 l_l_year: 0.0 l_l_month: 0.0 l_l_day: 0.0 l_l_hour: 0.0
     l_l_calendar: l_p_calendar
     l_l_yearString: l_p_yearString
@@ -110,7 +110,7 @@ TimeUtil__m_setCalendar_5__pOSSSS: func [l_this l_p_calendar l_p_yearString l_p_
     return 0.0
     0.0
 ]
-TimeUtil__m_setCalendarWithTime_7__pOSSSSSS: func [l_this l_p_calendar l_p_yearString l_p_monthString l_p_dayString l_p_hourString l_p_minuteString l_p_secondString /local l_l_calendar l_l_yearString l_l_monthString l_l_dayString l_l_hourString l_l_minuteString l_l_secondString l_l_year l_l_month l_l_day l_l_hour l_l_minute l_l_second] [
+TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String: func [l_this l_p_calendar l_p_yearString l_p_monthString l_p_dayString l_p_hourString l_p_minuteString l_p_secondString /local l_l_calendar l_l_yearString l_l_monthString l_l_dayString l_l_hourString l_l_minuteString l_l_secondString l_l_year l_l_month l_l_day l_l_hour l_l_minute l_l_second] [
     l_l_calendar: 0.0 l_l_yearString: 0.0 l_l_monthString: 0.0 l_l_dayString: 0.0 l_l_hourString: 0.0 l_l_minuteString: 0.0 l_l_secondString: 0.0 l_l_year: 0.0 l_l_month: 0.0 l_l_day: 0.0 l_l_hour: 0.0 l_l_minute: 0.0 l_l_second: 0.0
     l_l_calendar: l_p_calendar
     l_l_yearString: l_p_yearString
@@ -150,7 +150,7 @@ TimeUtil__m_setCalendarWithTime_7__pOSSSSSS: func [l_this l_p_calendar l_p_yearS
     return 0.0
     0.0
 ]
-TimeUtil__m_setExpirationCalendar_7__pOSSSSSS: func [l_this l_p_calendar l_p_yearsString l_p_monthsString l_p_daysString l_p_hoursString l_p_minutesString l_p_secondsString /local l_l_calendar l_l_yearsString l_l_monthsString l_l_daysString l_l_hoursString l_l_minutesString l_l_secondsString l_l_year l_l_month l_l_day l_l_hour l_l_minute l_l_second] [
+TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String: func [l_this l_p_calendar l_p_yearsString l_p_monthsString l_p_daysString l_p_hoursString l_p_minutesString l_p_secondsString /local l_l_calendar l_l_yearsString l_l_monthsString l_l_daysString l_l_hoursString l_l_minutesString l_l_secondsString l_l_year l_l_month l_l_day l_l_hour l_l_minute l_l_second] [
     l_l_calendar: 0.0 l_l_yearsString: 0.0 l_l_monthsString: 0.0 l_l_daysString: 0.0 l_l_hoursString: 0.0 l_l_minutesString: 0.0 l_l_secondsString: 0.0 l_l_year: 0.0 l_l_month: 0.0 l_l_day: 0.0 l_l_hour: 0.0 l_l_minute: 0.0 l_l_second: 0.0
     l_l_calendar: l_p_calendar
     l_l_yearsString: l_p_yearsString

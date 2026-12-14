@@ -54,7 +54,7 @@ MultiPlayerGameFeatureFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-MultiPlayerGameFeatureFactory__m_addCommands_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
     return 0.0

@@ -48,7 +48,7 @@ TouchButtonVisitor__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-TouchButtonVisitor__m_process_2__pOS: func [l_this l_p_touchButtonInput l_p_string /local l_l_touchButtonInput l_l_string] [
+TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String: func [l_this l_p_touchButtonInput l_p_string /local l_l_touchButtonInput l_l_string] [
     l_l_touchButtonInput: 0.0 l_l_string: 0.0
     l_l_touchButtonInput: l_p_touchButtonInput
     l_l_string: l_p_string

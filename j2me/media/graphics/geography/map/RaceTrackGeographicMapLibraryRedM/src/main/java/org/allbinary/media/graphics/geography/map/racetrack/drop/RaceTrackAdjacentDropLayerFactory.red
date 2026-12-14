@@ -95,10 +95,10 @@ RaceTrackAdjacentDropLayerFactory__m_getRandomInstance_0: func [l_this] [
     return 0.0
     0.0
 ]
-RaceTrackAdjacentDropLayerFactory__m_add_1__pO: func [l_this l_p_layerInterfaceFactoryInterface /local l_l_layerInterfaceFactoryInterface] [
+RaceTrackAdjacentDropLayerFactory__m_add_1__pO__xLayerInterfaceFactoryInterface: func [l_this l_p_layerInterfaceFactoryInterface /local l_l_layerInterfaceFactoryInterface] [
     l_l_layerInterfaceFactoryInterface: 0.0
     l_l_layerInterfaceFactoryInterface: l_p_layerInterfaceFactoryInterface
-    (jm_add_1__hO (RaceTrackAdjacentDropLayerFactory__uget_list l_this) l_l_layerInterfaceFactoryInterface)
+    (jm_add_1__hO__xLayerInterfaceFactoryInterface (RaceTrackAdjacentDropLayerFactory__uget_list l_this) l_l_layerInterfaceFactoryInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

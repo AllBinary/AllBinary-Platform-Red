@@ -48,7 +48,7 @@ TopUBoundBounceAIFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-TopUBoundBounceAIFactory__m_getInstance_3__pOOO: func [l_this l_p_hashtable l_p_ownerLayerInterface l_p_gameInput /local l_l_hashtable l_l_ownerLayerInterface l_l_gameInput l_l_velocityInterfaceCompositeInterface l_l_velocityInterface l_l_maxDistancePerTick l_l_halfWidth l_l_halfHeight l_l_point l_l_displayInfo l_l_rectangle] [
+TopUBoundBounceAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput: func [l_this l_p_hashtable l_p_ownerLayerInterface l_p_gameInput /local l_l_hashtable l_l_ownerLayerInterface l_l_gameInput l_l_velocityInterfaceCompositeInterface l_l_velocityInterface l_l_maxDistancePerTick l_l_halfWidth l_l_halfHeight l_l_point l_l_displayInfo l_l_rectangle] [
     l_l_hashtable: 0.0 l_l_ownerLayerInterface: 0.0 l_l_gameInput: 0.0 l_l_velocityInterfaceCompositeInterface: 0.0 l_l_velocityInterface: 0.0 l_l_maxDistancePerTick: 0.0 l_l_halfWidth: 0.0 l_l_halfHeight: 0.0 l_l_point: 0.0 l_l_displayInfo: 0.0 l_l_rectangle: 0.0
     l_l_hashtable: l_p_hashtable
     l_l_ownerLayerInterface: l_p_ownerLayerInterface

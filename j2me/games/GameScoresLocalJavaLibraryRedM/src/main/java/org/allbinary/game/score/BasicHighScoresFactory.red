@@ -64,7 +64,7 @@ BasicHighScoresFactory__new_2: func [l_p_abeClientInformation l_p_softwareInform
     return l_this
     0.0
 ]
-BasicHighScoresFactory__m_fetchHighScores_2__pOO: func [l_this l_p_gameInfo l_p_highScoresResultsListener /local l_l_gameInfo l_l_highScoresResultsListener] [
+BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener: func [l_this l_p_gameInfo l_p_highScoresResultsListener /local l_l_gameInfo l_l_highScoresResultsListener] [
     l_l_gameInfo: 0.0 l_l_highScoresResultsListener: 0.0
     l_l_gameInfo: l_p_gameInfo
     l_l_highScoresResultsListener: l_p_highScoresResultsListener
@@ -72,14 +72,14 @@ BasicHighScoresFactory__m_fetchHighScores_2__pOO: func [l_this l_p_gameInfo l_p_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_fetchHighScoresPreload_3__hOOZ l_this l_l_gameInfo l_l_highScoresResultsListener 1.0)
+    (jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean l_this l_l_gameInfo l_l_highScoresResultsListener 1.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ: func [l_this l_p_gameInfo l_p_highScoresResultsListener l_p_preload /local l_l_gameInfo l_l_highScoresResultsListener l_l_preload l_l_e] [
+BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean: func [l_this l_p_gameInfo l_p_highScoresResultsListener l_p_preload /local l_l_gameInfo l_l_highScoresResultsListener l_l_preload l_l_e] [
     l_l_gameInfo: 0.0 l_l_highScoresResultsListener: 0.0 l_l_preload: 0.0 l_l_e: 0.0
     l_l_gameInfo: l_p_gameInfo
     l_l_highScoresResultsListener: l_p_highScoresResultsListener

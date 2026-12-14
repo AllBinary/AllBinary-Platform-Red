@@ -52,11 +52,11 @@ TerrainPatrolAI__init_3: func [l_this l_p_hashtable l_p_ownerLayerInterface l_p_
         return 0.0
     ]
     (TerrainPatrolAI__initFields l_this)
-    (jm_addListener_1__hO (TerrainEventHandler__s_getInstance_1__hO l_l_ownerLayerInterface) (TerrainPatrolAI__uget_terrainEventListener l_this))
+    (jm_addListener_1__hO (TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer l_l_ownerLayerInterface) (TerrainPatrolAI__uget_terrainEventListener l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_onTerrainEvent_1__hU (TerrainPatrolAI__uget_terrainEventListener l_this) (jm_getNext_1__hO (TerrainEventCircularStaticPool__s_getInstance_0) (TerrainPatrolAI__uget_CLIFF l_this)))
+    (jm_onTerrainEvent_1__hU__xTerrainEvent (TerrainPatrolAI__uget_terrainEventListener l_this) (jm_getNext_1__hO (TerrainEventCircularStaticPool__s_getInstance_0) (TerrainPatrolAI__uget_CLIFF l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -86,8 +86,8 @@ TerrainPatrolAI__m_update_0: func [l_this] [
     return 0.0
     0.0
 ]
-TerrainPatrolAI__m_changeDirectionIfCliffReached_0: func [l_this /local l_l_list l_l_size l_l_index l_jfirst_N71593 l_l_terrainEvent l_l_basicTerrainInfo l_l_angle] [
-    l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71593: 0.0 l_l_terrainEvent: 0.0 l_l_basicTerrainInfo: 0.0 l_l_angle: 0.0
+TerrainPatrolAI__m_changeDirectionIfCliffReached_0: func [l_this /local l_l_list l_l_size l_l_index l_jfirst_N71651 l_l_terrainEvent l_l_basicTerrainInfo l_l_angle] [
+    l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71651: 0.0 l_l_terrainEvent: 0.0 l_l_basicTerrainInfo: 0.0 l_l_angle: 0.0
     l_l_list: (jm_getList_0 (TerrainPatrolAI__uget_terrainEventListener l_this))
     if (not (jexc == 0.0)) [
         return 0.0
@@ -97,12 +97,12 @@ TerrainPatrolAI__m_changeDirectionIfCliffReached_0: func [l_this /local l_l_list
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N71593: 1.0
+    l_jfirst_N71651: 1.0
     forever [
-        if (not (l_jfirst_N71593 <> 0.0)) [
+        if (not (l_jfirst_N71651 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N71593: 0.0
+        l_jfirst_N71651: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]

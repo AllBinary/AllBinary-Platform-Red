@@ -67,29 +67,29 @@ EnumerationUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-EnumerationUtil__m_hasMoreElements_1__pO: func [l_this l_p_enumeration /local l_l_enumeration] [
+EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration: func [l_this l_p_enumeration /local l_l_enumeration] [
     l_l_enumeration: 0.0
     l_l_enumeration: l_p_enumeration
     return (jm_hasMoreElements_0 l_l_enumeration)
     return 0.0
     0.0
 ]
-EnumerationUtil__m_nextElement_1__pO: func [l_this l_p_enumeration /local l_l_enumeration] [
+EnumerationUtil__m_nextElement_1__pO__xEnumeration: func [l_this l_p_enumeration /local l_l_enumeration] [
     l_l_enumeration: 0.0
     l_l_enumeration: l_p_enumeration
     return (jm_nextElement_0 l_l_enumeration)
     return 0.0
     0.0
 ]
-EnumerationUtil__m_getAsArray_1__pO: func [l_this l_p_enumeration /local l_l_enumeration l_l_basicArrayList] [
+EnumerationUtil__m_getAsArray_1__pO__xEnumeration: func [l_this l_p_enumeration /local l_l_enumeration l_l_basicArrayList] [
     l_l_enumeration: 0.0 l_l_basicArrayList: 0.0
     l_l_enumeration: l_p_enumeration
     l_l_basicArrayList: (BasicArrayListD__new_0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    while [((jm_hasMoreElements_1__hO l_this l_l_enumeration) <> 0.0)] [
-        (jm_add_1__hO l_l_basicArrayList (jm_nextElement_1__hO l_this l_l_enumeration))
+    while [((jm_hasMoreElements_1__hO__xEnumeration l_this l_l_enumeration) <> 0.0)] [
+        (jm_add_1__hO l_l_basicArrayList (jm_nextElement_1__hO__xEnumeration l_this l_l_enumeration))
         if (not (jexc == 0.0)) [
             break
         ]

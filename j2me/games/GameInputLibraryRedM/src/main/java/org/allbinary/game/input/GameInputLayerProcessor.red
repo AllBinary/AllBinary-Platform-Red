@@ -49,20 +49,20 @@ GameInputLayerProcessor__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-GameInputLayerProcessor__m_processAt_3__pOOI: func [l_this l_p_allBinaryLayerManager l_p_layerInterface l_p_index /local l_l_allBinaryLayerManager l_l_layerInterface l_l_index l_l_gameInputInterface] [
+GameInputLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int: func [l_this l_p_allBinaryLayerManager l_p_layerInterface l_p_index /local l_l_allBinaryLayerManager l_l_layerInterface l_l_index l_l_gameInputInterface] [
     l_l_allBinaryLayerManager: 0.0 l_l_layerInterface: 0.0 l_l_index: 0.0 l_l_gameInputInterface: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     l_l_layerInterface: l_p_layerInterface
     l_l_index: l_p_index
     l_l_gameInputInterface: l_l_layerInterface
-    (jm_processInput_1__hO l_l_gameInputInterface l_l_allBinaryLayerManager)
+    (jm_processInput_1__hO__xAllBinaryLayerManager l_l_gameInputInterface l_l_allBinaryLayerManager)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GameInputLayerProcessor__m_isProcessorLayer_1__pO: func [l_this l_p_layerInterface /local l_l_layerInterface] [
+GameInputLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer: func [l_this l_p_layerInterface /local l_l_layerInterface] [
     l_l_layerInterface: 0.0
     l_l_layerInterface: l_p_layerInterface
     either ((jm_implmentsGameInputInterface_0 l_l_layerInterface) <> 0.0) [

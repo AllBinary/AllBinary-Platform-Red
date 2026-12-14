@@ -57,7 +57,7 @@ GameFeatureItemCommandListener__new_1: func [l_p_gameOptionsForm /local l_this] 
     return l_this
     0.0
 ]
-GameFeatureItemCommandListener__m_commandAction_2__pOO: func [l_this l_p_command l_p_item /local l_l_command l_l_item l_l_itemLabel l_l_e l_l_commonStrings] [
+GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem: func [l_this l_p_command l_p_item /local l_l_command l_l_item l_l_itemLabel l_l_e l_l_commonStrings] [
     l_l_command: 0.0 l_l_item: 0.0 l_l_itemLabel: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_command: l_p_command
     l_l_item: l_p_item

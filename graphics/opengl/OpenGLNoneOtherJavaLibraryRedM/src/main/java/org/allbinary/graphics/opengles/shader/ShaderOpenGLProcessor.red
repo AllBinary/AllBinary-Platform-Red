@@ -35,31 +35,31 @@ ShaderOpenGLProcessor__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-ShaderOpenGLProcessor__m_process0_1__pO: func [l_this l_p_gl /local l_l_gl] [
+ShaderOpenGLProcessor__m_process0_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl] [
     l_l_gl: 0.0
     l_l_gl: l_p_gl
     return 0.0
     0.0
 ]
-ShaderOpenGLProcessor__m_process1_1__pO: func [l_this l_p_gl /local l_l_gl] [
+ShaderOpenGLProcessor__m_process1_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl] [
     l_l_gl: 0.0
     l_l_gl: l_p_gl
     return 0.0
     0.0
 ]
-ShaderOpenGLProcessor__m_process_1__pO: func [l_this l_p_gl /local l_l_gl] [
+ShaderOpenGLProcessor__m_process_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl] [
     l_l_gl: 0.0
     l_l_gl: l_p_gl
     return 0.0
     0.0
 ]
-ShaderOpenGLProcessor__m_process2_1__pO: func [l_this l_p_gl /local l_l_gl] [
+ShaderOpenGLProcessor__m_process2_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl] [
     l_l_gl: 0.0
     l_l_gl: l_p_gl
     return 0.0
     0.0
 ]
-ShaderOpenGLProcessor__m_process3_1__pO: func [l_this l_p_gl /local l_l_gl] [
+ShaderOpenGLProcessor__m_process3_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl] [
     l_l_gl: 0.0
     l_l_gl: l_p_gl
     return 0.0

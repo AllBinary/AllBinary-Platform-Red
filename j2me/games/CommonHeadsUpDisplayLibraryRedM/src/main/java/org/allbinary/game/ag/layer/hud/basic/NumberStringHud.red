@@ -78,18 +78,18 @@ NumberStringHud__new_6: func [l_p_prependString l_p_max l_p_location l_p_directi
     return l_this
     0.0
 ]
-NumberStringHud__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+NumberStringHud__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (NumberStringHud__uset_offset l_this (ji ((jm_stringWidth_1__hS l_l_font (NumberStringHud__uget_prependString l_this)) + (MyFontProcessor__s_defaultCharWidth_1__hO l_l_font))))
+    (NumberStringHud__uset_offset l_this (ji ((jm_stringWidth_1__hS l_l_font (NumberStringHud__uget_prependString l_this)) + (MyFontProcessor__s_defaultCharWidth_1__hO__xFont l_l_font))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BasicHud__m_updateMeasurement_1__hO l_this l_l_graphics)
+    (BasicHud__m_updateMeasurement_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -139,7 +139,7 @@ NumberStringHud__m_reduce_1__pI: func [l_this l_p_value /local l_l_value] [
     return 0.0
     0.0
 ]
-NumberStringHud__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+NumberStringHud__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     (BasicHud__m_paintDX_8__hOAIIAIII l_this l_l_graphics (NumberStringHud__uget_PREPEND_STRING l_this) 0.0 (jr_alen (NumberStringHud__uget_PREPEND_STRING l_this)) (NumberStringHud__uget_valueString l_this) 0.0 (NumberStringHud__uget_valueTotalDigits l_this) (NumberStringHud__uget_offset l_this))
@@ -149,12 +149,12 @@ NumberStringHud__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
     return 0.0
     0.0
 ]
-NumberStringHud__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_charArray l_l_len l_l_charArray2 l_l_len2] [
+NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_charArray l_l_len l_l_charArray2 l_l_len2] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_charArray: 0.0 l_l_len: 0.0 l_l_charArray2: 0.0 l_l_len2: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
     l_l_y: l_p_y
-    (jm_process_1__hO (NumberStringHud__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (NumberStringHud__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -166,18 +166,18 @@ NumberStringHud__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_drawChars_6__hAIIIII l_l_graphics l_l_charArray 0.0 l_l_len l_l_x l_l_y 0.0)
+    (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int l_l_graphics l_l_charArray 0.0 l_l_len l_l_x l_l_y 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_drawChars_6__hAIIIII l_l_graphics l_l_charArray2 0.0 l_l_len2 (ji (l_l_x - (NumberStringHud__uget_offset l_this))) l_l_y 0.0)
+    (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int l_l_graphics l_l_charArray2 0.0 l_l_len2 (ji (l_l_x - (NumberStringHud__uget_offset l_this))) l_l_y 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-NumberStringHud__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+NumberStringHud__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0

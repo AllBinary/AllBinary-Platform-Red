@@ -67,21 +67,21 @@ PreResourceImageUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-PreResourceImageUtil__m_encapsulate_1__pO: func [l_this l_p_image /local l_l_image] [
+PreResourceImageUtil__m_encapsulate_1__pO__xImage: func [l_this l_p_image /local l_l_image] [
     l_l_image: 0.0
     l_l_image: l_p_image
     return l_l_image
     return 0.0
     0.0
 ]
-PreResourceImageUtil__m_updateGL_2__pOO: func [l_this l_p_gl l_p_image /local l_l_gl l_l_image] [
+PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image: func [l_this l_p_gl l_p_image /local l_l_gl l_l_image] [
     l_l_gl: 0.0 l_l_image: 0.0
     l_l_gl: l_p_gl
     l_l_image: l_p_image
     return 0.0
     0.0
 ]
-PreResourceImageUtil__m_update_2__pOO: func [l_this l_p_graphics l_p_image /local l_l_graphics l_l_image] [
+PreResourceImageUtil__m_update_2__pOO__xGraphics_Image: func [l_this l_p_graphics l_p_image /local l_l_graphics l_l_image] [
     l_l_graphics: 0.0 l_l_image: 0.0
     l_l_graphics: l_p_graphics
     l_l_image: l_p_image

@@ -80,10 +80,10 @@ BasicArrayListUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-BasicArrayListUtil__m_getRandom_1__pO: func [l_this l_p_list /local l_l_list l_l_i_random] [
+BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list l_l_i_random] [
     l_l_list: 0.0 l_l_i_random: 0.0
     l_l_list: l_p_list
-    l_l_i_random: (jm_getRandomIndex_1__hO l_this l_l_list)
+    l_l_i_random: (jm_getRandomIndex_1__hO__xBasicArrayList l_this l_l_list)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -91,14 +91,14 @@ BasicArrayListUtil__m_getRandom_1__pO: func [l_this l_p_list /local l_l_list l_l
     return 0.0
     0.0
 ]
-BasicArrayListUtil__m_getRandomIndex_1__pO: func [l_this l_p_list /local l_l_list] [
+BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list] [
     l_l_list: 0.0
     l_l_list: l_p_list
     return (jm_getAbsoluteNextInt_1__hI (BasicArrayListUtil__uget_myRandomFactory l_this) (jm_size_0 l_l_list))
     return 0.0
     0.0
 ]
-BasicArrayListUtil__m_reverse_1__pO: func [l_this l_p_list /local l_l_list l_l_lastMinusOneIndex l_l_temp l_l_size l_l_secondSwapIndex l_l_index l_jfirst_N68114] [
+BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list l_l_lastMinusOneIndex l_l_temp l_l_size l_l_secondSwapIndex l_l_index l_jfirst_N68114] [
     l_l_list: 0.0 l_l_lastMinusOneIndex: 0.0 l_l_temp: 0.0 l_l_size: 0.0 l_l_secondSwapIndex: 0.0 l_l_index: 0.0 l_jfirst_N68114: 0.0
     l_l_list: l_p_list
     l_l_lastMinusOneIndex: (ji ((jm_size_0 l_l_list) - 2.0))
@@ -123,11 +123,11 @@ BasicArrayListUtil__m_reverse_1__pO: func [l_this l_p_list /local l_l_list l_l_l
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_addAt_2__hIU l_l_list l_l_index (jm_removeAt_1__hI l_l_list l_l_secondSwapIndex))
+        (jm_addAt_2__hIU__xint_Any l_l_list l_l_index (jm_removeAt_1__hI l_l_list l_l_secondSwapIndex))
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_addAt_2__hIO l_l_list (ji (l_l_secondSwapIndex + 1.0)) l_l_temp)
+        (jm_addAt_2__hIO__xint_Any l_l_list (ji (l_l_secondSwapIndex + 1.0)) l_l_temp)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -138,7 +138,7 @@ BasicArrayListUtil__m_reverse_1__pO: func [l_this l_p_list /local l_l_list l_l_l
     return 0.0
     0.0
 ]
-BasicArrayListUtil__m_log_1__pO: func [l_this l_p_list /local l_l_list l_l_S_LABEL l_l_size l_l_stringBuffer l_l_index l_jfirst_N68640 l_l_usedList] [
+BasicArrayListUtil__m_log_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list l_l_S_LABEL l_l_size l_l_stringBuffer l_l_index l_jfirst_N68640 l_l_usedList] [
     l_l_list: 0.0 l_l_S_LABEL: 0.0 l_l_size: 0.0 l_l_stringBuffer: 0.0 l_l_index: 0.0 l_jfirst_N68640: 0.0 l_l_usedList: 0.0
     l_l_list: l_p_list
     l_l_S_LABEL: (jr_str (jr_lit "jls_fff68f98414677f1"))
@@ -241,7 +241,7 @@ BasicArrayListUtil__s_main_1__pA: func [l_p_args /local l_l_args l_l_commonPhone
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_reverse_1__hO (BasicArrayListUtil__s_getInstance_0) l_l_list)
+    (jm_reverse_1__hO__xBasicArrayList (BasicArrayListUtil__s_getInstance_0) l_l_list)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

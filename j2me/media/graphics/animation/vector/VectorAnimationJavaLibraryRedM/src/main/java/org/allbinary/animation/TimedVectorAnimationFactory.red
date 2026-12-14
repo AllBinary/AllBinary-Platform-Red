@@ -48,7 +48,7 @@ TimedVectorAnimationFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-TimedVectorAnimationFactory__m_getInstance_2__pAO: func [l_this l_p_points l_p_basicColor /local l_l_points l_l_basicColor] [
+TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor: func [l_this l_p_points l_p_basicColor /local l_l_points l_l_basicColor] [
     l_l_points: 0.0 l_l_basicColor: 0.0
     l_l_points: l_p_points
     l_l_basicColor: l_p_basicColor

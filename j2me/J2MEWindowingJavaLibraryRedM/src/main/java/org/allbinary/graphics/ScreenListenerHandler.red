@@ -72,7 +72,7 @@ ScreenListenerHandler__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-ScreenListenerHandler__m_setListener_1__pO: func [l_this l_p_screenListenerInterface /local l_l_screenListenerInterface] [
+ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface: func [l_this l_p_screenListenerInterface /local l_l_screenListenerInterface] [
     l_l_screenListenerInterface: 0.0
     l_l_screenListenerInterface: l_p_screenListenerInterface
     (ScreenListenerHandler__uset_screenListenerInterface l_this l_l_screenListenerInterface)

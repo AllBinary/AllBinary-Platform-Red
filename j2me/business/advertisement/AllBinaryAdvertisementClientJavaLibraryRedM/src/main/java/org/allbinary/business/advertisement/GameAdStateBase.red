@@ -57,13 +57,13 @@ GameAdStateBase__new_1: func [l_p_adConfiguration /local l_this] [
     return l_this
     0.0
 ]
-GameAdStateBase__m_initViewArray_1__pA: func [l_this l_p_viewArray /local l_l_viewArray] [
+GameAdStateBase__m_initViewArray_1__pA__xAnyA: func [l_this l_p_viewArray /local l_l_viewArray] [
     l_l_viewArray: 0.0
     l_l_viewArray: l_p_viewArray
     return 0.0
     0.0
 ]
-GameAdStateBase__m_onStart_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+GameAdStateBase__m_onStart_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
     (jm_init_0 l_this)
@@ -97,7 +97,7 @@ GameAdStateBase__m_hide_0: func [l_this] [
     return 0.0
     0.0
 ]
-GameAdStateBase__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
@@ -107,7 +107,7 @@ GameAdStateBase__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventO
     return 0.0
     0.0
 ]
-GameAdStateBase__m_processAdState_2__pOO: func [l_this l_p_gameState l_p_gameType /local l_l_gameState l_l_gameType] [
+GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType: func [l_this l_p_gameState l_p_gameType /local l_l_gameState l_l_gameType] [
     l_l_gameState: 0.0 l_l_gameType: 0.0
     l_l_gameState: l_p_gameState
     l_l_gameType: l_p_gameType

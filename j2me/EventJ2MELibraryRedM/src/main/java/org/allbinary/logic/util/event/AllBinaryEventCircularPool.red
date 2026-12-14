@@ -59,7 +59,7 @@ AllBinaryEventCircularPool__new_1: func [l_p_max /local l_this] [
     return l_this
     0.0
 ]
-AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO: func [l_this l_p_allBinaryEventObjectFactoryInterface /local l_l_allBinaryEventObjectFactoryInterface l_l_size l_l_index l_jfirst_N66453] [
+AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface: func [l_this l_p_allBinaryEventObjectFactoryInterface /local l_l_allBinaryEventObjectFactoryInterface l_l_size l_l_index l_jfirst_N66453] [
     l_l_allBinaryEventObjectFactoryInterface: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N66453: 0.0
     l_l_allBinaryEventObjectFactoryInterface: l_p_allBinaryEventObjectFactoryInterface
     (jm_setIndex_1__hI (AllBinaryEventCircularPool__uget_circularIndexUtil l_this) 0.0)

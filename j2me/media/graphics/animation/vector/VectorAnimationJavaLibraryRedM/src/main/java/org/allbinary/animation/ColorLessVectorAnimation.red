@@ -52,12 +52,12 @@ ColorLessVectorAnimation__new_2: func [l_p_currentPoints l_p_animationBehavior /
     return l_this
     0.0
 ]
-ColorLessVectorAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
+ColorLessVectorAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
     l_l_y: l_p_y
-    (jm_paintVectors_3__hOII l_this l_l_graphics l_l_x l_l_y)
+    (jm_paintVectors_3__hOII__xGraphics_int_int l_this l_l_graphics l_l_x l_l_y)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

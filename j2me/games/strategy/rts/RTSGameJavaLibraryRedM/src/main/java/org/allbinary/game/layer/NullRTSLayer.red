@@ -69,7 +69,7 @@ NullRTSLayer__m_getName_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullRTSLayer__m_processInput_1__pO: func [l_this l_p_layerManager /local l_l_layerManager] [
+NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager: func [l_this l_p_layerManager /local l_l_layerManager] [
     l_l_layerManager: 0.0
     l_l_layerManager: l_p_layerManager
     (jthrow (RuntimeException__new_0))
@@ -103,7 +103,7 @@ NullRTSLayer__m_getCurrentScrollSelectionForm_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO: func [l_this l_p_currentScrollSelectionForm /local l_l_currentScrollSelectionForm] [
+NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm: func [l_this l_p_currentScrollSelectionForm /local l_l_currentScrollSelectionForm] [
     l_l_currentScrollSelectionForm: 0.0
     l_l_currentScrollSelectionForm: l_p_currentScrollSelectionForm
     (jthrow (RuntimeException__new_0))
@@ -129,7 +129,7 @@ NullRTSLayer__m_getPlayerGameInput_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullRTSLayer__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (jthrow (RuntimeException__new_0))
@@ -139,7 +139,7 @@ NullRTSLayer__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObje
     return 0.0
     0.0
 ]
-NullRTSLayer__m_onDestroyed_1__pO: func [l_this l_p_destroyedEvent /local l_l_destroyedEvent] [
+NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent: func [l_this l_p_destroyedEvent /local l_l_destroyedEvent] [
     l_l_destroyedEvent: 0.0
     l_l_destroyedEvent: l_p_destroyedEvent
     (jthrow (RuntimeException__new_0))
@@ -149,7 +149,7 @@ NullRTSLayer__m_onDestroyed_1__pO: func [l_this l_p_destroyedEvent /local l_l_de
     return 0.0
     0.0
 ]
-NullRTSLayer__m_processTick_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
+NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
     l_l_allBinaryLayerManager: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     (jthrow (RuntimeException__new_0))
@@ -172,7 +172,7 @@ NullRTSLayer__m_getRTSFormInput_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullRTSLayer__m_add_1__pO: func [l_this l_p_sound /local l_l_sound] [
+NullRTSLayer__m_add_1__pO__xSound: func [l_this l_p_sound /local l_l_sound] [
     l_l_sound: 0.0
     l_l_sound: l_p_sound
     (jthrow (RuntimeException__new_0))

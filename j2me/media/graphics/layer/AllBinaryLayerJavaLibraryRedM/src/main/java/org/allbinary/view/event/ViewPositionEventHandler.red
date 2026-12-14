@@ -73,11 +73,11 @@ ViewPositionEventHandler__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-ViewPositionEventHandler__m_addListener_1__pO: func [l_this l_p_layerInterface /local l_l_layerInterface] [
+ViewPositionEventHandler__m_addListener_1__pO__xAllBinaryLayer: func [l_this l_p_layerInterface /local l_l_layerInterface] [
     l_l_layerInterface: 0.0
     l_l_layerInterface: l_p_layerInterface
-    if ((jnot (jm_contains_1__hO (ViewPositionEventHandler__uget_list l_this) l_l_layerInterface)) <> 0.0) [
-        (jm_add_1__hO (ViewPositionEventHandler__uget_list l_this) l_l_layerInterface)
+    if ((jnot (jm_contains_1__hO__xAllBinaryLayer (ViewPositionEventHandler__uget_list l_this) l_l_layerInterface)) <> 0.0) [
+        (jm_add_1__hO__xAllBinaryLayer (ViewPositionEventHandler__uget_list l_this) l_l_layerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -97,27 +97,27 @@ ViewPositionEventHandler__m_removeAllListeners_0: func [l_this] [
     return 0.0
     0.0
 ]
-ViewPositionEventHandler__m_removeListener_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
+ViewPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
     l_l_eventListenerInterface: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    (jm_remove_1__hO (ViewPositionEventHandler__uget_list l_this) l_l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (ViewPositionEventHandler__uget_list l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BasicEventHandler__m_removeListener_1__hO l_this l_l_eventListenerInterface)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface l_this l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-ViewPositionEventHandler__m_fireEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject l_l_index l_jfirst_N69686 l_l_layerInterface l_l_e] [
-    l_l_eventObject: 0.0 l_l_index: 0.0 l_jfirst_N69686: 0.0 l_l_layerInterface: 0.0 l_l_e: 0.0
+ViewPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject l_l_index l_jfirst_N69701 l_l_layerInterface l_l_e] [
+    l_l_eventObject: 0.0 l_l_index: 0.0 l_jfirst_N69701: 0.0 l_l_layerInterface: 0.0 l_l_e: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_index: (jm_size_0 (ViewPositionEventHandler__uget_list l_this))
-    l_jfirst_N69686: 1.0
+    l_jfirst_N69701: 1.0
     forever [
-        l_jfirst_N69686: 0.0
+        l_jfirst_N69701: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -126,7 +126,7 @@ ViewPositionEventHandler__m_fireEvent_1__pO: func [l_this l_p_eventObject /local
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_onChangeEvent_1__hO l_l_layerInterface l_l_eventObject)
+            (jm_onChangeEvent_1__hO__xViewPositionEvent l_l_layerInterface l_l_eventObject)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -147,19 +147,19 @@ ViewPositionEventHandler__m_fireEvent_1__pO: func [l_this l_p_eventObject /local
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BasicEventHandler__m_fireEvent_1__hO l_this l_l_eventObject)
+    (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject l_this l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-ViewPositionEventHandler__m_process_2__pOO: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_viewPositionEventListenerInterface] [
+ViewPositionEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_viewPositionEventListenerInterface] [
     l_l_eventObject: 0.0 l_l_eventListenerInterface: 0.0 l_l_viewPositionEventListenerInterface: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_eventListenerInterface: l_p_eventListenerInterface
     l_l_viewPositionEventListenerInterface: l_l_eventListenerInterface
-    (jm_onChangeEvent_1__hO l_l_viewPositionEventListenerInterface l_l_eventObject)
+    (jm_onChangeEvent_1__hO__xViewPositionEvent l_l_viewPositionEventListenerInterface l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

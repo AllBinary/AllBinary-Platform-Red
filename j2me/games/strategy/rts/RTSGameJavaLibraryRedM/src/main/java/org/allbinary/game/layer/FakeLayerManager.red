@@ -64,7 +64,7 @@ FakeLayerManager__m_getGeographicMapInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-FakeLayerManager__m_setGeographicMapInterface_1__pA: func [l_this l_p_geographicMapInterfaceArray /local l_l_geographicMapInterfaceArray] [
+FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA: func [l_this l_p_geographicMapInterfaceArray /local l_l_geographicMapInterfaceArray] [
     l_l_geographicMapInterfaceArray: 0.0
     l_l_geographicMapInterfaceArray: l_p_geographicMapInterfaceArray
     (FakeLayerManager__uset_geographicMapInterfaceArray l_this l_l_geographicMapInterfaceArray)

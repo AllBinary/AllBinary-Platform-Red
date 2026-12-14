@@ -53,7 +53,7 @@ SingleAnalogControllerVisitor__new_1: func [l_p_playerInputId /local l_this] [
     return l_this
     0.0
 ]
-SingleAnalogControllerVisitor__m_process_2__pOO: func [l_this l_p_allbinaryLayerManager l_p_analogLocationInputProcessor /local l_l_allbinaryLayerManager l_l_analogLocationInputProcessor l_l_analogLocationInput] [
+SingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor: func [l_this l_p_allbinaryLayerManager l_p_analogLocationInputProcessor /local l_l_allbinaryLayerManager l_l_analogLocationInputProcessor l_l_analogLocationInput] [
     l_l_allbinaryLayerManager: 0.0 l_l_analogLocationInputProcessor: 0.0 l_l_analogLocationInput: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_analogLocationInputProcessor: l_p_analogLocationInputProcessor
@@ -61,7 +61,7 @@ SingleAnalogControllerVisitor__m_process_2__pOO: func [l_this l_p_allbinaryLayer
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_process_2__hOO l_l_analogLocationInputProcessor l_l_allbinaryLayerManager l_l_analogLocationInput)
+    (jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput l_l_analogLocationInputProcessor l_l_allbinaryLayerManager l_l_analogLocationInput)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

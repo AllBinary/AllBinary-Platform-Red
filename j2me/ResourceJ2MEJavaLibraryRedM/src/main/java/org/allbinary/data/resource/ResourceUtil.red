@@ -258,7 +258,7 @@ ResourceUtil__m_getResourceAsStreamAtStart_2__pSI: func [l_this l_p_resource l_p
     return 0.0
     0.0
 ]
-ResourceUtil__m_addResource_2__pSO: func [l_this l_p_resource l_p_value /local l_l_resource l_l_value] [
+ResourceUtil__m_addResource_2__pSO__xString_Integer: func [l_this l_p_resource l_p_value /local l_l_resource l_l_value] [
     l_l_resource: 0.0 l_l_value: 0.0
     l_l_resource: l_p_resource
     l_l_value: l_p_value

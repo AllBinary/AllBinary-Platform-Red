@@ -226,10 +226,10 @@ AbFile__m_list_0: func [l_this] [
     return 0.0
     0.0
 ]
-AbFile__m_listWithFilter_1__pO: func [l_this l_p_filter /local l_l_filter] [
+AbFile__m_listWithFilter_1__pO__xFilenameFilter: func [l_this l_p_filter /local l_l_filter] [
     l_l_filter: 0.0
     l_l_filter: l_p_filter
-    return (jm_list_1__hO (AbFile__uget_file l_this) l_l_filter)
+    return (jm_list_1__hO__xFilenameFilter (AbFile__uget_file l_this) l_l_filter)
     return 0.0
     0.0
 ]
@@ -238,17 +238,17 @@ AbFile__m_listFiles_0: func [l_this] [
     return 0.0
     0.0
 ]
-AbFile__m_listFilesFileNameFilter_1__pO: func [l_this l_p_filter /local l_l_filter] [
+AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter: func [l_this l_p_filter /local l_l_filter] [
     l_l_filter: 0.0
     l_l_filter: l_p_filter
-    return (jm_listFiles_1__hO (AbFile__uget_file l_this) l_l_filter)
+    return (jm_listFiles_1__hO__xFilenameFilter (AbFile__uget_file l_this) l_l_filter)
     return 0.0
     0.0
 ]
-AbFile__m_listFilesFileFilter_1__pO: func [l_this l_p_filter /local l_l_filter] [
+AbFile__m_listFilesFileFilter_1__pO__xFileFilter: func [l_this l_p_filter /local l_l_filter] [
     l_l_filter: 0.0
     l_l_filter: l_p_filter
-    return (jm_listFiles_1__hO (AbFile__uget_file l_this) l_l_filter)
+    return (jm_listFiles_1__hO__xFileFilter (AbFile__uget_file l_this) l_l_filter)
     return 0.0
     0.0
 ]
@@ -262,10 +262,10 @@ AbFile__m_mkdirs_0: func [l_this] [
     return 0.0
     0.0
 ]
-AbFile__m_renameTo_1__pO: func [l_this l_p_dest /local l_l_dest] [
+AbFile__m_renameTo_1__pO__xAbFile: func [l_this l_p_dest /local l_l_dest] [
     l_l_dest: 0.0
     l_l_dest: l_p_dest
-    return (jm_renameTo_1__hO (AbFile__uget_file l_this) (jm_getFile_0 l_l_dest))
+    return (jm_renameTo_1__hO__xFile (AbFile__uget_file l_this) (jm_getFile_0 l_l_dest))
     return 0.0
     0.0
 ]
@@ -346,14 +346,14 @@ AbFile__m_getUsableSpace_0: func [l_this] [
     return 0.0
     0.0
 ]
-AbFile__m_compareTo_1__pO: func [l_this l_p_pathname /local l_l_pathname] [
+AbFile__m_compareTo_1__pO__xFile: func [l_this l_p_pathname /local l_l_pathname] [
     l_l_pathname: 0.0
     l_l_pathname: l_p_pathname
-    return (jm_compareTo_1__hO (AbFile__uget_file l_this) l_l_pathname)
+    return (jm_compareTo_1__hO__xFile (AbFile__uget_file l_this) l_l_pathname)
     return 0.0
     0.0
 ]
-AbFile__m_equals_1__pO: func [l_this l_p_obj /local l_l_obj] [
+AbFile__m_equals_1__pO__xAny: func [l_this l_p_obj /local l_l_obj] [
     l_l_obj: 0.0
     l_l_obj: l_p_obj
     return (jm_equalsNotstring_2__hOO (TsUtil__s_getInstance_0) (AbFile__uget_file l_this) l_l_obj)

@@ -97,7 +97,7 @@ BasicAI__new_2: func [l_p_ownerLayerInterface l_p_gameInput /local l_this] [
     return l_this
     0.0
 ]
-BasicAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
+BasicAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
     l_l_allBinaryLayerManager: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     (jthrow (Exception__new_1 (jgetf_NOT_IMPLEMENTED (BasicAI__uget_commonStrings l_this))))
@@ -111,7 +111,7 @@ BasicAI__m_processKeyAI_1__pI: func [l_this l_p_key /local l_l_key] [
     l_l_key: 0.0
     l_l_key: l_p_key
     if ((either (not (l_l_key == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0) [
-        (jm_add_1__hU (BasicAI__uget_gameInput l_this) (jm_getInstanceForKey_2__hOI (BasicAI__uget_gameKeyEventFactory l_this) l_this l_l_key))
+        (jm_add_1__hU__xGameKeyEvent (BasicAI__uget_gameInput l_this) (jm_getInstanceForKey_2__hOI (BasicAI__uget_gameKeyEventFactory l_this) l_this l_l_key))
         if (not (jexc == 0.0)) [
             return 0.0
         ]

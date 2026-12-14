@@ -57,7 +57,7 @@ LurchAI__new_2: func [l_p_ownerLayerInterface l_p_gameInput /local l_this] [
     return l_this
     0.0
 ]
-LurchAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_ownerLayerInterface l_l_x] [
+LurchAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_ownerLayerInterface l_l_x] [
     l_l_allBinaryLayerManager: 0.0 l_l_ownerLayerInterface: 0.0 l_l_x: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     either ((either ((LurchAI__uget_currentSpeed l_this) == (0.0 - 1.0)) [1.0] [0.0]) <> 0.0) [

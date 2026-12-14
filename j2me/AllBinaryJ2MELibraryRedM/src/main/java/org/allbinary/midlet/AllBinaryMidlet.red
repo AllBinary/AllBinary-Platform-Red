@@ -107,7 +107,7 @@ AllBinaryMidlet__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-AllBinaryMidlet__m_setDisplay_1__pO: func [l_this l_p_newDisplay /local l_l_newDisplay l_l_title l_l_display] [
+AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable: func [l_this l_p_newDisplay /local l_l_newDisplay l_l_title l_l_display] [
     l_l_newDisplay: 0.0 l_l_title: 0.0 l_l_display: 0.0
     l_l_newDisplay: l_p_newDisplay
     l_l_title: (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))
@@ -119,7 +119,7 @@ AllBinaryMidlet__m_setDisplay_1__pO: func [l_this l_p_newDisplay /local l_l_newD
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_putF_3__hSOS (AllBinaryMidlet__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (AllBinaryMidlet__uget_SETTING_ l_this)) l_l_title) (AllBinaryMidlet__uget__DISPLAY_ l_this)) (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_newDisplay))) l_this (AllBinaryMidlet__uget_SET_DISPLAY l_this))
+        (jm_putF_3__hSOS (AllBinaryMidlet__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (AllBinaryMidlet__uget_SETTING_ l_this)) l_l_title) (AllBinaryMidlet__uget__DISPLAY_ l_this)) (jm_toString_1__hO__xDisplayable (StringUtil__s_getInstance_0) l_l_newDisplay))) l_this (AllBinaryMidlet__uget_SET_DISPLAY l_this))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -128,7 +128,7 @@ AllBinaryMidlet__m_setDisplay_1__pO: func [l_this l_p_newDisplay /local l_l_newD
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setCurrent_1__hO l_l_display l_l_newDisplay)
+    (jm_setCurrent_1__hO__xDisplayable l_l_display l_l_newDisplay)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -213,10 +213,10 @@ AllBinaryMidlet__m_destroyApp_1__pZ: func [l_this l_p_unconditional /local l_l_u
     return 0.0
     0.0
 ]
-AllBinaryMidlet__m_setStartStateHashtable_1__pO: func [l_this l_p_hashtable /local l_l_hashtable] [
+AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable: func [l_this l_p_hashtable /local l_l_hashtable] [
     l_l_hashtable: 0.0
     l_l_hashtable: l_p_hashtable
-    (jm_putF_3__hSOS (AllBinaryMidlet__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_hashtable))) l_this (jr_str (jr_lit "jls_f66077772872247b")))
+    (jm_putF_3__hSOS (AllBinaryMidlet__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jm_toString_1__hO__xABHashtable (StringUtil__s_getInstance_0) l_l_hashtable))) l_this (jr_str (jr_lit "jls_f66077772872247b")))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -242,7 +242,7 @@ AllBinaryMidlet__m_getCurrentStateHashtable_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryMidlet__m_commandAction_2__pOO: func [l_this l_p_command l_p_displayable /local l_l_command l_l_displayable] [
+AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_command l_p_displayable /local l_l_command l_l_displayable] [
     l_l_command: 0.0 l_l_displayable: 0.0
     l_l_command: l_p_command
     l_l_displayable: l_p_displayable

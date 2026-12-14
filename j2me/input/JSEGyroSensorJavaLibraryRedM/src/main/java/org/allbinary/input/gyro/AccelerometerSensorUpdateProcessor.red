@@ -55,19 +55,19 @@ AccelerometerSensorUpdateProcessor__m_process_0: func [l_this /local l_l_sensorF
         return 0.0
     ]
     either ((jm_isFeature_1__hU (Features__s_getInstance_0) (jgetf_ORIENTATION_SENSORS l_l_sensorFeatureFactory)) <> 0.0) [
-        (jm_setCompleteMotionGestureInputEventListener_1__hO (AccelerometerSensorFactory__s_getInstance_0) (SingleKeyPressGameKeyFromMotionGestureEventListener__new_0))
+        (jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener (AccelerometerSensorFactory__s_getInstance_0) (SingleKeyPressGameKeyFromMotionGestureEventListener__new_0))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
         either ((jm_isFeature_1__hU (Features__s_getInstance_0) (jgetf_SIMULATED_ORIENTATION_SENSORS l_l_sensorFeatureFactory)) <> 0.0) [
-            (jm_setCompleteMotionGestureInputEventListener_1__hO (AccelerometerSensorFactory__s_getInstance_0) (SingleKeyPressGameKeyFromMotionGestureEventListener__new_0))
+            (jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener (AccelerometerSensorFactory__s_getInstance_0) (SingleKeyPressGameKeyFromMotionGestureEventListener__new_0))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
             either ((jm_isFeature_1__hU (Features__s_getInstance_0) (jgetf_NO_ORIENTATION l_l_sensorFeatureFactory)) <> 0.0) [
-                (jm_setCompleteMotionGestureInputEventListener_1__hU (AccelerometerSensorFactory__s_getInstance_0) (NoCompleteMotionGestureInputEventListener__s_getInstance_0))
+                (jm_setCompleteMotionGestureInputEventListener_1__hU__xNoCompleteMotionGestureInputEventListener (AccelerometerSensorFactory__s_getInstance_0) (NoCompleteMotionGestureInputEventListener__s_getInstance_0))
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]

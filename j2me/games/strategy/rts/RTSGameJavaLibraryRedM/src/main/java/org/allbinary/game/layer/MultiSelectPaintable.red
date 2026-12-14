@@ -70,10 +70,10 @@ MultiSelectPaintable__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-MultiSelectPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
-    (SelectionHudPaintable__m_updateMeasurement_1__hO l_this l_l_graphics)
+    (SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -92,8 +92,8 @@ MultiSelectPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /loca
     return 0.0
     0.0
 ]
-MultiSelectPaintable__m_update_1__pO: func [l_this l_p_list /local l_l_list l_l_size l_l_index l_jfirst_N77804 l_l_rtsLayer l_l_COMMA_SEP l_l_stringBuffer l_jfirst_N78161 l_l_rootName] [
-    l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N77804: 0.0 l_l_rtsLayer: 0.0 l_l_COMMA_SEP: 0.0 l_l_stringBuffer: 0.0 l_jfirst_N78161: 0.0 l_l_rootName: 0.0
+MultiSelectPaintable__m_update_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list l_l_size l_l_index l_jfirst_N77819 l_l_rtsLayer l_l_COMMA_SEP l_l_stringBuffer l_jfirst_N78176 l_l_rootName] [
+    l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N77819: 0.0 l_l_rtsLayer: 0.0 l_l_COMMA_SEP: 0.0 l_l_stringBuffer: 0.0 l_jfirst_N78176: 0.0 l_l_rootName: 0.0
     l_l_list: l_p_list
     (jm_clear_0 l_this)
     if (not (jexc == 0.0)) [
@@ -108,12 +108,12 @@ MultiSelectPaintable__m_update_1__pO: func [l_this l_p_list /local l_l_list l_l_
         return 0.0
     ]
     l_l_index: (ji ((jm_size_0 l_l_list) - 1.0))
-    l_jfirst_N77804: 1.0
+    l_jfirst_N77819: 1.0
     forever [
-        if (not (l_jfirst_N77804 <> 0.0)) [
+        if (not (l_jfirst_N77819 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N77804: 0.0
+        l_jfirst_N77819: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -140,12 +140,12 @@ MultiSelectPaintable__m_update_1__pO: func [l_this l_p_list /local l_l_list l_l_
         return 0.0
     ]
     l_l_index: (ji ((jm_size_0 (MultiSelectPaintable__uget_rootNameList l_this)) - 1.0))
-    l_jfirst_N78161: 1.0
+    l_jfirst_N78176: 1.0
     forever [
-        if (not (l_jfirst_N78161 <> 0.0)) [
+        if (not (l_jfirst_N78176 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N78161: 0.0
+        l_jfirst_N78176: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -182,7 +182,7 @@ MultiSelectPaintable__m_clear_0: func [l_this] [
     return 0.0
     0.0
 ]
-MultiSelectPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+MultiSelectPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     (jm_setColor_1__hI l_l_graphics (MultiSelectPaintable__uget_backgroundColor l_this))

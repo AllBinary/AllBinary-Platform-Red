@@ -115,7 +115,7 @@ IndexedAnimation__m_isLastFrame_0: func [l_this] [
     return 0.0
     0.0
 ]
-IndexedAnimation__m_setSequence_1__pA: func [l_this l_p_sequence /local l_l_sequence] [
+IndexedAnimation__m_setSequence_1__pA__xintA: func [l_this l_p_sequence /local l_l_sequence] [
     l_l_sequence: 0.0
     l_l_sequence: l_p_sequence
     return 0.0
@@ -126,7 +126,7 @@ IndexedAnimation__m_getSequence_0: func [l_this] [
     return 0.0
     0.0
 ]
-IndexedAnimation__m_setState_1__pO: func [l_this l_p_indexedAnimation /local l_l_indexedAnimation] [
+IndexedAnimation__m_setState_1__pO__xIndexedAnimation: func [l_this l_p_indexedAnimation /local l_l_indexedAnimation] [
     l_l_indexedAnimation: 0.0
     l_l_indexedAnimation: l_p_indexedAnimation
     (jm_setFrame_1__hI l_this (jm_getFrame_0 l_l_indexedAnimation))

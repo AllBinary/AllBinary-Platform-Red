@@ -89,11 +89,11 @@ LayerCollisionUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-LayerCollisionUtil__m_isCollision_2__pOO: func [l_this l_p_myLayer l_p_myLayer2 /local l_l_myLayer l_l_myLayer2] [
+LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer: func [l_this l_p_myLayer l_p_myLayer2 /local l_l_myLayer l_l_myLayer2] [
     l_l_myLayer: 0.0 l_l_myLayer2: 0.0
     l_l_myLayer: l_p_myLayer
     l_l_myLayer2: l_p_myLayer2
-    return (jm_isCollision_2__hOO (LayerCollisionUtil__uget_collisionProcessor l_this) l_l_myLayer l_l_myLayer2)
+    return (jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer (LayerCollisionUtil__uget_collisionProcessor l_this) l_l_myLayer l_l_myLayer2)
     return 0.0
     0.0
 ]

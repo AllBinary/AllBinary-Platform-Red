@@ -76,7 +76,7 @@ RandomRotationFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-RandomRotationFactory__m_getInstanceList_2__pOI: func [l_this l_p_vector l_p_howMuch /local l_l_vector l_l_howMuch l_l_graphicsPipe] [
+RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int: func [l_this l_p_vector l_p_howMuch /local l_l_vector l_l_howMuch l_l_graphicsPipe] [
     l_l_vector: 0.0 l_l_howMuch: 0.0 l_l_graphicsPipe: 0.0
     l_l_vector: l_p_vector
     l_l_howMuch: l_p_howMuch
@@ -88,7 +88,7 @@ RandomRotationFactory__m_getInstanceList_2__pOI: func [l_this l_p_vector l_p_how
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_rotateToAngle_1__hU l_l_graphicsPipe (jm_getAt_1__hI (RandomRotationFactory__uget_angleFactory l_this) (jm_getNextRandomAngle_1__hI l_this l_l_howMuch)))
+    (jm_rotateToAngle_1__hU__xAngle l_l_graphicsPipe (jm_getAt_1__hI (RandomRotationFactory__uget_angleFactory l_this) (jm_getNextRandomAngle_1__hI l_this l_l_howMuch)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

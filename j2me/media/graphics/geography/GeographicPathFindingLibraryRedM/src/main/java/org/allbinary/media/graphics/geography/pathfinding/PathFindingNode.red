@@ -48,7 +48,7 @@ PathFindingNode__init_2: func [l_this l_p_parent l_p_geographicMapCellPosition /
     ]
     (PathFindingNode__initFields l_this)
     (PathFindingNode__uset_parent l_this l_l_parent)
-    (jm_setGeographicMapCellPositionP_1__hO l_this l_l_geographicMapCellPosition)
+    (jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition l_this l_l_geographicMapCellPosition)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -77,7 +77,7 @@ PathFindingNode__m_getParentP_0: func [l_this] [
     return 0.0
     0.0
 ]
-PathFindingNode__m_setGeographicMapCellPositionP_1__pO: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
+PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
     l_l_geographicMapCellPosition: 0.0
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
     (PathFindingNode__uset_geographicMapCellPosition l_this l_l_geographicMapCellPosition)

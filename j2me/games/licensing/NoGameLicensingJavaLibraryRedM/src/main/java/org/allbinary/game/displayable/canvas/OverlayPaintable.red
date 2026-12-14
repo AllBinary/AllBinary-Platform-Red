@@ -77,7 +77,7 @@ OverlayPaintable__m_update_0: func [l_this /local l_l_e l_l_commonStrings] [
     return 0.0
     0.0
 ]
-OverlayPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+OverlayPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0

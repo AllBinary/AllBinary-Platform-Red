@@ -124,7 +124,7 @@ BooleanUtil__m_isStringBoolean_1__pS: func [l_this l_p_booleanString /local l_l_
     return 0.0
     0.0
 ]
-BooleanUtil__m_toStringFromBooleanArray_1__pA: func [l_this l_p_booleanArray /local l_l_booleanArray l_l_stringMaker l_l_size l_l_index l_jfirst_N67537] [
+BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA: func [l_this l_p_booleanArray /local l_l_booleanArray l_l_stringMaker l_l_size l_l_index l_jfirst_N67537] [
     l_l_booleanArray: 0.0 l_l_stringMaker: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N67537: 0.0
     l_l_booleanArray: l_p_booleanArray
     l_l_stringMaker: (StringMaker__new_0)

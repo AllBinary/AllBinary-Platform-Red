@@ -71,7 +71,7 @@ CollidableCompositeLayer__init_4: func [l_this l_p_name l_p_layerInfo l_p_viewPo
     ]
     (CollidableCompositeLayer__initFields l_this)
     if ((either (not (l_l_collidableBaseBehaviorFactory == (CollidableNeverCollideBehaviorFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
-        (jm_setCollidableInferface_1__hU l_this (jm_createBehavior_0 l_l_collidableBaseBehaviorFactory))
+        (jm_setCollidableInferface_1__hU__xCollidableBaseBehavior l_this (jm_createBehavior_0 l_l_collidableBaseBehaviorFactory))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -104,7 +104,7 @@ CollidableCompositeLayer__m_getCollidableInferface_0: func [l_this] [
     return 0.0
     0.0
 ]
-CollidableCompositeLayer__m_setCollidableInferface_1__pO: func [l_this l_p_collidableInferface /local l_l_collidableInferface] [
+CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior: func [l_this l_p_collidableInferface /local l_l_collidableInferface] [
     l_l_collidableInferface: 0.0
     l_l_collidableInferface: l_p_collidableInferface
     (CollidableCompositeLayer__uset_collidableInferface l_this l_l_collidableInferface)
@@ -116,14 +116,14 @@ CollidableCompositeLayer__m_implmentsCollidableInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-CollidableCompositeLayer__m_toStringAppend_1__pO: func [l_this l_p_stringBuffer /local l_l_stringBuffer l_l_commonSeps] [
+CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker: func [l_this l_p_stringBuffer /local l_l_stringBuffer l_l_commonSeps] [
     l_l_stringBuffer: 0.0 l_l_commonSeps: 0.0
     l_l_stringBuffer: l_p_stringBuffer
     l_l_commonSeps: (CommonSeps__s_getInstance_0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (AllBinaryGameLayer__m_toStringAppend_1__hO l_this l_l_stringBuffer)
+    (AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker l_this l_l_stringBuffer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -144,7 +144,7 @@ CollidableCompositeLayer__m_toString_0: func [l_this /local l_l_stringBuffer] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_toStringAppend_1__hO l_this l_l_stringBuffer)
+    (jm_toStringAppend_1__hO__xStringMaker l_this l_l_stringBuffer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

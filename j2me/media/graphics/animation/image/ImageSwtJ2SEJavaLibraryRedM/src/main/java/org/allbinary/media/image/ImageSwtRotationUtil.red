@@ -93,7 +93,7 @@ ImageSwtRotationUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-ImageSwtRotationUtil__m_getRotatedImage_2__pOI: func [l_this l_p_bufferedImage l_p_totalAngle /local l_l_bufferedImage l_l_totalAngle] [
+ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int: func [l_this l_p_bufferedImage l_p_totalAngle /local l_l_bufferedImage l_l_totalAngle] [
     l_l_bufferedImage: 0.0 l_l_totalAngle: 0.0
     l_l_bufferedImage: l_p_bufferedImage
     l_l_totalAngle: l_p_totalAngle
@@ -108,7 +108,7 @@ ImageSwtRotationUtil__m_getRotatedImage_2__pOI: func [l_this l_p_bufferedImage l
     return 0.0
     0.0
 ]
-ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD: func [l_this l_p_bufferedImage l_p_newBufferedImage l_p_gc l_p_angle /local l_l_bufferedImage l_l_newBufferedImage l_l_gc l_l_angle] [
+ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGraphicsImage_GC_float: func [l_this l_p_bufferedImage l_p_newBufferedImage l_p_gc l_p_angle /local l_l_bufferedImage l_l_newBufferedImage l_l_gc l_l_angle] [
     l_l_bufferedImage: 0.0 l_l_newBufferedImage: 0.0 l_l_gc: 0.0 l_l_angle: 0.0
     l_l_bufferedImage: l_p_bufferedImage
     l_l_newBufferedImage: l_p_newBufferedImage
@@ -125,28 +125,28 @@ ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD: func [l_this l_p_bufferedImag
     return 0.0
     0.0
 ]
-ImageSwtRotationUtil__m_rotateImage_4__pOOOI: func [l_this l_p_originalSwtImage l_p_newSwtImage l_p_gc l_p_totalAngle /local l_l_originalSwtImage l_l_newSwtImage l_l_gc l_l_totalAngle] [
+ImageSwtRotationUtil__m_rotateImage_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int: func [l_this l_p_originalSwtImage l_p_newSwtImage l_p_gc l_p_totalAngle /local l_l_originalSwtImage l_l_newSwtImage l_l_gc l_l_totalAngle] [
     l_l_originalSwtImage: 0.0 l_l_newSwtImage: 0.0 l_l_gc: 0.0 l_l_totalAngle: 0.0
     l_l_originalSwtImage: l_p_originalSwtImage
     l_l_newSwtImage: l_p_newSwtImage
     l_l_gc: l_p_gc
     l_l_totalAngle: l_p_totalAngle
-    return (jm_getRotatedImage2_4__hOOOI l_this l_l_originalSwtImage l_l_newSwtImage l_l_gc l_l_totalAngle)
+    return (jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int l_this l_l_originalSwtImage l_l_newSwtImage l_l_gc l_l_totalAngle)
     return 0.0
     0.0
 ]
-ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI: func [l_this l_p_bufferedImage l_p_newSwtImage l_p_gc l_p_totalAngle /local l_l_bufferedImage l_l_newSwtImage l_l_gc l_l_totalAngle] [
+ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int: func [l_this l_p_bufferedImage l_p_newSwtImage l_p_gc l_p_totalAngle /local l_l_bufferedImage l_l_newSwtImage l_l_gc l_l_totalAngle] [
     l_l_bufferedImage: 0.0 l_l_newSwtImage: 0.0 l_l_gc: 0.0 l_l_totalAngle: 0.0
     l_l_bufferedImage: l_p_bufferedImage
     l_l_newSwtImage: l_p_newSwtImage
     l_l_gc: l_p_gc
     l_l_totalAngle: l_p_totalAngle
-    return (jm_getRotatedImage2_4__hOOOI l_this l_l_bufferedImage l_l_newSwtImage l_l_gc l_l_totalAngle)
+    return (jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int l_this l_l_bufferedImage l_l_newSwtImage l_l_gc l_l_totalAngle)
     return 0.0
     0.0
 ]
-ImageSwtRotationUtil__m_getRotatedImages_3__pOII: func [l_this l_p_bufferedImage l_p_numberOfFrames l_p_totalAngle /local l_l_bufferedImage l_l_numberOfFrames l_l_totalAngle l_l_bufferedImageArray l_l_angle l_l_size l_l_index l_jfirst_N76485] [
-    l_l_bufferedImage: 0.0 l_l_numberOfFrames: 0.0 l_l_totalAngle: 0.0 l_l_bufferedImageArray: 0.0 l_l_angle: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N76485: 0.0
+ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int: func [l_this l_p_bufferedImage l_p_numberOfFrames l_p_totalAngle /local l_l_bufferedImage l_l_numberOfFrames l_l_totalAngle l_l_bufferedImageArray l_l_angle l_l_size l_l_index l_jfirst_N76648] [
+    l_l_bufferedImage: 0.0 l_l_numberOfFrames: 0.0 l_l_totalAngle: 0.0 l_l_bufferedImageArray: 0.0 l_l_angle: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N76648: 0.0
     l_l_bufferedImage: l_p_bufferedImage
     l_l_numberOfFrames: l_p_numberOfFrames
     l_l_totalAngle: l_p_totalAngle
@@ -157,17 +157,17 @@ ImageSwtRotationUtil__m_getRotatedImages_3__pOII: func [l_this l_p_bufferedImage
     l_l_angle: 0.0
     l_l_size: (jr_alen l_l_bufferedImageArray)
     l_l_index: 0.0
-    l_jfirst_N76485: 1.0
+    l_jfirst_N76648: 1.0
     forever [
-        if (not (l_jfirst_N76485 <> 0.0)) [
+        if (not (l_jfirst_N76648 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N76485: 0.0
+        l_jfirst_N76648: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_angle: (ji (jr_imul (jidiv l_l_totalAngle l_l_size) l_l_index))
-        (jr_aset l_l_bufferedImageArray l_l_index (jm_getRotatedImage_2__hOI l_this l_l_bufferedImage l_l_angle))
+        (jr_aset l_l_bufferedImageArray l_l_index (jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int l_this l_l_bufferedImage l_l_angle))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -179,8 +179,8 @@ ImageSwtRotationUtil__m_getRotatedImages_3__pOII: func [l_this l_p_bufferedImage
     return 0.0
     0.0
 ]
-ImageSwtRotationUtil__m_createSpriteImage_1__pA: func [l_this l_p_bufferedImageArray /local l_l_bufferedImageArray l_l_columns l_l_rows l_l_size l_l_firstBufferedImage l_l_imageData l_l_bufferedImage l_l_gc l_l_columnIndex l_l_rowIndex l_l_nextBufferedImage l_l_index l_jfirst_N77475] [
-    l_l_bufferedImageArray: 0.0 l_l_columns: 0.0 l_l_rows: 0.0 l_l_size: 0.0 l_l_firstBufferedImage: 0.0 l_l_imageData: 0.0 l_l_bufferedImage: 0.0 l_l_gc: 0.0 l_l_columnIndex: 0.0 l_l_rowIndex: 0.0 l_l_nextBufferedImage: 0.0 l_l_index: 0.0 l_jfirst_N77475: 0.0
+ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA: func [l_this l_p_bufferedImageArray /local l_l_bufferedImageArray l_l_columns l_l_rows l_l_size l_l_firstBufferedImage l_l_imageData l_l_bufferedImage l_l_gc l_l_columnIndex l_l_rowIndex l_l_nextBufferedImage l_l_index l_jfirst_N77638] [
+    l_l_bufferedImageArray: 0.0 l_l_columns: 0.0 l_l_rows: 0.0 l_l_size: 0.0 l_l_firstBufferedImage: 0.0 l_l_imageData: 0.0 l_l_bufferedImage: 0.0 l_l_gc: 0.0 l_l_columnIndex: 0.0 l_l_rowIndex: 0.0 l_l_nextBufferedImage: 0.0 l_l_index: 0.0 l_jfirst_N77638: 0.0
     l_l_bufferedImageArray: l_p_bufferedImageArray
     l_l_columns: 9.0
     l_l_rows: 0.0
@@ -220,12 +220,12 @@ ImageSwtRotationUtil__m_createSpriteImage_1__pA: func [l_this l_p_bufferedImageA
     l_l_rowIndex: 0.0
     l_l_nextBufferedImage: 0.0
     l_l_index: 0.0
-    l_jfirst_N77475: 1.0
+    l_jfirst_N77638: 1.0
     forever [
-        if (not (l_jfirst_N77475 <> 0.0)) [
+        if (not (l_jfirst_N77638 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N77475: 0.0
+        l_jfirst_N77638: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]

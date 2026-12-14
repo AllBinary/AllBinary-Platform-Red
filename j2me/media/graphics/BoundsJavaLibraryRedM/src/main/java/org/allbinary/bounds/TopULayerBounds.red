@@ -51,7 +51,7 @@ TopULayerBounds__new_1: func [l_p_rectangle /local l_this] [
     return l_this
     0.0
 ]
-TopULayerBounds__m_visit_1__pO: func [l_this l_p_boundsVisitorInterface /local l_l_boundsVisitorInterface] [
+TopULayerBounds__m_visit_1__pO__xBoundsVisitorInterface: func [l_this l_p_boundsVisitorInterface /local l_l_boundsVisitorInterface] [
     l_l_boundsVisitorInterface: 0.0
     l_l_boundsVisitorInterface: l_p_boundsVisitorInterface
     if ((either ((jm_getX_0 l_l_boundsVisitorInterface) > (jm_getMaxX_0 (TopULayerBounds__uget_rectangle l_this))) [1.0] [0.0]) <> 0.0) [

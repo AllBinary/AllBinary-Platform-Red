@@ -55,7 +55,7 @@ GameDifficultyOptions__init_5: func [l_this l_p_commandListener l_p_title l_p_li
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_initCommands_1__hO l_this l_l_commandListener)
+    (jm_initCommands_1__hO__xCommandListener l_this l_l_commandListener)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -114,7 +114,7 @@ GameDifficultyOptions__m_save_0: func [l_this /local l_l_gameDifficultyFactory] 
     return 0.0
     0.0
 ]
-GameDifficultyOptions__m_initCommands_1__pO: func [l_this l_p_cmdListener /local l_l_cmdListener l_l_gameCommandsFactory] [
+GameDifficultyOptions__m_initCommands_1__pO__xCommandListener: func [l_this l_p_cmdListener /local l_l_cmdListener l_l_gameCommandsFactory] [
     l_l_cmdListener: 0.0 l_l_gameCommandsFactory: 0.0
     l_l_cmdListener: l_p_cmdListener
     l_l_gameCommandsFactory: (GameCommandsFactory__s_getInstance_0)
@@ -129,7 +129,7 @@ GameDifficultyOptions__m_initCommands_1__pO: func [l_this l_p_cmdListener /local
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setCommandListener_1__hO l_this l_l_cmdListener)
+    (jm_setCommandListener_1__hO__xCommandListener l_this l_l_cmdListener)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -152,12 +152,12 @@ GameDifficultyOptions__m_update_0: func [l_this] [
     return 0.0
     0.0
 ]
-GameDifficultyOptions__m_add_3__pOSI: func [l_this l_p_list l_p_name l_p_option /local l_l_list l_l_name l_l_option l_l_choiceGroup] [
+GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int: func [l_this l_p_list l_p_name l_p_option /local l_l_list l_l_name l_l_option l_l_choiceGroup] [
     l_l_list: 0.0 l_l_name: 0.0 l_l_option: 0.0 l_l_choiceGroup: 0.0
     l_l_list: l_p_list
     l_l_name: l_p_name
     l_l_option: l_p_option
-    l_l_choiceGroup: (jm_getChoiceGroup_3__hOSI l_this l_l_list l_l_name l_l_option)
+    l_l_choiceGroup: (jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int l_this l_l_list l_l_name l_l_option)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -174,8 +174,8 @@ GameDifficultyOptions__m_add_3__pOSI: func [l_this l_p_list l_p_name l_p_option 
     return 0.0
     0.0
 ]
-GameDifficultyOptions__m_getChoiceGroup_3__pOSI: func [l_this l_p_list l_p_name l_p_option /local l_l_list l_l_name l_l_option l_l_METHOD_NAME l_l_NAME_c1 l_l_choiceGroup l_l_size l_l_anyType l_l_index l_jfirst_N80069] [
-    l_l_list: 0.0 l_l_name: 0.0 l_l_option: 0.0 l_l_METHOD_NAME: 0.0 l_l_NAME_c1: 0.0 l_l_choiceGroup: 0.0 l_l_size: 0.0 l_l_anyType: 0.0 l_l_index: 0.0 l_jfirst_N80069: 0.0
+GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int: func [l_this l_p_list l_p_name l_p_option /local l_l_list l_l_name l_l_option l_l_METHOD_NAME l_l_NAME_c1 l_l_choiceGroup l_l_size l_l_anyType l_l_index l_jfirst_N80178] [
+    l_l_list: 0.0 l_l_name: 0.0 l_l_option: 0.0 l_l_METHOD_NAME: 0.0 l_l_NAME_c1: 0.0 l_l_choiceGroup: 0.0 l_l_size: 0.0 l_l_anyType: 0.0 l_l_index: 0.0 l_jfirst_N80178: 0.0
     l_l_list: l_p_list
     l_l_name: l_p_name
     l_l_option: l_p_option
@@ -191,12 +191,12 @@ GameDifficultyOptions__m_getChoiceGroup_3__pOSI: func [l_this l_p_list l_p_name 
     ]
     l_l_anyType: 0.0
     l_l_index: 0.0
-    l_jfirst_N80069: 1.0
+    l_jfirst_N80178: 1.0
     forever [
-        if (not (l_jfirst_N80069 <> 0.0)) [
+        if (not (l_jfirst_N80178 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N80069: 0.0
+        l_jfirst_N80178: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]

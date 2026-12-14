@@ -82,7 +82,7 @@ CountedLayersHudPaintable__new_5: func [l_p_partInterfaceArray l_p_dropSize l_p_
     return l_this
     0.0
 ]
-CountedLayersHudPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_XXString] [
+CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_XXString] [
     l_l_graphics: 0.0 l_l_font: 0.0 l_l_XXString: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -110,10 +110,10 @@ CountedLayersHudPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics 
     return 0.0
     0.0
 ]
-CountedLayersHudPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_lastWidth l_l_widthEdge l_l_size l_l_count l_l_y l_l_countedLayerInterfaceFactory l_l_pickedUpLayerInterfaceFactoryInterface l_l_layerInterface l_l_charArray l_l_index l_jfirst_N73070] [
-    l_l_graphics: 0.0 l_l_lastWidth: 0.0 l_l_widthEdge: 0.0 l_l_size: 0.0 l_l_count: 0.0 l_l_y: 0.0 l_l_countedLayerInterfaceFactory: 0.0 l_l_pickedUpLayerInterfaceFactoryInterface: 0.0 l_l_layerInterface: 0.0 l_l_charArray: 0.0 l_l_index: 0.0 l_jfirst_N73070: 0.0
+CountedLayersHudPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_lastWidth l_l_widthEdge l_l_size l_l_count l_l_y l_l_countedLayerInterfaceFactory l_l_pickedUpLayerInterfaceFactoryInterface l_l_layerInterface l_l_charArray l_l_index l_jfirst_N73085] [
+    l_l_graphics: 0.0 l_l_lastWidth: 0.0 l_l_widthEdge: 0.0 l_l_size: 0.0 l_l_count: 0.0 l_l_y: 0.0 l_l_countedLayerInterfaceFactory: 0.0 l_l_pickedUpLayerInterfaceFactoryInterface: 0.0 l_l_layerInterface: 0.0 l_l_charArray: 0.0 l_l_index: 0.0 l_jfirst_N73085: 0.0
     l_l_graphics: l_p_graphics
-    (jm_process_1__hO (CountedLayersHudPaintable__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (CountedLayersHudPaintable__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -130,12 +130,12 @@ CountedLayersHudPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_g
     l_l_layerInterface: 0.0
     l_l_charArray: 0.0
     l_l_index: (CountedLayersHudPaintable__uget_startIndex l_this)
-    l_jfirst_N73070: 1.0
+    l_jfirst_N73085: 1.0
     forever [
-        if (not (l_jfirst_N73070 <> 0.0)) [
+        if (not (l_jfirst_N73085 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N73070: 0.0
+        l_jfirst_N73085: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -157,7 +157,7 @@ CountedLayersHudPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_g
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_paint_1__hO l_l_layerInterface l_l_graphics)
+            (jm_paint_1__hO__xGraphics l_l_layerInterface l_l_graphics)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -165,7 +165,7 @@ CountedLayersHudPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_g
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_paint_1__hO l_l_countedLayerInterfaceFactory l_l_graphics)
+            (jm_paint_1__hO__xGraphics l_l_countedLayerInterfaceFactory l_l_graphics)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -173,7 +173,7 @@ CountedLayersHudPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_g
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_drawChars_6__hAIIIII l_l_graphics l_l_charArray 0.0 (jr_alen l_l_charArray) (ji (l_l_widthEdge - (jm_getXOffset_0 l_l_countedLayerInterfaceFactory))) l_l_y 0.0)
+            (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int l_l_graphics l_l_charArray 0.0 (jr_alen l_l_charArray) (ji (l_l_widthEdge - (jm_getXOffset_0 l_l_countedLayerInterfaceFactory))) l_l_y 0.0)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -196,7 +196,7 @@ CountedLayersHudPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_g
     return 0.0
     0.0
 ]
-CountedLayersHudPaintable__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0

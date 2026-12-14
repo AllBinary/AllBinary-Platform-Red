@@ -47,7 +47,7 @@ NullCommandListener__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-NullCommandListener__m_commandAction_2__pOO: func [l_this l_p_c l_p_d /local l_l_c l_l_d] [
+NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_c l_p_d /local l_l_c l_l_d] [
     l_l_c: 0.0 l_l_d: 0.0
     l_l_c: l_p_c
     l_l_d: l_p_d

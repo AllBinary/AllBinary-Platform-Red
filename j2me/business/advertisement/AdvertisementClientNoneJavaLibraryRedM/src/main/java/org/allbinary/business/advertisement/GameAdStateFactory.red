@@ -67,7 +67,7 @@ GameAdStateFactory__m_getCurrentInstance_0: func [l_this] [
     return 0.0
     0.0
 ]
-GameAdStateFactory__m_getInstanceForApp_1__pO: func [l_this l_p_softwareInformation /local l_l_softwareInformation] [
+GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation: func [l_this l_p_softwareInformation /local l_l_softwareInformation] [
     l_l_softwareInformation: 0.0
     l_l_softwareInformation: l_p_softwareInformation
     (GameAdStateFactory__uset_gameAdState l_this (jr_aget (GameAdStateFactory__uget_gameAdStateArray l_this) 0.0))

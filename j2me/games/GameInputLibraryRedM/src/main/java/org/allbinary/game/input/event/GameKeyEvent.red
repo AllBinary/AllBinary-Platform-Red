@@ -94,10 +94,10 @@ GameKeyEvent__new_6: func [l_p_anyType l_p_sourceId l_p_originalKey l_p_gameActi
     return l_this
     0.0
 ]
-GameKeyEvent__m_init_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+GameKeyEvent__m_init_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
-    (jm_setSource_1__hO l_this l_l_anyType)
+    (jm_setSource_1__hO__xAny l_this l_l_anyType)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

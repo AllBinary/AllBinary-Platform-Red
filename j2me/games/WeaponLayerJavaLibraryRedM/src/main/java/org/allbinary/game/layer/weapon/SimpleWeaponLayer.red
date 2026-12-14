@@ -50,7 +50,7 @@ SimpleWeaponLayer__init_8: func [l_this l_p_name l_p_remoteInfo l_p_multiPlayerT
         return 0.0
     ]
     (SimpleWeaponLayer__initFields l_this)
-    (jm_setCollidableInferface_1__hO l_this (CollidableWeaponBehavior__new_1 1.0))
+    (jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior l_this (CollidableWeaponBehavior__new_1 1.0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

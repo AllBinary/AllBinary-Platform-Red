@@ -73,24 +73,24 @@ DestroyEventCircularStaticPool__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-DestroyEventCircularStaticPool__m_init_1__pO: func [l_this l_p_combatGameCanvas /local l_l_combatGameCanvas] [
+DestroyEventCircularStaticPool__m_init_1__pO__xAllBinaryGameCanvas: func [l_this l_p_combatGameCanvas /local l_l_combatGameCanvas] [
     l_l_combatGameCanvas: 0.0
     l_l_combatGameCanvas: l_p_combatGameCanvas
-    (jm_initAllBinaryEventCircularPool_1__hO (DestroyEventCircularStaticPool__uget_EVENT_POOL l_this) (DestroyEventFactory__new_1 l_l_combatGameCanvas))
+    (jm_initAllBinaryEventCircularPool_1__hO__xDestroyEventFactory (DestroyEventCircularStaticPool__uget_EVENT_POOL l_this) (DestroyEventFactory__new_1 l_l_combatGameCanvas))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO: func [l_this l_p_layerInterface /local l_l_layerInterface l_l_destroyedEvent] [
+DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO__xAllBinaryLayer: func [l_this l_p_layerInterface /local l_l_layerInterface l_l_destroyedEvent] [
     l_l_layerInterface: 0.0 l_l_destroyedEvent: 0.0
     l_l_layerInterface: l_p_layerInterface
     l_l_destroyedEvent: (jm_getNextInstance_0 (DestroyEventCircularStaticPool__uget_EVENT_POOL l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setLayerInterfaceForCircularStaticPool_1__hO l_l_destroyedEvent l_l_layerInterface)
+    (jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer l_l_destroyedEvent l_l_layerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

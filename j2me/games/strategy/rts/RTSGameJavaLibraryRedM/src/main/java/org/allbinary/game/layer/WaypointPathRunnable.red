@@ -75,7 +75,7 @@ WaypointPathRunnable__m_run_0: func [l_this /local l_l_waypointBehavior l_l_geog
                 break
             ]
         ]
-        (jm_setWaypointPathsList_1__hU l_l_waypointBehavior (jm_getPathsListRunnable_1__hO (jm_getWaypoint_0 (jm_getWaypointBehavior_0 (WaypointPathRunnable__uget_targetPathFindingLayer l_this))) l_l_geographicMapCellPosition))
+        (jm_setWaypointPathsList_1__hU l_l_waypointBehavior (jm_getPathsListRunnable_1__hO__xGeographicMapCellPosition (jm_getWaypoint_0 (jm_getWaypointBehavior_0 (WaypointPathRunnable__uget_targetPathFindingLayer l_this))) l_l_geographicMapCellPosition))
         if (not (jexc == 0.0)) [
             break
         ]

@@ -119,7 +119,7 @@ MotionGestureRecognizer__new_1: func [l_p_id /local l_this] [
     return l_this
     0.0
 ]
-MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII: func [l_this l_p_current l_p_deviceId l_p_button /local l_l_current l_l_deviceId l_l_button l_l_event] [
+MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int: func [l_this l_p_current l_p_deviceId l_p_button /local l_l_current l_l_deviceId l_l_button l_l_event] [
     l_l_current: 0.0 l_l_deviceId: 0.0 l_l_button: 0.0 l_l_event: 0.0
     l_l_current: l_p_current
     l_l_deviceId: l_p_deviceId
@@ -134,11 +134,11 @@ MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII: func [l_this l_p_c
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setCurrentPoint_1__hO l_l_event l_l_current)
+    (jm_setCurrentPoint_1__hO__xGPoint l_l_event l_l_current)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_fireEvent_1__hO (MotionGestureRecognizer__uget_motionGesturesHandler l_this) l_l_event)
+    (jm_fireEvent_1__hO__xMotionGestureEvent (MotionGestureRecognizer__uget_motionGesturesHandler l_this) l_l_event)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -146,7 +146,7 @@ MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII: func [l_this l_p_c
     return 0.0
     0.0
 ]
-MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII: func [l_this l_p_current l_p_deviceId l_p_button /local l_l_current l_l_deviceId l_l_button l_l_event] [
+MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int: func [l_this l_p_current l_p_deviceId l_p_button /local l_l_current l_l_deviceId l_l_button l_l_event] [
     l_l_current: 0.0 l_l_deviceId: 0.0 l_l_button: 0.0 l_l_event: 0.0
     l_l_current: l_p_current
     l_l_deviceId: l_p_deviceId
@@ -159,11 +159,11 @@ MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII: func [l_this l_p_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setCurrentPoint_1__hO l_l_event l_l_current)
+    (jm_setCurrentPoint_1__hO__xGPoint l_l_event l_l_current)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_fireEvent_1__hO (MotionGestureRecognizer__uget_motionGesturesHandler l_this) l_l_event)
+    (jm_fireEvent_1__hO__xMotionGestureEvent (MotionGestureRecognizer__uget_motionGesturesHandler l_this) l_l_event)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -171,7 +171,7 @@ MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII: func [l_this l_p_
     return 0.0
     0.0
 ]
-MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII: func [l_this l_p_current l_p_deviceId l_p_buttonMask /local l_l_current l_l_deviceId l_l_buttonMask l_l_minimumMotionGesture l_l_gradient l_l_absGradient l_l_conf l_l_touchMotionGestureFactory l_l_newMotionGesture l_l_diagonalToleranceHigher l_l_diagonalToleranceLower l_l_event] [
+MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int: func [l_this l_p_current l_p_deviceId l_p_buttonMask /local l_l_current l_l_deviceId l_l_buttonMask l_l_minimumMotionGesture l_l_gradient l_l_absGradient l_l_conf l_l_touchMotionGestureFactory l_l_newMotionGesture l_l_diagonalToleranceHigher l_l_diagonalToleranceLower l_l_event] [
     l_l_current: 0.0 l_l_deviceId: 0.0 l_l_buttonMask: 0.0 l_l_minimumMotionGesture: 0.0 l_l_gradient: 0.0 l_l_absGradient: 0.0 l_l_conf: 0.0 l_l_touchMotionGestureFactory: 0.0 l_l_newMotionGesture: 0.0 l_l_diagonalToleranceHigher: 0.0 l_l_diagonalToleranceLower: 0.0 l_l_event: 0.0
     l_l_current: l_p_current
     l_l_deviceId: l_p_deviceId
@@ -185,7 +185,7 @@ MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII: func [l_this l_p_c
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setP2_1__hO (MotionGestureRecognizer__uget_line l_this) l_l_current)
+    (jm_setP2_1__hO__xGPoint (MotionGestureRecognizer__uget_line l_this) l_l_current)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -257,7 +257,7 @@ MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII: func [l_this l_p_c
     ]
     (MotionGestureRecognizer__uset_previous l_this l_l_current)
     (MotionGestureRecognizer__uset_intermediate l_this l_l_current)
-    l_l_event: (jm_getInstance_1__hO (MotionGestureRecognizer__uget_motionEventCircularPool l_this) l_l_newMotionGesture)
+    l_l_event: (jm_getInstance_1__hO__xMotionGestureInput (MotionGestureRecognizer__uget_motionEventCircularPool l_this) l_l_newMotionGesture)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -265,11 +265,11 @@ MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII: func [l_this l_p_c
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setCurrentPoint_1__hO l_l_event l_l_current)
+    (jm_setCurrentPoint_1__hO__xGPoint l_l_event l_l_current)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_fireEvent_1__hO (MotionGestureRecognizer__uget_motionGesturesHandler l_this) l_l_event)
+    (jm_fireEvent_1__hO__xMotionGestureEvent (MotionGestureRecognizer__uget_motionGesturesHandler l_this) l_l_event)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -277,7 +277,7 @@ MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII: func [l_this l_p_c
     return 0.0
     0.0
 ]
-MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII: func [l_this l_p_current l_p_deviceId l_p_button /local l_l_current l_l_deviceId l_l_button l_l_event] [
+MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int: func [l_this l_p_current l_p_deviceId l_p_button /local l_l_current l_l_deviceId l_l_button l_l_event] [
     l_l_current: 0.0 l_l_deviceId: 0.0 l_l_button: 0.0 l_l_event: 0.0
     l_l_current: l_p_current
     l_l_deviceId: l_p_deviceId
@@ -290,11 +290,11 @@ MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII: func [l_this l_p_cur
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setCurrentPoint_1__hO l_l_event l_l_current)
+    (jm_setCurrentPoint_1__hO__xGPoint l_l_event l_l_current)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_fireEvent_1__hO (MotionGestureRecognizer__uget_movedMotionGesturesHandler l_this) l_l_event)
+    (jm_fireEvent_1__hO__xMotionGestureEvent (MotionGestureRecognizer__uget_movedMotionGesturesHandler l_this) l_l_event)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -302,7 +302,7 @@ MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII: func [l_this l_p_cur
     return 0.0
     0.0
 ]
-MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII: func [l_this l_p_current l_p_deviceId l_p_button /local l_l_current l_l_deviceId l_l_button l_l_touchMotionGestureFactory l_l_newMotionGesture l_l_event] [
+MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int: func [l_this l_p_current l_p_deviceId l_p_button /local l_l_current l_l_deviceId l_l_button l_l_touchMotionGestureFactory l_l_newMotionGesture l_l_event] [
     l_l_current: 0.0 l_l_deviceId: 0.0 l_l_button: 0.0 l_l_touchMotionGestureFactory: 0.0 l_l_newMotionGesture: 0.0 l_l_event: 0.0
     l_l_current: l_p_current
     l_l_deviceId: l_p_deviceId
@@ -319,7 +319,7 @@ MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII: func [l_this l_p_
             l_l_newMotionGesture: (jgetf_SCROLL_DOWN l_l_touchMotionGestureFactory)
         ]
     ]
-    l_l_event: (jm_getInstance_1__hO (MotionGestureRecognizer__uget_motionEventCircularPool l_this) l_l_newMotionGesture)
+    l_l_event: (jm_getInstance_1__hO__xMotionGestureInput (MotionGestureRecognizer__uget_motionEventCircularPool l_this) l_l_newMotionGesture)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -327,11 +327,11 @@ MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII: func [l_this l_p_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setCurrentPoint_1__hO l_l_event l_l_current)
+    (jm_setCurrentPoint_1__hO__xGPoint l_l_event l_l_current)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_fireEvent_1__hO (MotionGestureRecognizer__uget_scrolledMotionGesturesHandler l_this) l_l_event)
+    (jm_fireEvent_1__hO__xMotionGestureEvent (MotionGestureRecognizer__uget_scrolledMotionGesturesHandler l_this) l_l_event)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

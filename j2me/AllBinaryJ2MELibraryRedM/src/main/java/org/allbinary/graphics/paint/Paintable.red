@@ -48,19 +48,19 @@ Paintable__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-Paintable__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+Paintable__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
     return 0.0
     0.0
 ]
-Paintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+Paintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0
     0.0
 ]
-Paintable__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+Paintable__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0

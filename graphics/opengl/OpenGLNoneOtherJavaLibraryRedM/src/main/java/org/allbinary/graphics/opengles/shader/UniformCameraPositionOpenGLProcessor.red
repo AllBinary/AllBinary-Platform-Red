@@ -52,7 +52,7 @@ UniformCameraPositionOpenGLProcessor__new_2: func [l_p_shaderComposite l_p_handl
     return l_this
     0.0
 ]
-UniformCameraPositionOpenGLProcessor__m_process_2__pOO: func [l_this l_p_gl l_p_anyType /local l_l_gl l_l_anyType] [
+UniformCameraPositionOpenGLProcessor__m_process_2__pOO__xGL10_Any: func [l_this l_p_gl l_p_anyType /local l_l_gl l_l_anyType] [
     l_l_gl: 0.0 l_l_anyType: 0.0
     l_l_gl: l_p_gl
     l_l_anyType: l_p_anyType

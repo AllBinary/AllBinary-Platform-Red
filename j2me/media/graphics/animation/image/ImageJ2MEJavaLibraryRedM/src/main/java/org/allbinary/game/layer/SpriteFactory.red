@@ -72,7 +72,7 @@ SpriteFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-SpriteFactory__m_createSprite_3__pOII: func [l_this l_p_image l_p_frameWidth l_p_frameHeight /local l_l_image l_l_frameWidth l_l_frameHeight] [
+SpriteFactory__m_createSprite_3__pOII__xImage_int_int: func [l_this l_p_image l_p_frameWidth l_p_frameHeight /local l_l_image l_l_frameWidth l_l_frameHeight] [
     l_l_image: 0.0 l_l_frameWidth: 0.0 l_l_frameHeight: 0.0
     l_l_image: l_p_image
     l_l_frameWidth: l_p_frameWidth

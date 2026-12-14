@@ -80,7 +80,7 @@ RTSLayerUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-RTSLayerUtil__m_createWeaponProperties_3__pOII: func [l_this l_p_weaponProperties l_p_currentLevel l_p_lastLevel /local l_l_weaponProperties l_l_currentLevel l_l_lastLevel l_l_reloadTime l_l_newWeaponProperties] [
+RTSLayerUtil__m_createWeaponProperties_3__pOII__xWeaponProperties_int_int: func [l_this l_p_weaponProperties l_p_currentLevel l_p_lastLevel /local l_l_weaponProperties l_l_currentLevel l_l_lastLevel l_l_reloadTime l_l_newWeaponProperties] [
     l_l_weaponProperties: 0.0 l_l_currentLevel: 0.0 l_l_lastLevel: 0.0 l_l_reloadTime: 0.0 l_l_newWeaponProperties: 0.0
     l_l_weaponProperties: l_p_weaponProperties
     l_l_currentLevel: l_p_currentLevel
@@ -104,8 +104,8 @@ RTSLayerUtil__m_createWeaponProperties_3__pOII: func [l_this l_p_weaponPropertie
     return 0.0
     0.0
 ]
-RTSLayerUtil__m_downgrade_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer l_l_partInterfaceArray l_l_size l_l_partInterface l_l_index l_jfirst_N80758] [
-    l_l_rtsLayer: 0.0 l_l_partInterfaceArray: 0.0 l_l_size: 0.0 l_l_partInterface: 0.0 l_l_index: 0.0 l_jfirst_N80758: 0.0
+RTSLayerUtil__m_downgrade_1__pO__xRTSLayer: func [l_this l_p_rtsLayer /local l_l_rtsLayer l_l_partInterfaceArray l_l_size l_l_partInterface l_l_index l_jfirst_N80816] [
+    l_l_rtsLayer: 0.0 l_l_partInterfaceArray: 0.0 l_l_size: 0.0 l_l_partInterface: 0.0 l_l_index: 0.0 l_jfirst_N80816: 0.0
     l_l_rtsLayer: l_p_rtsLayer
     (jm_setLevel_1__hI l_l_rtsLayer (ji ((jm_getLevel_0 l_l_rtsLayer) - 1.0)))
     if (not (jexc == 0.0)) [
@@ -118,9 +118,9 @@ RTSLayerUtil__m_downgrade_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer l
     l_l_size: (jr_alen l_l_partInterfaceArray)
     l_l_partInterface: 0.0
     l_l_index: l_l_size
-    l_jfirst_N80758: 1.0
+    l_jfirst_N80816: 1.0
     forever [
-        l_jfirst_N80758: 0.0
+        l_jfirst_N80816: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -128,7 +128,7 @@ RTSLayerUtil__m_downgrade_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer l
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_setWeaponProperties_1__hO l_l_partInterface (jm_createWeaponProperties_3__hUII l_this (jm_getWeaponProperties_0 l_l_partInterface) (jm_getLevel_0 l_l_rtsLayer) (ji ((jm_getLevel_0 l_l_rtsLayer) + 1.0))))
+        (jm_setWeaponProperties_1__hO l_l_partInterface (jm_createWeaponProperties_3__hUII__xWeaponProperties_int_int l_this (jm_getWeaponProperties_0 l_l_partInterface) (jm_getLevel_0 l_l_rtsLayer) (ji ((jm_getLevel_0 l_l_rtsLayer) + 1.0))))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -143,8 +143,8 @@ RTSLayerUtil__m_downgrade_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer l
     return 0.0
     0.0
 ]
-RTSLayerUtil__m_upgrade_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer l_l_partInterfaceArray l_l_size l_l_partInterface l_l_index l_jfirst_N81212] [
-    l_l_rtsLayer: 0.0 l_l_partInterfaceArray: 0.0 l_l_size: 0.0 l_l_partInterface: 0.0 l_l_index: 0.0 l_jfirst_N81212: 0.0
+RTSLayerUtil__m_upgrade_1__pO__xRTSLayer: func [l_this l_p_rtsLayer /local l_l_rtsLayer l_l_partInterfaceArray l_l_size l_l_partInterface l_l_index l_jfirst_N81270] [
+    l_l_rtsLayer: 0.0 l_l_partInterfaceArray: 0.0 l_l_size: 0.0 l_l_partInterface: 0.0 l_l_index: 0.0 l_jfirst_N81270: 0.0
     l_l_rtsLayer: l_p_rtsLayer
     (jm_setLevel_1__hI l_l_rtsLayer (ji ((jm_getLevel_0 l_l_rtsLayer) + 1.0)))
     if (not (jexc == 0.0)) [
@@ -157,9 +157,9 @@ RTSLayerUtil__m_upgrade_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer l_l
     l_l_size: (jr_alen l_l_partInterfaceArray)
     l_l_partInterface: 0.0
     l_l_index: l_l_size
-    l_jfirst_N81212: 1.0
+    l_jfirst_N81270: 1.0
     forever [
-        l_jfirst_N81212: 0.0
+        l_jfirst_N81270: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -167,7 +167,7 @@ RTSLayerUtil__m_upgrade_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer l_l
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_setWeaponProperties_1__hO l_l_partInterface (jm_createWeaponProperties_3__hUII l_this (jm_getWeaponProperties_0 l_l_partInterface) (jm_getLevel_0 l_l_rtsLayer) (ji ((jm_getLevel_0 l_l_rtsLayer) - 1.0))))
+        (jm_setWeaponProperties_1__hO l_l_partInterface (jm_createWeaponProperties_3__hUII__xWeaponProperties_int_int l_this (jm_getWeaponProperties_0 l_l_partInterface) (jm_getLevel_0 l_l_rtsLayer) (ji ((jm_getLevel_0 l_l_rtsLayer) - 1.0))))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -189,7 +189,7 @@ RTSLayerUtil__m_getCostExponential_1__pL: func [l_this l_p_cost /local l_l_cost]
     return 0.0
     0.0
 ]
-RTSLayerUtil__m_getWeaponPropertiesCost_1__pO: func [l_this l_p_weaponProperties /local l_l_weaponProperties l_l_cost] [
+RTSLayerUtil__m_getWeaponPropertiesCost_1__pO__xWeaponProperties: func [l_this l_p_weaponProperties /local l_l_weaponProperties l_l_cost] [
     l_l_weaponProperties: 0.0 l_l_cost: 0.0
     l_l_weaponProperties: l_p_weaponProperties
     l_l_cost: (jladd (ji ((jm_getDamage_0 l_l_weaponProperties) + (jm_getRange_0 l_l_weaponProperties))) (jlshr (jldiv (RTSLayerUtil__uget_MAX_RELOAD_TIME l_this) (jm_getReloadTime_0 l_l_weaponProperties)) 1.0))
@@ -204,8 +204,8 @@ RTSLayerUtil__m_getWeaponPropertiesCost_1__pO: func [l_this l_p_weaponProperties
     return 0.0
     0.0
 ]
-RTSLayerUtil__m_getCost_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer l_l_total l_l_partInterfaceArray l_l_size l_l_partInterface l_l_weaponProperties l_l_index l_jfirst_N82102] [
-    l_l_rtsLayer: 0.0 l_l_total: 0.0 l_l_partInterfaceArray: 0.0 l_l_size: 0.0 l_l_partInterface: 0.0 l_l_weaponProperties: 0.0 l_l_index: 0.0 l_jfirst_N82102: 0.0
+RTSLayerUtil__m_getCost_1__pO__xRTSLayer: func [l_this l_p_rtsLayer /local l_l_rtsLayer l_l_total l_l_partInterfaceArray l_l_size l_l_partInterface l_l_weaponProperties l_l_index l_jfirst_N82160] [
+    l_l_rtsLayer: 0.0 l_l_total: 0.0 l_l_partInterfaceArray: 0.0 l_l_size: 0.0 l_l_partInterface: 0.0 l_l_weaponProperties: 0.0 l_l_index: 0.0 l_jfirst_N82160: 0.0
     l_l_rtsLayer: l_p_rtsLayer
     l_l_total: 0.0
     l_l_partInterfaceArray: (jm_getPartInterfaceArray_0 l_l_rtsLayer)
@@ -216,12 +216,12 @@ RTSLayerUtil__m_getCost_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer l_l
     l_l_partInterface: 0.0
     l_l_weaponProperties: 0.0
     l_l_index: (ji (l_l_size - 1.0))
-    l_jfirst_N82102: 1.0
+    l_jfirst_N82160: 1.0
     forever [
-        if (not (l_jfirst_N82102 <> 0.0)) [
+        if (not (l_jfirst_N82160 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N82102: 0.0
+        l_jfirst_N82160: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -233,7 +233,7 @@ RTSLayerUtil__m_getCost_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer l_l
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_total: (ji (l_l_total + (jm_getWeaponPropertiesCost_1__hO l_this l_l_weaponProperties)))
+        l_l_total: (ji (l_l_total + (jm_getWeaponPropertiesCost_1__hO__xWeaponProperties l_this l_l_weaponProperties)))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -245,8 +245,8 @@ RTSLayerUtil__m_getCost_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer l_l
     return 0.0
     0.0
 ]
-RTSLayerUtil__m_getDowngradeCost_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer l_l_partInterfaceArray l_l_size l_l_downgradeCost l_l_partInterface l_l_weaponProperties l_l_downgradeWeaponCost l_l_currentWeaponCost l_l_index l_jfirst_N82592] [
-    l_l_rtsLayer: 0.0 l_l_partInterfaceArray: 0.0 l_l_size: 0.0 l_l_downgradeCost: 0.0 l_l_partInterface: 0.0 l_l_weaponProperties: 0.0 l_l_downgradeWeaponCost: 0.0 l_l_currentWeaponCost: 0.0 l_l_index: 0.0 l_jfirst_N82592: 0.0
+RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer: func [l_this l_p_rtsLayer /local l_l_rtsLayer l_l_partInterfaceArray l_l_size l_l_downgradeCost l_l_partInterface l_l_weaponProperties l_l_downgradeWeaponCost l_l_currentWeaponCost l_l_index l_jfirst_N82650] [
+    l_l_rtsLayer: 0.0 l_l_partInterfaceArray: 0.0 l_l_size: 0.0 l_l_downgradeCost: 0.0 l_l_partInterface: 0.0 l_l_weaponProperties: 0.0 l_l_downgradeWeaponCost: 0.0 l_l_currentWeaponCost: 0.0 l_l_index: 0.0 l_jfirst_N82650: 0.0
     l_l_rtsLayer: l_p_rtsLayer
     l_l_partInterfaceArray: (jm_getPartInterfaceArray_0 l_l_rtsLayer)
     if (not (jexc == 0.0)) [
@@ -259,12 +259,12 @@ RTSLayerUtil__m_getDowngradeCost_1__pO: func [l_this l_p_rtsLayer /local l_l_rts
     l_l_downgradeWeaponCost: 0.0
     l_l_currentWeaponCost: 0.0
     l_l_index: (ji (l_l_size - 1.0))
-    l_jfirst_N82592: 1.0
+    l_jfirst_N82650: 1.0
     forever [
-        if (not (l_jfirst_N82592 <> 0.0)) [
+        if (not (l_jfirst_N82650 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N82592: 0.0
+        l_jfirst_N82650: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -276,11 +276,11 @@ RTSLayerUtil__m_getDowngradeCost_1__pO: func [l_this l_p_rtsLayer /local l_l_rts
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_downgradeWeaponCost: (jm_getWeaponPropertiesCost_1__hO l_this (jm_createWeaponProperties_3__hOII l_this l_l_weaponProperties (ji ((jm_getLevel_0 l_l_rtsLayer) - 1.0)) (jm_getLevel_0 l_l_rtsLayer)))
+        l_l_downgradeWeaponCost: (jm_getWeaponPropertiesCost_1__hO l_this (jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int l_this l_l_weaponProperties (ji ((jm_getLevel_0 l_l_rtsLayer) - 1.0)) (jm_getLevel_0 l_l_rtsLayer)))
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_currentWeaponCost: (jm_getWeaponPropertiesCost_1__hO l_this l_l_weaponProperties)
+        l_l_currentWeaponCost: (jm_getWeaponPropertiesCost_1__hO__xWeaponProperties l_this l_l_weaponProperties)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -298,8 +298,8 @@ RTSLayerUtil__m_getDowngradeCost_1__pO: func [l_this l_p_rtsLayer /local l_l_rts
     return 0.0
     0.0
 ]
-RTSLayerUtil__m_getUpgradeCost_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer l_l_upgradeCost l_l_partInterfaceArray l_l_size l_l_partInterface l_l_weaponProperties l_l_upgradedWeaponCost l_l_currentWeaponCost l_l_index l_jfirst_N83355] [
-    l_l_rtsLayer: 0.0 l_l_upgradeCost: 0.0 l_l_partInterfaceArray: 0.0 l_l_size: 0.0 l_l_partInterface: 0.0 l_l_weaponProperties: 0.0 l_l_upgradedWeaponCost: 0.0 l_l_currentWeaponCost: 0.0 l_l_index: 0.0 l_jfirst_N83355: 0.0
+RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer: func [l_this l_p_rtsLayer /local l_l_rtsLayer l_l_upgradeCost l_l_partInterfaceArray l_l_size l_l_partInterface l_l_weaponProperties l_l_upgradedWeaponCost l_l_currentWeaponCost l_l_index l_jfirst_N83413] [
+    l_l_rtsLayer: 0.0 l_l_upgradeCost: 0.0 l_l_partInterfaceArray: 0.0 l_l_size: 0.0 l_l_partInterface: 0.0 l_l_weaponProperties: 0.0 l_l_upgradedWeaponCost: 0.0 l_l_currentWeaponCost: 0.0 l_l_index: 0.0 l_jfirst_N83413: 0.0
     l_l_rtsLayer: l_p_rtsLayer
     l_l_upgradeCost: 0.0
     l_l_partInterfaceArray: (jm_getPartInterfaceArray_0 l_l_rtsLayer)
@@ -312,12 +312,12 @@ RTSLayerUtil__m_getUpgradeCost_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLa
     l_l_upgradedWeaponCost: 0.0
     l_l_currentWeaponCost: 0.0
     l_l_index: (ji (l_l_size - 1.0))
-    l_jfirst_N83355: 1.0
+    l_jfirst_N83413: 1.0
     forever [
-        if (not (l_jfirst_N83355 <> 0.0)) [
+        if (not (l_jfirst_N83413 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N83355: 0.0
+        l_jfirst_N83413: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -329,11 +329,11 @@ RTSLayerUtil__m_getUpgradeCost_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLa
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_upgradedWeaponCost: (jm_getWeaponPropertiesCost_1__hO l_this (jm_createWeaponProperties_3__hOII l_this l_l_weaponProperties (ji ((jm_getLevel_0 l_l_rtsLayer) + 1.0)) (jm_getLevel_0 l_l_rtsLayer)))
+        l_l_upgradedWeaponCost: (jm_getWeaponPropertiesCost_1__hO l_this (jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int l_this l_l_weaponProperties (ji ((jm_getLevel_0 l_l_rtsLayer) + 1.0)) (jm_getLevel_0 l_l_rtsLayer)))
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_currentWeaponCost: (jm_getWeaponPropertiesCost_1__hO l_this l_l_weaponProperties)
+        l_l_currentWeaponCost: (jm_getWeaponPropertiesCost_1__hO__xWeaponProperties l_this l_l_weaponProperties)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -350,17 +350,17 @@ RTSLayerUtil__m_getUpgradeCost_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLa
     return 0.0
     0.0
 ]
-RTSLayerUtil__m_destroyAndClear_1__pO: func [l_this l_p_list /local l_l_list l_l_rtsLayer l_l_index l_jfirst_N83874] [
-    l_l_list: 0.0 l_l_rtsLayer: 0.0 l_l_index: 0.0 l_jfirst_N83874: 0.0
+RTSLayerUtil__m_destroyAndClear_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list l_l_rtsLayer l_l_index l_jfirst_N83932] [
+    l_l_list: 0.0 l_l_rtsLayer: 0.0 l_l_index: 0.0 l_jfirst_N83932: 0.0
     l_l_list: l_p_list
     l_l_rtsLayer: 0.0
     l_l_index: (ji ((jm_size_0 l_l_list) - 1.0))
-    l_jfirst_N83874: 1.0
+    l_jfirst_N83932: 1.0
     forever [
-        if (not (l_jfirst_N83874 <> 0.0)) [
+        if (not (l_jfirst_N83932 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N83874: 0.0
+        l_jfirst_N83932: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -383,7 +383,7 @@ RTSLayerUtil__m_destroyAndClear_1__pO: func [l_this l_p_list /local l_l_list l_l
     return 0.0
     0.0
 ]
-RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO: func [l_this l_p_baseRaceTrackGeographicMap /local l_l_baseRaceTrackGeographicMap l_l_hashtable l_l_layerManager] [
+RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap: func [l_this l_p_baseRaceTrackGeographicMap /local l_l_baseRaceTrackGeographicMap l_l_hashtable l_l_layerManager] [
     l_l_baseRaceTrackGeographicMap: 0.0 l_l_hashtable: 0.0 l_l_layerManager: 0.0
     l_l_baseRaceTrackGeographicMap: l_p_baseRaceTrackGeographicMap
     l_l_hashtable: (jm_createHashtable_0 (StdUtil__s_getInstance_0))
@@ -394,7 +394,7 @@ RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO: func [l_this l_p_baseRaceTrac
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setGeographicMapInterface_1__hA l_l_layerManager (jr_arrayOfL (reduce [l_l_baseRaceTrackGeographicMap])))
+    (jm_setGeographicMapInterface_1__hA__xBasicGeographicMapA l_l_layerManager (jr_arrayOfL (reduce [l_l_baseRaceTrackGeographicMap])))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

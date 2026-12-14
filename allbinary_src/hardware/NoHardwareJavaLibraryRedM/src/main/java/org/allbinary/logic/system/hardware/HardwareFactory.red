@@ -73,7 +73,7 @@ HardwareFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-HardwareFactory__m_getInstance_1__pO: func [l_this l_p_os /local l_l_os l_l_e] [
+HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface: func [l_this l_p_os /local l_l_os l_l_e] [
     l_l_os: 0.0 l_l_e: 0.0
     l_l_os: l_p_os
     forever [

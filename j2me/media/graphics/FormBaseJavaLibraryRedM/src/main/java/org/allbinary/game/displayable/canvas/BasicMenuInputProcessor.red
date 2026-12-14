@@ -63,23 +63,23 @@ BasicMenuInputProcessor__new_3: func [l_p_gameKeyEventList l_p_playerInputId l_p
     return l_this
     0.0
 ]
-BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO: func [l_this l_p_motionGestureEvent /local l_l_motionGestureEvent] [
+BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent: func [l_this l_p_motionGestureEvent /local l_l_motionGestureEvent] [
     l_l_motionGestureEvent: 0.0
     l_l_motionGestureEvent: l_p_motionGestureEvent
-    (jm_add_1__hO (BasicMenuInputProcessor__uget_motionGestureEventList l_this) l_l_motionGestureEvent)
+    (jm_add_1__hO__xMotionGestureEvent (BasicMenuInputProcessor__uget_motionGestureEventList l_this) l_l_motionGestureEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO: func [l_this l_p_motionGestureEvent /local l_l_motionGestureEvent] [
+BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent: func [l_this l_p_motionGestureEvent /local l_l_motionGestureEvent] [
     l_l_motionGestureEvent: 0.0
     l_l_motionGestureEvent: l_p_motionGestureEvent
     return 0.0
     0.0
 ]
-BasicMenuInputProcessor__m_setCanvas_1__pO: func [l_this l_p_canvas /local l_l_canvas] [
+BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas: func [l_this l_p_canvas /local l_l_canvas] [
     l_l_canvas: 0.0
     l_l_canvas: l_p_canvas
     (BasicMenuInputProcessor__uset_canvas l_this l_l_canvas)

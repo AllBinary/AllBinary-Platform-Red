@@ -67,7 +67,7 @@ J2SEUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-J2SEUtil__m_getHashMapAsArray_1__pO: func [l_this l_p_hashMap /local l_l_hashMap l_l_objectArray] [
+J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap: func [l_this l_p_hashMap /local l_l_hashMap l_l_objectArray] [
     l_l_hashMap: 0.0 l_l_objectArray: 0.0
     l_l_hashMap: l_p_hashMap
     l_l_objectArray: (jm_toArray_0 (jm_keySet_0 l_l_hashMap))
@@ -78,7 +78,7 @@ J2SEUtil__m_getHashMapAsArray_1__pO: func [l_this l_p_hashMap /local l_l_hashMap
     return 0.0
     0.0
 ]
-J2SEUtil__m_getMapAsArray_1__pO: func [l_this l_p_map /local l_l_map l_l_objectArray] [
+J2SEUtil__m_getMapAsArray_1__pO__xMap: func [l_this l_p_map /local l_l_map l_l_objectArray] [
     l_l_map: 0.0 l_l_objectArray: 0.0
     l_l_map: l_p_map
     l_l_objectArray: (jm_toArray_0 (jm_keySet_0 l_l_map))
@@ -89,7 +89,7 @@ J2SEUtil__m_getMapAsArray_1__pO: func [l_this l_p_map /local l_l_map l_l_objectA
     return 0.0
     0.0
 ]
-J2SEUtil__m_getSetAsArray_1__pO: func [l_this l_p_set /local l_l_set l_l_objectArray] [
+J2SEUtil__m_getSetAsArray_1__pO__xSet: func [l_this l_p_set /local l_l_set l_l_objectArray] [
     l_l_set: 0.0 l_l_objectArray: 0.0
     l_l_set: l_p_set
     l_l_objectArray: (jm_toArray_0 l_l_set)

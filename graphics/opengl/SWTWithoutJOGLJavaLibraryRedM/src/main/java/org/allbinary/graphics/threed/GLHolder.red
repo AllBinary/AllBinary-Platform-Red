@@ -54,13 +54,13 @@ GLHolder__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-GLHolder__m_runOnSurfaceCreated_1__pO: func [l_this l_p_renderer /local l_l_renderer] [
+GLHolder__m_runOnSurfaceCreated_1__pO__xAny: func [l_this l_p_renderer /local l_l_renderer] [
     l_l_renderer: 0.0
     l_l_renderer: l_p_renderer
     return 0.0
     0.0
 ]
-GLHolder__m_runOnSurfaceChanged_3__pOII: func [l_this l_p_renderer l_p_width l_p_height /local l_l_renderer l_l_width l_l_height] [
+GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int: func [l_this l_p_renderer l_p_width l_p_height /local l_l_renderer l_l_width l_l_height] [
     l_l_renderer: 0.0 l_l_width: 0.0 l_l_height: 0.0
     l_l_renderer: l_p_renderer
     l_l_width: l_p_width
@@ -68,7 +68,7 @@ GLHolder__m_runOnSurfaceChanged_3__pOII: func [l_this l_p_renderer l_p_width l_p
     return 0.0
     0.0
 ]
-GLHolder__m_run_1__pO: func [l_this l_p_renderer /local l_l_renderer] [
+GLHolder__m_run_1__pO__xAny: func [l_this l_p_renderer /local l_l_renderer] [
     l_l_renderer: 0.0
     l_l_renderer: l_p_renderer
     return 0.0

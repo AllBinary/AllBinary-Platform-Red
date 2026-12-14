@@ -48,7 +48,7 @@ RTSLayerFormFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-RTSLayerFormFactory__m_getInstance_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer] [
+RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer: func [l_this l_p_rtsLayer /local l_l_rtsLayer] [
     l_l_rtsLayer: 0.0
     l_l_rtsLayer: l_p_rtsLayer
     (jthrow (RuntimeException__new_0))

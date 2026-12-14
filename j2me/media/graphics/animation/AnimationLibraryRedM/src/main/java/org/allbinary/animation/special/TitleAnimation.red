@@ -136,7 +136,7 @@ TitleAnimation__m_isComplete_0: func [l_this /local l_l_indexedAnimationBehavior
     return 0.0
     0.0
 ]
-TitleAnimation__m_setSequence_1__pA: func [l_this l_p_sequence /local l_l_sequence] [
+TitleAnimation__m_setSequence_1__pA__xintA: func [l_this l_p_sequence /local l_l_sequence] [
     l_l_sequence: 0.0
     l_l_sequence: l_p_sequence
     return 0.0
@@ -229,7 +229,7 @@ TitleAnimation__m_previousFrame_0: func [l_this /local l_l_index l_jfirst_N71755
     return 0.0
     0.0
 ]
-TitleAnimation__m_paintFrameXY_4__pOIII: func [l_this l_p_graphics l_p_frame l_p_x l_p_y /local l_l_graphics l_l_frame l_l_x l_l_y] [
+TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int: func [l_this l_p_graphics l_p_frame l_p_x l_p_y /local l_l_graphics l_l_frame l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_frame: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_frame: l_p_frame
@@ -239,14 +239,14 @@ TitleAnimation__m_paintFrameXY_4__pOIII: func [l_this l_p_graphics l_p_frame l_p
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paintXY_3__hOII l_this l_l_graphics l_l_x l_l_y)
+    (jm_paintXY_3__hOII__xGraphics_int_int l_this l_l_graphics l_l_x l_l_y)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-TitleAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_ax l_p_ay /local l_l_graphics l_l_ax l_l_ay l_l_x l_l_deltaX l_l_deltaY l_l_index l_jfirst_N72338] [
+TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_ax l_p_ay /local l_l_graphics l_l_ax l_l_ay l_l_x l_l_deltaX l_l_deltaY l_l_index l_jfirst_N72338] [
     l_l_graphics: 0.0 l_l_ax: 0.0 l_l_ay: 0.0 l_l_x: 0.0 l_l_deltaX: 0.0 l_l_deltaY: 0.0 l_l_index: 0.0 l_jfirst_N72338: 0.0
     l_l_graphics: l_p_graphics
     l_l_ax: l_p_ax
@@ -284,7 +284,7 @@ TitleAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_ax l_p_ay /loca
                 break
             ]
         ]
-        (jm_paintXY_3__hOII (jr_aget (TitleAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_graphics l_l_deltaX l_l_deltaY)
+        (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (TitleAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_graphics l_l_deltaX l_l_deltaY)
         if (not (jexc == 0.0)) [
             break
         ]

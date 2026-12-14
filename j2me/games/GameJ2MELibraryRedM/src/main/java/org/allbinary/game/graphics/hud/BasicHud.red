@@ -93,7 +93,7 @@ BasicHud__init_4: func [l_this l_p_location l_p_direction l_p_bufferZone l_p_bas
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hO l_this l_l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor l_this l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -115,7 +115,7 @@ BasicHud__new_4: func [l_p_location l_p_direction l_p_bufferZone l_p_basicColor 
     return l_this
     0.0
 ]
-BasicHud__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_e l_l_commonStrings] [
+BasicHud__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_e l_l_commonStrings] [
     l_l_graphics: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_graphics: l_p_graphics
     forever [
@@ -223,7 +223,7 @@ BasicHud__m_getHudGraphicsPositionWH_4__pIIII: func [l_this l_p_width l_p_height
     return 0.0
     0.0
 ]
-BasicHud__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+BasicHud__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
@@ -233,7 +233,7 @@ BasicHud__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] 
     return 0.0
     0.0
 ]
-BasicHud__m_onDisplayChangeEvent_1__pO: func [l_this l_p_displayChangeEvent /local l_l_displayChangeEvent] [
+BasicHud__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent: func [l_this l_p_displayChangeEvent /local l_l_displayChangeEvent] [
     l_l_displayChangeEvent: 0.0
     l_l_displayChangeEvent: l_p_displayChangeEvent
     (BasicHud__uset_myFontProcessor l_this (BasicHud__uget_updateMyFontProcessor l_this))
@@ -301,7 +301,7 @@ BasicHud__m_setX_1__pI: func [l_this l_p_x /local l_l_x] [
     return 0.0
     0.0
 ]
-BasicHud__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+BasicHud__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
     (BasicHud__uset_basicColor l_this l_l_basicColor)
@@ -325,13 +325,13 @@ BasicHud__m_getY_0: func [l_this] [
     return 0.0
     0.0
 ]
-BasicHud__m_paintSSO_4__pOSSI: func [l_this l_p_graphics l_p_string l_p_string2 l_p_offset /local l_l_graphics l_l_string l_l_string2 l_l_offset] [
+BasicHud__m_paintSSO_4__pOSSI__xGraphics_String_String_int: func [l_this l_p_graphics l_p_string l_p_string2 l_p_offset /local l_l_graphics l_l_string l_l_string2 l_l_offset] [
     l_l_graphics: 0.0 l_l_string: 0.0 l_l_string2: 0.0 l_l_offset: 0.0
     l_l_graphics: l_p_graphics
     l_l_string: l_p_string
     l_l_string2: l_p_string2
     l_l_offset: l_p_offset
-    (jm_process_1__hO (BasicHud__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (BasicHud__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -350,14 +350,14 @@ BasicHud__m_paintSSO_4__pOSSI: func [l_this l_p_graphics l_p_string l_p_string2 
     return 0.0
     0.0
 ]
-BasicHud__m_paintSSOO_5__pOSSII: func [l_this l_p_graphics l_p_string l_p_string2 l_p_offset l_p_offset2 /local l_l_graphics l_l_string l_l_string2 l_l_offset l_l_offset2] [
+BasicHud__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int: func [l_this l_p_graphics l_p_string l_p_string2 l_p_offset l_p_offset2 /local l_l_graphics l_l_string l_l_string2 l_l_offset l_l_offset2] [
     l_l_graphics: 0.0 l_l_string: 0.0 l_l_string2: 0.0 l_l_offset: 0.0 l_l_offset2: 0.0
     l_l_graphics: l_p_graphics
     l_l_string: l_p_string
     l_l_string2: l_p_string2
     l_l_offset: l_p_offset
     l_l_offset2: l_p_offset2
-    (jm_process_1__hO (BasicHud__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (BasicHud__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -376,7 +376,7 @@ BasicHud__m_paintSSOO_5__pOSSII: func [l_this l_p_graphics l_p_string l_p_string
     return 0.0
     0.0
 ]
-BasicHud__m_paintDXY_9__pOAIIAIIII: func [l_this l_p_graphics l_p_charArray l_p_offset l_p_len l_p_charArray2 l_p_offset2 l_p_len2 l_p_xOffset l_p_xOffset2 /local l_l_graphics l_l_charArray l_l_offset l_l_len l_l_charArray2 l_l_offset2 l_l_len2 l_l_xOffset l_l_xOffset2 l_l_y] [
+BasicHud__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int: func [l_this l_p_graphics l_p_charArray l_p_offset l_p_len l_p_charArray2 l_p_offset2 l_p_len2 l_p_xOffset l_p_xOffset2 /local l_l_graphics l_l_charArray l_l_offset l_l_len l_l_charArray2 l_l_offset2 l_l_len2 l_l_xOffset l_l_xOffset2 l_l_y] [
     l_l_graphics: 0.0 l_l_charArray: 0.0 l_l_offset: 0.0 l_l_len: 0.0 l_l_charArray2: 0.0 l_l_offset2: 0.0 l_l_len2: 0.0 l_l_xOffset: 0.0 l_l_xOffset2: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_charArray: l_p_charArray
@@ -387,7 +387,7 @@ BasicHud__m_paintDXY_9__pOAIIAIIII: func [l_this l_p_graphics l_p_charArray l_p_
     l_l_len2: l_p_len2
     l_l_xOffset: l_p_xOffset
     l_l_xOffset2: l_p_xOffset2
-    (jm_process_1__hO (BasicHud__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (BasicHud__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -399,18 +399,18 @@ BasicHud__m_paintDXY_9__pOAIIAIIII: func [l_this l_p_graphics l_p_charArray l_p_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_drawChars_6__hAIIIII l_l_graphics l_l_charArray l_l_offset l_l_len (ji ((BasicHud__uget_x l_this) + l_l_xOffset)) l_l_y (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition l_this)))
+    (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int l_l_graphics l_l_charArray l_l_offset l_l_len (ji ((BasicHud__uget_x l_this) + l_l_xOffset)) l_l_y (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_drawChars_6__hAIIIII l_l_graphics l_l_charArray2 l_l_offset2 l_l_len2 (ji ((BasicHud__uget_x l_this) + l_l_xOffset2)) l_l_y (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition l_this)))
+    (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int l_l_graphics l_l_charArray2 l_l_offset2 l_l_len2 (ji ((BasicHud__uget_x l_this) + l_l_xOffset2)) l_l_y (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BasicHud__m_paintDX_8__pOAIIAIII: func [l_this l_p_graphics l_p_charArray l_p_offset l_p_len l_p_charArray2 l_p_offset2 l_p_len2 l_p_xOffset /local l_l_graphics l_l_charArray l_l_offset l_l_len l_l_charArray2 l_l_offset2 l_l_len2 l_l_xOffset l_l_y] [
+BasicHud__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int: func [l_this l_p_graphics l_p_charArray l_p_offset l_p_len l_p_charArray2 l_p_offset2 l_p_len2 l_p_xOffset /local l_l_graphics l_l_charArray l_l_offset l_l_len l_l_charArray2 l_l_offset2 l_l_len2 l_l_xOffset l_l_y] [
     l_l_graphics: 0.0 l_l_charArray: 0.0 l_l_offset: 0.0 l_l_len: 0.0 l_l_charArray2: 0.0 l_l_offset2: 0.0 l_l_len2: 0.0 l_l_xOffset: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_charArray: l_p_charArray
@@ -420,7 +420,7 @@ BasicHud__m_paintDX_8__pOAIIAIII: func [l_this l_p_graphics l_p_charArray l_p_of
     l_l_offset2: l_p_offset2
     l_l_len2: l_p_len2
     l_l_xOffset: l_p_xOffset
-    (jm_process_1__hO (BasicHud__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (BasicHud__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -432,24 +432,24 @@ BasicHud__m_paintDX_8__pOAIIAIII: func [l_this l_p_graphics l_p_charArray l_p_of
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_drawChars_6__hAIIIII l_l_graphics l_l_charArray l_l_offset l_l_len (BasicHud__uget_x l_this) l_l_y (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition l_this)))
+    (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int l_l_graphics l_l_charArray l_l_offset l_l_len (BasicHud__uget_x l_this) l_l_y (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_drawChars_6__hAIIIII l_l_graphics l_l_charArray2 l_l_offset2 l_l_len2 (ji ((BasicHud__uget_x l_this) + l_l_xOffset)) l_l_y (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition l_this)))
+    (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int l_l_graphics l_l_charArray2 l_l_offset2 l_l_len2 (ji ((BasicHud__uget_x l_this) + l_l_xOffset)) l_l_y (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BasicHud__m_paintOffsetAndLength_4__pOAII: func [l_this l_p_graphics l_p_charArray l_p_offset l_p_len /local l_l_graphics l_l_charArray l_l_offset l_l_len l_l_y] [
+BasicHud__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int: func [l_this l_p_graphics l_p_charArray l_p_offset l_p_len /local l_l_graphics l_l_charArray l_l_offset l_l_len l_l_y] [
     l_l_graphics: 0.0 l_l_charArray: 0.0 l_l_offset: 0.0 l_l_len: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_charArray: l_p_charArray
     l_l_offset: l_p_offset
     l_l_len: l_p_len
-    (jm_process_1__hO (BasicHud__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (BasicHud__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -461,18 +461,18 @@ BasicHud__m_paintOffsetAndLength_4__pOAII: func [l_this l_p_graphics l_p_charArr
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_drawChars_6__hAIIIII l_l_graphics l_l_charArray l_l_offset l_l_len (BasicHud__uget_x l_this) l_l_y (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition l_this)))
+    (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int l_l_graphics l_l_charArray l_l_offset l_l_len (BasicHud__uget_x l_this) l_l_y (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BasicHud__m_paintString_2__pOS: func [l_this l_p_graphics l_p_string /local l_l_graphics l_l_string l_l_y] [
+BasicHud__m_paintString_2__pOS__xGraphics_String: func [l_this l_p_graphics l_p_string /local l_l_graphics l_l_string l_l_y] [
     l_l_graphics: 0.0 l_l_string: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_string: l_p_string
-    (jm_process_1__hO (BasicHud__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (BasicHud__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -51,11 +51,11 @@ Special5GameInputInterfaceProcessor__new_1: func [l_p_collidableDestroyableDamag
     return l_this
     0.0
 ]
-Special5GameInputInterfaceProcessor__m_processEvent_2__pOO: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
+Special5GameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
     l_l_allbinaryLayerManager: 0.0 l_l_gameKeyEvent: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
-    (jm_special5_2__hOO (Special5GameInputInterfaceProcessor__uget_specialGameInputInterface l_this) l_l_allbinaryLayerManager l_l_gameKeyEvent)
+    (jm_special5_2__hOO__xAllBinaryLayerManager_GameKeyEvent (Special5GameInputInterfaceProcessor__uget_specialGameInputInterface l_this) l_l_allbinaryLayerManager l_l_gameKeyEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

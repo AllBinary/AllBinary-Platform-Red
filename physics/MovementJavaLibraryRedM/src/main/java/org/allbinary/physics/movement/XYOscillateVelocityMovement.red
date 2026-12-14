@@ -56,10 +56,10 @@ XYOscillateVelocityMovement__new_3: func [l_p_speedBasicDecimal l_p_oscillateMin
     return l_this
     0.0
 ]
-XYOscillateVelocityMovement__m_process_1__pO: func [l_this l_p_layer /local l_l_layer] [
+XYOscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer: func [l_this l_p_layer /local l_l_layer] [
     l_l_layer: 0.0
     l_l_layer: l_p_layer
-    (BasicConstantVelocityMovement__m_process_1__hO l_this l_l_layer)
+    (BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer l_this l_l_layer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

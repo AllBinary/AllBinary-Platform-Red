@@ -57,7 +57,7 @@ SingleSensorGameUpdateProcessor__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-SingleSensorGameUpdateProcessor__m_process_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+SingleSensorGameUpdateProcessor__m_process_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
     (jm_setNoSensors_0 l_this)
@@ -67,7 +67,7 @@ SingleSensorGameUpdateProcessor__m_process_1__pO: func [l_this l_p_anyType /loca
     return 0.0
     0.0
 ]
-SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
     return 0.0

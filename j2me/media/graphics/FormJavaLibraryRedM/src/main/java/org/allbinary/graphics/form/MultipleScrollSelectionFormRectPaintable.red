@@ -53,10 +53,10 @@ MultipleScrollSelectionFormRectPaintable__new_1: func [l_p_multipleScrollSelecti
     return l_this
     0.0
 ]
-MultipleScrollSelectionFormRectPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+MultipleScrollSelectionFormRectPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_fillRect_1__hO (MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm l_this) l_l_graphics)
+    (jm_fillRect_1__hO__xGraphics (MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

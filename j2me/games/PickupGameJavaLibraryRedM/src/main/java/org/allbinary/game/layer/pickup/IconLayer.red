@@ -68,7 +68,7 @@ IconLayer__new_3: func [l_p_animationInterface l_p_width l_p_height /local l_thi
     return l_this
     0.0
 ]
-IconLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+IconLayer__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     (jm_paintXY_3__hOUU (IconLayer__uget_animationInterface l_this) l_l_graphics (IconLayer__uget_x l_this) (IconLayer__uget_y l_this))
@@ -78,7 +78,7 @@ IconLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
     return 0.0
     0.0
 ]
-IconLayer__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+IconLayer__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     (jm_paintThreedXYZ_4__hOUUU (IconLayer__uget_animationInterface l_this) l_l_graphics (IconLayer__uget_x l_this) (IconLayer__uget_y l_this) (IconLayer__uget_z l_this))

@@ -125,7 +125,7 @@ AllBinaryGameLayerManager__m_getBackgroundBasicColor_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO: func [l_this l_p_backgroundBasicColor /local l_l_backgroundBasicColor] [
+AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor: func [l_this l_p_backgroundBasicColor /local l_l_backgroundBasicColor] [
     l_l_backgroundBasicColor: 0.0
     l_l_backgroundBasicColor: l_p_backgroundBasicColor
     (AllBinaryGameLayerManager__uset_backgroundBasicColor l_this l_l_backgroundBasicColor)
@@ -141,7 +141,7 @@ AllBinaryGameLayerManager__m_getForegroundBasicColor_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO: func [l_this l_p_foregroundBasicColor /local l_l_foregroundBasicColor] [
+AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor: func [l_this l_p_foregroundBasicColor /local l_l_foregroundBasicColor] [
     l_l_foregroundBasicColor: 0.0
     l_l_foregroundBasicColor: l_p_foregroundBasicColor
     (AllBinaryGameLayerManager__uset_foregroundBasicColor l_this l_l_foregroundBasicColor)
@@ -157,14 +157,14 @@ AllBinaryGameLayerManager__m_getGameInfo_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameLayerManager__m_setGameInfo_1__pO: func [l_this l_p_gameInfo /local l_l_gameInfo] [
+AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo: func [l_this l_p_gameInfo /local l_l_gameInfo] [
     l_l_gameInfo: 0.0
     l_l_gameInfo: l_p_gameInfo
     (AllBinaryGameLayerManager__uset_gameInfo l_this l_l_gameInfo)
     return 0.0
     0.0
 ]
-AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO: func [l_this l_p_list /local l_l_list l_l_layerProcessorInterfaceArray l_l_size l_l_index l_jfirst_N71323] [
+AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list l_l_layerProcessorInterfaceArray l_l_size l_l_index l_jfirst_N71323] [
     l_l_list: 0.0 l_l_layerProcessorInterfaceArray: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71323: 0.0
     l_l_list: l_p_list
     l_l_layerProcessorInterfaceArray: (jr_newArray (jm_size_0 l_l_list))
@@ -190,14 +190,14 @@ AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO: func [l_this l_p_list 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setLayerProcessorArray_1__hA l_this l_l_layerProcessorInterfaceArray)
+    (jm_setLayerProcessorArray_1__hA__xLayerProcessorA l_this l_l_layerProcessorInterfaceArray)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO: func [l_this l_p_playerGameInputCompositeInterface /local l_l_playerGameInputCompositeInterface] [
+AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface: func [l_this l_p_playerGameInputCompositeInterface /local l_l_playerGameInputCompositeInterface] [
     l_l_playerGameInputCompositeInterface: 0.0
     l_l_playerGameInputCompositeInterface: l_p_playerGameInputCompositeInterface
     (AllBinaryGameLayerManager__uset_playerGameInputCompositeInterface l_this l_l_playerGameInputCompositeInterface)

@@ -122,7 +122,7 @@ BasicTopViewGeographicMapCellType__new_3: func [l_p_name l_p_types l_p_cost /loc
     return l_this
     0.0
 ]
-BasicTopViewGeographicMapCellType__m_isType_1__pO: func [l_this l_p_type /local l_l_type] [
+BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType: func [l_this l_p_type /local l_l_type] [
     l_l_type: 0.0
     l_l_type: l_p_type
     return (jm_hasType_1__hI l_this (jm_getType_0 l_l_type))

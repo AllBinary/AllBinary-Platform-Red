@@ -46,11 +46,11 @@ WaypointLayer__init_10: func [l_this l_p_remoteInfo l_p_parentLayer l_p_groupInt
         return 0.0
     ]
     (WaypointLayer__initFields l_this)
-    (jm_setCollidableInferface_1__hO l_this (CollidableWaypointBehavior__new_1 1.0))
+    (jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior l_this (CollidableWaypointBehavior__new_1 1.0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setWaypoint_1__hO (jm_getWaypointBehavior_0 l_this) (Waypoint__new_2 l_this (AttackSound__s_getInstance_0)))
+    (jm_setWaypoint_1__hO__xWaypoint (jm_getWaypointBehavior_0 l_this) (Waypoint__new_2 l_this (AttackSound__s_getInstance_0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -72,22 +72,22 @@ WaypointLayer__new_10: func [l_p_remoteInfo l_p_parentLayer l_p_groupInterface l
     return l_this
     0.0
 ]
-WaypointLayer__m_construct_1__pO: func [l_this l_p_rtsPlayerLayerInterface /local l_l_rtsPlayerLayerInterface] [
+WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface: func [l_this l_p_rtsPlayerLayerInterface /local l_l_rtsPlayerLayerInterface] [
     l_l_rtsPlayerLayerInterface: 0.0
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
     (WaypointLayer__uset_percentCompleteP l_this 100.0)
-    (jm_initVisibility_1__hO l_this l_l_rtsPlayerLayerInterface)
+    (jm_initVisibility_1__hO__xRTSPlayerLayerInterface l_this l_l_rtsPlayerLayerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-WaypointLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+WaypointLayer__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     if ((jm_isVisible_0 l_this) <> 0.0) [
-        (AdvancedRTSGameLayer__m_paint_1__hO l_this l_l_graphics)
+        (AdvancedRTSGameLayer__m_paint_1__hO__xGraphics l_this l_l_graphics)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -95,7 +95,7 @@ WaypointLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
     return 0.0
     0.0
 ]
-WaypointLayer__m_processTick_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_e] [
+WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_e] [
     l_l_allBinaryLayerManager: 0.0 l_l_e: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     forever [

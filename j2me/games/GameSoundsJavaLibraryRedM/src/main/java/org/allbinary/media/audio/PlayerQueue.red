@@ -74,12 +74,12 @@ PlayerQueue__new_1: func [l_p_max /local l_this] [
     return l_this
     0.0
 ]
-PlayerQueue__m_add_1__pO: func [l_this l_p_sound /local l_l_sound l_l_e] [
+PlayerQueue__m_add_1__pO__xSound: func [l_this l_p_sound /local l_l_sound l_l_e] [
     l_l_sound: 0.0 l_l_e: 0.0
     l_l_sound: l_p_sound
     forever [
-        if ((jnot (jm_contains_1__hO (PlayerQueue__uget_list l_this) l_l_sound)) <> 0.0) [
-            (jm_add_1__hO (PlayerQueue__uget_list l_this) l_l_sound)
+        if ((jnot (jm_contains_1__hO__xSound (PlayerQueue__uget_list l_this) l_l_sound)) <> 0.0) [
+            (jm_add_1__hO__xSound (PlayerQueue__uget_list l_this) l_l_sound)
             if (not (jexc == 0.0)) [
                 break
             ]

@@ -93,7 +93,7 @@ TrueTypeFontUtil__m_getCellSize_1__pI: func [l_this l_p_cellSize /local l_l_cell
     return 0.0
     0.0
 ]
-TrueTypeFontUtil__m_getFontBitmap_4__pSIIO: func [l_this l_p_filename l_p_fontSize l_p_cellSize l_p_basicColor /local l_l_filename l_l_fontSize l_l_cellSize l_l_basicColor] [
+TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor: func [l_this l_p_filename l_p_fontSize l_p_cellSize l_p_basicColor /local l_l_filename l_l_fontSize l_l_cellSize l_l_basicColor] [
     l_l_filename: 0.0 l_l_fontSize: 0.0 l_l_cellSize: 0.0 l_l_basicColor: 0.0
     l_l_filename: l_p_filename
     l_l_fontSize: l_p_fontSize
@@ -110,7 +110,7 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0: func [l_this] [
     return 0.0
     0.0
 ]
-TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: func [l_this l_p_gl l_p_filename l_p_cellSize l_p_basicColor /local l_l_gl l_l_filename l_l_cellSize l_l_basicColor] [
+TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor: func [l_this l_p_gl l_p_filename l_p_cellSize l_p_basicColor /local l_l_gl l_l_filename l_l_cellSize l_l_basicColor] [
     l_l_gl: 0.0 l_l_filename: 0.0 l_l_cellSize: 0.0 l_l_basicColor: 0.0
     l_l_gl: l_p_gl
     l_l_filename: l_p_filename

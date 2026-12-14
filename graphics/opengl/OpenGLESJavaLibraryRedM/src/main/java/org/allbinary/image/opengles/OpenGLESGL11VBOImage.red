@@ -130,11 +130,11 @@ OpenGLESGL11VBOImage__m_initVertices_0: func [l_this] [
     return 0.0
     0.0
 ]
-OpenGLESGL11VBOImage__m_set_1__pO: func [l_this l_p_gl /local l_l_gl l_l_gl10] [
+OpenGLESGL11VBOImage__m_set_1__pO__xGL: func [l_this l_p_gl /local l_l_gl l_l_gl10] [
     l_l_gl: 0.0 l_l_gl10: 0.0
     l_l_gl: l_p_gl
     l_l_gl10: l_l_gl
-    if ((OpenGLESImage__m_initTexture_1__hO l_this l_l_gl10) <> 0.0) [
+    if ((OpenGLESImage__m_initTexture_1__hO__xGL10 l_this l_l_gl10) <> 0.0) [
         (jm_load_6__hOIIOIZ (OpenGLESGL11VBOImage__uget_textureFactory l_this) l_l_gl10 (GL10__sget_GL_TEXTURE_2D) 0.0 l_this 0.0 1.0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -151,7 +151,7 @@ OpenGLESGL11VBOImage__m_set_1__pO: func [l_this l_p_gl /local l_l_gl l_l_gl10] [
     return 0.0
     0.0
 ]
-OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII: func [l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z /local l_l_gl l_l_viewHeight l_l_x_src l_l_y_src l_l_width l_l_height l_l_x l_l_y l_l_z] [
+OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int: func [l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z /local l_l_gl l_l_viewHeight l_l_x_src l_l_y_src l_l_width l_l_height l_l_x l_l_y l_l_z] [
     l_l_gl: 0.0 l_l_viewHeight: 0.0 l_l_x_src: 0.0 l_l_y_src: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0
     l_l_gl: l_p_gl
     l_l_viewHeight: l_p_viewHeight
@@ -277,7 +277,7 @@ OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII: func [l_this l_p_gl l_p_viewHe
     return 0.0
     0.0
 ]
-OpenGLESGL11VBOImage__m_draw_4__pOIII: func [l_this l_p_gl l_p_x l_p_y l_p_z /local l_l_gl l_l_x l_l_y l_l_z] [
+OpenGLESGL11VBOImage__m_draw_4__pOIII__xGL10_int_int_int: func [l_this l_p_gl l_p_x l_p_y l_p_z /local l_l_gl l_l_x l_l_y l_l_z] [
     l_l_gl: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0
     l_l_gl: l_p_gl
     l_l_x: l_p_x

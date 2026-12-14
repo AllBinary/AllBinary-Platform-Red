@@ -67,14 +67,14 @@ TsUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-TsUtil__m_hashCode_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+TsUtil__m_hashCode_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
     return (jm_hashCode_0 l_l_anyType)
     return 0.0
     0.0
 ]
-TsUtil__m_waitFor_2__pOL: func [l_this l_p_any l_p_timeoutMillis /local l_l_any l_l_timeoutMillis l_l_anyType] [
+TsUtil__m_waitFor_2__pOL__xAny_long: func [l_this l_p_any l_p_timeoutMillis /local l_l_any l_l_timeoutMillis l_l_anyType] [
     l_l_any: 0.0 l_l_timeoutMillis: 0.0 l_l_anyType: 0.0
     l_l_any: l_p_any
     l_l_timeoutMillis: l_p_timeoutMillis
@@ -86,7 +86,7 @@ TsUtil__m_waitFor_2__pOL: func [l_this l_p_any l_p_timeoutMillis /local l_l_any 
     return 0.0
     0.0
 ]
-TsUtil__m_getRecord_2__pOI: func [l_this l_p_anyType l_p_recordId /local l_l_anyType l_l_recordId] [
+TsUtil__m_getRecord_2__pOI__xAny_int: func [l_this l_p_anyType l_p_recordId /local l_l_anyType l_l_recordId] [
     l_l_anyType: 0.0 l_l_recordId: 0.0
     l_l_anyType: l_p_anyType
     l_l_recordId: l_p_recordId
@@ -110,11 +110,11 @@ TsUtil__m_equalIgnoreCase_2__pSS: func [l_this l_p_a l_p_b /local l_l_a l_l_b] [
     return 0.0
     0.0
 ]
-TsUtil__m_equalsNotstring_2__pOO: func [l_this l_p_anyType l_p_object2 /local l_l_anyType l_l_object2] [
+TsUtil__m_equalsNotstring_2__pOO__xAny_Any: func [l_this l_p_anyType l_p_object2 /local l_l_anyType l_l_object2] [
     l_l_anyType: 0.0 l_l_object2: 0.0
     l_l_anyType: l_p_anyType
     l_l_object2: l_p_object2
-    return (jm_equals_1__hO l_l_anyType l_l_object2)
+    return (jm_equals_1__hO__xAny l_l_anyType l_l_object2)
     return 0.0
     0.0
 ]
@@ -139,14 +139,14 @@ TsUtil__m_getByteArray_1__pS: func [l_this l_p_string /local l_l_string] [
     return 0.0
     0.0
 ]
-TsUtil__m_isItemListener_1__pO: func [l_this l_p_owner /local l_l_owner] [
+TsUtil__m_isItemListener_1__pO__xAny: func [l_this l_p_owner /local l_l_owner] [
     l_l_owner: 0.0
     l_l_owner: l_p_owner
     return 0.0
     return 0.0
     0.0
 ]
-TsUtil__m_printAvailableMethods_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+TsUtil__m_printAvailableMethods_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
     return 0.0

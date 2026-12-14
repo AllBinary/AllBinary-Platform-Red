@@ -73,7 +73,7 @@ Globals__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-Globals__m_init_2__pOS: func [l_this l_p_classLoader l_p_pathString /local l_l_classLoader l_l_pathString l_l_commonStrings l_l_appUrlGlobals l_l_stringBuffer l_l_stringValidationUtil] [
+Globals__m_init_2__pOS__xClassLoader_String: func [l_this l_p_classLoader l_p_pathString /local l_l_classLoader l_l_pathString l_l_commonStrings l_l_appUrlGlobals l_l_stringBuffer l_l_stringValidationUtil] [
     l_l_classLoader: 0.0 l_l_pathString: 0.0 l_l_commonStrings: 0.0 l_l_appUrlGlobals: 0.0 l_l_stringBuffer: 0.0 l_l_stringValidationUtil: 0.0
     l_l_classLoader: l_p_classLoader
     l_l_pathString: l_p_pathString
@@ -89,11 +89,11 @@ Globals__m_init_2__pOS: func [l_this l_p_classLoader l_p_pathString /local l_l_c
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (URLGLOBALS__s_init_1__hO l_l_appUrlGlobals)
+    (URLGLOBALS__s_init_1__hO__xAppUrlGlobals l_l_appUrlGlobals)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (WebappClassLoaderInfo__s_setLoader_1__hO l_l_classLoader)
+    (WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader l_l_classLoader)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -88,15 +88,15 @@ WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-WeaponLayerArrayLayerCircularStaticPool__m_init_0: func [l_this /local l_l_index l_jfirst_N72117] [
-    l_l_index: 0.0 l_jfirst_N72117: 0.0
+WeaponLayerArrayLayerCircularStaticPool__m_init_0: func [l_this /local l_l_index l_jfirst_N72132] [
+    l_l_index: 0.0 l_jfirst_N72132: 0.0
     l_l_index: 0.0
-    l_jfirst_N72117: 1.0
+    l_jfirst_N72132: 1.0
     forever [
-        if (not (l_jfirst_N72117 <> 0.0)) [
+        if (not (l_jfirst_N72132 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N72117: 0.0
+        l_jfirst_N72132: 0.0
         if (not ((either (l_l_index < (WeaponLayerArrayLayerCircularStaticPool__uget_MAX l_this)) [1.0] [0.0]) <> 0.0)) [
             break
         ]

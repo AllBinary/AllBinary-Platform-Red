@@ -59,7 +59,7 @@ ConstantVelocityNotifyViewChangeMovement__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII: func [l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle /local l_l_speedBasicDecimal l_l_angle l_l_otherAngle l_l_angleFactory] [
+ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int: func [l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle /local l_l_speedBasicDecimal l_l_angle l_l_otherAngle l_l_angleFactory] [
     l_l_speedBasicDecimal: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0 l_l_angleFactory: 0.0
     l_l_speedBasicDecimal: l_p_speedBasicDecimal
     l_l_angle: l_p_angle
@@ -69,14 +69,14 @@ ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII: func [l_this l_p_speed
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setVelocityWithBigDecimal_3__hOUU (ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties l_this) l_l_speedBasicDecimal (jm_getAt_1__hI l_l_angleFactory l_l_angle) (jm_getAt_1__hI l_l_angleFactory l_l_otherAngle))
+    (jm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_Angle_Angle (ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties l_this) l_l_speedBasicDecimal (jm_getAt_1__hI l_l_angleFactory l_l_angle) (jm_getAt_1__hI l_l_angleFactory l_l_otherAngle))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII: func [l_this l_p_layer l_p_radius l_p_angle l_p_otherAngle /local l_l_layer l_l_radius l_l_angle l_l_otherAngle l_l_scaleFactorValue l_l_xVector l_l_yVector l_l_zVector] [
+ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int: func [l_this l_p_layer l_p_radius l_p_angle l_p_otherAngle /local l_l_layer l_l_radius l_l_angle l_l_otherAngle l_l_scaleFactorValue l_l_xVector l_l_yVector l_l_zVector] [
     l_l_layer: 0.0 l_l_radius: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0 l_l_scaleFactorValue: 0.0 l_l_xVector: 0.0 l_l_yVector: 0.0 l_l_zVector: 0.0
     l_l_layer: l_p_layer
     l_l_radius: l_p_radius
@@ -105,7 +105,7 @@ ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII: func [l_
     return 0.0
     0.0
 ]
-ConstantVelocityNotifyViewChangeMovement__m_process_1__pO: func [l_this l_p_layer /local l_l_layer l_l_x l_l_y l_l_z] [
+ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer: func [l_this l_p_layer /local l_l_layer l_l_x l_l_y l_l_z] [
     l_l_layer: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0
     l_l_layer: l_p_layer
     l_l_x: (jm_getScaled_0 (jm_getVelocityXBasicDecimalP_0 (ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties l_this)))

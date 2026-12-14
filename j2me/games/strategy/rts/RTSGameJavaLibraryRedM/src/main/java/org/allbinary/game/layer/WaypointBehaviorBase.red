@@ -76,7 +76,7 @@ WaypointBehaviorBase__m_isRunning_0: func [l_this] [
     return 0.0
     0.0
 ]
-WaypointBehaviorBase__m_processTick_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
+WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
     l_l_allBinaryLayerManager: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     return 0.0
@@ -92,7 +92,7 @@ WaypointBehaviorBase__m_getWaypoint_0: func [l_this] [
     return 0.0
     0.0
 ]
-WaypointBehaviorBase__m_setWaypoint_1__pO: func [l_this l_p_waypoint /local l_l_waypoint] [
+WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase: func [l_this l_p_waypoint /local l_l_waypoint] [
     l_l_waypoint: 0.0
     l_l_waypoint: l_p_waypoint
     (WaypointBehaviorBase__uset_waypoint l_this l_l_waypoint)
@@ -120,7 +120,7 @@ WaypointBehaviorBase__m_isWaypointListEmptyOrOnlyTargets_0: func [l_this] [
     return 0.0
     0.0
 ]
-WaypointBehaviorBase__m_isInSensorRange_2__pOI: func [l_this l_p_layerInterface l_p_targetDistance /local l_l_layerInterface l_l_targetDistance] [
+WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int: func [l_this l_p_layerInterface l_p_targetDistance /local l_l_layerInterface l_l_targetDistance] [
     l_l_layerInterface: 0.0 l_l_targetDistance: 0.0
     l_l_layerInterface: l_p_layerInterface
     l_l_targetDistance: l_p_targetDistance
@@ -192,7 +192,7 @@ WaypointBehaviorBase__m_needToMove_0: func [l_this] [
     return 0.0
     0.0
 ]
-WaypointBehaviorBase__m_setWaypointPathsList_1__pO: func [l_this l_p_waypointPathsList /local l_l_waypointPathsList] [
+WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList: func [l_this l_p_waypointPathsList /local l_l_waypointPathsList] [
     l_l_waypointPathsList: 0.0
     l_l_waypointPathsList: l_p_waypointPathsList
     (jthrow (RuntimeException__new_0))
@@ -210,7 +210,7 @@ WaypointBehaviorBase__m_getWaypointPathsList_0: func [l_this] [
     return 0.0
     0.0
 ]
-WaypointBehaviorBase__m_setTarget_1__pO: func [l_this l_p_layerInterface /local l_l_layerInterface] [
+WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface: func [l_this l_p_layerInterface /local l_l_layerInterface] [
     l_l_layerInterface: 0.0
     l_l_layerInterface: l_p_layerInterface
     (jthrow (RuntimeException__new_0))
@@ -220,7 +220,7 @@ WaypointBehaviorBase__m_setTarget_1__pO: func [l_this l_p_layerInterface /local 
     return 0.0
     0.0
 ]
-WaypointBehaviorBase__m_setTargetWithDistance_2__pOI: func [l_this l_p_layerInterface l_p_anotherTargetDistance /local l_l_layerInterface l_l_anotherTargetDistance] [
+WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int: func [l_this l_p_layerInterface l_p_anotherTargetDistance /local l_l_layerInterface l_l_anotherTargetDistance] [
     l_l_layerInterface: 0.0 l_l_anotherTargetDistance: 0.0
     l_l_layerInterface: l_p_layerInterface
     l_l_anotherTargetDistance: l_p_anotherTargetDistance

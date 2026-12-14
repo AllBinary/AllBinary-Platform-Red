@@ -80,7 +80,7 @@ CanvasDrawLineString__new_2: func [l_p_x l_p_y /local l_this] [
     return l_this
     0.0
 ]
-CanvasDrawLineString__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -98,16 +98,16 @@ CanvasDrawLineString__m_updateMeasurement_1__pO: func [l_this l_p_graphics /loca
     return 0.0
     0.0
 ]
-CanvasDrawLineString__m_paint_3__pOSI: func [l_this l_p_graphics l_p_string l_p_line /local l_l_graphics l_l_string l_l_line] [
+CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int: func [l_this l_p_graphics l_p_string l_p_line /local l_l_graphics l_l_string l_l_line] [
     l_l_graphics: 0.0 l_l_string: 0.0 l_l_line: 0.0
     l_l_graphics: l_p_graphics
     l_l_string: l_p_string
     l_l_line: l_p_line
-    (jm_process_1__hO (CanvasDrawLineString__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (CanvasDrawLineString__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_drawCenterString_6__hOSIIII (CanvasDrawLineString__uget_drawStringUtil l_this) l_l_graphics l_l_string 0.0 (jm_length_0 l_l_string) (CanvasDrawLineString__uget_x l_this) (ji ((CanvasDrawLineString__uget_y l_this) + (ji (jr_imul l_l_line (CanvasDrawLineString__uget_fontHeight l_this))))))
+    (jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int (CanvasDrawLineString__uget_drawStringUtil l_this) l_l_graphics l_l_string 0.0 (jm_length_0 l_l_string) (CanvasDrawLineString__uget_x l_this) (ji ((CanvasDrawLineString__uget_y l_this) + (ji (jr_imul l_l_line (CanvasDrawLineString__uget_fontHeight l_this))))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

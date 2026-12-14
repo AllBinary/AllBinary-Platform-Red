@@ -73,11 +73,11 @@ DestroyedEventHandler__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-DestroyedEventHandler__m_addListener_1__pO: func [l_this l_p_collidableDestroyableDamageableLayer /local l_l_collidableDestroyableDamageableLayer] [
+DestroyedEventHandler__m_addListener_1__pO__xCollidableDestroyableDamageableLayer: func [l_this l_p_collidableDestroyableDamageableLayer /local l_l_collidableDestroyableDamageableLayer] [
     l_l_collidableDestroyableDamageableLayer: 0.0
     l_l_collidableDestroyableDamageableLayer: l_p_collidableDestroyableDamageableLayer
-    if ((jnot (jm_contains_1__hO (DestroyedEventHandler__uget_list l_this) l_l_collidableDestroyableDamageableLayer)) <> 0.0) [
-        (jm_add_1__hO (DestroyedEventHandler__uget_list l_this) l_l_collidableDestroyableDamageableLayer)
+    if ((jnot (jm_contains_1__hO__xCollidableDestroyableDamageableLayer (DestroyedEventHandler__uget_list l_this) l_l_collidableDestroyableDamageableLayer)) <> 0.0) [
+        (jm_add_1__hO__xCollidableDestroyableDamageableLayer (DestroyedEventHandler__uget_list l_this) l_l_collidableDestroyableDamageableLayer)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -97,27 +97,27 @@ DestroyedEventHandler__m_removeAllListeners_0: func [l_this] [
     return 0.0
     0.0
 ]
-DestroyedEventHandler__m_removeListener_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
+DestroyedEventHandler__m_removeListener_1__pO__xEventListenerInterface: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
     l_l_eventListenerInterface: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    (jm_remove_1__hO (DestroyedEventHandler__uget_list l_this) l_l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (DestroyedEventHandler__uget_list l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BasicEventHandler__m_removeListener_1__hO l_this l_l_eventListenerInterface)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface l_this l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-DestroyedEventHandler__m_fireEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject l_l_index l_jfirst_N74330 l_l_collidableDestroyableDamageableLayer l_l_e] [
-    l_l_eventObject: 0.0 l_l_index: 0.0 l_jfirst_N74330: 0.0 l_l_collidableDestroyableDamageableLayer: 0.0 l_l_e: 0.0
+DestroyedEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject l_l_index l_jfirst_N74345 l_l_collidableDestroyableDamageableLayer l_l_e] [
+    l_l_eventObject: 0.0 l_l_index: 0.0 l_jfirst_N74345: 0.0 l_l_collidableDestroyableDamageableLayer: 0.0 l_l_e: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_index: (jm_size_0 (DestroyedEventHandler__uget_list l_this))
-    l_jfirst_N74330: 1.0
+    l_jfirst_N74345: 1.0
     forever [
-        l_jfirst_N74330: 0.0
+        l_jfirst_N74345: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -126,7 +126,7 @@ DestroyedEventHandler__m_fireEvent_1__pO: func [l_this l_p_eventObject /local l_
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_onDestroyed_1__hO l_l_collidableDestroyableDamageableLayer l_l_eventObject)
+            (jm_onDestroyed_1__hO__xDestroyedEvent l_l_collidableDestroyableDamageableLayer l_l_eventObject)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -147,19 +147,19 @@ DestroyedEventHandler__m_fireEvent_1__pO: func [l_this l_p_eventObject /local l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BasicEventHandler__m_fireEvent_1__hO l_this l_l_eventObject)
+    (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject l_this l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-DestroyedEventHandler__m_process_2__pOO: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_destroyedEventListenerInterface] [
+DestroyedEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_destroyedEventListenerInterface] [
     l_l_eventObject: 0.0 l_l_eventListenerInterface: 0.0 l_l_destroyedEventListenerInterface: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_eventListenerInterface: l_p_eventListenerInterface
     l_l_destroyedEventListenerInterface: l_l_eventListenerInterface
-    (jm_onDestroyed_1__hO l_l_destroyedEventListenerInterface l_l_eventObject)
+    (jm_onDestroyed_1__hO__xDestroyedEvent l_l_destroyedEventListenerInterface l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

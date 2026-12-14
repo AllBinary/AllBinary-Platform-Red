@@ -87,10 +87,10 @@ Points20kPickedUpLayerInterfaceFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-Points20kPickedUpLayerInterfaceFactory__m_process_1__pO: func [l_this l_p_sourceLayerInterface /local l_l_sourceLayerInterface] [
+Points20kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer: func [l_this l_p_sourceLayerInterface /local l_l_sourceLayerInterface] [
     l_l_sourceLayerInterface: 0.0
     l_l_sourceLayerInterface: l_p_sourceLayerInterface
-    (jm_visit_1__hO (Points20kPickedUpLayerInterfaceFactory__uget_pool l_this) l_l_sourceLayerInterface)
+    (jm_visit_1__hO__xAllBinaryLayer (Points20kPickedUpLayerInterfaceFactory__uget_pool l_this) l_l_sourceLayerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

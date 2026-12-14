@@ -64,7 +64,7 @@ FallingPickupLayer__new_1: func [l_p_remoteInfo /local l_this] [
     return l_this
     0.0
 ]
-FallingPickupLayer__m_processTick_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
+FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
     l_l_allBinaryLayerManager: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     (jm_setPosition_3__hUUU l_this (FallingPickupLayer__uget_x l_this) (ji ((FallingPickupLayer__uget_y l_this) + 1.0)) (FallingPickupLayer__uget_z l_this))

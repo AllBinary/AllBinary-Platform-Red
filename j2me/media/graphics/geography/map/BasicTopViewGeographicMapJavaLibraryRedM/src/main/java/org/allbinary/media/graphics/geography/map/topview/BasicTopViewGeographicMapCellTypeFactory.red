@@ -30,8 +30,8 @@ BasicTopViewGeographicMapCellTypeFactory__initFields: func [l_this] [
     return 0.0
     0.0
 ]
-BasicTopViewGeographicMapCellTypeFactory__init_2: func [l_this l_p_tileTypeToTileIdsMap l_p_maxTileId /local l_l_tileTypeToTileIdsMap l_l_maxTileId l_l_commonStrings l_l_basicTopViewGeographicMapStrings l_l_geographicMapCellTypeFactory l_l_geographicMapCellTypeArray l_l_type l_l_BLOCK_CELL_TYPE l_l_OFF_MAP_CELL_TYPE l_l_FLOOR_CELL_TYPE l_l_DOOR_CELL_TYPE l_l_STAIRS_UP_CELL_TYPE l_l_STAIRS_DOWN_CELL_TYPE l_l_OTHER_CELL_TYPE l_l_keyArray l_l_size l_l_idsWithTypeList l_l_key l_l_basicPlatormGeographicMapCellType l_l_index l_jfirst_N69310] [
-    l_l_tileTypeToTileIdsMap: 0.0 l_l_maxTileId: 0.0 l_l_commonStrings: 0.0 l_l_basicTopViewGeographicMapStrings: 0.0 l_l_geographicMapCellTypeFactory: 0.0 l_l_geographicMapCellTypeArray: 0.0 l_l_type: 0.0 l_l_BLOCK_CELL_TYPE: 0.0 l_l_OFF_MAP_CELL_TYPE: 0.0 l_l_FLOOR_CELL_TYPE: 0.0 l_l_DOOR_CELL_TYPE: 0.0 l_l_STAIRS_UP_CELL_TYPE: 0.0 l_l_STAIRS_DOWN_CELL_TYPE: 0.0 l_l_OTHER_CELL_TYPE: 0.0 l_l_keyArray: 0.0 l_l_size: 0.0 l_l_idsWithTypeList: 0.0 l_l_key: 0.0 l_l_basicPlatormGeographicMapCellType: 0.0 l_l_index: 0.0 l_jfirst_N69310: 0.0
+BasicTopViewGeographicMapCellTypeFactory__init_2: func [l_this l_p_tileTypeToTileIdsMap l_p_maxTileId /local l_l_tileTypeToTileIdsMap l_l_maxTileId l_l_commonStrings l_l_basicTopViewGeographicMapStrings l_l_geographicMapCellTypeFactory l_l_geographicMapCellTypeArray l_l_type l_l_BLOCK_CELL_TYPE l_l_OFF_MAP_CELL_TYPE l_l_FLOOR_CELL_TYPE l_l_DOOR_CELL_TYPE l_l_STAIRS_UP_CELL_TYPE l_l_STAIRS_DOWN_CELL_TYPE l_l_OTHER_CELL_TYPE l_l_keyArray l_l_size l_l_idsWithTypeList l_l_key l_l_basicPlatormGeographicMapCellType l_l_index l_jfirst_N69353] [
+    l_l_tileTypeToTileIdsMap: 0.0 l_l_maxTileId: 0.0 l_l_commonStrings: 0.0 l_l_basicTopViewGeographicMapStrings: 0.0 l_l_geographicMapCellTypeFactory: 0.0 l_l_geographicMapCellTypeArray: 0.0 l_l_type: 0.0 l_l_BLOCK_CELL_TYPE: 0.0 l_l_OFF_MAP_CELL_TYPE: 0.0 l_l_FLOOR_CELL_TYPE: 0.0 l_l_DOOR_CELL_TYPE: 0.0 l_l_STAIRS_UP_CELL_TYPE: 0.0 l_l_STAIRS_DOWN_CELL_TYPE: 0.0 l_l_OTHER_CELL_TYPE: 0.0 l_l_keyArray: 0.0 l_l_size: 0.0 l_l_idsWithTypeList: 0.0 l_l_key: 0.0 l_l_basicPlatormGeographicMapCellType: 0.0 l_l_index: 0.0 l_jfirst_N69353: 0.0
     l_l_tileTypeToTileIdsMap: l_p_tileTypeToTileIdsMap
     l_l_maxTileId: l_p_maxTileId
     (GeographicMapCellTypeFactory__init_0 l_this)
@@ -78,7 +78,7 @@ BasicTopViewGeographicMapCellTypeFactory__init_2: func [l_this l_p_tileTypeToTil
     l_l_STAIRS_UP_CELL_TYPE: l_l_BLOCK_CELL_TYPE
     l_l_STAIRS_DOWN_CELL_TYPE: l_l_BLOCK_CELL_TYPE
     l_l_OTHER_CELL_TYPE: l_l_BLOCK_CELL_TYPE
-    l_l_keyArray: (jm_getKeysAsArray_1__hO (HashtableUtil__s_getInstance_0) l_l_tileTypeToTileIdsMap)
+    l_l_keyArray: (jm_getKeysAsArray_1__hO__xABHashtable (HashtableUtil__s_getInstance_0) l_l_tileTypeToTileIdsMap)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -87,12 +87,12 @@ BasicTopViewGeographicMapCellTypeFactory__init_2: func [l_this l_p_tileTypeToTil
     l_l_key: 0.0
     l_l_basicPlatormGeographicMapCellType: 0.0
     l_l_index: 0.0
-    l_jfirst_N69310: 1.0
+    l_jfirst_N69353: 1.0
     forever [
-        if (not (l_jfirst_N69310 <> 0.0)) [
+        if (not (l_jfirst_N69353 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N69310: 0.0
+        l_jfirst_N69353: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -215,10 +215,10 @@ BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0: func [l_this] [
     return 0.0
     0.0
 ]
-BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO: func [l_this l_p_cellType /local l_l_cellType] [
+BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType: func [l_this l_p_cellType /local l_l_cellType] [
     l_l_cellType: 0.0
     l_l_cellType: l_p_cellType
-    if ((jm_isType_1__hO (BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE l_this) l_l_cellType) <> 0.0) [
+    if ((jm_isType_1__hO__xGeographicMapCellType (BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE l_this) l_l_cellType) <> 0.0) [
         return 1.0
     ]
     return 0.0

@@ -51,11 +51,11 @@ Special1GameInputProcessor__new_1: func [l_p_collidableDestroyableDamageableLaye
     return l_this
     0.0
 ]
-Special1GameInputProcessor__m_processEvent_2__pOO: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
+Special1GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
     l_l_allbinaryLayerManager: 0.0 l_l_gameKeyEvent: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
-    (jm_special1_2__hOO (Special1GameInputProcessor__uget_collidableDestroyableDamageableLayer l_this) l_l_allbinaryLayerManager l_l_gameKeyEvent)
+    (jm_special1_2__hOO__xAllBinaryLayerManager_GameKeyEvent (Special1GameInputProcessor__uget_collidableDestroyableDamageableLayer l_this) l_l_allbinaryLayerManager l_l_gameKeyEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

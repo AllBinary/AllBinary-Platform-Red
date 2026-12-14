@@ -54,7 +54,7 @@ HighScoresBase__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-HighScoresBase__m_fetchHighScores_2__pOO: func [l_this l_p_gameInfo l_p_highScoresResultsListener /local l_l_gameInfo l_l_highScoresResultsListener] [
+HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener: func [l_this l_p_gameInfo l_p_highScoresResultsListener /local l_l_gameInfo l_l_highScoresResultsListener] [
     l_l_gameInfo: 0.0 l_l_highScoresResultsListener: 0.0
     l_l_gameInfo: l_p_gameInfo
     l_l_highScoresResultsListener: l_p_highScoresResultsListener
@@ -65,7 +65,7 @@ HighScoresBase__m_fetchHighScores_2__pOO: func [l_this l_p_gameInfo l_p_highScor
     return 0.0
     0.0
 ]
-HighScoresBase__m_fetchHighScoresPreload_3__pOOZ: func [l_this l_p_gameInfo l_p_highScoresResultsListener l_p_preload /local l_l_gameInfo l_l_highScoresResultsListener l_l_preload] [
+HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean: func [l_this l_p_gameInfo l_p_highScoresResultsListener l_p_preload /local l_l_gameInfo l_l_highScoresResultsListener l_l_preload] [
     l_l_gameInfo: 0.0 l_l_highScoresResultsListener: 0.0 l_l_preload: 0.0
     l_l_gameInfo: l_p_gameInfo
     l_l_highScoresResultsListener: l_p_highScoresResultsListener

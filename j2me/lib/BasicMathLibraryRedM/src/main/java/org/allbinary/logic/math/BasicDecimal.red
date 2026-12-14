@@ -108,7 +108,7 @@ BasicDecimal__m_setlong_1__pL: func [l_this l_p_value /local l_l_value] [
     return 0.0
     0.0
 ]
-BasicDecimal__m_set_1__pO: func [l_this l_p_bigDecimal /local l_l_bigDecimal] [
+BasicDecimal__m_set_1__pO__xBasicDecimal: func [l_this l_p_bigDecimal /local l_l_bigDecimal] [
     l_l_bigDecimal: 0.0
     l_l_bigDecimal: l_p_bigDecimal
     (BasicDecimal__uset_units l_this (jm_getUnscaled_0 l_l_bigDecimal))
@@ -144,7 +144,7 @@ BasicDecimal__m_addlong_1__pL: func [l_this l_p_value /local l_l_value] [
     return 0.0
     0.0
 ]
-BasicDecimal__m_add_1__pO: func [l_this l_p_bigDecimal /local l_l_bigDecimal] [
+BasicDecimal__m_add_1__pO__xBasicDecimal: func [l_this l_p_bigDecimal /local l_l_bigDecimal] [
     l_l_bigDecimal: 0.0
     l_l_bigDecimal: l_p_bigDecimal
     (BasicDecimal__uset_units l_this (jladd (BasicDecimal__uget_units l_this) (jm_getUnscaled_0 l_l_bigDecimal)))
@@ -180,7 +180,7 @@ BasicDecimal__m_subtractlong_1__pL: func [l_this l_p_value /local l_l_value] [
     return 0.0
     0.0
 ]
-BasicDecimal__m_subtract_1__pO: func [l_this l_p_bigDecimal /local l_l_bigDecimal] [
+BasicDecimal__m_subtract_1__pO__xBasicDecimal: func [l_this l_p_bigDecimal /local l_l_bigDecimal] [
     l_l_bigDecimal: 0.0
     l_l_bigDecimal: l_p_bigDecimal
     (BasicDecimal__uset_units l_this (jlsub (BasicDecimal__uget_units l_this) (jm_getUnscaled_0 l_l_bigDecimal)))
@@ -216,7 +216,7 @@ BasicDecimal__m_multiplylong_1__pL: func [l_this l_p_value /local l_l_value] [
     return 0.0
     0.0
 ]
-BasicDecimal__m_multiply_1__pO: func [l_this l_p_bigDecimal /local l_l_bigDecimal] [
+BasicDecimal__m_multiply_1__pO__xBasicDecimal: func [l_this l_p_bigDecimal /local l_l_bigDecimal] [
     l_l_bigDecimal: 0.0
     l_l_bigDecimal: l_p_bigDecimal
     (BasicDecimal__uset_units l_this (jlmul (BasicDecimal__uget_units l_this) (jm_getUnscaled_0 l_l_bigDecimal)))
@@ -252,7 +252,7 @@ BasicDecimal__m_dividelong_1__pL: func [l_this l_p_value /local l_l_value] [
     return 0.0
     0.0
 ]
-BasicDecimal__m_divide_1__pO: func [l_this l_p_bigDecimal /local l_l_bigDecimal] [
+BasicDecimal__m_divide_1__pO__xBasicDecimal: func [l_this l_p_bigDecimal /local l_l_bigDecimal] [
     l_l_bigDecimal: 0.0
     l_l_bigDecimal: l_p_bigDecimal
     (BasicDecimal__uset_units l_this (jldiv (BasicDecimal__uget_units l_this) (jm_getUnscaled_0 l_l_bigDecimal)))

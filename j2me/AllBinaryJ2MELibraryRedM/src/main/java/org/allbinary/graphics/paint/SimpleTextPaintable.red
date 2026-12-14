@@ -79,7 +79,7 @@ SimpleTextPaintable__new_2: func [l_p_text l_p_basicColor /local l_this] [
     return l_this
     0.0
 ]
-SimpleTextPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -101,10 +101,10 @@ SimpleTextPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local
     return 0.0
     0.0
 ]
-SimpleTextPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_width] [
+SimpleTextPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_width] [
     l_l_graphics: 0.0 l_l_width: 0.0
     l_l_graphics: l_p_graphics
-    (jm_process_1__hO (SimpleTextPaintable__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (SimpleTextPaintable__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -123,7 +123,7 @@ SimpleTextPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphic
     return 0.0
     0.0
 ]
-SimpleTextPaintable__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+SimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
     (SimpleTextPaintable__uset_basicColor l_this l_l_basicColor)

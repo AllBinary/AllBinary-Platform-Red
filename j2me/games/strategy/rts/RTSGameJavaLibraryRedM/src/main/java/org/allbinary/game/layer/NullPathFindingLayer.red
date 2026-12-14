@@ -101,7 +101,7 @@ NullPathFindingLayer__m_getHudPaintable_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullPathFindingLayer__m_handleCost_1__pO: func [l_this l_p_ownerLayer /local l_l_ownerLayer] [
+NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface: func [l_this l_p_ownerLayer /local l_l_ownerLayer] [
     l_l_ownerLayer: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     (jthrow (RuntimeException__new_0))
@@ -127,7 +127,7 @@ NullPathFindingLayer__m_getRTSLayer2LogHelper_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullPathFindingLayer__m_setTarget_1__pO: func [l_this l_p_targetGameLayer /local l_l_targetGameLayer] [
+NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface: func [l_this l_p_targetGameLayer /local l_l_targetGameLayer] [
     l_l_targetGameLayer: 0.0
     l_l_targetGameLayer: l_p_targetGameLayer
     (jthrow (RuntimeException__new_0))
@@ -137,7 +137,7 @@ NullPathFindingLayer__m_setTarget_1__pO: func [l_this l_p_targetGameLayer /local
     return 0.0
     0.0
 ]
-NullPathFindingLayer__m_init_2__pOO: func [l_this l_p_geographicMapCellHistory l_p_geographicMapCellPositionBasicArrayList /local l_l_geographicMapCellHistory l_l_geographicMapCellPositionBasicArrayList] [
+NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList: func [l_this l_p_geographicMapCellHistory l_p_geographicMapCellPositionBasicArrayList /local l_l_geographicMapCellHistory l_l_geographicMapCellPositionBasicArrayList] [
     l_l_geographicMapCellHistory: 0.0 l_l_geographicMapCellPositionBasicArrayList: 0.0
     l_l_geographicMapCellHistory: l_p_geographicMapCellHistory
     l_l_geographicMapCellPositionBasicArrayList: l_p_geographicMapCellPositionBasicArrayList
@@ -148,7 +148,7 @@ NullPathFindingLayer__m_init_2__pOO: func [l_this l_p_geographicMapCellHistory l
     return 0.0
     0.0
 ]
-NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
+NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
     l_l_geographicMapCellPosition: 0.0
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
     (jthrow (RuntimeException__new_0))
@@ -158,7 +158,7 @@ NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO: func [l_this l_p_geogra
     return 0.0
     0.0
 ]
-NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO: func [l_this l_p_pathsList /local l_l_pathsList] [
+NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList: func [l_this l_p_pathsList /local l_l_pathsList] [
     l_l_pathsList: 0.0
     l_l_pathsList: l_p_pathsList
     (jthrow (RuntimeException__new_0))
@@ -168,7 +168,7 @@ NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO: func [l_this l
     return 0.0
     0.0
 ]
-NullPathFindingLayer__m_teleportTo_1__pO: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
+NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
     l_l_geographicMapCellPosition: 0.0
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
     (jthrow (RuntimeException__new_0))
@@ -241,7 +241,7 @@ NullPathFindingLayer__m_trackToDXY_2__pII: func [l_this l_p_dx l_p_dy /local l_l
     return 0.0
     0.0
 ]
-NullPathFindingLayer__m_buildingChase_2__pOO: func [l_this l_p_allbinaryLayer l_p_cellPosition /local l_l_allbinaryLayer l_l_cellPosition] [
+NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition: func [l_this l_p_allbinaryLayer l_p_cellPosition /local l_l_allbinaryLayer l_l_cellPosition] [
     l_l_allbinaryLayer: 0.0 l_l_cellPosition: 0.0
     l_l_allbinaryLayer: l_p_allbinaryLayer
     l_l_cellPosition: l_p_cellPosition

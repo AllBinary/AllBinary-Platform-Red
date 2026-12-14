@@ -82,7 +82,7 @@ InGameOptionsFormFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-InGameOptionsFormFactory__m_init_5__pOOSOO: func [l_this l_p_commandListener l_p_initInterface l_p_title l_p_backgrounBasicColor l_p_foregroundBasicColor /local l_l_commandListener l_l_initInterface l_l_title l_l_backgrounBasicColor l_l_foregroundBasicColor l_l_e l_l_commonStrings] [
+InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor: func [l_this l_p_commandListener l_p_initInterface l_p_title l_p_backgrounBasicColor l_p_foregroundBasicColor /local l_l_commandListener l_l_initInterface l_l_title l_l_backgrounBasicColor l_l_foregroundBasicColor l_l_e l_l_commonStrings] [
     l_l_commandListener: 0.0 l_l_initInterface: 0.0 l_l_title: 0.0 l_l_backgrounBasicColor: 0.0 l_l_foregroundBasicColor: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_commandListener: l_p_commandListener
     l_l_initInterface: l_p_initInterface

@@ -103,7 +103,7 @@ AllBinaryArrayImageRotationAnimationFactory__new_5: func [l_p_image l_p_width l_
     0.0
 ]
 AllBinaryArrayImageRotationAnimationFactory__m_init_0: func [l_this] [
-    (jm_setImageArray_1__hU l_this (jm_generate_3__hUII (ImageToRotationImageArrayUtil__s_getInstance_0) (jm_getImage_0 l_this) (jm_getAngleIncrement_0 l_this) (jgetf_TOTAL_ANGLE (AngleFactory__s_getInstance_0))))
+    (jm_setImageArray_1__hU__xImageA l_this (jm_generate_3__hUII (ImageToRotationImageArrayUtil__s_getInstance_0) (jm_getImage_0 l_this) (jm_getAngleIncrement_0 l_this) (jgetf_TOTAL_ANGLE (AngleFactory__s_getInstance_0))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -121,8 +121,8 @@ AllBinaryArrayImageRotationAnimationFactory__m_initDXY_2__pII: func [l_this l_p_
     return 0.0
     0.0
 ]
-AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI: func [l_this l_p_instanceId /local l_l_instanceId l_l_scaledImageArray l_l_size l_l_image l_l_index l_jfirst_N74391] [
-    l_l_instanceId: 0.0 l_l_scaledImageArray: 0.0 l_l_size: 0.0 l_l_image: 0.0 l_l_index: 0.0 l_jfirst_N74391: 0.0
+AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI: func [l_this l_p_instanceId /local l_l_instanceId l_l_scaledImageArray l_l_size l_l_image l_l_index l_jfirst_N74418] [
+    l_l_instanceId: 0.0 l_l_scaledImageArray: 0.0 l_l_size: 0.0 l_l_image: 0.0 l_l_index: 0.0 l_jfirst_N74418: 0.0
     l_l_instanceId: l_p_instanceId
     l_l_scaledImageArray: (jr_newArray (jr_alen (AllBinaryArrayImageRotationAnimationFactory__uget_imageArray l_this)))
     if (not (jexc == 0.0)) [
@@ -134,16 +134,16 @@ AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI: func [l_this l
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N74391: 1.0
+    l_jfirst_N74418: 1.0
     forever [
-        if (not (l_jfirst_N74391 <> 0.0)) [
+        if (not (l_jfirst_N74418 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N74391: 0.0
+        l_jfirst_N74418: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jr_aset l_l_scaledImageArray l_l_index (jm_createImage_5__hOIIII (AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil l_this) l_l_image (jm_getWidth_0 l_l_image) (jm_getHeight_0 l_l_image) (jgetf_scaleWidth (AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties l_this)) (jgetf_scaleHeight (AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties l_this))))
+        (jr_aset l_l_scaledImageArray l_l_index (jm_createImage_5__hOIIII__xImage_int_int_int_int (AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil l_this) l_l_image (jm_getWidth_0 l_l_image) (jm_getHeight_0 l_l_image) (jgetf_scaleWidth (AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties l_this)) (jgetf_scaleHeight (AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties l_this))))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -163,7 +163,7 @@ AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI: func [l_this l
     return 0.0
     0.0
 ]
-AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA: func [l_this l_p_imageArray /local l_l_imageArray] [
+AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA: func [l_this l_p_imageArray /local l_l_imageArray] [
     l_l_imageArray: 0.0
     l_l_imageArray: l_p_imageArray
     (AllBinaryArrayImageRotationAnimationFactory__uset_imageArray l_this l_l_imageArray)

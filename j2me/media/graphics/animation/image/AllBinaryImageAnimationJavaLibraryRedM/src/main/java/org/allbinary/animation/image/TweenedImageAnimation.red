@@ -109,7 +109,7 @@ TweenedImageAnimation__m_getSize_0: func [l_this] [
     return 0.0
     0.0
 ]
-TweenedImageAnimation__m_setSequence_1__pA: func [l_this l_p_sequence /local l_l_sequence] [
+TweenedImageAnimation__m_setSequence_1__pA__xintA: func [l_this l_p_sequence /local l_l_sequence] [
     l_l_sequence: 0.0
     l_l_sequence: l_p_sequence
     return 0.0
@@ -120,7 +120,7 @@ TweenedImageAnimation__m_getSequence_0: func [l_this] [
     return 0.0
     0.0
 ]
-TweenedImageAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_frame l_l_currentX l_l_currentY] [
+TweenedImageAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_frame l_l_currentX l_l_currentY] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_frame: 0.0 l_l_currentX: 0.0 l_l_currentY: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x

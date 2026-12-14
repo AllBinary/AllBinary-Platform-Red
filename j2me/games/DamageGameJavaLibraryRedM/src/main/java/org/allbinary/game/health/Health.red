@@ -245,7 +245,7 @@ Health__m_getHealth_0: func [l_this] [
     return 0.0
     0.0
 ]
-Health__m_addListener_1__pO: func [l_this l_p_healthGraphic /local l_l_healthGraphic] [
+Health__m_addListener_1__pO__xHealthListenerInterface: func [l_this l_p_healthGraphic /local l_l_healthGraphic] [
     l_l_healthGraphic: 0.0
     l_l_healthGraphic: l_p_healthGraphic
     (Health__uset_healthListenerInterface l_this l_l_healthGraphic)

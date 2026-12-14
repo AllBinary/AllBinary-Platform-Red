@@ -67,14 +67,14 @@ SimulatedBuildingPropertiesFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO: func [l_this l_p_buildingLayer /local l_l_buildingLayer] [
+SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer: func [l_this l_p_buildingLayer /local l_l_buildingLayer] [
     l_l_buildingLayer: 0.0
     l_l_buildingLayer: l_p_buildingLayer
     return 0.0
     return 0.0
     0.0
 ]
-SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO: func [l_this l_p_buildingLayer /local l_l_buildingLayer l_l_damageFloaters] [
+SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer: func [l_this l_p_buildingLayer /local l_l_buildingLayer l_l_damageFloaters] [
     l_l_buildingLayer: 0.0 l_l_damageFloaters: 0.0
     l_l_buildingLayer: l_p_buildingLayer
     l_l_damageFloaters: (DamageFloaters__s_getInstance_0)
@@ -86,7 +86,7 @@ SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO: func [l_this l_p_
     return 0.0
     0.0
 ]
-SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO: func [l_this l_p_buildingLayer /local l_l_buildingLayer] [
+SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer: func [l_this l_p_buildingLayer /local l_l_buildingLayer] [
     l_l_buildingLayer: 0.0
     l_l_buildingLayer: l_p_buildingLayer
     return (NullPaintable__s_getInstance_0)
@@ -98,7 +98,7 @@ SimulatedBuildingPropertiesFactory__m_getHashtable_0: func [l_this] [
     return 0.0
     0.0
 ]
-SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO: func [l_this l_p_buildingLayer /local l_l_buildingLayer] [
+SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer: func [l_this l_p_buildingLayer /local l_l_buildingLayer] [
     l_l_buildingLayer: 0.0
     l_l_buildingLayer: l_p_buildingLayer
     return (TrackingEvent__new_1 (TrackingEventHandler__s_getInstance_0))

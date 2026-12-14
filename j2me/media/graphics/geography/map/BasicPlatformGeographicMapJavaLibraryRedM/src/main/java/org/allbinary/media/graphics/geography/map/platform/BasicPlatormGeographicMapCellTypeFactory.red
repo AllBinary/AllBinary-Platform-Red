@@ -72,8 +72,8 @@ BasicPlatormGeographicMapCellTypeFactory__init_2: func [l_this l_p_tileTypeToTil
     l_l_idsWithTypeList: 0.0
     l_l_key: 0.0
     l_l_basicPlatormGeographicMapCellType: 0.0
-    while [((jm_hasMoreElements_1__hO (BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil l_this) l_l_enumeration) <> 0.0)] [
-        l_l_key: (jm_nextElement_1__hO (BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil l_this) l_l_enumeration)
+    while [((jm_hasMoreElements_1__hO__xEnumeration (BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil l_this) l_l_enumeration) <> 0.0)] [
+        l_l_key: (jm_nextElement_1__hO__xEnumeration (BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil l_this) l_l_enumeration)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -142,7 +142,7 @@ BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0: func [l_this] [
     return 0.0
     0.0
 ]
-BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO: func [l_this l_p_cellType /local l_l_cellType] [
+BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType: func [l_this l_p_cellType /local l_l_cellType] [
     l_l_cellType: 0.0
     l_l_cellType: l_p_cellType
     if ((either ((jm_getType_0 l_l_cellType) == 0.0) [1.0] [0.0]) <> 0.0) [

@@ -66,7 +66,7 @@ GeographicPathFinderBase__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-GeographicPathFinderBase__m_searchTotalPath_3__pOOI: func [l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_totalPaths /local l_l_startPathFindingNodeList l_l_endPathFindingNodeList l_l_totalPaths] [
+GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int: func [l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_totalPaths /local l_l_startPathFindingNodeList l_l_endPathFindingNodeList l_l_totalPaths] [
     l_l_startPathFindingNodeList: 0.0 l_l_endPathFindingNodeList: 0.0 l_l_totalPaths: 0.0
     l_l_startPathFindingNodeList: l_p_startPathFindingNodeList
     l_l_endPathFindingNodeList: l_p_endPathFindingNodeList
@@ -78,7 +78,7 @@ GeographicPathFinderBase__m_searchTotalPath_3__pOOI: func [l_this l_p_startPathF
     return 0.0
     0.0
 ]
-GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO: func [l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_totalPaths l_p_multipassState /local l_l_startPathFindingNodeList l_l_endPathFindingNodeList l_l_totalPaths l_l_multipassState] [
+GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState: func [l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_totalPaths l_p_multipassState /local l_l_startPathFindingNodeList l_l_endPathFindingNodeList l_l_totalPaths l_l_multipassState] [
     l_l_startPathFindingNodeList: 0.0 l_l_endPathFindingNodeList: 0.0 l_l_totalPaths: 0.0 l_l_multipassState: 0.0
     l_l_startPathFindingNodeList: l_p_startPathFindingNodeList
     l_l_endPathFindingNodeList: l_p_endPathFindingNodeList

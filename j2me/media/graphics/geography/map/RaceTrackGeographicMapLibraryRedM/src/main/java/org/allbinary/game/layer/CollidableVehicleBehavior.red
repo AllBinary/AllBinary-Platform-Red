@@ -56,7 +56,7 @@ CollidableVehicleBehavior__new_1: func [l_p_collidable /local l_this] [
     return l_this
     0.0
 ]
-CollidableVehicleBehavior__m_collide_2__pOO: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface l_l_collisionTypeFactory l_l_collisionType l_l_collidableDestroyableDamageableLayer] [
+CollidableVehicleBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface l_l_collisionTypeFactory l_l_collisionType l_l_collidableDestroyableDamageableLayer] [
     l_l_ownerLayer: 0.0 l_l_collidableInterfaceCompositeInterface: 0.0 l_l_collisionTypeFactory: 0.0 l_l_collisionType: 0.0 l_l_collidableDestroyableDamageableLayer: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collidableInterfaceCompositeInterface: l_p_collidableInterfaceCompositeInterface
@@ -64,24 +64,24 @@ CollidableVehicleBehavior__m_collide_2__pOO: func [l_this l_p_ownerLayer l_p_col
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_collisionType: (jm_getCollisionTypeWith_1__hO (jm_getCollidableInferface_0 l_l_collidableInterfaceCompositeInterface) l_l_ownerLayer)
+    l_l_collisionType: (jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer (jm_getCollidableInferface_0 l_l_collidableInterfaceCompositeInterface) l_l_ownerLayer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     either ((either (l_l_collisionType == (jgetf_PICKUP l_l_collisionTypeFactory)) [1.0] [0.0]) <> 0.0) [
         l_l_collidableDestroyableDamageableLayer: l_l_ownerLayer
-        (jm_doPickupLayer_1__hO (jm_getPickupBehavior_0 l_l_collidableDestroyableDamageableLayer) l_l_collidableInterfaceCompositeInterface)
+        (jm_doPickupLayer_1__hO__xPickedUpLayerInterface (jm_getPickupBehavior_0 l_l_collidableDestroyableDamageableLayer) l_l_collidableInterfaceCompositeInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
         either ((either (l_l_collisionType == (jgetf_COLLISION l_l_collisionTypeFactory)) [1.0] [0.0]) <> 0.0) [
-            (CollidableDestroyableDamageableBehavior__m_collide_2__hOO l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface)
+            (CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
-            (jm_collideVehicle_2__hOO l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface)
+            (jm_collideVehicle_2__hOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -90,7 +90,7 @@ CollidableVehicleBehavior__m_collide_2__pOO: func [l_this l_p_ownerLayer l_p_col
     return 0.0
     0.0
 ]
-CollidableVehicleBehavior__m_collideInterface_2__pOO: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface] [
+CollidableVehicleBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface] [
     l_l_ownerLayer: 0.0 l_l_collidableInterfaceCompositeInterface: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collidableInterfaceCompositeInterface: l_p_collidableInterfaceCompositeInterface
@@ -101,7 +101,7 @@ CollidableVehicleBehavior__m_collideInterface_2__pOO: func [l_this l_p_ownerLaye
     return 0.0
     0.0
 ]
-CollidableVehicleBehavior__m_collideVehicle_2__pOO: func [l_this l_p_ownerLayer l_p_vehiclePropertiesCompositeInterface /local l_l_ownerLayer l_l_vehiclePropertiesCompositeInterface l_l_ownerVehicleLayerInterface l_l_ownerVehicleProperties l_l_vehicleProperties l_l_impactVelocityX l_l_impactVelocityY] [
+CollidableVehicleBehavior__m_collideVehicle_2__pOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface: func [l_this l_p_ownerLayer l_p_vehiclePropertiesCompositeInterface /local l_l_ownerLayer l_l_vehiclePropertiesCompositeInterface l_l_ownerVehicleLayerInterface l_l_ownerVehicleProperties l_l_vehicleProperties l_l_impactVelocityX l_l_impactVelocityY] [
     l_l_ownerLayer: 0.0 l_l_vehiclePropertiesCompositeInterface: 0.0 l_l_ownerVehicleLayerInterface: 0.0 l_l_ownerVehicleProperties: 0.0 l_l_vehicleProperties: 0.0 l_l_impactVelocityX: 0.0 l_l_impactVelocityY: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_vehiclePropertiesCompositeInterface: l_p_vehiclePropertiesCompositeInterface
@@ -146,11 +146,11 @@ CollidableVehicleBehavior__m_collideVehicle_2__pOO: func [l_this l_p_ownerLayer 
         ]
     ] [
     ]
-    (jm_collideFriction_1__hO l_this l_l_ownerVehicleLayerInterface)
+    (jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface l_this l_l_ownerVehicleLayerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_collideFriction_1__hO l_this l_l_vehiclePropertiesCompositeInterface)
+    (jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface l_this l_l_vehiclePropertiesCompositeInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -158,7 +158,7 @@ CollidableVehicleBehavior__m_collideVehicle_2__pOO: func [l_this l_p_ownerLayer 
     return 0.0
     0.0
 ]
-CollidableVehicleBehavior__m_collideFriction_1__pO: func [l_this l_p_vehiclePropertiesCompositeInterface /local l_l_vehiclePropertiesCompositeInterface l_l_vehicleFrictionProperties] [
+CollidableVehicleBehavior__m_collideFriction_1__pO__xVehiclePropertiesCompositeInterface: func [l_this l_p_vehiclePropertiesCompositeInterface /local l_l_vehiclePropertiesCompositeInterface l_l_vehicleFrictionProperties] [
     l_l_vehiclePropertiesCompositeInterface: 0.0 l_l_vehicleFrictionProperties: 0.0
     l_l_vehiclePropertiesCompositeInterface: l_p_vehiclePropertiesCompositeInterface
     l_l_vehicleFrictionProperties: (jm_getVehicleFrictionProperties_0 (jm_getVehicleProperties_0 l_l_vehiclePropertiesCompositeInterface))

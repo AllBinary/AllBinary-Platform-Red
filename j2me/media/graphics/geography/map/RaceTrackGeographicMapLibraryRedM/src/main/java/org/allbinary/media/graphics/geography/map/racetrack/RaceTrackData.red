@@ -105,7 +105,7 @@ RaceTrackData__new_7: func [l_p_id l_p_cellWidth l_p_cellHeight l_p_miniCellWidt
     return l_this
     0.0
 ]
-RaceTrackData__m_setMapArray_1__pA: func [l_this l_p_mapArray /local l_l_mapArray] [
+RaceTrackData__m_setMapArray_1__pA__xintAA: func [l_this l_p_mapArray /local l_l_mapArray] [
     l_l_mapArray: 0.0
     l_l_mapArray: l_p_mapArray
     (RaceTrackData__uset_mapArray l_this l_l_mapArray)
@@ -117,7 +117,7 @@ RaceTrackData__m_getMapArray_0: func [l_this] [
     return 0.0
     0.0
 ]
-RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA: func [l_this l_p_cellTypeIdToGeographicMapCellTypeArray /local l_l_cellTypeIdToGeographicMapCellTypeArray] [
+RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA: func [l_this l_p_cellTypeIdToGeographicMapCellTypeArray /local l_l_cellTypeIdToGeographicMapCellTypeArray] [
     l_l_cellTypeIdToGeographicMapCellTypeArray: 0.0
     l_l_cellTypeIdToGeographicMapCellTypeArray: l_p_cellTypeIdToGeographicMapCellTypeArray
     (RaceTrackData__uset_cellTypeIdToGeographicMapCellTypeArray l_this l_l_cellTypeIdToGeographicMapCellTypeArray)
@@ -158,7 +158,7 @@ RaceTrackData__m_getOverPassGeographicMapCellPositionArray_0: func [l_this] [
     return 0.0
     0.0
 ]
-RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA: func [l_this l_p_overPassGeographicMapCellPositionArray /local l_l_overPassGeographicMapCellPositionArray] [
+RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA: func [l_this l_p_overPassGeographicMapCellPositionArray /local l_l_overPassGeographicMapCellPositionArray] [
     l_l_overPassGeographicMapCellPositionArray: 0.0
     l_l_overPassGeographicMapCellPositionArray: l_p_overPassGeographicMapCellPositionArray
     (RaceTrackData__uset_overPassGeographicMapCellPositionArray l_this l_l_overPassGeographicMapCellPositionArray)
@@ -170,7 +170,7 @@ RaceTrackData__m_getTileSetImage_0: func [l_this] [
     return 0.0
     0.0
 ]
-RaceTrackData__m_setTileSetImage_1__pO: func [l_this l_p_tileSetImage /local l_l_tileSetImage] [
+RaceTrackData__m_setTileSetImage_1__pO__xImage: func [l_this l_p_tileSetImage /local l_l_tileSetImage] [
     l_l_tileSetImage: 0.0
     l_l_tileSetImage: l_p_tileSetImage
     (RaceTrackData__uset_tileSetImage l_this l_l_tileSetImage)
@@ -182,7 +182,7 @@ RaceTrackData__m_getMiniTileSetImage_0: func [l_this] [
     return 0.0
     0.0
 ]
-RaceTrackData__m_setMiniTileSetImage_1__pO: func [l_this l_p_miniTileSetImage /local l_l_miniTileSetImage] [
+RaceTrackData__m_setMiniTileSetImage_1__pO__xImage: func [l_this l_p_miniTileSetImage /local l_l_miniTileSetImage] [
     l_l_miniTileSetImage: 0.0
     l_l_miniTileSetImage: l_p_miniTileSetImage
     (RaceTrackData__uset_miniTileSetImage l_this l_l_miniTileSetImage)
@@ -213,7 +213,7 @@ RaceTrackData__m_setMiniCellHeight_1__pI: func [l_this l_p_miniCellHeight /local
     return 0.0
     0.0
 ]
-RaceTrackData__m_setId_1__pO: func [l_this l_p_id /local l_l_id] [
+RaceTrackData__m_setId_1__pO__xInteger: func [l_this l_p_id /local l_l_id] [
     l_l_id: 0.0
     l_l_id: l_p_id
     (RaceTrackData__uset_id l_this l_l_id)

@@ -106,7 +106,7 @@ BasicUserRole__m_getSessionInactivityTimeout_0: func [l_this] [
     return 0.0
     0.0
 ]
-BasicUserRole__m_equals_1__pO: func [l_this l_p_basicUserRole /local l_l_basicUserRole] [
+BasicUserRole__m_equals_1__pO__xBasicUserRole: func [l_this l_p_basicUserRole /local l_l_basicUserRole] [
     l_l_basicUserRole: 0.0
     l_l_basicUserRole: l_p_basicUserRole
     if ((either ((jm_getRoleId_0 l_this) == (jm_getRoleId_0 l_l_basicUserRole)) [1.0] [0.0]) <> 0.0) [

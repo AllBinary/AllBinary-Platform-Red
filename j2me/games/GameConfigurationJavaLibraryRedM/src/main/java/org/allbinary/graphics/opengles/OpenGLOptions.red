@@ -63,7 +63,7 @@ OpenGLOptions__m_init_0: func [l_this /local l_l_openGLFeatureFactory l_l_openGL
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_add_2__hSO (GameFeatureChoiceGroups__s_getMultipleInstance_0) (jr_str (jr_lit "jls_992823317bf8666a")) l_l_openGLMultipleList)
+        (jm_add_2__hSO__xString_BasicArrayList (GameFeatureChoiceGroups__s_getMultipleInstance_0) (jr_str (jr_lit "jls_992823317bf8666a")) l_l_openGLMultipleList)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -79,7 +79,7 @@ OpenGLOptions__m_init_0: func [l_this /local l_l_openGLFeatureFactory l_l_openGL
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_add_2__hSO (GameFeatureChoiceGroups__s_getExclusiveInstance_0) (jr_str (jr_lit "jls_943142479ae25f41")) l_l_openGLVersionSelectorMultipleList)
+        (jm_add_2__hSO__xString_BasicArrayList (GameFeatureChoiceGroups__s_getExclusiveInstance_0) (jr_str (jr_lit "jls_943142479ae25f41")) l_l_openGLVersionSelectorMultipleList)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -95,7 +95,7 @@ OpenGLOptions__m_init_0: func [l_this /local l_l_openGLFeatureFactory l_l_openGL
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_add_2__hSO (GameFeatureChoiceGroups__s_getExclusiveInstance_0) (jr_str (jr_lit "jls_2577da45bbc28354")) l_l_openGLImageColorMultipleList)
+        (jm_add_2__hSO__xString_BasicArrayList (GameFeatureChoiceGroups__s_getExclusiveInstance_0) (jr_str (jr_lit "jls_2577da45bbc28354")) l_l_openGLImageColorMultipleList)
         if (not (jexc == 0.0)) [
             return 0.0
         ]

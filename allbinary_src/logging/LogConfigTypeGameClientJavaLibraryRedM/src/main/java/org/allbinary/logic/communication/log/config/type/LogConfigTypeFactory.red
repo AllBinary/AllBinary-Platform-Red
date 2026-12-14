@@ -67,7 +67,7 @@ LogConfigTypeFactory__init_0: func [l_this] [
         return 0.0
     ]
     (LogConfigTypeFactory__initFields l_this)
-    (jm_add_1__hO (LogConfigTypes__sget_LOGGING) (LogConfigTypeFactory__uget_OS l_this))
+    (jm_add_1__hO__xLogConfigType (LogConfigTypes__sget_LOGGING) (LogConfigTypeFactory__uget_OS l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

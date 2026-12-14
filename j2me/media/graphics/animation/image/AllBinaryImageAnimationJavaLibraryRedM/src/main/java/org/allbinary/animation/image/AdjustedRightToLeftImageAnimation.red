@@ -68,12 +68,12 @@ AdjustedRightToLeftImageAnimation__m_init_2__pII: func [l_this l_p_dx l_p_dy /lo
     return 0.0
     0.0
 ]
-AdjustedRightToLeftImageAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
+AdjustedRightToLeftImageAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
     l_l_y: l_p_y
-    (RightToLeftImageAnimation__m_paintXY_3__hOII l_this l_l_graphics (ji (l_l_x + (AdjustedRightToLeftImageAnimation__uget_dx l_this))) (ji (l_l_y + (AdjustedRightToLeftImageAnimation__uget_dy l_this))))
+    (RightToLeftImageAnimation__m_paintXY_3__hOII__xGraphics_int_int l_this l_l_graphics (ji (l_l_x + (AdjustedRightToLeftImageAnimation__uget_dx l_this))) (ji (l_l_y + (AdjustedRightToLeftImageAnimation__uget_dy l_this))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

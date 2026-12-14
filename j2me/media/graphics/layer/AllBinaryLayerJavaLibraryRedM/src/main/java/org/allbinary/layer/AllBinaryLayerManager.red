@@ -71,23 +71,23 @@ AllBinaryLayerManager__m_getLayerProcessorArray_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryLayerManager__m_setLayerProcessorArray_1__pA: func [l_this l_p_layerProcessorArray /local l_l_layerProcessorArray] [
+AllBinaryLayerManager__m_setLayerProcessorArray_1__pA__xLayerProcessorA: func [l_this l_p_layerProcessorArray /local l_l_layerProcessorArray] [
     l_l_layerProcessorArray: 0.0
     l_l_layerProcessorArray: l_p_layerProcessorArray
     (AllBinaryLayerManager__uset_basicLayerProcessorArray l_this l_l_layerProcessorArray)
     return 0.0
     0.0
 ]
-AllBinaryLayerManager__m_log_0: func [l_this /local l_l_size l_l_index l_jfirst_N70008 l_l_layerProcessorInterface] [
-    l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N70008: 0.0 l_l_layerProcessorInterface: 0.0
+AllBinaryLayerManager__m_log_0: func [l_this /local l_l_size l_l_index l_jfirst_N70023 l_l_layerProcessorInterface] [
+    l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N70023: 0.0 l_l_layerProcessorInterface: 0.0
     l_l_size: (jr_alen (AllBinaryLayerManager__uget_basicLayerProcessorArray l_this))
     l_l_index: 0.0
-    l_jfirst_N70008: 1.0
+    l_jfirst_N70023: 1.0
     forever [
-        if (not (l_jfirst_N70008 <> 0.0)) [
+        if (not (l_jfirst_N70023 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N70008: 0.0
+        l_jfirst_N70023: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -102,15 +102,15 @@ AllBinaryLayerManager__m_log_0: func [l_this /local l_l_size l_l_index l_jfirst_
     return 0.0
     0.0
 ]
-AllBinaryLayerManager__m_append_1__pO: func [l_this l_p_layerInterface /local l_l_layerInterface] [
+AllBinaryLayerManager__m_append_1__pO__xAllBinaryLayer: func [l_this l_p_layerInterface /local l_l_layerInterface] [
     l_l_layerInterface: 0.0
     l_l_layerInterface: l_p_layerInterface
-    if ((jnot (jm_contains_1__hO l_this l_l_layerInterface)) <> 0.0) [
-        (jm_appendProcessors_1__hO l_this l_l_layerInterface)
+    if ((jnot (jm_contains_1__hO__xAllBinaryLayer l_this l_l_layerInterface)) <> 0.0) [
+        (jm_appendProcessors_1__hO__xAllBinaryLayer l_this l_l_layerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (LayerManager__m_append_1__hO l_this l_l_layerInterface)
+        (LayerManager__m_append_1__hO__xAllBinaryLayer l_this l_l_layerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -118,16 +118,16 @@ AllBinaryLayerManager__m_append_1__pO: func [l_this l_p_layerInterface /local l_
     return 0.0
     0.0
 ]
-AllBinaryLayerManager__m_appendAt_2__pOI: func [l_this l_p_layerInterface l_p_index /local l_l_layerInterface l_l_index] [
+AllBinaryLayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int: func [l_this l_p_layerInterface l_p_index /local l_l_layerInterface l_l_index] [
     l_l_layerInterface: 0.0 l_l_index: 0.0
     l_l_layerInterface: l_p_layerInterface
     l_l_index: l_p_index
-    if ((jnot (jm_contains_1__hO l_this l_l_layerInterface)) <> 0.0) [
-        (jm_appendProcessors_1__hO l_this l_l_layerInterface)
+    if ((jnot (jm_contains_1__hO__xAllBinaryLayer l_this l_l_layerInterface)) <> 0.0) [
+        (jm_appendProcessors_1__hO__xAllBinaryLayer l_this l_l_layerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (LayerManager__m_appendAt_2__hOI l_this l_l_layerInterface l_l_index)
+        (LayerManager__m_appendAt_2__hOI__xAllBinaryLayer_int l_this l_l_layerInterface l_l_index)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -135,10 +135,10 @@ AllBinaryLayerManager__m_appendAt_2__pOI: func [l_this l_p_layerInterface l_p_in
     return 0.0
     0.0
 ]
-AllBinaryLayerManager__m_appendProcessors_1__pO: func [l_this l_p_layerInterface /local l_l_layerInterface l_l_layerProcessorInterface l_l_index l_jfirst_N70619] [
-    l_l_layerInterface: 0.0 l_l_layerProcessorInterface: 0.0 l_l_index: 0.0 l_jfirst_N70619: 0.0
+AllBinaryLayerManager__m_appendProcessors_1__pO__xAllBinaryLayer: func [l_this l_p_layerInterface /local l_l_layerInterface l_l_layerProcessorInterface l_l_index l_jfirst_N70634] [
+    l_l_layerInterface: 0.0 l_l_layerProcessorInterface: 0.0 l_l_index: 0.0 l_jfirst_N70634: 0.0
     l_l_layerInterface: l_p_layerInterface
-    (jm_setLayerInterface_1__hO (AllBinaryLayerManager__uget_createLayerManagerEvent l_this) l_l_layerInterface)
+    (jm_setLayerInterface_1__hO__xAllBinaryLayer (AllBinaryLayerManager__uget_createLayerManagerEvent l_this) l_l_layerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -148,9 +148,9 @@ AllBinaryLayerManager__m_appendProcessors_1__pO: func [l_this l_p_layerInterface
     ]
     l_l_layerProcessorInterface: 0.0
     l_l_index: (jr_alen (AllBinaryLayerManager__uget_basicLayerProcessorArray l_this))
-    l_jfirst_N70619: 1.0
+    l_jfirst_N70634: 1.0
     forever [
-        l_jfirst_N70619: 0.0
+        l_jfirst_N70634: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -158,8 +158,8 @@ AllBinaryLayerManager__m_appendProcessors_1__pO: func [l_this l_p_layerInterface
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((jm_isProcessorLayer_1__hO l_l_layerProcessorInterface l_l_layerInterface) <> 0.0) [
-            (jm_append_1__hO (jm_getLayerManager_0 l_l_layerProcessorInterface) l_l_layerInterface)
+        if ((jm_isProcessorLayer_1__hO__xAllBinaryLayer l_l_layerProcessorInterface l_l_layerInterface) <> 0.0) [
+            (jm_append_1__hO__xAllBinaryLayer (jm_getLayerManager_0 l_l_layerProcessorInterface) l_l_layerInterface)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -171,10 +171,10 @@ AllBinaryLayerManager__m_appendProcessors_1__pO: func [l_this l_p_layerInterface
     return 0.0
     0.0
 ]
-AllBinaryLayerManager__m_remove_1__pO: func [l_this l_p_layerInterface /local l_l_layerInterface l_l_layerProcessorInterface l_l_index l_jfirst_N70987] [
-    l_l_layerInterface: 0.0 l_l_layerProcessorInterface: 0.0 l_l_index: 0.0 l_jfirst_N70987: 0.0
+AllBinaryLayerManager__m_remove_1__pO__xAllBinaryLayer: func [l_this l_p_layerInterface /local l_l_layerInterface l_l_layerProcessorInterface l_l_index l_jfirst_N71002] [
+    l_l_layerInterface: 0.0 l_l_layerProcessorInterface: 0.0 l_l_index: 0.0 l_jfirst_N71002: 0.0
     l_l_layerInterface: l_p_layerInterface
-    (jm_setLayerInterface_1__hO (AllBinaryLayerManager__uget_deleteLayerManagerEvent l_this) l_l_layerInterface)
+    (jm_setLayerInterface_1__hO__xAllBinaryLayer (AllBinaryLayerManager__uget_deleteLayerManagerEvent l_this) l_l_layerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -184,9 +184,9 @@ AllBinaryLayerManager__m_remove_1__pO: func [l_this l_p_layerInterface /local l_
     ]
     l_l_layerProcessorInterface: 0.0
     l_l_index: (jr_alen (AllBinaryLayerManager__uget_basicLayerProcessorArray l_this))
-    l_jfirst_N70987: 1.0
+    l_jfirst_N71002: 1.0
     forever [
-        l_jfirst_N70987: 0.0
+        l_jfirst_N71002: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -194,7 +194,7 @@ AllBinaryLayerManager__m_remove_1__pO: func [l_this l_p_layerInterface /local l_
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_remove_1__hO (jm_getLayerManager_0 l_l_layerProcessorInterface) l_l_layerInterface)
+        (jm_remove_1__hO__xAllBinaryLayer (jm_getLayerManager_0 l_l_layerProcessorInterface) l_l_layerInterface)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -202,24 +202,24 @@ AllBinaryLayerManager__m_remove_1__pO: func [l_this l_p_layerInterface /local l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (LayerManager__m_remove_1__hO l_this l_l_layerInterface)
+    (LayerManager__m_remove_1__hO__xAllBinaryLayer l_this l_l_layerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-AllBinaryLayerManager__m_process_0: func [l_this /local l_l_layerProcessorInterface l_l_size l_l_index l_jfirst_N71317] [
-    l_l_layerProcessorInterface: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71317: 0.0
+AllBinaryLayerManager__m_process_0: func [l_this /local l_l_layerProcessorInterface l_l_size l_l_index l_jfirst_N71332] [
+    l_l_layerProcessorInterface: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71332: 0.0
     l_l_layerProcessorInterface: 0.0
     l_l_size: (jr_alen (AllBinaryLayerManager__uget_basicLayerProcessorArray l_this))
     l_l_index: 0.0
-    l_jfirst_N71317: 1.0
+    l_jfirst_N71332: 1.0
     forever [
-        if (not (l_jfirst_N71317 <> 0.0)) [
+        if (not (l_jfirst_N71332 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N71317: 0.0
+        l_jfirst_N71332: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -238,17 +238,17 @@ AllBinaryLayerManager__m_process_0: func [l_this /local l_l_layerProcessorInterf
     return 0.0
     0.0
 ]
-AllBinaryLayerManager__m_cleanup_0: func [l_this /local l_l_layerProcessorInterface l_l_size l_l_index l_jfirst_N71574] [
-    l_l_layerProcessorInterface: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71574: 0.0
+AllBinaryLayerManager__m_cleanup_0: func [l_this /local l_l_layerProcessorInterface l_l_size l_l_index l_jfirst_N71589] [
+    l_l_layerProcessorInterface: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71589: 0.0
     l_l_layerProcessorInterface: 0.0
     l_l_size: (jr_alen (AllBinaryLayerManager__uget_basicLayerProcessorArray l_this))
     l_l_index: 0.0
-    l_jfirst_N71574: 1.0
+    l_jfirst_N71589: 1.0
     forever [
-        if (not (l_jfirst_N71574 <> 0.0)) [
+        if (not (l_jfirst_N71589 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N71574: 0.0
+        l_jfirst_N71589: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]

@@ -61,7 +61,7 @@ ImageArrayRotationAnimationInfo__new_5: func [l_p_imageArray l_p_angleIncrement 
     return l_this
     0.0
 ]
-ImageArrayRotationAnimationInfo__m_setImageArray_1__pA: func [l_this l_p_imageArray /local l_l_imageArray] [
+ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA: func [l_this l_p_imageArray /local l_l_imageArray] [
     l_l_imageArray: 0.0
     l_l_imageArray: l_p_imageArray
     (ImageArrayRotationAnimationInfo__uset_imageArray l_this l_l_imageArray)

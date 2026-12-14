@@ -56,7 +56,7 @@ InputMappingEvent__new_1: func [l_p_anyType /local l_this] [
     return l_this
     0.0
 ]
-InputMappingEvent__m_setInputToGameKeyMapping_1__pO: func [l_this l_p_inputToGameKeyMapping /local l_l_inputToGameKeyMapping] [
+InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping: func [l_this l_p_inputToGameKeyMapping /local l_l_inputToGameKeyMapping] [
     l_l_inputToGameKeyMapping: 0.0
     l_l_inputToGameKeyMapping: l_p_inputToGameKeyMapping
     (InputMappingEvent__uset_inputToGameKeyMapping l_this l_l_inputToGameKeyMapping)

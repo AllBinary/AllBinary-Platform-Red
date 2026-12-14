@@ -62,7 +62,7 @@ AbeClientInformation__new_4: func [l_p_name l_p_version l_p_specialName l_p_shor
 AbeClientInformation__m_init_0: func [l_this /local l_l_licenseInitInfo l_l_stringValidationUtil l_l_NONE l_l_commonStrings l_l_e l_l_logUtil] [
     l_l_licenseInitInfo: 0.0 l_l_stringValidationUtil: 0.0 l_l_NONE: 0.0 l_l_commonStrings: 0.0 l_l_e: 0.0 l_l_logUtil: 0.0
     forever [
-        (jm_setOperatingSystemInterface_1__hU l_this (jm_getOperatingSystemInstance_0 (OperatingSystemFactory__s_getInstance_0)))
+        (jm_setOperatingSystemInterface_1__hU__xGenericOperatingSystem l_this (jm_getOperatingSystemInstance_0 (OperatingSystemFactory__s_getInstance_0)))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -74,7 +74,7 @@ AbeClientInformation__m_init_0: func [l_this /local l_l_licenseInitInfo l_l_stri
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_setLicenseServers_1__hU l_this (jm_getServerList_0 l_l_licenseInitInfo))
+        (jm_setLicenseServers_1__hU__xBasicArrayList l_this (jm_getServerList_0 l_l_licenseInitInfo))
         if (not (jexc == 0.0)) [
             break
         ]

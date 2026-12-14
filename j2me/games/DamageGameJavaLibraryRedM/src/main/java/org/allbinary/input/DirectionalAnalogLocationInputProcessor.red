@@ -127,7 +127,7 @@ DirectionalAnalogLocationInputProcessor__new_1: func [l_p_inputProcessorArray /l
     return l_this
     0.0
 ]
-DirectionalAnalogLocationInputProcessor__m_process_2__pOO: func [l_this l_p_allbinaryLayerManager l_p_analogLocationInput /local l_l_allbinaryLayerManager l_l_analogLocationInput l_l_customGPoint l_l_x l_l_y l_l_leftTrigger l_l_rightTrigger l_l_e l_l_commonStrings] [
+DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput: func [l_this l_p_allbinaryLayerManager l_p_analogLocationInput /local l_l_allbinaryLayerManager l_l_analogLocationInput l_l_customGPoint l_l_x l_l_y l_l_leftTrigger l_l_rightTrigger l_l_e l_l_commonStrings] [
     l_l_allbinaryLayerManager: 0.0 l_l_analogLocationInput: 0.0 l_l_customGPoint: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_leftTrigger: 0.0 l_l_rightTrigger: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_analogLocationInput: l_p_analogLocationInput

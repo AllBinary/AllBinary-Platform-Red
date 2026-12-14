@@ -81,7 +81,7 @@ ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList_1__pS
     return 0.0
     0.0
 ]
-ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO: func [l_this l_p_resource l_p_hardPoint /local l_l_resource l_l_hardPoint l_l_list] [
+ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship: func [l_this l_p_resource l_p_hardPoint /local l_l_resource l_l_hardPoint l_l_list] [
     l_l_resource: 0.0 l_l_hardPoint: 0.0 l_l_list: 0.0
     l_l_resource: l_p_resource
     l_l_hardPoint: l_p_hardPoint
@@ -95,11 +95,11 @@ ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO: f
             return 0.0
         ]
     ]
-    (jm_add_1__hO l_l_list l_l_hardPoint)
+    (jm_add_1__hO__xRelativeRelationship l_l_list l_l_hardPoint)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_put_2__hSO (ResourceRelativeRelationshipFactory__uget_hashtable l_this) l_l_resource l_l_list)
+    (jm_put_2__hSO__xString_BasicArrayList (ResourceRelativeRelationshipFactory__uget_hashtable l_this) l_l_resource l_l_list)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

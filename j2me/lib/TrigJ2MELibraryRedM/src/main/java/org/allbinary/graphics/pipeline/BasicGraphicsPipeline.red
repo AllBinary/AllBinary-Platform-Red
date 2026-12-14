@@ -57,7 +57,7 @@ BasicGraphicsPipeline__new_1: func [l_p_points /local l_this] [
     return l_this
     0.0
 ]
-BasicGraphicsPipeline__m_setInitMatrix_1__pO: func [l_this l_p_points /local l_l_points] [
+BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList: func [l_this l_p_points /local l_l_points] [
     l_l_points: 0.0
     l_l_points: l_p_points
     (BasicGraphicsPipeline__uset_pointBasicArrayList l_this l_l_points)
@@ -100,12 +100,12 @@ BasicGraphicsPipeline__m_translate_2__pII: func [l_this l_p_x l_p_y /local l_l_x
             break
         ]
         either ((either (not ((jm_getX_0 l_l_secondPoint) == 1000.0)) [1.0] [0.0]) <> 0.0) [
-            (jm_add_1__hU l_l_newBasicArrayList (jm_createXY_2__hII l_l_pointFactory (ji ((jm_getX_0 l_l_secondPoint) + l_l_x)) (ji ((jm_getY_0 l_l_secondPoint) + l_l_y))))
+            (jm_add_1__hU__xGPoint l_l_newBasicArrayList (jm_createXY_2__hII l_l_pointFactory (ji ((jm_getX_0 l_l_secondPoint) + l_l_x)) (ji ((jm_getY_0 l_l_secondPoint) + l_l_y))))
             if (not (jexc == 0.0)) [
                 break
             ]
         ] [
-            (jm_add_1__hO l_l_newBasicArrayList l_l_secondPoint)
+            (jm_add_1__hO__xGPoint l_l_newBasicArrayList l_l_secondPoint)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -118,7 +118,7 @@ BasicGraphicsPipeline__m_translate_2__pII: func [l_this l_p_x l_p_y /local l_l_x
     return 0.0
     0.0
 ]
-BasicGraphicsPipeline__m_rotateToAngle_1__pO: func [l_this l_p_angle /local l_l_angle] [
+BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle: func [l_this l_p_angle /local l_l_angle] [
     l_l_angle: 0.0
     l_l_angle: l_p_angle
     (jm_rotate_1__hI l_this (jm_getValue_0 l_l_angle))
@@ -189,12 +189,12 @@ BasicGraphicsPipeline__m_rotate_1__pI: func [l_this l_p_angle /local l_l_angle l
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_add_1__hO l_l_newBasicArrayList l_l_point)
+            (jm_add_1__hO__xGPoint l_l_newBasicArrayList l_l_point)
             if (not (jexc == 0.0)) [
                 break
             ]
         ] [
-            (jm_add_1__hO l_l_newBasicArrayList l_l_secondPoint)
+            (jm_add_1__hO__xGPoint l_l_newBasicArrayList l_l_secondPoint)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -257,12 +257,12 @@ BasicGraphicsPipeline__m_mirror_1__pI: func [l_this l_p_width /local l_l_width l
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_add_1__hO l_l_newBasicArrayList l_l_point)
+            (jm_add_1__hO__xGPoint l_l_newBasicArrayList l_l_point)
             if (not (jexc == 0.0)) [
                 break
             ]
         ] [
-            (jm_add_1__hO l_l_newBasicArrayList l_l_secondPoint)
+            (jm_add_1__hO__xGPoint l_l_newBasicArrayList l_l_secondPoint)
             if (not (jexc == 0.0)) [
                 break
             ]

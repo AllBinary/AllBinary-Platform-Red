@@ -66,7 +66,7 @@ NullPlayerGameInputComposite__m_getName_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullPlayerGameInputComposite__m_processInput_1__pO: func [l_this l_p_layerManager /local l_l_layerManager] [
+NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager: func [l_this l_p_layerManager /local l_l_layerManager] [
     l_l_layerManager: 0.0
     l_l_layerManager: l_p_layerManager
     return 0.0

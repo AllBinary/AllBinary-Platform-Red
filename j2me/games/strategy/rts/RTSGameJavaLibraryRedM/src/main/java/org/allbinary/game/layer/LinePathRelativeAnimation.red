@@ -67,7 +67,7 @@ LinePathRelativeAnimation__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-LinePathRelativeAnimation__m_paint_4__pOOOO: func [l_this l_p_graphics l_p_point l_p_nextPoint l_p_tiledLayer /local l_l_graphics l_l_point l_l_nextPoint l_l_tiledLayer] [
+LinePathRelativeAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer: func [l_this l_p_graphics l_p_point l_p_nextPoint l_p_tiledLayer /local l_l_graphics l_l_point l_l_nextPoint l_l_tiledLayer] [
     l_l_graphics: 0.0 l_l_point: 0.0 l_l_nextPoint: 0.0 l_l_tiledLayer: 0.0
     l_l_graphics: l_p_graphics
     l_l_point: l_p_point

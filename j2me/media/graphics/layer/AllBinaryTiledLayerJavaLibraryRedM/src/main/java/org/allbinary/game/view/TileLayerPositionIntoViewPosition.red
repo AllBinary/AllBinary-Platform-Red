@@ -69,7 +69,7 @@ TileLayerPositionIntoViewPosition__m_getZ_0: func [l_this] [
     return 0.0
     0.0
 ]
-TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO: func [l_this l_p_tiledLayer /local l_l_tiledLayer] [
+TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer: func [l_this l_p_tiledLayer /local l_l_tiledLayer] [
     l_l_tiledLayer: 0.0
     l_l_tiledLayer: l_p_tiledLayer
     (TileLayerPositionIntoViewPosition__uset_tiledLayer l_this l_l_tiledLayer)

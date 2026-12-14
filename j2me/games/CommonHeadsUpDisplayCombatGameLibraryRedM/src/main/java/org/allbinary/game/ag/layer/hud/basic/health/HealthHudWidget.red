@@ -162,10 +162,10 @@ HealthHudWidget__m_onHealthChange_0: func [l_this] [
     return 0.0
     0.0
 ]
-HealthHudWidget__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_index l_jfirst_N71174] [
+HealthHudWidget__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_index l_jfirst_N71174] [
     l_l_graphics: 0.0 l_l_index: 0.0 l_jfirst_N71174: 0.0
     l_l_graphics: l_p_graphics
-    (jm_process_1__hO (HealthHudWidget__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (HealthHudWidget__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -180,7 +180,7 @@ HealthHudWidget__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_
             break
         ]
         if ((jm_isTime_1__hL (HealthHudWidget__uget_timeDelayHelper l_this) (jgetf_startTime (HealthHudWidget__uget_gameTickTimeDelayHelper l_this))) <> 0.0) [
-            (jm_paintXY_3__hOII (HealthHudWidget__uget_animationInterface l_this) l_l_graphics (jr_aget (HealthHudWidget__uget_xArray l_this) l_l_index) (jm_getY_0 l_this))
+            (jm_paintXY_3__hOII__xGraphics_int_int (HealthHudWidget__uget_animationInterface l_this) l_l_graphics (jr_aget (HealthHudWidget__uget_xArray l_this) l_l_index) (jm_getY_0 l_this))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -192,7 +192,7 @@ HealthHudWidget__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_
     return 0.0
     0.0
 ]
-HealthHudWidget__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+HealthHudWidget__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0

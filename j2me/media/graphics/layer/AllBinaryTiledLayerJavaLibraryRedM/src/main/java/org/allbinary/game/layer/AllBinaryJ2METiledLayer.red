@@ -47,7 +47,7 @@ AllBinaryJ2METiledLayer__init_4: func [l_this l_p_dataId l_p_tiledLayer l_p_mapT
     (AllBinaryJ2METiledLayer__initFields l_this)
     (AllBinaryJ2METiledLayer__uset_tiledLayerP l_this l_l_tiledLayer)
     (AllBinaryJ2METiledLayer__uset_debugColor l_this l_l_debugColor)
-    (jm_setCells_1__hA l_this l_l_mapTwoDArray)
+    (jm_setCells_1__hA__xintAA l_this l_l_mapTwoDArray)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -65,17 +65,17 @@ AllBinaryJ2METiledLayer__new_4: func [l_p_dataId l_p_tiledLayer l_p_mapTwoDArray
     return l_this
     0.0
 ]
-AllBinaryJ2METiledLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paint_1__hO (AllBinaryJ2METiledLayer__uget_tiledLayerP l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (AllBinaryJ2METiledLayer__uget_tiledLayerP l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-AllBinaryJ2METiledLayer__m_paintDebug_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_x l_l_y l_l_firstColumn l_l_firstRow l_l_totalColumns l_l_totalRows l_l_x0 l_l_tile l_l_tileHeight l_l_tileWidth l_l_commonSeps l_l_stringMaker l_l_rowIndex l_jfirst_N70553 l_l_columnIndex l_jfirst_N70586] [
+AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_x l_l_y l_l_firstColumn l_l_firstRow l_l_totalColumns l_l_totalRows l_l_x0 l_l_tile l_l_tileHeight l_l_tileWidth l_l_commonSeps l_l_stringMaker l_l_rowIndex l_jfirst_N70553 l_l_columnIndex l_jfirst_N70586] [
     l_l_graphics: 0.0 l_l_font: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_firstColumn: 0.0 l_l_firstRow: 0.0 l_l_totalColumns: 0.0 l_l_totalRows: 0.0 l_l_x0: 0.0 l_l_tile: 0.0 l_l_tileHeight: 0.0 l_l_tileWidth: 0.0 l_l_commonSeps: 0.0 l_l_stringMaker: 0.0 l_l_rowIndex: 0.0 l_jfirst_N70553: 0.0 l_l_columnIndex: 0.0 l_jfirst_N70586: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -179,7 +179,7 @@ AllBinaryJ2METiledLayer__m_paintDebug_1__pO: func [l_this l_p_graphics /local l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setFont_1__hO l_l_graphics l_l_font)
+    (jm_setFont_1__hO__xFont l_l_graphics l_l_font)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -67,7 +67,7 @@ VectorUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-VectorUtil__m_getSize_1__pO: func [l_this l_p_anyType /local l_l_anyType l_l_vector] [
+VectorUtil__m_getSize_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType l_l_vector] [
     l_l_anyType: 0.0 l_l_vector: 0.0
     l_l_anyType: l_p_anyType
     l_l_vector: l_l_anyType
@@ -75,7 +75,7 @@ VectorUtil__m_getSize_1__pO: func [l_this l_p_anyType /local l_l_anyType l_l_vec
     return 0.0
     0.0
 ]
-VectorUtil__m_elementAt_2__pOI: func [l_this l_p_anyType l_p_index /local l_l_anyType l_l_index l_l_vector] [
+VectorUtil__m_elementAt_2__pOI__xAny_int: func [l_this l_p_anyType l_p_index /local l_l_anyType l_l_index l_l_vector] [
     l_l_anyType: 0.0 l_l_index: 0.0 l_l_vector: 0.0
     l_l_anyType: l_p_anyType
     l_l_index: l_p_index

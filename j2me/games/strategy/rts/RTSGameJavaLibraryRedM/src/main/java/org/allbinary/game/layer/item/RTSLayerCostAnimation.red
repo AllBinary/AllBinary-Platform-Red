@@ -83,7 +83,7 @@ RTSLayerCostAnimation__new_2: func [l_p_image l_p_layerInterfaceFactoryInterface
     return l_this
     0.0
 ]
-RTSLayerCostAnimation__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+RTSLayerCostAnimation__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -105,7 +105,7 @@ RTSLayerCostAnimation__m_updateMeasurement_1__pO: func [l_this l_p_graphics /loc
     return 0.0
     0.0
 ]
-RTSLayerCostAnimation__m_onEvent_1__pO: func [l_this l_p_event /local l_l_event] [
+RTSLayerCostAnimation__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_event /local l_l_event] [
     l_l_event: 0.0
     l_l_event: l_p_event
     (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
@@ -115,7 +115,7 @@ RTSLayerCostAnimation__m_onEvent_1__pO: func [l_this l_p_event /local l_l_event]
     return 0.0
     0.0
 ]
-RTSLayerCostAnimation__m_onTechEvent_1__pO: func [l_this l_p_event /local l_l_event l_l_e l_l_commonStrings] [
+RTSLayerCostAnimation__m_onTechEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_event /local l_l_event l_l_e l_l_commonStrings] [
     l_l_event: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_event: l_p_event
     forever [
@@ -156,16 +156,16 @@ RTSLayerCostAnimation__m_update_0: func [l_this] [
     return 0.0
     0.0
 ]
-RTSLayerCostAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_adjustedCostY l_l_xa] [
+RTSLayerCostAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_adjustedCostY l_l_xa] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_adjustedCostY: 0.0 l_l_xa: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
     l_l_y: l_p_y
-    (jm_process_1__hO (RTSLayerCostAnimation__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (RTSLayerCostAnimation__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (Animation__m_paintXY_3__hOII l_this l_l_graphics l_l_x l_l_y)
+    (Animation__m_paintXY_3__hOII__xGraphics_int_int l_this l_l_graphics l_l_x l_l_y)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

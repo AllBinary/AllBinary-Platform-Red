@@ -90,7 +90,7 @@ HighScoreRunnable__m_run_0: func [l_this /local l_l_commonStrings l_l_logUtil l_
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_onChangeRepaint_1__hO (jgetf_repaintBehavior l_l_highScoresCanvas) l_l_highScoresCanvas)
+        (jm_onChangeRepaint_1__hO__xHighScoresCanvas (jgetf_repaintBehavior l_l_highScoresCanvas) l_l_highScoresCanvas)
         if (not (jexc == 0.0)) [
             break
         ]

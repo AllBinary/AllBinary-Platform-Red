@@ -85,7 +85,7 @@ TextAnimation__new_2: func [l_p_text l_p_animationBehavior /local l_this] [
     return l_this
     0.0
 ]
-TextAnimation__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_adjustedFontHeight] [
+TextAnimation__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_adjustedFontHeight] [
     l_l_graphics: 0.0 l_l_font: 0.0 l_l_adjustedFontHeight: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -120,23 +120,23 @@ TextAnimation__m_nextFrame_0: func [l_this] [
     return 0.0
     0.0
 ]
-TextAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
+TextAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
     l_l_y: l_p_y
-    (jm_process_1__hO (TextAnimation__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (TextAnimation__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paintXYNoUpdate_3__hOII l_this l_l_graphics l_l_x l_l_y)
+    (jm_paintXYNoUpdate_3__hOII__xGraphics_int_int l_this l_l_graphics l_l_x l_l_y)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-TextAnimation__m_paintXYNoUpdate_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_size l_l_index l_jfirst_N77363] [
+TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_size l_l_index l_jfirst_N77363] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N77363: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
@@ -167,7 +167,7 @@ TextAnimation__m_paintXYNoUpdate_3__pOII: func [l_this l_p_graphics l_p_x l_p_y 
     return 0.0
     0.0
 ]
-TextAnimation__m_setTextWithOnMeasure_2__pSO: func [l_this l_p_text l_p_textChangeListener /local l_l_text l_l_textChangeListener] [
+TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener: func [l_this l_p_text l_p_textChangeListener /local l_l_text l_l_textChangeListener] [
     l_l_text: 0.0 l_l_textChangeListener: 0.0
     l_l_text: l_p_text
     l_l_textChangeListener: l_p_textChangeListener

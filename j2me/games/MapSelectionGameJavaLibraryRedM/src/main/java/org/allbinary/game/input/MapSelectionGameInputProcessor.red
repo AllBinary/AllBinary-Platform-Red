@@ -83,7 +83,7 @@ MapSelectionGameInputProcessor__m_process_0: func [l_this] [
     return 0.0
     0.0
 ]
-MapSelectionGameInputProcessor__m_onInput_1__pO: func [l_this l_p_list /local l_l_list l_l_size l_l_index l_jfirst_N85961 l_l_anyType l_l_key l_l_selectedIndex] [
+MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list l_l_size l_l_index l_jfirst_N85961 l_l_anyType l_l_key l_l_selectedIndex] [
     l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N85961: 0.0 l_l_anyType: 0.0 l_l_key: 0.0 l_l_selectedIndex: 0.0
     l_l_list: l_p_list
     l_l_size: (jm_size_0 l_l_list)
@@ -104,13 +104,13 @@ MapSelectionGameInputProcessor__m_onInput_1__pO: func [l_this l_p_list /local l_
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_key: (GameKeyEventUtil__s_getKey_1__hO l_l_anyType)
+        l_l_key: (GameKeyEventUtil__s_getKey_1__hO__xAny l_l_anyType)
         if (not (jexc == 0.0)) [
             break
         ]
         either ((either (any [((either (any [((either (any [((either (l_l_key == (Canvas__sget_LEFT)) [1.0] [0.0]) <> 0.0) ((either (l_l_key == (Canvas__sget_RIGHT)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_key == (Canvas__sget_UP)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_key == (Canvas__sget_DOWN)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
             if ((jm_isTimeTNT_0 (MapSelectionGameInputProcessor__uget_inputTimeHelper l_this)) <> 0.0) [
-                (jm_add_1__hU (SecondaryPlayerQueueFactory__s_getInstance_0) (SelectSound__s_getInstance_0))
+                (jm_add_1__hU__xSound (SecondaryPlayerQueueFactory__s_getInstance_0) (SelectSound__s_getInstance_0))
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -132,7 +132,7 @@ MapSelectionGameInputProcessor__m_onInput_1__pO: func [l_this l_p_list /local l_
                         if (not (jexc == 0.0)) [
                             break
                         ]
-                        (jm_processThread_1__hO (ThreadObjectUtil__s_getInstance_0) (MapSelectionGameInputProcessor__uget_abRunnable l_this))
+                        (jm_processThread_1__hO__xABRunnable (ThreadObjectUtil__s_getInstance_0) (MapSelectionGameInputProcessor__uget_abRunnable l_this))
                         if (not (jexc == 0.0)) [
                             break
                         ]
@@ -157,7 +157,7 @@ MapSelectionGameInputProcessor__m_onInput_1__pO: func [l_this l_p_list /local l_
     return 0.0
     0.0
 ]
-MapSelectionGameInputProcessor__m_processInput_1__pO: func [l_this l_p_layerManager /local l_l_layerManager] [
+MapSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager: func [l_this l_p_layerManager /local l_l_layerManager] [
     l_l_layerManager: 0.0
     l_l_layerManager: l_p_layerManager
     return 0.0
@@ -177,7 +177,7 @@ MapSelectionGameInputProcessor__m_getPlayerGameInput_0: func [l_this] [
     return 0.0
     0.0
 ]
-; jclass MapSelectionRunnable extends Processor
+; jclass MapSelectionRunnable extends ABRunnable
 ; jfield MapSelectionRunnable jouter inputProcessor
 ; jouter MapSelectionRunnable MapSelectionGameInputProcessor
 MapSelectionRunnable__sinit: 0.0
@@ -186,7 +186,7 @@ MapSelectionRunnable__clinit: func [] [
         return 0.0
     ]
     MapSelectionRunnable__sinit: 1.0
-    (Processor__clinit)
+    (ABRunnable__clinit)
     return 0.0
     0.0
 ]
@@ -194,57 +194,58 @@ MapSelectionRunnable__initFields: func [l_this] [
     return 0.0
     0.0
 ]
-MapSelectionGameInputProcessor__init_1: func [l_this l_p_inputProcessor /local l_l_inputProcessor] [
+MapSelectionRunnable__init_2: func [l_this l_p_jouter l_p_inputProcessor /local l_l_inputProcessor] [
     l_l_inputProcessor: 0.0
+    (MapSelectionRunnable__uset_jouter l_this l_p_jouter)
     l_l_inputProcessor: l_p_inputProcessor
-    (Processor__init_0 l_this)
+    (ABRunnable__init_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (MapSelectionGameInputProcessor__initFields l_this)
-    (MapSelectionGameInputProcessor__uset_inputProcessor l_this l_l_inputProcessor)
+    (MapSelectionRunnable__initFields l_this)
+    (MapSelectionRunnable__uset_inputProcessor l_this l_l_inputProcessor)
     return 0.0
     0.0
 ]
-MapSelectionGameInputProcessor__new_1: func [l_p_inputProcessor /local l_this] [
+MapSelectionRunnable__new_2: func [l_p_jouter l_p_inputProcessor /local l_this] [
     l_this: 0.0
-    (MapSelectionGameInputProcessor__clinit)
-    l_this: (jnew jcid_MapSelectionGameInputProcessor jsize_MapSelectionGameInputProcessor)
-    (MapSelectionGameInputProcessor__init_1 l_this l_p_inputProcessor)
+    (MapSelectionRunnable__clinit)
+    l_this: (jnew jcid_MapSelectionRunnable jsize_MapSelectionRunnable)
+    (MapSelectionRunnable__init_2 l_this l_p_jouter l_p_inputProcessor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return l_this
     0.0
 ]
-MapSelectionGameInputProcessor__m_run_0: func [l_this /local l_l_track l_l_wave l_l_e l_l_logUtil l_l_commonStrings] [
+MapSelectionRunnable__m_run_0: func [l_this /local l_l_track l_l_wave l_l_e l_l_logUtil l_l_commonStrings] [
     l_l_track: 0.0 l_l_wave: 0.0 l_l_e: 0.0 l_l_logUtil: 0.0 l_l_commonStrings: 0.0
     forever [
         (jm_setRunning_1__hZ l_this 1.0)
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_add_1__hU (SecondaryPlayerQueueFactory__s_getInstance_0) (SelectSound__s_getInstance_0))
+        (jm_add_1__hU__xSound (SecondaryPlayerQueueFactory__s_getInstance_0) (SelectSound__s_getInstance_0))
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_track: (ji ((jm_getSelectedIndex_0 (jm_getPreGameSelectionForm_0 (jgetf_preGameSelectorPaintable (MapSelectionGameInputProcessor__uget_inputProcessor l_this)))) + 1.0))
+        l_l_track: (ji ((jm_getSelectedIndex_0 (jm_getPreGameSelectionForm_0 (jgetf_preGameSelectorPaintable (MapSelectionRunnable__uget_inputProcessor l_this)))) + 1.0))
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_wave: (jm_getFirstWaveWithTrack_1__hI (jgetf_raceTrackGeographicMapInterfaceFactoryInterface (MapSelectionGameInputProcessor__uget_inputProcessor l_this)) l_l_track)
+        l_l_wave: (jm_getFirstWaveWithTrack_1__hI (jgetf_raceTrackGeographicMapInterfaceFactoryInterface (MapSelectionRunnable__uget_inputProcessor l_this)) l_l_track)
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_setCurrentLevel_1__hI (jm_getGameInfo_0 (jm_getLayerManager_0 (jgetf_gameCanvas (MapSelectionGameInputProcessor__uget_inputProcessor l_this)))) l_l_wave)
+        (jm_setCurrentLevel_1__hI (jm_getGameInfo_0 (jm_getLayerManager_0 (jgetf_gameCanvas (MapSelectionRunnable__uget_inputProcessor l_this)))) l_l_wave)
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_buildGameInit_1__hZ (jgetf_gameCanvas (MapSelectionGameInputProcessor__uget_inputProcessor l_this)) 0.0)
+        (jm_buildGameInit_1__hZ (jgetf_gameCanvas (MapSelectionRunnable__uget_inputProcessor l_this)) 0.0)
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_removeListener_1__hU (GameKeyEventHandler__s_getInstance_0) (jm_getPlayerGameInput_0 (MapSelectionGameInputProcessor__uget_inputProcessor l_this)))
+        (jm_removeListener_1__hU__xPlayerGameInput (GameKeyEventHandler__s_getInstance_0) (jm_getPlayerGameInput_0 (MapSelectionRunnable__uget_inputProcessor l_this)))
         if (not (jexc == 0.0)) [
             break
         ]

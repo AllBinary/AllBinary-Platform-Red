@@ -129,7 +129,7 @@ ChoiceGroupImageFactory__m_getImageArray_0: func [l_this] [
     return 0.0
     0.0
 ]
-ChoiceGroupImageFactory__m_init_1__pA: func [l_this l_p_imageArray /local l_l_imageArray] [
+ChoiceGroupImageFactory__m_init_1__pA__xImageA: func [l_this l_p_imageArray /local l_l_imageArray] [
     l_l_imageArray: 0.0
     l_l_imageArray: l_p_imageArray
     (ChoiceGroupImageFactory__uset_imgMultiOff l_this (jr_aget l_l_imageArray 0.0))

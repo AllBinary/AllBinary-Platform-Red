@@ -107,14 +107,14 @@ BaseRaceTrackGeographicMap__m_getRaceTrackInfo_0: func [l_this] [
     return 0.0
     0.0
 ]
-BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO: func [l_this l_p_aRaceTrackInfo /local l_l_aRaceTrackInfo] [
+BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo: func [l_this l_p_aRaceTrackInfo /local l_l_aRaceTrackInfo] [
     l_l_aRaceTrackInfo: 0.0
     l_l_aRaceTrackInfo: l_p_aRaceTrackInfo
     (BaseRaceTrackGeographicMap__uset_raceTrackInfo l_this l_l_aRaceTrackInfo)
     return 0.0
     0.0
 ]
-BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO: func [l_this l_p_miniBasicGeographicMap /local l_l_miniBasicGeographicMap] [
+BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap: func [l_this l_p_miniBasicGeographicMap /local l_l_miniBasicGeographicMap] [
     l_l_miniBasicGeographicMap: 0.0
     l_l_miniBasicGeographicMap: l_p_miniBasicGeographicMap
     (BaseRaceTrackGeographicMap__uset_miniGeographicMap l_this l_l_miniBasicGeographicMap)
@@ -131,7 +131,7 @@ BaseRaceTrackGeographicMap__m_getRaceTrackData_0: func [l_this] [
     return 0.0
     0.0
 ]
-BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO: func [l_this l_p_raceTrackData /local l_l_raceTrackData] [
+BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData: func [l_this l_p_raceTrackData /local l_l_raceTrackData] [
     l_l_raceTrackData: 0.0
     l_l_raceTrackData: l_p_raceTrackData
     (BaseRaceTrackGeographicMap__uset_raceTrackData l_this l_l_raceTrackData)
@@ -168,10 +168,10 @@ BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI: func [l_this 
     return 0.0
     0.0
 ]
-BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO: func [l_this l_p_cellPosition /local l_l_cellPosition] [
+BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition: func [l_this l_p_cellPosition /local l_l_cellPosition] [
     l_l_cellPosition: 0.0
     l_l_cellPosition: l_p_cellPosition
-    return (BasicGeographicMap__m_getCellTypeAt_1__hO l_this l_l_cellPosition)
+    return (BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition l_this l_l_cellPosition)
     return 0.0
     0.0
 ]

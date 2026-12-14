@@ -66,7 +66,7 @@ GameInitializationUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-GameInitializationUtil__m_initDemo_3__pOOO: func [l_this l_p_abeClientInformation l_p_canvas l_p_gameInitializationInterfaceFactoryInterface /local l_l_abeClientInformation l_l_canvas l_l_gameInitializationInterfaceFactoryInterface l_l_mainFeatureFactory l_l_gameInitializationInterface l_l_features l_l_resourceLoadingLevelFactory] [
+GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory: func [l_this l_p_abeClientInformation l_p_canvas l_p_gameInitializationInterfaceFactoryInterface /local l_l_abeClientInformation l_l_canvas l_l_gameInitializationInterfaceFactoryInterface l_l_mainFeatureFactory l_l_gameInitializationInterface l_l_features l_l_resourceLoadingLevelFactory] [
     l_l_abeClientInformation: 0.0 l_l_canvas: 0.0 l_l_gameInitializationInterfaceFactoryInterface: 0.0 l_l_mainFeatureFactory: 0.0 l_l_gameInitializationInterface: 0.0 l_l_features: 0.0 l_l_resourceLoadingLevelFactory: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     l_l_canvas: l_p_canvas
@@ -85,7 +85,7 @@ GameInitializationUtil__m_initDemo_3__pOOO: func [l_this l_p_abeClientInformatio
             return 0.0
         ]
         either ((jm_isFeature_1__hU l_l_features (jgetf_LOAD_ALL l_l_mainFeatureFactory)) <> 0.0) [
-            (jm_initGame_3__hOOO l_this l_l_abeClientInformation l_l_canvas l_l_gameInitializationInterfaceFactoryInterface)
+            (jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory l_this l_l_abeClientInformation l_l_canvas l_l_gameInitializationInterfaceFactoryInterface)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -95,7 +95,7 @@ GameInitializationUtil__m_initDemo_3__pOOO: func [l_this l_p_abeClientInformatio
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
-                (jm_init_3__hOUI l_l_gameInitializationInterface l_l_abeClientInformation (jm_getCustomCommandListener_0 l_l_canvas) (jm_getLevel_0 (jgetf_LOAD_EARLY l_l_resourceLoadingLevelFactory)))
+                (jm_init_3__hOUI__xAbeClientInformationInterface_CommandListener_int l_l_gameInitializationInterface l_l_abeClientInformation (jm_getCustomCommandListener_0 l_l_canvas) (jm_getLevel_0 (jgetf_LOAD_EARLY l_l_resourceLoadingLevelFactory)))
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
@@ -118,7 +118,7 @@ GameInitializationUtil__m_initDemo_3__pOOO: func [l_this l_p_abeClientInformatio
     return 0.0
     0.0
 ]
-GameInitializationUtil__m_initGame_3__pOOO: func [l_this l_p_abeClientInformation l_p_canvas l_p_gameInitializationInterfaceFactoryInterface /local l_l_abeClientInformation l_l_canvas l_l_gameInitializationInterfaceFactoryInterface l_l_gameInitializationInterface l_l_resourceLoadingLevelFactory] [
+GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory: func [l_this l_p_abeClientInformation l_p_canvas l_p_gameInitializationInterfaceFactoryInterface /local l_l_abeClientInformation l_l_canvas l_l_gameInitializationInterfaceFactoryInterface l_l_gameInitializationInterface l_l_resourceLoadingLevelFactory] [
     l_l_abeClientInformation: 0.0 l_l_canvas: 0.0 l_l_gameInitializationInterfaceFactoryInterface: 0.0 l_l_gameInitializationInterface: 0.0 l_l_resourceLoadingLevelFactory: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     l_l_canvas: l_p_canvas
@@ -132,7 +132,7 @@ GameInitializationUtil__m_initGame_3__pOOO: func [l_this l_p_abeClientInformatio
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_init_3__hOUI l_l_gameInitializationInterface l_l_abeClientInformation (jm_getCustomCommandListener_0 l_l_canvas) (jm_getLevel_0 (jgetf_LOAD_ALL l_l_resourceLoadingLevelFactory)))
+        (jm_init_3__hOUI__xAbeClientInformationInterface_CommandListener_int l_l_gameInitializationInterface l_l_abeClientInformation (jm_getCustomCommandListener_0 l_l_canvas) (jm_getLevel_0 (jgetf_LOAD_ALL l_l_resourceLoadingLevelFactory)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]

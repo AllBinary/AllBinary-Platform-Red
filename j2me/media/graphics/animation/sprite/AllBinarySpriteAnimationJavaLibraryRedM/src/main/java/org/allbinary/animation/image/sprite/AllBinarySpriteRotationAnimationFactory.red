@@ -58,7 +58,7 @@ AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO: func [l_p_image l_p_
     (AllBinarySpriteRotationAnimationFactory__clinit)
     l_l_image: l_p_image
     l_l_animationBehaviorFactory: l_p_animationBehaviorFactory
-    return (AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO l_l_image 0.0 0.0 l_l_animationBehaviorFactory)
+    return (AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory l_l_image 0.0 0.0 l_l_animationBehaviorFactory)
     return 0.0
     0.0
 ]
@@ -189,7 +189,7 @@ AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI: func [l_this l_p_i
     return 0.0
     0.0
 ]
-AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO: func [l_this l_p_animationInterface /local l_l_animationInterface] [
+AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation: func [l_this l_p_animationInterface /local l_l_animationInterface] [
     l_l_animationInterface: 0.0
     l_l_animationInterface: l_p_animationInterface
     return (jm_getInstance_1__hI l_this 0.0)

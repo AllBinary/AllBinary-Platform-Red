@@ -93,7 +93,7 @@ NullRaceTrackGeographicMap__m_getAllBinaryTiledLayer_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA: func [l_this l_p_layer l_p_currentCellPositionArray l_p_cellPositionArray /local l_l_layer l_l_currentCellPositionArray l_l_cellPositionArray] [
+NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA: func [l_this l_p_layer l_p_currentCellPositionArray l_p_cellPositionArray /local l_l_layer l_l_currentCellPositionArray l_l_cellPositionArray] [
     l_l_layer: 0.0 l_l_currentCellPositionArray: 0.0 l_l_cellPositionArray: 0.0
     l_l_layer: l_p_layer
     l_l_currentCellPositionArray: l_p_currentCellPositionArray
@@ -148,7 +148,7 @@ NullRaceTrackGeographicMap__m_getCellTypeAtXY_2__pII: func [l_this l_p_x l_p_y /
     return 0.0
     0.0
 ]
-NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
+NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
     l_l_geographicMapCellPosition: 0.0
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
     (jthrow (RuntimeException__new_0))
@@ -198,7 +198,7 @@ NullRaceTrackGeographicMap__m_getRaceTrackInfo_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO: func [l_this l_p_aRaceTrackInfo /local l_l_aRaceTrackInfo] [
+NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo: func [l_this l_p_aRaceTrackInfo /local l_l_aRaceTrackInfo] [
     l_l_aRaceTrackInfo: 0.0
     l_l_aRaceTrackInfo: l_p_aRaceTrackInfo
     (jthrow (RuntimeException__new_0))
@@ -216,7 +216,7 @@ NullRaceTrackGeographicMap__m_getRaceTrackData_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO: func [l_this l_p_raceTrackData /local l_l_raceTrackData] [
+NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData: func [l_this l_p_raceTrackData /local l_l_raceTrackData] [
     l_l_raceTrackData: 0.0
     l_l_raceTrackData: l_p_raceTrackData
     (jthrow (RuntimeException__new_0))

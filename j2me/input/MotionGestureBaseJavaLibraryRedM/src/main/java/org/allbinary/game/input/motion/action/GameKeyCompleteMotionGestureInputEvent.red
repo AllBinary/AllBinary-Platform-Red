@@ -87,11 +87,11 @@ GameKeyCompleteMotionGestureInputEvent__m_getSourceId_0: func [l_this] [
 GameKeyCompleteMotionGestureInputEvent__m_update_0: func [l_this /local l_l_e l_l_commonStrings] [
     l_l_e: 0.0 l_l_commonStrings: 0.0
     forever [
-        (jm_setGameKey_1__hU l_this (jm_getInstance_1__hI (GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping l_this) (jm_getId_0 (jm_getMotionGestureInput_0 l_this))))
+        (jm_setGameKey_1__hU__xGameKey l_this (jm_getInstance_1__hI (GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping l_this) (jm_getId_0 (jm_getMotionGestureInput_0 l_this))))
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_setGameKeyEvent_1__hU l_this (jm_getInstanceForInput_2__hOO (GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory l_this) l_this (jm_getGameKey_0 l_this)))
+        (jm_setGameKeyEvent_1__hU__xGameKeyEvent l_this (jm_getInstanceForInput_2__hOO (GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory l_this) l_this (jm_getGameKey_0 l_this)))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -115,7 +115,7 @@ GameKeyCompleteMotionGestureInputEvent__m_update_0: func [l_this /local l_l_e l_
     return 0.0
     0.0
 ]
-GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
+GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
     l_l_gameKeyEvent: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
     (GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent l_this l_l_gameKeyEvent)
@@ -127,7 +127,7 @@ GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0: func [l_this] [
     return 0.0
     0.0
 ]
-GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO: func [l_this l_p_gameKey /local l_l_gameKey] [
+GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey: func [l_this l_p_gameKey /local l_l_gameKey] [
     l_l_gameKey: 0.0
     l_l_gameKey: l_p_gameKey
     (GameKeyCompleteMotionGestureInputEvent__uset_gameKey l_this l_l_gameKey)

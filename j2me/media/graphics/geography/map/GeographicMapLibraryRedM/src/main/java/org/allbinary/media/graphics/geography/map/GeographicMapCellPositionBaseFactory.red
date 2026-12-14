@@ -48,7 +48,7 @@ GeographicMapCellPositionBaseFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-GeographicMapCellPositionBaseFactory__m_getInstance_1__pO: func [l_this l_p_geographicMapInterface /local l_l_geographicMapInterface] [
+GeographicMapCellPositionBaseFactory__m_getInstance_1__pO__xBasicGeographicMap: func [l_this l_p_geographicMapInterface /local l_l_geographicMapInterface] [
     l_l_geographicMapInterface: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
     return (BasicGeographicMapCellPositionFactory__new_1 l_l_geographicMapInterface)

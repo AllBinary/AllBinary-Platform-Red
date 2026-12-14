@@ -66,7 +66,7 @@ OpenGLESGL11ExtImage__new_3: func [l_p_image l_p_bitmapFactory l_p_textureFactor
     return l_this
     0.0
 ]
-OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO: func [l_this l_p_displayChangeEvent /local l_l_displayChangeEvent l_l_e] [
+OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent: func [l_this l_p_displayChangeEvent /local l_l_displayChangeEvent l_l_e] [
     l_l_displayChangeEvent: 0.0 l_l_e: 0.0
     l_l_displayChangeEvent: l_p_displayChangeEvent
     forever [
@@ -94,7 +94,7 @@ OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO: func [l_this l_p_displayChan
     return 0.0
     0.0
 ]
-OpenGLESGL11ExtImage__m_set_1__pO: func [l_this l_p_gl /local l_l_gl l_l_gl11] [
+OpenGLESGL11ExtImage__m_set_1__pO__xGL: func [l_this l_p_gl /local l_l_gl l_l_gl11] [
     l_l_gl: 0.0 l_l_gl11: 0.0
     l_l_gl: l_p_gl
     (jm_onDisplayChangeEvent_1__hU l_this (jgetf_displayChangeEvent (DisplayInfoSingleton__s_getInstance_0)))
@@ -102,7 +102,7 @@ OpenGLESGL11ExtImage__m_set_1__pO: func [l_this l_p_gl /local l_l_gl l_l_gl11] [
         return 0.0
     ]
     l_l_gl11: l_l_gl
-    if ((OpenGLESImage__m_initTexture_1__hO l_this l_l_gl11) <> 0.0) [
+    if ((OpenGLESImage__m_initTexture_1__hO__xGL11 l_this l_l_gl11) <> 0.0) [
         (jm_load_6__hOIIOIZ (OpenGLESGL11ExtImage__uget_textureFactory l_this) l_l_gl11 (GL10__sget_GL_TEXTURE_2D) 0.0 l_this 0.0 1.0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -123,7 +123,7 @@ OpenGLESGL11ExtImage__m_set_1__pO: func [l_this l_p_gl /local l_l_gl l_l_gl11] [
     return 0.0
     0.0
 ]
-OpenGLESGL11ExtImage__m_draw_4__pOIII: func [l_this l_p_gl l_p_x l_p_y l_p_z /local l_l_gl l_l_x l_l_y l_l_z l_l_gl11Ext] [
+OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int: func [l_this l_p_gl l_p_x l_p_y l_p_z /local l_l_gl l_l_x l_l_y l_l_z l_l_gl11Ext] [
     l_l_gl: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0 l_l_gl11Ext: 0.0
     l_l_gl: l_p_gl
     l_l_x: l_p_x

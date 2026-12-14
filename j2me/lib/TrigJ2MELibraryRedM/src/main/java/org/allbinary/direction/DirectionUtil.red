@@ -118,14 +118,14 @@ DirectionUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-DirectionUtil__m_getAngle_1__pO: func [l_this l_p_direction /local l_l_direction] [
+DirectionUtil__m_getAngle_1__pO__xDirection: func [l_this l_p_direction /local l_l_direction] [
     l_l_direction: 0.0
     l_l_direction: l_p_direction
     return (jr_aget (DirectionUtil__uget_directionArray2 l_this) (jm_getValue_0 l_l_direction))
     return 0.0
     0.0
 ]
-DirectionUtil__m_getFrameAngle_1__pO: func [l_this l_p_direction /local l_l_direction] [
+DirectionUtil__m_getFrameAngle_1__pO__xDirection: func [l_this l_p_direction /local l_l_direction] [
     l_l_direction: 0.0
     l_l_direction: l_p_direction
     return (jr_aget (DirectionUtil__uget_directionArray l_this) (jm_getValue_0 l_l_direction))

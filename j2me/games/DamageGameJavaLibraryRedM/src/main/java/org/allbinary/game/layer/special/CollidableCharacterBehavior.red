@@ -51,7 +51,7 @@ CollidableCharacterBehavior__new_1: func [l_p_collidable /local l_this] [
     return l_this
     0.0
 ]
-CollidableCharacterBehavior__m_collide_2__pOO: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface l_l_collisionTypeFactory l_l_collisionType l_l_collidableDestroyableDamageableLayer] [
+CollidableCharacterBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface l_l_collisionTypeFactory l_l_collisionType l_l_collidableDestroyableDamageableLayer] [
     l_l_ownerLayer: 0.0 l_l_collidableInterfaceCompositeInterface: 0.0 l_l_collisionTypeFactory: 0.0 l_l_collisionType: 0.0 l_l_collidableDestroyableDamageableLayer: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collidableInterfaceCompositeInterface: l_p_collidableInterfaceCompositeInterface
@@ -59,18 +59,18 @@ CollidableCharacterBehavior__m_collide_2__pOO: func [l_this l_p_ownerLayer l_p_c
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_collisionType: (jm_getCollisionTypeWith_1__hO (jm_getCollidableInferface_0 l_l_collidableInterfaceCompositeInterface) l_l_ownerLayer)
+    l_l_collisionType: (jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer (jm_getCollidableInferface_0 l_l_collidableInterfaceCompositeInterface) l_l_ownerLayer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     either ((either (l_l_collisionType == (jgetf_PICKUP l_l_collisionTypeFactory)) [1.0] [0.0]) <> 0.0) [
         l_l_collidableDestroyableDamageableLayer: l_l_ownerLayer
-        (jm_doPickupLayer_1__hO (jm_getPickupBehavior_0 l_l_collidableDestroyableDamageableLayer) l_l_collidableInterfaceCompositeInterface)
+        (jm_doPickupLayer_1__hO__xPickedUpLayerInterface (jm_getPickupBehavior_0 l_l_collidableDestroyableDamageableLayer) l_l_collidableInterfaceCompositeInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
-        (CollidableDestroyableDamageableBehavior__m_collide_2__hOO l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface)
+        (CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -78,7 +78,7 @@ CollidableCharacterBehavior__m_collide_2__pOO: func [l_this l_p_ownerLayer l_p_c
     return 0.0
     0.0
 ]
-CollidableCharacterBehavior__m_collideInterface_2__pOO: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface] [
+CollidableCharacterBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface] [
     l_l_ownerLayer: 0.0 l_l_collidableInterfaceCompositeInterface: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collidableInterfaceCompositeInterface: l_p_collidableInterfaceCompositeInterface

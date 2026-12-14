@@ -72,7 +72,7 @@ LockedUtil__m_isLocked_0: func [l_this] [
     return 0.0
     0.0
 ]
-LockedUtil__m_isLockedFeature_1__pO: func [l_this l_p_lockableFeatrue /local l_l_lockableFeatrue] [
+LockedUtil__m_isLockedFeature_1__pO__xLockableFeature: func [l_this l_p_lockableFeatrue /local l_l_lockableFeatrue] [
     l_l_lockableFeatrue: 0.0
     l_l_lockableFeatrue: l_p_lockableFeatrue
     return 1.0

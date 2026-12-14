@@ -80,14 +80,14 @@ CombatGameCanvas__m_CombatGameCanvas_init_0: func [l_this] [
     return 0.0
     0.0
 ]
-CombatGameCanvas__m_initApp_1__pO: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
+CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
     l_l_abeClientInformation: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     (jm_CombatGameCanvas_init_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (AllBinaryGameCanvas__m_initApp_1__hO l_this l_l_abeClientInformation)
+    (AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface l_this l_l_abeClientInformation)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -139,16 +139,16 @@ CombatGameCanvas__m_initConfigurablePortion_1__pI: func [l_this l_p_portion /loc
     return 0.0
     0.0
 ]
-CombatGameCanvas__m_processPlayingGame_0: func [l_this /local l_l_index l_jfirst_N84425] [
-    l_l_index: 0.0 l_jfirst_N84425: 0.0
+CombatGameCanvas__m_processPlayingGame_0: func [l_this /local l_l_index l_jfirst_N84503] [
+    l_l_index: 0.0 l_jfirst_N84503: 0.0
     (AllBinaryGameCanvas__m_processPlayingGame_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_index: (jr_alen (CombatGameCanvas__sget_basicLayerProcessor))
-    l_jfirst_N84425: 1.0
+    l_jfirst_N84503: 1.0
     forever [
-        l_jfirst_N84425: 0.0
+        l_jfirst_N84503: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -163,16 +163,16 @@ CombatGameCanvas__m_processPlayingGame_0: func [l_this /local l_l_index l_jfirst
     return 0.0
     0.0
 ]
-CombatGameCanvas__m_cleanupGame_0: func [l_this /local l_l_index l_jfirst_N84620] [
-    l_l_index: 0.0 l_jfirst_N84620: 0.0
+CombatGameCanvas__m_cleanupGame_0: func [l_this /local l_l_index l_jfirst_N84698] [
+    l_l_index: 0.0 l_jfirst_N84698: 0.0
     (AllBinaryGameCanvas__m_cleanupGame_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_index: (jr_alen (CombatGameCanvas__sget_basicLayerProcessor))
-    l_jfirst_N84620: 1.0
+    l_jfirst_N84698: 1.0
     forever [
-        l_jfirst_N84620: 0.0
+        l_jfirst_N84698: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]

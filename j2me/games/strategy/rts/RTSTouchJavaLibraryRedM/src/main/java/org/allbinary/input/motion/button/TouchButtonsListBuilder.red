@@ -53,7 +53,7 @@ TouchButtonsListBuilder__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-TouchButtonsListBuilder__m_addList_1__pO: func [l_this l_p_list /local l_l_list l_l_size l_l_baseTouchInput l_l_index l_jfirst_N66811] [
+TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list l_l_size l_l_baseTouchInput l_l_index l_jfirst_N66811] [
     l_l_list: 0.0 l_l_size: 0.0 l_l_baseTouchInput: 0.0 l_l_index: 0.0 l_jfirst_N66811: 0.0
     l_l_list: l_p_list
     l_l_size: (jm_size_0 (TouchButtonsListBuilder__uget_baseTouchInputList l_this))
@@ -75,7 +75,7 @@ TouchButtonsListBuilder__m_addList_1__pO: func [l_this l_p_list /local l_l_list 
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_addAllList_1__hU l_l_list (jm_getList_0 l_l_baseTouchInput))
+        (jm_addAllList_1__hU__xBasicArrayList l_l_list (jm_getList_0 l_l_baseTouchInput))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -86,10 +86,10 @@ TouchButtonsListBuilder__m_addList_1__pO: func [l_this l_p_list /local l_l_list 
     return 0.0
     0.0
 ]
-TouchButtonsListBuilder__m_add_1__pO: func [l_this l_p_baseTouchInput /local l_l_baseTouchInput] [
+TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput: func [l_this l_p_baseTouchInput /local l_l_baseTouchInput] [
     l_l_baseTouchInput: 0.0
     l_l_baseTouchInput: l_p_baseTouchInput
-    (jm_add_1__hO (TouchButtonsListBuilder__uget_baseTouchInputList l_this) l_l_baseTouchInput)
+    (jm_add_1__hO__xBaseTouchInput (TouchButtonsListBuilder__uget_baseTouchInputList l_this) l_l_baseTouchInput)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

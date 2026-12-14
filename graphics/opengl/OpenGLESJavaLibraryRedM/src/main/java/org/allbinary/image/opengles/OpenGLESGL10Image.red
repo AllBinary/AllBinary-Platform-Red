@@ -110,11 +110,11 @@ OpenGLESGL10Image__m_initVertices_0: func [l_this] [
     return 0.0
     0.0
 ]
-OpenGLESGL10Image__m_set_1__pO: func [l_this l_p_gl /local l_l_gl l_l_gl10] [
+OpenGLESGL10Image__m_set_1__pO__xGL: func [l_this l_p_gl /local l_l_gl l_l_gl10] [
     l_l_gl: 0.0 l_l_gl10: 0.0
     l_l_gl: l_p_gl
     l_l_gl10: l_l_gl
-    if ((OpenGLESImage__m_initTexture_1__hO l_this l_l_gl10) <> 0.0) [
+    if ((OpenGLESImage__m_initTexture_1__hO__xGL10 l_this l_l_gl10) <> 0.0) [
         (jm_load_6__hOIIOIZ (OpenGLESGL10Image__uget_textureFactory l_this) l_l_gl10 (GL10__sget_GL_TEXTURE_2D) 0.0 l_this 0.0 1.0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -132,7 +132,7 @@ OpenGLESGL10Image__m_set_1__pO: func [l_this l_p_gl /local l_l_gl l_l_gl10] [
     return 0.0
     0.0
 ]
-OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII: func [l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z /local l_l_gl l_l_viewHeight l_l_x_src l_l_y_src l_l_width l_l_height l_l_x l_l_y l_l_z] [
+OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int: func [l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z /local l_l_gl l_l_viewHeight l_l_x_src l_l_y_src l_l_width l_l_height l_l_x l_l_y l_l_z] [
     l_l_gl: 0.0 l_l_viewHeight: 0.0 l_l_x_src: 0.0 l_l_y_src: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0
     l_l_gl: l_p_gl
     l_l_viewHeight: l_p_viewHeight
@@ -143,20 +143,20 @@ OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII: func [l_this l_p_gl l_p_viewHeigh
     l_l_x: l_p_x
     l_l_y: l_p_y
     l_l_z: l_p_z
-    (jm_drawRegion_9__hOIDDDDIII (OpenGLESGL10Image__uget_openGLESImageDraw l_this) l_l_gl l_l_viewHeight l_l_x_src l_l_y_src l_l_width l_l_height l_l_x l_l_y l_l_z)
+    (jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int (OpenGLESGL10Image__uget_openGLESImageDraw l_this) l_l_gl l_l_viewHeight l_l_x_src l_l_y_src l_l_width l_l_height l_l_x l_l_y l_l_z)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-OpenGLESGL10Image__m_draw_4__pOIII: func [l_this l_p_gl l_p_x l_p_y l_p_z /local l_l_gl l_l_x l_l_y l_l_z] [
+OpenGLESGL10Image__m_draw_4__pOIII__xGL10_int_int_int: func [l_this l_p_gl l_p_x l_p_y l_p_z /local l_l_gl l_l_x l_l_y l_l_z] [
     l_l_gl: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0
     l_l_gl: l_p_gl
     l_l_x: l_p_x
     l_l_y: l_p_y
     l_l_z: l_p_z
-    (jm_draw_4__hOIII (OpenGLESGL10Image__uget_openGLESImageDraw l_this) l_l_gl l_l_x l_l_y l_l_z)
+    (jm_draw_4__hOIII__xGL10_int_int_int (OpenGLESGL10Image__uget_openGLESImageDraw l_this) l_l_gl l_l_x l_l_y l_l_z)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -221,7 +221,7 @@ OpenGLESGL10Image_1__new_1: func [l_p_jouter /local l_this] [
     return l_this
     0.0
 ]
-OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII: func [l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z /local l_l_gl l_l_viewHeight l_l_x_src l_l_y_src l_l_width l_l_height l_l_x l_l_y l_l_z l_l_imageWidth l_l_imageHeight l_l_u_center l_l_v_center l_l_imageProcessor] [
+OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int: func [l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z /local l_l_gl l_l_viewHeight l_l_x_src l_l_y_src l_l_width l_l_height l_l_x l_l_y l_l_z l_l_imageWidth l_l_imageHeight l_l_u_center l_l_v_center l_l_imageProcessor] [
     l_l_gl: 0.0 l_l_viewHeight: 0.0 l_l_x_src: 0.0 l_l_y_src: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0 l_l_imageWidth: 0.0 l_l_imageHeight: 0.0 l_l_u_center: 0.0 l_l_v_center: 0.0 l_l_imageProcessor: 0.0
     l_l_gl: l_p_gl
     l_l_viewHeight: l_p_viewHeight
@@ -317,11 +317,11 @@ OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII: func [l_this l_p_gl l_p_viewHei
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_scale_3__hUDD l_l_imageProcessor l_l_gl (jgetf_scaleX (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)) (jgetf_scaleY (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)))
+    (jm_scale_3__hUDD__xGL10_float_float l_l_imageProcessor l_l_gl (jgetf_scaleX (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)) (jgetf_scaleY (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_colorMask_5__hUDDDD l_l_imageProcessor l_l_gl (jgetf_redf (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)) (jgetf_greenf (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)) (jgetf_bluef (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)) (jgetf_alphaf (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)))
+    (jm_colorMask_5__hUDDDD__xGL10_float_float_float_float l_l_imageProcessor l_l_gl (jgetf_redf (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)) (jgetf_greenf (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)) (jgetf_bluef (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)) (jgetf_alphaf (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -392,7 +392,7 @@ OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII: func [l_this l_p_gl l_p_viewHei
     return 0.0
     0.0
 ]
-OpenGLESGL10Image_1__m_draw_4__pOIII: func [l_this l_p_gl l_p_x l_p_y l_p_z /local l_l_gl l_l_x l_l_y l_l_z l_l_width l_l_height l_l_imageProcessor] [
+OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int: func [l_this l_p_gl l_p_x l_p_y l_p_z /local l_l_gl l_l_x l_l_y l_l_z l_l_width l_l_height l_l_imageProcessor] [
     l_l_gl: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_imageProcessor: 0.0
     l_l_gl: l_p_gl
     l_l_x: l_p_x
@@ -471,11 +471,11 @@ OpenGLESGL10Image_1__m_draw_4__pOIII: func [l_this l_p_gl l_p_x l_p_y l_p_z /loc
         return 0.0
     ]
     l_l_imageProcessor: (OpenGLESGL10Image_1__uget_imageProcessor l_this)
-    (jm_scale_3__hUDD l_l_imageProcessor l_l_gl (jgetf_scaleX (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)) (jgetf_scaleY (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)))
+    (jm_scale_3__hUDD__xGL10_float_float l_l_imageProcessor l_l_gl (jgetf_scaleX (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)) (jgetf_scaleY (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_colorMask_5__hUDDDD l_l_imageProcessor l_l_gl (jgetf_redf (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)) (jgetf_greenf (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)) (jgetf_bluef (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)) (jgetf_alphaf (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)))
+    (jm_colorMask_5__hUDDDD__xGL10_float_float_float_float l_l_imageProcessor l_l_gl (jgetf_redf (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)) (jgetf_greenf (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)) (jgetf_bluef (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)) (jgetf_alphaf (OpenGLESGL10Image_1__uget_openGLESImageProperties l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

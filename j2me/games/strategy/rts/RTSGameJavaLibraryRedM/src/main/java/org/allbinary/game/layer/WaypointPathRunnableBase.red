@@ -77,13 +77,13 @@ WaypointPathRunnableBase__m_setRunning_1__pZ: func [l_this l_p_isRunning /local 
     return 0.0
     0.0
 ]
-WaypointPathRunnableBase__m_setThread_1__pO: func [l_this l_p_thread /local l_l_thread] [
+WaypointPathRunnableBase__m_setThread_1__pO__xThread: func [l_this l_p_thread /local l_l_thread] [
     l_l_thread: 0.0
     l_l_thread: l_p_thread
     return 0.0
     0.0
 ]
-WaypointPathRunnableBase__m_setTargetLayer_1__pO: func [l_this l_p_waypointLayer /local l_l_waypointLayer] [
+WaypointPathRunnableBase__m_setTargetLayer_1__pO__xPathFindingLayerInterface: func [l_this l_p_waypointLayer /local l_l_waypointLayer] [
     l_l_waypointLayer: 0.0
     l_l_waypointLayer: l_p_waypointLayer
     (WaypointPathRunnableBase__uset_targetPathFindingLayer l_this l_l_waypointLayer)
@@ -99,7 +99,7 @@ WaypointPathRunnableBase__m_setPriority_0: func [l_this /local l_l_pathFindingLa
     l_l_pathFindingLayer: (WaypointPathRunnableBase__uget_pathFindingLayer l_this)
     l_l_targetLayer: (WaypointPathRunnableBase__uget_targetPathFindingLayer l_this)
     if ((either (not (l_l_targetLayer == 0.0)) [1.0] [0.0]) <> 0.0) [
-        l_l_distance: (jm_getDistance_2__hOO (WaypointPathRunnableBase__uget_layerDistanceUtil l_this) l_l_targetLayer l_l_pathFindingLayer)
+        l_l_distance: (jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer (WaypointPathRunnableBase__uget_layerDistanceUtil l_this) l_l_targetLayer l_l_pathFindingLayer)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -114,7 +114,7 @@ WaypointPathRunnableBase__m_getTargetLayer_0: func [l_this] [
     return 0.0
     0.0
 ]
-WaypointPathRunnableBase__m_setUnitLayer_1__pO: func [l_this l_p_unitLayer /local l_l_unitLayer] [
+WaypointPathRunnableBase__m_setUnitLayer_1__pO__xPathFindingLayerInterface: func [l_this l_p_unitLayer /local l_l_unitLayer] [
     l_l_unitLayer: 0.0
     l_l_unitLayer: l_p_unitLayer
     (WaypointPathRunnableBase__uset_pathFindingLayer l_this l_l_unitLayer)

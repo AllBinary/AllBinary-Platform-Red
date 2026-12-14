@@ -88,15 +88,15 @@ PreGameScrollSelectionTouchButtonsBuilder__m_getList_0: func [l_this /local l_l_
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_add_1__hO l_l_list l_l_LEFT)
+        (jm_add_1__hO__xTouchButton l_l_list l_l_LEFT)
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_add_1__hO l_l_list l_l_RIGHT)
+        (jm_add_1__hO__xTouchButton l_l_list l_l_RIGHT)
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_add_1__hO l_l_list l_l_START)
+        (jm_add_1__hO__xTouchButton l_l_list l_l_START)
         if (not (jexc == 0.0)) [
             break
         ]

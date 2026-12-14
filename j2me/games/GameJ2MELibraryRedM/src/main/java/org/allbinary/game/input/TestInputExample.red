@@ -75,13 +75,13 @@ TestInputExample__m_strafeRight_0: func [l_this] [
     return 0.0
     0.0
 ]
-TestInputExample__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+TestInputExample__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0
     0.0
 ]
-TestInputExample__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+TestInputExample__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0

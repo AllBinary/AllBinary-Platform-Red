@@ -59,7 +59,7 @@ AdjustedSpriteIndexedAnimation__new_6: func [l_p_sprite l_p_image l_p_basicColor
     return l_this
     0.0
 ]
-AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII: func [l_this l_p_graphics l_p_frame l_p_x l_p_y /local l_l_graphics l_l_frame l_l_x l_l_y] [
+AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int: func [l_this l_p_graphics l_p_frame l_p_x l_p_y /local l_l_graphics l_l_frame l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_frame: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_frame: l_p_frame
@@ -73,14 +73,14 @@ AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII: func [l_this l_p_graphics
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (SpriteIndexedAnimation__m_paint_1__hO l_this l_l_graphics)
+    (SpriteIndexedAnimation__m_paint_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII: func [l_this l_p_g l_p_x l_p_y /local l_l_g l_l_x l_l_y] [
+AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_g l_p_x l_p_y /local l_l_g l_l_x l_l_y] [
     l_l_g: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_g: l_p_g
     l_l_x: l_p_x
@@ -89,21 +89,21 @@ AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII: func [l_this l_p_g l_p_x l_p_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (SpriteIndexedAnimation__m_paint_1__hO l_this l_l_g)
+    (SpriteIndexedAnimation__m_paint_1__hO__xGraphics l_this l_l_g)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-AdjustedSpriteIndexedAnimation__m_paint_1__pO: func [l_this l_p_g /local l_l_g] [
+AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics: func [l_this l_p_g /local l_l_g] [
     l_l_g: 0.0
     l_l_g: l_p_g
     (jm_setPosition_2__hII (AdjustedSpriteIndexedAnimation__uget_sprite l_this) (AdjustedSpriteIndexedAnimation__uget_dx l_this) (AdjustedSpriteIndexedAnimation__uget_dy l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (SpriteIndexedAnimation__m_paint_1__hO l_this l_l_g)
+    (SpriteIndexedAnimation__m_paint_1__hO__xGraphics l_this l_l_g)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -83,7 +83,7 @@ MotionGestureEvent__init_3: func [l_this l_p_source l_p_id l_p_motionGesture /lo
     ]
     (MotionGestureEvent__initFields l_this)
     (MotionGestureEvent__uset_id l_this l_l_id)
-    (jm_setMotionGesture_1__hO l_this l_l_motionGesture)
+    (jm_setMotionGesture_1__hO__xMotionGestureInput l_this l_l_motionGesture)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -106,7 +106,7 @@ MotionGestureEvent__m_getMotionGesture_0: func [l_this] [
     return 0.0
     0.0
 ]
-MotionGestureEvent__m_setMotionGesture_1__pO: func [l_this l_p_motionGesture /local l_l_motionGesture] [
+MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput: func [l_this l_p_motionGesture /local l_l_motionGesture] [
     l_l_motionGesture: 0.0
     l_l_motionGesture: l_p_motionGesture
     (MotionGestureEvent__uset_motionGesture l_this l_l_motionGesture)
@@ -118,7 +118,7 @@ MotionGestureEvent__m_getPreviousPoint_0: func [l_this] [
     return 0.0
     0.0
 ]
-MotionGestureEvent__m_setPreviousPoint_1__pO: func [l_this l_p_previousPoint /local l_l_previousPoint] [
+MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint: func [l_this l_p_previousPoint /local l_l_previousPoint] [
     l_l_previousPoint: 0.0
     l_l_previousPoint: l_p_previousPoint
     (MotionGestureEvent__uset_previousPoint l_this l_l_previousPoint)
@@ -130,7 +130,7 @@ MotionGestureEvent__m_getCurrentPoint_0: func [l_this] [
     return 0.0
     0.0
 ]
-MotionGestureEvent__m_setCurrentPoint_1__pO: func [l_this l_p_currentPoint /local l_l_currentPoint] [
+MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint: func [l_this l_p_currentPoint /local l_l_currentPoint] [
     l_l_currentPoint: 0.0
     l_l_currentPoint: l_p_currentPoint
     (MotionGestureEvent__uset_currentPoint l_this l_l_currentPoint)

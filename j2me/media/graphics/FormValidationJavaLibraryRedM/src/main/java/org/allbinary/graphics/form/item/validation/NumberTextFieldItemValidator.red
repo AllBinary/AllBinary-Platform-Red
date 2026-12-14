@@ -59,14 +59,14 @@ NumberTextFieldItemValidator__new_4: func [l_p_textFieldItem l_p_maxChars l_p_mi
     return l_this
     0.0
 ]
-NumberTextFieldItemValidator__m_isNumberValid_1__pO: func [l_this l_p_value /local l_l_value] [
+NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger: func [l_this l_p_value /local l_l_value] [
     l_l_value: 0.0
     l_l_value: l_p_value
     return (jgetf_TRUE (BooleanFactory__s_getInstance_0))
     return 0.0
     0.0
 ]
-NumberTextFieldItemValidator__m_toNumberVector_1__pO: func [l_this l_p_value /local l_l_value] [
+NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger: func [l_this l_p_value /local l_l_value] [
     l_l_value: 0.0
     l_l_value: l_p_value
     return (BasicArrayListD__new_0)

@@ -60,7 +60,7 @@ VehicleProperties__m_getVehicleFrictionProperties_0: func [l_this] [
     return 0.0
     0.0
 ]
-VehicleProperties__m_setVehicleFrictionProperties_1__pO: func [l_this l_p_vehicleFrictionProperties /local l_l_vehicleFrictionProperties] [
+VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties: func [l_this l_p_vehicleFrictionProperties /local l_l_vehicleFrictionProperties] [
     l_l_vehicleFrictionProperties: 0.0
     l_l_vehicleFrictionProperties: l_p_vehicleFrictionProperties
     (VehicleProperties__uset_vehicleFrictionProperties l_this l_l_vehicleFrictionProperties)

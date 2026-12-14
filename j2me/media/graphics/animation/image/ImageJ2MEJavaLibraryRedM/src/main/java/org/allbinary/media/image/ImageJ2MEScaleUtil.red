@@ -68,8 +68,8 @@ ImageJ2MEScaleUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-ImageJ2MEScaleUtil__m_scaleArray_3__pAII: func [l_this l_p_images l_p_width l_p_height /local l_l_images l_l_width l_l_height l_l_scaledImages l_l_index l_jfirst_N70315] [
-    l_l_images: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_scaledImages: 0.0 l_l_index: 0.0 l_jfirst_N70315: 0.0
+ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int: func [l_this l_p_images l_p_width l_p_height /local l_l_images l_l_width l_l_height l_l_scaledImages l_l_index l_jfirst_N70342] [
+    l_l_images: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_scaledImages: 0.0 l_l_index: 0.0 l_jfirst_N70342: 0.0
     l_l_images: l_p_images
     l_l_width: l_p_width
     l_l_height: l_p_height
@@ -78,9 +78,9 @@ ImageJ2MEScaleUtil__m_scaleArray_3__pAII: func [l_this l_p_images l_p_width l_p_
         return 0.0
     ]
     l_l_index: (jr_alen l_l_images)
-    l_jfirst_N70315: 1.0
+    l_jfirst_N70342: 1.0
     forever [
-        l_jfirst_N70315: 0.0
+        l_jfirst_N70342: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -96,8 +96,8 @@ ImageJ2MEScaleUtil__m_scaleArray_3__pAII: func [l_this l_p_images l_p_width l_p_
     return 0.0
     0.0
 ]
-ImageJ2MEScaleUtil__m_scale_3__pOII: func [l_this l_p_image l_p_width l_p_height /local l_l_image l_l_width l_l_height l_l_sourceWidth l_l_sourceHeight l_l_originalData l_l_scaledData l_l_heightRatioFactor l_l_widthRatioFactor l_l_scaledIndex l_l_dx l_l_dy l_l_index l_jfirst_N71158 l_l_index2 l_jfirst_N71217 l_l_scaledImage] [
-    l_l_image: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_sourceWidth: 0.0 l_l_sourceHeight: 0.0 l_l_originalData: 0.0 l_l_scaledData: 0.0 l_l_heightRatioFactor: 0.0 l_l_widthRatioFactor: 0.0 l_l_scaledIndex: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_index: 0.0 l_jfirst_N71158: 0.0 l_l_index2: 0.0 l_jfirst_N71217: 0.0 l_l_scaledImage: 0.0
+ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int: func [l_this l_p_image l_p_width l_p_height /local l_l_image l_l_width l_l_height l_l_sourceWidth l_l_sourceHeight l_l_originalData l_l_scaledData l_l_heightRatioFactor l_l_widthRatioFactor l_l_scaledIndex l_l_dx l_l_dy l_l_index l_jfirst_N71185 l_l_index2 l_jfirst_N71244 l_l_scaledImage] [
+    l_l_image: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_sourceWidth: 0.0 l_l_sourceHeight: 0.0 l_l_originalData: 0.0 l_l_scaledData: 0.0 l_l_heightRatioFactor: 0.0 l_l_widthRatioFactor: 0.0 l_l_scaledIndex: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_index: 0.0 l_jfirst_N71185: 0.0 l_l_index2: 0.0 l_jfirst_N71244: 0.0 l_l_scaledImage: 0.0
     l_l_image: l_p_image
     l_l_width: l_p_width
     l_l_height: l_p_height
@@ -113,7 +113,7 @@ ImageJ2MEScaleUtil__m_scale_3__pOII: func [l_this l_p_image l_p_width l_p_height
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_getRGB_7__hAIIIIII l_l_image l_l_originalData 0.0 (jm_getWidth_0 l_l_image) 0.0 0.0 (jm_getWidth_0 l_l_image) (jm_getHeight_0 l_l_image))
+    (jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int l_l_image l_l_originalData 0.0 (jm_getWidth_0 l_l_image) 0.0 0.0 (jm_getWidth_0 l_l_image) (jm_getHeight_0 l_l_image))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -127,17 +127,17 @@ ImageJ2MEScaleUtil__m_scale_3__pOII: func [l_this l_p_image l_p_width l_p_height
     l_l_dx: 0.0
     l_l_dy: 0.0
     l_l_index: l_l_height
-    l_jfirst_N71158: 1.0
+    l_jfirst_N71185: 1.0
     forever [
-        l_jfirst_N71158: 0.0
+        l_jfirst_N71185: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_dy: (jishr (ji (jr_imul l_l_index l_l_heightRatioFactor)) 3.0)
         l_l_index2: l_l_width
-        l_jfirst_N71217: 1.0
+        l_jfirst_N71244: 1.0
         forever [
-            l_jfirst_N71217: 0.0
+            l_jfirst_N71244: 0.0
             if (not ((either ((l_l_index2: (ji (l_l_index2 - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -154,7 +154,7 @@ ImageJ2MEScaleUtil__m_scale_3__pOII: func [l_this l_p_image l_p_width l_p_height
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_scaledImage: (Image__s_createRGBImage_4__hAIIZ l_l_scaledData l_l_width l_l_height 1.0)
+    l_l_scaledImage: (Image__s_createRGBImage_4__hAIIZ__xintA_int_int_boolean l_l_scaledData l_l_width l_l_height 1.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

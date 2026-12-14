@@ -110,7 +110,7 @@ GroupFactory__m_getNextGroupByName_1__pS: func [l_this l_p_name /local l_l_name 
     return 0.0
     0.0
 ]
-GroupFactory__m_init_2__pIA: func [l_this l_p_groups l_p_nameArray /local l_l_groups l_l_nameArray l_l_stringMaker l_l_stringUtil l_l_TEAM l_l_size l_l_name] [
+GroupFactory__m_init_2__pIA__xshort_StringA: func [l_this l_p_groups l_p_nameArray /local l_l_groups l_l_nameArray l_l_stringMaker l_l_stringUtil l_l_TEAM l_l_size l_l_name] [
     l_l_groups: 0.0 l_l_nameArray: 0.0 l_l_stringMaker: 0.0 l_l_stringUtil: 0.0 l_l_TEAM: 0.0 l_l_size: 0.0 l_l_name: 0.0
     l_l_groups: l_p_groups
     l_l_nameArray: l_p_nameArray
@@ -150,7 +150,7 @@ GroupFactory__m_init_2__pIA: func [l_this l_p_groups l_p_nameArray /local l_l_gr
                 break
             ]
         ]
-        (jm_add_1__hO (GroupFactory__uget_list l_this) (Group__new_2 l_l_name (jr_i16 (ji (l_l_size + 3.0)))))
+        (jm_add_1__hO__xGroup (GroupFactory__uget_list l_this) (Group__new_2 l_l_name (jr_i16 (ji (l_l_size + 3.0)))))
         if (not (jexc == 0.0)) [
             break
         ]

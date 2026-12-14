@@ -61,7 +61,7 @@ BouncyCastleProvider__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-BouncyCastleProvider__m_setParameter_2__pSO: func [l_this l_p_parameterName l_p_parameter /local l_l_parameterName l_l_parameter] [
+BouncyCastleProvider__m_setParameter_2__pSO__xString_Any: func [l_this l_p_parameterName l_p_parameter /local l_l_parameterName l_l_parameter] [
     l_l_parameterName: 0.0 l_l_parameter: 0.0
     l_l_parameterName: l_p_parameterName
     l_l_parameter: l_p_parameter

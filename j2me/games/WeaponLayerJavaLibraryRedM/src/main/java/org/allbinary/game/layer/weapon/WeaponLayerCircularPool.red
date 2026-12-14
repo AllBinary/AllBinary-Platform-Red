@@ -49,7 +49,7 @@ WeaponLayerCircularPool__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO: func [l_this l_p_sourceLayerInterface l_p_x l_p_y l_p_z l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreable /local l_l_sourceLayerInterface l_l_x l_l_y l_l_z l_l_angle l_l_otherAngle l_l_weaponProperties l_l_scoreable l_l_weaponLayer] [
+WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface: func [l_this l_p_sourceLayerInterface l_p_x l_p_y l_p_z l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreable /local l_l_sourceLayerInterface l_l_x l_l_y l_l_z l_l_angle l_l_otherAngle l_l_weaponProperties l_l_scoreable l_l_weaponLayer] [
     l_l_sourceLayerInterface: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0 l_l_weaponProperties: 0.0 l_l_scoreable: 0.0 l_l_weaponLayer: 0.0
     l_l_sourceLayerInterface: l_p_sourceLayerInterface
     l_l_x: l_p_x
@@ -67,7 +67,7 @@ WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO: func [l_this l_p
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_init_5__hOIIOO l_l_weaponLayer l_l_sourceLayerInterface l_l_angle l_l_otherAngle l_l_weaponProperties l_l_scoreable)
+    (jm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface l_l_weaponLayer l_l_sourceLayerInterface l_l_angle l_l_otherAngle l_l_weaponProperties l_l_scoreable)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

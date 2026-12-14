@@ -59,8 +59,8 @@ LayerPlacer__new_2: func [l_p_layerInterfaceVisitor l_p_dimension /local l_this]
     return l_this
     0.0
 ]
-LayerPlacer__m_processList_1__pO: func [l_this l_p_list /local l_l_list l_l_size l_l_layerPlacementInterface l_l_index l_jfirst_N70008] [
-    l_l_list: 0.0 l_l_size: 0.0 l_l_layerPlacementInterface: 0.0 l_l_index: 0.0 l_jfirst_N70008: 0.0
+LayerPlacer__m_processList_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list l_l_size l_l_layerPlacementInterface l_l_index l_jfirst_N70066] [
+    l_l_list: 0.0 l_l_size: 0.0 l_l_layerPlacementInterface: 0.0 l_l_index: 0.0 l_jfirst_N70066: 0.0
     l_l_list: l_p_list
     l_l_size: (jm_size_0 l_l_list)
     if (not (jexc == 0.0)) [
@@ -68,12 +68,12 @@ LayerPlacer__m_processList_1__pO: func [l_this l_p_list /local l_l_list l_l_size
     ]
     l_l_layerPlacementInterface: 0.0
     l_l_index: 0.0
-    l_jfirst_N70008: 1.0
+    l_jfirst_N70066: 1.0
     forever [
-        if (not (l_jfirst_N70008 <> 0.0)) [
+        if (not (l_jfirst_N70066 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N70008: 0.0
+        l_jfirst_N70066: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -81,7 +81,7 @@ LayerPlacer__m_processList_1__pO: func [l_this l_p_list /local l_l_list l_l_size
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_process_1__hO l_this l_l_layerPlacementInterface)
+        (jm_process_1__hO__xLayerPlacementInterface l_this l_l_layerPlacementInterface)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -92,10 +92,10 @@ LayerPlacer__m_processList_1__pO: func [l_this l_p_list /local l_l_list l_l_size
     return 0.0
     0.0
 ]
-LayerPlacer__m_process_1__pO: func [l_this l_p_layerPlacementInterface /local l_l_layerPlacementInterface l_l_relativePoint l_l_layerInterfaceFactory l_l_hashtable l_l_enumeration l_l_point l_l_layerHashtable l_l_x l_l_y l_l_z l_l_layerInterface] [
+LayerPlacer__m_process_1__pO__xLayerPlacementInterface: func [l_this l_p_layerPlacementInterface /local l_l_layerPlacementInterface l_l_relativePoint l_l_layerInterfaceFactory l_l_hashtable l_l_enumeration l_l_point l_l_layerHashtable l_l_x l_l_y l_l_z l_l_layerInterface] [
     l_l_layerPlacementInterface: 0.0 l_l_relativePoint: 0.0 l_l_layerInterfaceFactory: 0.0 l_l_hashtable: 0.0 l_l_enumeration: 0.0 l_l_point: 0.0 l_l_layerHashtable: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0 l_l_layerInterface: 0.0
     l_l_layerPlacementInterface: l_p_layerPlacementInterface
-    l_l_relativePoint: (jm_getPoint_1__hO l_this l_l_layerPlacementInterface)
+    l_l_relativePoint: (jm_getPoint_1__hO__xLayerPlacementInterface l_this l_l_layerPlacementInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -117,12 +117,12 @@ LayerPlacer__m_process_1__pO: func [l_this l_p_layerPlacementInterface /local l_
     l_l_y: 0.0
     l_l_z: 0.0
     l_l_layerInterface: 0.0
-    while [((jm_hasMoreElements_1__hO (LayerPlacer__uget_enumerationUtil l_this) l_l_enumeration) <> 0.0)] [
-        l_l_point: (jm_nextElement_1__hO (LayerPlacer__uget_enumerationUtil l_this) l_l_enumeration)
+    while [((jm_hasMoreElements_1__hO__xEnumeration (LayerPlacer__uget_enumerationUtil l_this) l_l_enumeration) <> 0.0)] [
+        l_l_point: (jm_nextElement_1__hO__xEnumeration (LayerPlacer__uget_enumerationUtil l_this) l_l_enumeration)
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_layerHashtable: (jm_get_1__hO l_l_hashtable l_l_point)
+        l_l_layerHashtable: (jm_get_1__hO__xGPoint l_l_hashtable l_l_point)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -138,11 +138,11 @@ LayerPlacer__m_process_1__pO: func [l_this l_p_layerPlacementInterface /local l_
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_layerInterface: (jm_getNexInstance_4__hOIII l_l_layerInterfaceFactory l_l_layerHashtable l_l_x l_l_y l_l_z)
+        l_l_layerInterface: (jm_getNexInstance_4__hOIII__xABHashtable_int_int_int l_l_layerInterfaceFactory l_l_layerHashtable l_l_x l_l_y l_l_z)
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_visit_1__hO (LayerPlacer__uget_layerInterfaceVisitor l_this) l_l_layerInterface)
+        (jm_visit_1__hO__xAllBinaryLayer (LayerPlacer__uget_layerInterfaceVisitor l_this) l_l_layerInterface)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -153,7 +153,7 @@ LayerPlacer__m_process_1__pO: func [l_this l_p_layerPlacementInterface /local l_
     return 0.0
     0.0
 ]
-LayerPlacer__m_getPoint_1__pO: func [l_this l_p_layerPlacementInterface /local l_l_layerPlacementInterface l_l_pointFactory l_l_layerPlacementType l_l_width l_l_height l_l_x l_l_y] [
+LayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface: func [l_this l_p_layerPlacementInterface /local l_l_layerPlacementInterface l_l_pointFactory l_l_layerPlacementType l_l_width l_l_height l_l_x l_l_y] [
     l_l_layerPlacementInterface: 0.0 l_l_pointFactory: 0.0 l_l_layerPlacementType: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_layerPlacementInterface: l_p_layerPlacementInterface
     l_l_pointFactory: (PointFactory__s_getInstance_0)

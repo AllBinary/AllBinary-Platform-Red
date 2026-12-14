@@ -85,7 +85,7 @@ GeographicMapCellPositionAreaBase__m_getSurroundingGeographicMapCellPositionList
     return 0.0
     0.0
 ]
-GeographicMapCellPositionAreaBase__m_update_1__pO: func [l_this l_p_geographicMapInterface /local l_l_geographicMapInterface] [
+GeographicMapCellPositionAreaBase__m_update_1__pO__xBasicGeographicMap: func [l_this l_p_geographicMapInterface /local l_l_geographicMapInterface] [
     l_l_geographicMapInterface: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
     (jthrow (RuntimeException__new_0))

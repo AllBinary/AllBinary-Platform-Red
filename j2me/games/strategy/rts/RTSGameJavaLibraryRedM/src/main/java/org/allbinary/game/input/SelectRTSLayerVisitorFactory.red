@@ -68,7 +68,7 @@ SelectRTSLayerVisitorFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-SelectRTSLayerVisitorFactory__m_create_1__pO: func [l_this l_p_selectedRTSLayersPlayerGameInput /local l_l_selectedRTSLayersPlayerGameInput] [
+SelectRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput: func [l_this l_p_selectedRTSLayersPlayerGameInput /local l_l_selectedRTSLayersPlayerGameInput] [
     l_l_selectedRTSLayersPlayerGameInput: 0.0
     l_l_selectedRTSLayersPlayerGameInput: l_p_selectedRTSLayersPlayerGameInput
     return (SelectRTSLayerVisitor__new_0)

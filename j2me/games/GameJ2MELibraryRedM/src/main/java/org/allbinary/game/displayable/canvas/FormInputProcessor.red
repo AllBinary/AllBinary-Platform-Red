@@ -98,7 +98,7 @@ FormInputProcessor__m_keyPressedByDevice_2__pII: func [l_this l_p_keyCode l_p_de
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_fireEventForGameKeyEvent_1__hO (FormInputProcessor__uget_downKeyEventHandler l_this) l_l_gameKeyEvent)
+        (jm_fireEventForGameKeyEvent_1__hO__xGameKeyEvent (FormInputProcessor__uget_downKeyEventHandler l_this) l_l_gameKeyEvent)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -118,7 +118,7 @@ FormInputProcessor__m_keyPressedByDevice_2__pII: func [l_this l_p_keyCode l_p_de
     return 0.0
     0.0
 ]
-FormInputProcessor__m_keyReleasedByDevice_3__pOII: func [l_this l_p_canvas l_p_keyCode l_p_deviceId /local l_l_canvas l_l_keyCode l_l_deviceId l_l_input l_l_gameKey l_l_gameKeyEventSourceInterface l_l_gameKeyEvent l_l_e] [
+FormInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int: func [l_this l_p_canvas l_p_keyCode l_p_deviceId /local l_l_canvas l_l_keyCode l_l_deviceId l_l_input l_l_gameKey l_l_gameKeyEventSourceInterface l_l_gameKeyEvent l_l_e] [
     l_l_canvas: 0.0 l_l_keyCode: 0.0 l_l_deviceId: 0.0 l_l_input: 0.0 l_l_gameKey: 0.0 l_l_gameKeyEventSourceInterface: 0.0 l_l_gameKeyEvent: 0.0 l_l_e: 0.0
     l_l_canvas: l_p_canvas
     l_l_keyCode: l_p_keyCode
@@ -128,7 +128,7 @@ FormInputProcessor__m_keyReleasedByDevice_3__pOII: func [l_this l_p_canvas l_p_k
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((jm_isEnter_1__hO (FormInputProcessor__uget_platformKeyFactory l_this) l_l_input) <> 0.0) [
+        if ((jm_isEnter_1__hO__xInput (FormInputProcessor__uget_platformKeyFactory l_this) l_l_input) <> 0.0) [
             (PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory l_this))) l_l_keyCode) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory l_this))) l_l_deviceId)) l_this (jgetf_KEY_RELEASED (FormInputProcessor__uget_gameInputStrings l_this)))
             if (not (jexc == 0.0)) [
                 break
@@ -138,15 +138,15 @@ FormInputProcessor__m_keyReleasedByDevice_3__pOII: func [l_this l_p_canvas l_p_k
                 break
             ]
             l_l_gameKeyEventSourceInterface: l_l_canvas
-            l_l_gameKeyEvent: (jm_getInstanceForInput_2__hOO (FormInputProcessor__uget_gameKeyEventFactory l_this) l_l_gameKeyEventSourceInterface l_l_gameKey)
+            l_l_gameKeyEvent: (jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey (FormInputProcessor__uget_gameKeyEventFactory l_this) l_l_gameKeyEventSourceInterface l_l_gameKey)
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_fireEvent_1__hO (FormInputProcessor__uget_upGameKeyEventHandler l_this) l_l_gameKeyEvent)
+            (jm_fireEvent_1__hO__xGameKeyEvent (FormInputProcessor__uget_upGameKeyEventHandler l_this) l_l_gameKeyEvent)
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (FormInputProcessor__uget_upGameKeyEventHandler l_this) l_l_deviceId) l_l_gameKeyEvent)
+            (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (FormInputProcessor__uget_upGameKeyEventHandler l_this) l_l_deviceId) l_l_gameKeyEvent)
             if (not (jexc == 0.0)) [
                 break
             ]

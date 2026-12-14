@@ -40,7 +40,7 @@ GameScrollMenuPaintable__init_4: func [l_this l_p_mainDemoStatePaintable l_p_own
         return 0.0
     ]
     (GameScrollMenuPaintable__initFields l_this)
-    (jm_setColor_1__hO l_this l_l_basicColor)
+    (jm_setColor_1__hO__xBasicColor l_this l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -72,14 +72,14 @@ GameScrollMenuPaintable__m_setState_1__pI: func [l_this l_p_state /local l_l_sta
     return 0.0
     0.0
 ]
-GameScrollMenuPaintable__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     return 0.0
     0.0
 ]
-GameScrollMenuPaintable__m_setColor_1__pO: func [l_this l_p_basicColor /local l_l_basicColor l_l_mainGameDemoStatePaintable l_l_formPaintable l_l_scrollSelectionForm l_l_item l_l_stringComponent l_l_index l_jfirst_N74560] [
-    l_l_basicColor: 0.0 l_l_mainGameDemoStatePaintable: 0.0 l_l_formPaintable: 0.0 l_l_scrollSelectionForm: 0.0 l_l_item: 0.0 l_l_stringComponent: 0.0 l_l_index: 0.0 l_jfirst_N74560: 0.0
+GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor l_l_mainGameDemoStatePaintable l_l_formPaintable l_l_scrollSelectionForm l_l_item l_l_stringComponent l_l_index l_jfirst_N74595] [
+    l_l_basicColor: 0.0 l_l_mainGameDemoStatePaintable: 0.0 l_l_formPaintable: 0.0 l_l_scrollSelectionForm: 0.0 l_l_item: 0.0 l_l_stringComponent: 0.0 l_l_index: 0.0 l_jfirst_N74595: 0.0
     l_l_basicColor: l_p_basicColor
     l_l_mainGameDemoStatePaintable: (jm_getMainDemoStatePaintable_0 l_this)
     if (not (jexc == 0.0)) [
@@ -93,23 +93,23 @@ GameScrollMenuPaintable__m_setColor_1__pO: func [l_this l_p_basicColor /local l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hO (jm_getOwnershipPaintableInterface_0 l_l_mainGameDemoStatePaintable) l_l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor (jm_getOwnershipPaintableInterface_0 l_l_mainGameDemoStatePaintable) l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setButtonBasicColor_1__hO l_l_scrollSelectionForm l_l_basicColor)
+    (jm_setButtonBasicColor_1__hO__xBasicColor l_l_scrollSelectionForm l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_item: 0.0
     l_l_stringComponent: 0.0
     l_l_index: (ji ((jm_size_0 l_l_scrollSelectionForm) - 1.0))
-    l_jfirst_N74560: 1.0
+    l_jfirst_N74595: 1.0
     forever [
-        if (not (l_jfirst_N74560 <> 0.0)) [
+        if (not (l_jfirst_N74595 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N74560: 0.0
+        l_jfirst_N74595: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -122,7 +122,7 @@ GameScrollMenuPaintable__m_setColor_1__pO: func [l_this l_p_basicColor /local l_
             break
         ]
         if ((either (not (l_l_stringComponent == 0.0)) [1.0] [0.0]) <> 0.0) [
-            (jm_setForegroundBasicColor_1__hO l_l_stringComponent l_l_basicColor)
+            (jm_setForegroundBasicColor_1__hO__xBasicColor l_l_stringComponent l_l_basicColor)
             if (not (jexc == 0.0)) [
                 break
             ]

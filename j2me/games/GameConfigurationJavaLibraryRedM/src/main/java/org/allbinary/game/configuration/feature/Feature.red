@@ -87,7 +87,7 @@ Feature__s_add_2__pSO: func [l_p_name l_p_gameFeature /local l_l_name l_l_gameFe
     (Feature__clinit)
     l_l_name: l_p_name
     l_l_gameFeature: l_p_gameFeature
-    (jm_put_2__hSO (Feature__sget_hashtable) l_l_name l_l_gameFeature)
+    (jm_put_2__hSO__xString_Feature (Feature__sget_hashtable) l_l_name l_l_gameFeature)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

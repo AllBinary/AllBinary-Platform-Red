@@ -170,7 +170,7 @@ SimultaneousCompoundRotationAnimation__m_nextRotation_0: func [l_this /local l_l
     return 0.0
     0.0
 ]
-SimultaneousCompoundRotationAnimation__m_setSequence_1__pA: func [l_this l_p_sequence /local l_l_sequence] [
+SimultaneousCompoundRotationAnimation__m_setSequence_1__pA__xintA: func [l_this l_p_sequence /local l_l_sequence] [
     l_l_sequence: 0.0
     l_l_sequence: l_p_sequence
     return 0.0
@@ -181,7 +181,7 @@ SimultaneousCompoundRotationAnimation__m_getSequence_0: func [l_this] [
     return 0.0
     0.0
 ]
-SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_index l_jfirst_N70184] [
+SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_index l_jfirst_N70184] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_index: 0.0 l_jfirst_N70184: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
@@ -193,7 +193,7 @@ SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII: func [l_this l_p_graph
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_paintXY_3__hOII (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_graphics l_l_x l_l_y)
+        (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_graphics l_l_x l_l_y)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -204,7 +204,7 @@ SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII: func [l_this l_p_graph
     return 0.0
     0.0
 ]
-SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII: func [l_this l_p_graphics l_p_x l_p_y l_p_z /local l_l_graphics l_l_x l_l_y l_l_z l_l_index l_jfirst_N70423] [
+SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int: func [l_this l_p_graphics l_p_x l_p_y l_p_z /local l_l_graphics l_l_x l_l_y l_l_z l_l_index l_jfirst_N70423] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0 l_l_index: 0.0 l_jfirst_N70423: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
@@ -217,7 +217,7 @@ SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII: func [l_this l
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_paintThreedXYZ_4__hOIII (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_graphics l_l_x l_l_y l_l_z)
+        (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_graphics l_l_x l_l_y l_l_z)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -228,7 +228,7 @@ SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII: func [l_this l
     return 0.0
     0.0
 ]
-SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO: func [l_this l_p_direction /local l_l_direction l_l_index l_jfirst_N70690] [
+SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection: func [l_this l_p_direction /local l_l_direction l_l_index l_jfirst_N70690] [
     l_l_direction: 0.0 l_l_index: 0.0 l_jfirst_N70690: 0.0
     l_l_direction: l_p_direction
     l_l_index: (jr_alen (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this))
@@ -238,7 +238,7 @@ SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO: func [l_this
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_setFrameByDirection_1__hO (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_direction)
+        (jm_setFrameByDirection_1__hO__xDirection (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_direction)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -249,7 +249,7 @@ SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO: func [l_this
     return 0.0
     0.0
 ]
-SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO: func [l_this l_p_angle /local l_l_angle l_l_index l_jfirst_N70873] [
+SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle: func [l_this l_p_angle /local l_l_angle l_l_index l_jfirst_N70873] [
     l_l_angle: 0.0 l_l_index: 0.0 l_jfirst_N70873: 0.0
     l_l_angle: l_p_angle
     l_l_index: (jr_alen (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this))
@@ -259,7 +259,7 @@ SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO: func [l_this l_p
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_setFrameToAngle_1__hO (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_angle)
+        (jm_setFrameToAngle_1__hO__xAngle (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_angle)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -270,7 +270,7 @@ SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO: func [l_this l_p
     return 0.0
     0.0
 ]
-SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO: func [l_this l_p_newAngle /local l_l_newAngle] [
+SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle: func [l_this l_p_newAngle /local l_l_newAngle] [
     l_l_newAngle: 0.0
     l_l_newAngle: l_p_newAngle
     (jm_adjustFrame_1__hI l_this (jm_getValue_0 l_l_newAngle))
@@ -311,14 +311,14 @@ SimultaneousCompoundRotationAnimation__m_getAnimationInterfaceArray_0: func [l_t
     return 0.0
     0.0
 ]
-SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA: func [l_this l_p_animationInterfaceArray /local l_l_animationInterfaceArray] [
+SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA: func [l_this l_p_animationInterfaceArray /local l_l_animationInterfaceArray] [
     l_l_animationInterfaceArray: 0.0
     l_l_animationInterfaceArray: l_p_animationInterfaceArray
     (SimultaneousCompoundRotationAnimation__uset_animationInterfaceArray l_this l_l_animationInterfaceArray)
     return 0.0
     0.0
 ]
-SimultaneousCompoundRotationAnimation__m_set_1__pO: func [l_this l_p_gl /local l_l_gl l_l_index l_jfirst_N71547] [
+SimultaneousCompoundRotationAnimation__m_set_1__pO__xGL: func [l_this l_p_gl /local l_l_gl l_l_index l_jfirst_N71547] [
     l_l_gl: 0.0 l_l_index: 0.0 l_jfirst_N71547: 0.0
     l_l_gl: l_p_gl
     l_l_index: (jr_alen (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this))
@@ -328,7 +328,7 @@ SimultaneousCompoundRotationAnimation__m_set_1__pO: func [l_this l_p_gl /local l
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_set_1__hO (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_gl)
+        (jm_set_1__hO__xGL (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_gl)
         if (not (jexc == 0.0)) [
             break
         ]

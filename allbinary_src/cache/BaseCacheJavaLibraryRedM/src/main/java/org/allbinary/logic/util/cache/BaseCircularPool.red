@@ -71,7 +71,7 @@ BaseCircularPool__m_getNextInstance_0: func [l_this /local l_l_anyType] [
     return 0.0
     0.0
 ]
-BaseCircularPool__m_init_1__pO: func [l_this l_p_allBinaryObjectFactoryInterface /local l_l_allBinaryObjectFactoryInterface l_l_size l_l_index l_jfirst_N66710] [
+BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface: func [l_this l_p_allBinaryObjectFactoryInterface /local l_l_allBinaryObjectFactoryInterface l_l_size l_l_index l_jfirst_N66710] [
     l_l_allBinaryObjectFactoryInterface: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N66710: 0.0
     l_l_allBinaryObjectFactoryInterface: l_p_allBinaryObjectFactoryInterface
     (jm_setIndex_1__hI (BaseCircularPool__uget_circularIndexUtil l_this) 0.0)

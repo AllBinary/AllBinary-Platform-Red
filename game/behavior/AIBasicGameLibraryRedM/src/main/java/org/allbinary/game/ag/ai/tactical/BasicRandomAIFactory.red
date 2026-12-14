@@ -48,12 +48,12 @@ BasicRandomAIFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-BasicRandomAIFactory__m_getInstance_3__pOOO: func [l_this l_p_hashtable l_p_ownerLayerInterface l_p_gameInput /local l_l_hashtable l_l_ownerLayerInterface l_l_gameInput l_l_visitor l_l_inputProbability] [
+BasicRandomAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput: func [l_this l_p_hashtable l_p_ownerLayerInterface l_p_gameInput /local l_l_hashtable l_l_ownerLayerInterface l_l_gameInput l_l_visitor l_l_inputProbability] [
     l_l_hashtable: 0.0 l_l_ownerLayerInterface: 0.0 l_l_gameInput: 0.0 l_l_visitor: 0.0 l_l_inputProbability: 0.0
     l_l_hashtable: l_p_hashtable
     l_l_ownerLayerInterface: l_p_ownerLayerInterface
     l_l_gameInput: l_p_gameInput
-    l_l_visitor: (jm_get_1__hO l_l_hashtable (BasicAI__sget_AI_VISITOR))
+    l_l_visitor: (jm_get_1__hO__xAny l_l_hashtable (BasicAI__sget_AI_VISITOR))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -63,7 +63,7 @@ BasicRandomAIFactory__m_getInstance_3__pOOO: func [l_this l_p_hashtable l_p_owne
             return 0.0
         ]
     ]
-    l_l_inputProbability: (jm_get_1__hO l_l_hashtable (InputProbability__sget_INPUT_PROBABILITY))
+    l_l_inputProbability: (jm_get_1__hO__xAny l_l_hashtable (InputProbability__sget_INPUT_PROBABILITY))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

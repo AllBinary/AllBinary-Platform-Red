@@ -77,10 +77,10 @@ PositionWidget__m_set_1__pI: func [l_this l_p_position /local l_l_position] [
     return 0.0
     0.0
 ]
-PositionWidget__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+PositionWidget__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (BasicHud__m_paintString_2__hOS l_this l_l_graphics (PositionWidget__uget_positionString l_this))
+    (BasicHud__m_paintString_2__hOS__xGraphics_String l_this l_l_graphics (PositionWidget__uget_positionString l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

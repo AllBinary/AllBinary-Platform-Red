@@ -82,21 +82,21 @@ PathCacheFactory__m_getSize_0: func [l_this] [
     return 0.0
     0.0
 ]
-PathCacheFactory__m_add_2__pOO: func [l_this l_p_pathId l_p_list /local l_l_pathId l_l_list] [
+PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList: func [l_this l_p_pathId l_p_list /local l_l_pathId l_l_list] [
     l_l_pathId: 0.0 l_l_list: 0.0
     l_l_pathId: l_p_pathId
     l_l_list: l_p_list
-    (jm_put_2__hOO (PathCacheFactory__uget_hashtable l_this) l_l_pathId l_l_list)
+    (jm_put_2__hOO__xInteger_BasicArrayList (PathCacheFactory__uget_hashtable l_this) l_l_pathId l_l_list)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-PathCacheFactory__m_remove_1__pO: func [l_this l_p_pathId /local l_l_pathId] [
+PathCacheFactory__m_remove_1__pO__xInteger: func [l_this l_p_pathId /local l_l_pathId] [
     l_l_pathId: 0.0
     l_l_pathId: l_p_pathId
-    (jm_remove_1__hO (PathCacheFactory__uget_hashtable l_this) l_l_pathId)
+    (jm_remove_1__hO__xInteger (PathCacheFactory__uget_hashtable l_this) l_l_pathId)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -117,10 +117,10 @@ PathCacheFactory__m_removeAll_0: func [l_this] [
     return 0.0
     0.0
 ]
-PathCacheFactory__m_getOrCreate_1__pO: func [l_this l_p_pathIdInteger /local l_l_pathIdInteger l_l_listCanBeNull] [
+PathCacheFactory__m_getOrCreate_1__pO__xInteger: func [l_this l_p_pathIdInteger /local l_l_pathIdInteger l_l_listCanBeNull] [
     l_l_pathIdInteger: 0.0 l_l_listCanBeNull: 0.0
     l_l_pathIdInteger: l_p_pathIdInteger
-    l_l_listCanBeNull: (jm_get_1__hO (PathCacheFactory__uget_hashtable l_this) l_l_pathIdInteger)
+    l_l_listCanBeNull: (jm_get_1__hO__xInteger (PathCacheFactory__uget_hashtable l_this) l_l_pathIdInteger)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

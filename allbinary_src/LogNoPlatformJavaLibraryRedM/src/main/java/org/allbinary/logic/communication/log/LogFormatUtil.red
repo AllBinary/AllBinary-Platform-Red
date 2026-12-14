@@ -68,7 +68,7 @@ LogFormatUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-LogFormatUtil__m_get_4__pSSSO: func [l_this l_p_className l_p_functionName l_p_specialMessage l_p_exception /local l_l_className l_l_functionName l_l_specialMessage l_l_exception] [
+LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any: func [l_this l_p_className l_p_functionName l_p_specialMessage l_p_exception /local l_l_className l_l_functionName l_l_specialMessage l_l_exception] [
     l_l_className: 0.0 l_l_functionName: 0.0 l_l_specialMessage: 0.0 l_l_exception: 0.0
     l_l_className: l_p_className
     l_l_functionName: l_p_functionName
@@ -93,7 +93,7 @@ LogFormatUtil__m_getS_3__pSSS: func [l_this l_p_className l_p_functionName l_p_s
     return 0.0
     0.0
 ]
-LogFormatUtil__m_getO_1__pO: func [l_this l_p_exception /local l_l_exception] [
+LogFormatUtil__m_getO_1__pO__xAny: func [l_this l_p_exception /local l_l_exception] [
     l_l_exception: 0.0
     l_l_exception: l_p_exception
     (jthrow (RuntimeException__new_0))

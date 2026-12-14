@@ -74,11 +74,11 @@ FileFactory__m_getInstance_1__pS: func [l_this l_p_filePath /local l_l_filePath]
     return 0.0
     0.0
 ]
-FileFactory__m_getInstance_2__pOS: func [l_this l_p_file l_p_childFilePath /local l_l_file l_l_childFilePath] [
+FileFactory__m_getInstance_2__pOS__xAbFile_String: func [l_this l_p_file l_p_childFilePath /local l_l_file l_l_childFilePath] [
     l_l_file: 0.0 l_l_childFilePath: 0.0
     l_l_file: l_p_file
     l_l_childFilePath: l_p_childFilePath
-    return (AbFile__s_createAbFileWithChild_2__hOS l_l_file l_l_childFilePath)
+    return (AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String l_l_file l_l_childFilePath)
     return 0.0
     0.0
 ]

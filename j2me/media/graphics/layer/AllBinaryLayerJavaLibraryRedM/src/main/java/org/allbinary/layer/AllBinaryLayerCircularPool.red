@@ -49,7 +49,7 @@ AllBinaryLayerCircularPool__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI: func [l_this l_p_allbinaryLayerFactoryInterface l_p_total /local l_l_allbinaryLayerFactoryInterface l_l_total l_l_localIndex l_jfirst_N66933] [
+AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int: func [l_this l_p_allbinaryLayerFactoryInterface l_p_total /local l_l_allbinaryLayerFactoryInterface l_l_total l_l_localIndex l_jfirst_N66933] [
     l_l_allbinaryLayerFactoryInterface: 0.0 l_l_total: 0.0 l_l_localIndex: 0.0 l_jfirst_N66933: 0.0
     l_l_allbinaryLayerFactoryInterface: l_p_allbinaryLayerFactoryInterface
     l_l_total: l_p_total

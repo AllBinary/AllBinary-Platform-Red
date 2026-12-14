@@ -71,7 +71,7 @@ GameKeyCompleteMotionGestureInputEvent__m_update_0: func [l_this] [
     return 0.0
     0.0
 ]
-GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
+GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
     l_l_gameKeyEvent: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
     (GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent l_this l_l_gameKeyEvent)
@@ -83,7 +83,7 @@ GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0: func [l_this] [
     return 0.0
     0.0
 ]
-GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO: func [l_this l_p_gameKey /local l_l_gameKey] [
+GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey: func [l_this l_p_gameKey /local l_l_gameKey] [
     l_l_gameKey: 0.0
     l_l_gameKey: l_p_gameKey
     (GameKeyCompleteMotionGestureInputEvent__uset_gameKey l_this l_l_gameKey)

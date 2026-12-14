@@ -92,7 +92,7 @@ PreLogUtil__s_putOE_4__pSOSO: func [l_p_specialMessage l_p_anyType l_p_functionN
             return 0.0
         ]
     ]
-    l_l_message: (jm_get_4__hSSSO (LogFormatUtil__s_getInstance_0) l_l_className l_l_functionName l_l_specialMessage l_l_exception)
+    l_l_message: (jm_get_4__hSSSO__xString_String_String_Any (LogFormatUtil__s_getInstance_0) l_l_className l_l_functionName l_l_specialMessage l_l_exception)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -127,7 +127,7 @@ PreLogUtil__s_putSE_4__pSSSO: func [l_p_specialMessage l_p_className l_p_functio
     l_l_className: l_p_className
     l_l_functionName: l_p_functionName
     l_l_exception: l_p_exception
-    l_l_message: (jm_get_4__hSSSO (LogFormatUtil__s_getInstance_0) l_l_className l_l_functionName l_l_specialMessage l_l_exception)
+    l_l_message: (jm_get_4__hSSSO__xString_String_String_Any (LogFormatUtil__s_getInstance_0) l_l_className l_l_functionName l_l_specialMessage l_l_exception)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

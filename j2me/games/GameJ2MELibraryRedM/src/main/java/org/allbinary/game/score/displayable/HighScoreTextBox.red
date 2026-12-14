@@ -94,7 +94,7 @@ HighScoreTextBox__new_9: func [l_p_highScoresFactoryInterface l_p_highScoresHelp
     return l_this
     0.0
 ]
-HighScoreTextBox__m_initCommands_1__pO: func [l_this l_p_cmdListener /local l_l_cmdListener] [
+HighScoreTextBox__m_initCommands_1__pO__xCommandListener: func [l_this l_p_cmdListener /local l_l_cmdListener] [
     l_l_cmdListener: 0.0
     l_l_cmdListener: l_p_cmdListener
     (jm_removeAllCommands_0 l_this)
@@ -109,7 +109,7 @@ HighScoreTextBox__m_initCommands_1__pO: func [l_this l_p_cmdListener /local l_l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setCommandListener_1__hO l_this l_l_cmdListener)
+    (jm_setCommandListener_1__hO__xCommandListener l_this l_l_cmdListener)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -189,14 +189,14 @@ HighScoreTextBox__m_update_0: func [l_this /local l_l_name] [
     return 0.0
     0.0
 ]
-HighScoreTextBox__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+HighScoreTextBox__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (CustomTextBox__m_paint_1__hO l_this l_l_graphics)
+    (CustomTextBox__m_paint_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (HighScoreTextBox__uget_paintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (HighScoreTextBox__uget_paintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -95,7 +95,7 @@ InGameOptionsForm__init_4: func [l_this l_p_commandListener l_p_title l_p_backgr
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_initCommands_1__hO l_this l_l_commandListener)
+    (jm_initCommands_1__hO__xCommandListener l_this l_l_commandListener)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -113,7 +113,7 @@ InGameOptionsForm__new_4: func [l_p_commandListener l_p_title l_p_backgrounBasic
     return l_this
     0.0
 ]
-InGameOptionsForm__m_initCommands_1__pO: func [l_this l_p_cmdListener /local l_l_cmdListener] [
+InGameOptionsForm__m_initCommands_1__pO__xCommandListener: func [l_this l_p_cmdListener /local l_l_cmdListener] [
     l_l_cmdListener: 0.0
     l_l_cmdListener: l_p_cmdListener
     (jm_removeAllCommands_0 l_this)
@@ -128,7 +128,7 @@ InGameOptionsForm__m_initCommands_1__pO: func [l_this l_p_cmdListener /local l_l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setCommandListener_1__hO l_this l_l_cmdListener)
+    (jm_setCommandListener_1__hO__xCommandListener l_this l_l_cmdListener)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

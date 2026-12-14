@@ -39,7 +39,7 @@ OpenGLBitmap__new_1: func [l_p_bitmap /local l_this] [
     return l_this
     0.0
 ]
-OpenGLBitmap__m_getPixels_7__pAIIIIII: func [l_this l_p_pixels l_p_offset l_p_stride l_p_x l_p_y l_p_width l_p_height /local l_l_pixels l_l_offset l_l_stride l_l_x l_l_y l_l_width l_l_height] [
+OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int: func [l_this l_p_pixels l_p_offset l_p_stride l_p_x l_p_y l_p_width l_p_height /local l_l_pixels l_l_offset l_l_stride l_l_x l_l_y l_l_width l_l_height] [
     l_l_pixels: 0.0 l_l_offset: 0.0 l_l_stride: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_width: 0.0 l_l_height: 0.0
     l_l_pixels: l_p_pixels
     l_l_offset: l_p_offset
@@ -51,7 +51,7 @@ OpenGLBitmap__m_getPixels_7__pAIIIIII: func [l_this l_p_pixels l_p_offset l_p_st
     return 0.0
     0.0
 ]
-OpenGLBitmap__m_setPixels_7__pAIIIIII: func [l_this l_p_pixels l_p_offset l_p_stride l_p_x l_p_y l_p_width l_p_height /local l_l_pixels l_l_offset l_l_stride l_l_x l_l_y l_l_width l_l_height] [
+OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int: func [l_this l_p_pixels l_p_offset l_p_stride l_p_x l_p_y l_p_width l_p_height /local l_l_pixels l_l_offset l_l_stride l_l_x l_l_y l_l_width l_l_height] [
     l_l_pixels: 0.0 l_l_offset: 0.0 l_l_stride: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_width: 0.0 l_l_height: 0.0
     l_l_pixels: l_p_pixels
     l_l_offset: l_p_offset

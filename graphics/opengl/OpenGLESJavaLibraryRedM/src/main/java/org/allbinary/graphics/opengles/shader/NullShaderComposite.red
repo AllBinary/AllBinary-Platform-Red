@@ -107,7 +107,7 @@ NullShaderComposite_1__new_9: func [l_p_jouter l_a1 l_a2 l_a3 l_a4 l_a5 l_a6 l_a
     return l_this
     0.0
 ]
-NullShaderComposite_1__m_init_1__pO: func [l_this l_p_gl /local l_l_gl] [
+NullShaderComposite_1__m_init_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl] [
     l_l_gl: 0.0
     l_l_gl: l_p_gl
     return 0.0

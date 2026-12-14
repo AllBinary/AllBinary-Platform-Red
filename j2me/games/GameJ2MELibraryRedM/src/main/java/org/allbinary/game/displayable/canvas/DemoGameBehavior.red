@@ -76,59 +76,59 @@ DemoGameBehavior__m_init_0: func [l_this] [
     return 0.0
     0.0
 ]
-DemoGameBehavior__m_pause_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
+DemoGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
     l_l_allBinaryGameCanvas: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
     return 0.0
     0.0
 ]
-DemoGameBehavior__m_unPause_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
+DemoGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
     l_l_allBinaryGameCanvas: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
     return 0.0
     0.0
 ]
-DemoGameBehavior__m_updateTouch_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
+DemoGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
     l_l_allBinaryGameCanvas: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
     return 0.0
     0.0
 ]
-DemoGameBehavior__m_updateScreenButtonPaintable_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
+DemoGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
     l_l_allBinaryGameCanvas: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
-    (jm_setTouchPaintableP_1__hU l_l_allBinaryGameCanvas (NullPaintable__s_getInstance_0))
+    (jm_setTouchPaintableP_1__hU__xPaintable l_l_allBinaryGameCanvas (NullPaintable__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-DemoGameBehavior__m_setGameState_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
+DemoGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
     l_l_allBinaryGameCanvas: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
     return 0.0
     0.0
 ]
-DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
+DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
     l_l_allBinaryGameCanvas: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
     return 0.0
     0.0
 ]
-DemoGameBehavior__m_updateEndGameProcessor_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
+DemoGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
     l_l_allBinaryGameCanvas: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
     return 0.0
     0.0
 ]
-DemoGameBehavior__m_buildGame_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
+DemoGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
     l_l_allBinaryGameCanvas: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
     return 0.0
     0.0
 ]
-DemoGameBehavior__m_run_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas l_l_commonStrings] [
+DemoGameBehavior__m_run_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas l_l_commonStrings] [
     l_l_allBinaryGameCanvas: 0.0 l_l_commonStrings: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
     l_l_commonStrings: (CommonStrings__s_getInstance_0)
@@ -142,7 +142,7 @@ DemoGameBehavior__m_run_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_a
     return 0.0
     0.0
 ]
-DemoGameBehavior__m_setHighScore_6__pOOSLZZ: func [l_this l_p_abeClientInformation l_p_allBinaryGameCanvas l_p_name l_p_score l_p_autoSubmit l_p_isLast /local l_l_abeClientInformation l_l_allBinaryGameCanvas l_l_name l_l_score l_l_autoSubmit l_l_isLast] [
+DemoGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean: func [l_this l_p_abeClientInformation l_p_allBinaryGameCanvas l_p_name l_p_score l_p_autoSubmit l_p_isLast /local l_l_abeClientInformation l_l_allBinaryGameCanvas l_l_name l_l_score l_l_autoSubmit l_l_isLast] [
     l_l_abeClientInformation: 0.0 l_l_allBinaryGameCanvas: 0.0 l_l_name: 0.0 l_l_score: 0.0 l_l_autoSubmit: 0.0 l_l_isLast: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas

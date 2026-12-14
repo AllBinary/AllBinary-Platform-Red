@@ -145,10 +145,10 @@ CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII: func [l_this l_
     return 0.0
     0.0
 ]
-CollidableDestroyableDamageableLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (CollidableCompositeLayer__m_paint_1__hO l_this l_l_graphics)
+    (CollidableCompositeLayer__m_paint_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -189,14 +189,14 @@ CollidableDestroyableDamageableLayer__m_getGroupInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA: func [l_this l_p_teamInterface /local l_l_teamInterface] [
+CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA: func [l_this l_p_teamInterface /local l_l_teamInterface] [
     l_l_teamInterface: 0.0
     l_l_teamInterface: l_p_teamInterface
     (CollidableDestroyableDamageableLayer__uset_groupInterface l_this l_l_teamInterface)
     return 0.0
     0.0
 ]
-CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager] [
+CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager] [
     l_l_allBinaryGameLayerManager: 0.0
     l_l_allBinaryGameLayerManager: l_p_allBinaryGameLayerManager
     (CollidableDestroyableDamageableLayer__uset_allBinaryGameLayerManagerP l_this l_l_allBinaryGameLayerManager)
@@ -265,42 +265,42 @@ CollidableDestroyableDamageableLayer__m_strafeRight_0: func [l_this] [
     return 0.0
     0.0
 ]
-CollidableDestroyableDamageableLayer__m_fire_2__pOO: func [l_this l_p_layerManager l_p_gameKeyEvent /local l_l_layerManager l_l_gameKeyEvent] [
+CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent: func [l_this l_p_layerManager l_p_gameKeyEvent /local l_l_layerManager l_l_gameKeyEvent] [
     l_l_layerManager: 0.0 l_l_gameKeyEvent: 0.0
     l_l_layerManager: l_p_layerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
     return 0.0
     0.0
 ]
-CollidableDestroyableDamageableLayer__m_special1_2__pOO: func [l_this l_p_layerManager l_p_gameKeyEvent /local l_l_layerManager l_l_gameKeyEvent] [
+CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent: func [l_this l_p_layerManager l_p_gameKeyEvent /local l_l_layerManager l_l_gameKeyEvent] [
     l_l_layerManager: 0.0 l_l_gameKeyEvent: 0.0
     l_l_layerManager: l_p_layerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
     return 0.0
     0.0
 ]
-CollidableDestroyableDamageableLayer__m_special2_2__pOO: func [l_this l_p_layerManager l_p_gameKeyEvent /local l_l_layerManager l_l_gameKeyEvent] [
+CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent: func [l_this l_p_layerManager l_p_gameKeyEvent /local l_l_layerManager l_l_gameKeyEvent] [
     l_l_layerManager: 0.0 l_l_gameKeyEvent: 0.0
     l_l_layerManager: l_p_layerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
     return 0.0
     0.0
 ]
-CollidableDestroyableDamageableLayer__m_special3_2__pOO: func [l_this l_p_layerManager l_p_gameKeyEvent /local l_l_layerManager l_l_gameKeyEvent] [
+CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent: func [l_this l_p_layerManager l_p_gameKeyEvent /local l_l_layerManager l_l_gameKeyEvent] [
     l_l_layerManager: 0.0 l_l_gameKeyEvent: 0.0
     l_l_layerManager: l_p_layerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
     return 0.0
     0.0
 ]
-CollidableDestroyableDamageableLayer__m_special4_2__pOO: func [l_this l_p_layerManager l_p_gameKeyEvent /local l_l_layerManager l_l_gameKeyEvent] [
+CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent: func [l_this l_p_layerManager l_p_gameKeyEvent /local l_l_layerManager l_l_gameKeyEvent] [
     l_l_layerManager: 0.0 l_l_gameKeyEvent: 0.0
     l_l_layerManager: l_p_layerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
     return 0.0
     0.0
 ]
-CollidableDestroyableDamageableLayer__m_special5_2__pOO: func [l_this l_p_layerManager l_p_gameKeyEvent /local l_l_layerManager l_l_gameKeyEvent] [
+CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent: func [l_this l_p_layerManager l_p_gameKeyEvent /local l_l_layerManager l_l_gameKeyEvent] [
     l_l_layerManager: 0.0 l_l_gameKeyEvent: 0.0
     l_l_layerManager: l_p_layerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
@@ -331,7 +331,7 @@ CollidableDestroyableDamageableLayer__m_leftAnalog_1__pI: func [l_this l_p_xAnal
     return 0.0
     0.0
 ]
-CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI: func [l_this l_p_layerManager l_p_gameKeyEvent l_p_xAnalogValue /local l_l_layerManager l_l_gameKeyEvent l_l_xAnalogValue] [
+CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int: func [l_this l_p_layerManager l_p_gameKeyEvent l_p_xAnalogValue /local l_l_layerManager l_l_gameKeyEvent l_l_xAnalogValue] [
     l_l_layerManager: 0.0 l_l_gameKeyEvent: 0.0 l_l_xAnalogValue: 0.0
     l_l_layerManager: l_p_layerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
@@ -339,7 +339,7 @@ CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI: func [l_this l_p_l
     return 0.0
     0.0
 ]
-CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI: func [l_this l_p_layerManager l_p_gameKeyEvent l_p_xAnalogValue /local l_l_layerManager l_l_gameKeyEvent l_l_xAnalogValue] [
+CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int: func [l_this l_p_layerManager l_p_gameKeyEvent l_p_xAnalogValue /local l_l_layerManager l_l_gameKeyEvent l_l_xAnalogValue] [
     l_l_layerManager: 0.0 l_l_gameKeyEvent: 0.0 l_l_xAnalogValue: 0.0
     l_l_layerManager: l_p_layerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
@@ -347,7 +347,7 @@ CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI: func [l_this l_p_la
     return 0.0
     0.0
 ]
-CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO: func [l_this l_p_destroyedEvent /local l_l_destroyedEvent] [
+CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent: func [l_this l_p_destroyedEvent /local l_l_destroyedEvent] [
     l_l_destroyedEvent: 0.0
     l_l_destroyedEvent: l_p_destroyedEvent
     return 0.0
@@ -358,20 +358,20 @@ CollidableDestroyableDamageableLayer__m_getPickupBehavior_0: func [l_this] [
     return 0.0
     0.0
 ]
-CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO: func [l_this l_p_pickupBehavior /local l_l_pickupBehavior] [
+CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior: func [l_this l_p_pickupBehavior /local l_l_pickupBehavior] [
     l_l_pickupBehavior: 0.0
     l_l_pickupBehavior: l_p_pickupBehavior
     (CollidableDestroyableDamageableLayer__uset_pickupBehavior l_this l_l_pickupBehavior)
     return 0.0
     0.0
 ]
-CollidableDestroyableDamageableLayer__m_addPart_1__pO: func [l_this l_p_pickedUpLayerInterfaceFactoryInterface /local l_l_pickedUpLayerInterfaceFactoryInterface] [
+CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface: func [l_this l_p_pickedUpLayerInterfaceFactoryInterface /local l_l_pickedUpLayerInterfaceFactoryInterface] [
     l_l_pickedUpLayerInterfaceFactoryInterface: 0.0
     l_l_pickedUpLayerInterfaceFactoryInterface: l_p_pickedUpLayerInterfaceFactoryInterface
     return 0.0
     0.0
 ]
-CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA: func [l_this l_p_partInterfaceArray /local l_l_partInterfaceArray] [
+CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA: func [l_this l_p_partInterfaceArray /local l_l_partInterfaceArray] [
     l_l_partInterfaceArray: 0.0
     l_l_partInterfaceArray: l_p_partInterfaceArray
     (CollidableDestroyableDamageableLayer__uset_partInterfaceArrayP l_this l_l_partInterfaceArray)
@@ -383,8 +383,8 @@ CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0: func [l_this] [
     return 0.0
     0.0
 ]
-CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO: func [l_this l_p_stringBuffer /local l_l_stringBuffer l_l_commonSeps l_l_positionStrings l_l_groupInterfaceArray l_l_size l_l_index l_jfirst_N81261 l_l_pickupBehavior] [
-    l_l_stringBuffer: 0.0 l_l_commonSeps: 0.0 l_l_positionStrings: 0.0 l_l_groupInterfaceArray: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N81261: 0.0 l_l_pickupBehavior: 0.0
+CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker: func [l_this l_p_stringBuffer /local l_l_stringBuffer l_l_commonSeps l_l_positionStrings l_l_groupInterfaceArray l_l_size l_l_index l_jfirst_N82082 l_l_pickupBehavior] [
+    l_l_stringBuffer: 0.0 l_l_commonSeps: 0.0 l_l_positionStrings: 0.0 l_l_groupInterfaceArray: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N82082: 0.0 l_l_pickupBehavior: 0.0
     l_l_stringBuffer: l_p_stringBuffer
     l_l_commonSeps: (CommonSeps__s_getInstance_0)
     if (not (jexc == 0.0)) [
@@ -394,7 +394,7 @@ CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO: func [l_this l_p_s
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (CollidableCompositeLayer__m_toStringAppend_1__hO l_this l_l_stringBuffer)
+    (CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker l_this l_l_stringBuffer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -408,12 +408,12 @@ CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO: func [l_this l_p_s
     ]
     l_l_size: (jr_alen l_l_groupInterfaceArray)
     l_l_index: 0.0
-    l_jfirst_N81261: 1.0
+    l_jfirst_N82082: 1.0
     forever [
-        if (not (l_jfirst_N81261 <> 0.0)) [
+        if (not (l_jfirst_N82082 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N81261: 0.0
+        l_jfirst_N82082: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -500,7 +500,7 @@ CollidableDestroyableDamageableLayer__m_toString_0: func [l_this /local l_l_stri
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_toStringAppend_1__hO l_this l_l_stringBuffer)
+    (jm_toStringAppend_1__hO__xStringMaker l_this l_l_stringBuffer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

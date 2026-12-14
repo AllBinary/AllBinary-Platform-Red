@@ -78,11 +78,11 @@ MineLayer__m_initXYZ_3__pIII: func [l_this l_p_x l_p_y l_p_z /local l_l_x l_l_y 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addListener_1__hO (MineLayer__uget_viewPositionEventHandler l_this) l_this)
+    (jm_addListener_1__hO__xAllBinaryLayer (MineLayer__uget_viewPositionEventHandler l_this) l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_add_1__hU (SecondaryPlayerQueueFactory__s_getInstance_0) (DropWeaponSound__s_getInstance_0))
+    (jm_add_1__hU__xSound (SecondaryPlayerQueueFactory__s_getInstance_0) (DropWeaponSound__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

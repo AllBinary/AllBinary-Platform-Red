@@ -131,10 +131,10 @@ DownKeyEventHandler__m_removeAllListeners_0: func [l_this /local l_l_index l_jfi
     return 0.0
     0.0
 ]
-DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface l_l_index l_jfirst_N67652] [
+DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface l_l_index l_jfirst_N67652] [
     l_l_eventListenerInterface: 0.0 l_l_index: 0.0 l_jfirst_N67652: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    (DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO l_this l_l_eventListenerInterface)
+    (DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface l_this l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -148,7 +148,7 @@ DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO: func [l_this l_p_even
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_removeListenerSingleThreaded_1__hO (jr_aget (DownKeyEventHandler__sget_instanceArray) l_l_index) l_l_eventListenerInterface)
+        (jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface (jr_aget (DownKeyEventHandler__sget_instanceArray) l_l_index) l_l_eventListenerInterface)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -159,10 +159,10 @@ DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO: func [l_this l_p_even
     return 0.0
     0.0
 ]
-DownKeyEventHandler__m_removeListener_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface l_l_index l_jfirst_N67884] [
+DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface l_l_index l_jfirst_N67884] [
     l_l_eventListenerInterface: 0.0 l_l_index: 0.0 l_jfirst_N67884: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    (DownKeyEventHandlerBase__m_removeListener_1__hO l_this l_l_eventListenerInterface)
+    (DownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface l_this l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -176,7 +176,7 @@ DownKeyEventHandler__m_removeListener_1__pO: func [l_this l_p_eventListenerInter
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_removeListener_1__hO (jr_aget (DownKeyEventHandler__sget_instanceArray) l_l_index) l_l_eventListenerInterface)
+        (jm_removeListener_1__hO__xEventListenerInterface (jr_aget (DownKeyEventHandler__sget_instanceArray) l_l_index) l_l_eventListenerInterface)
         if (not (jexc == 0.0)) [
             break
         ]

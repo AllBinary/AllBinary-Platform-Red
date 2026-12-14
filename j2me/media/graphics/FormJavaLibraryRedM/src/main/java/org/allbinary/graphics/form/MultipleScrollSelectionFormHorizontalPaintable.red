@@ -53,14 +53,14 @@ MultipleScrollSelectionFormHorizontalPaintable__new_1: func [l_p_multipleScrollS
     return l_this
     0.0
 ]
-MultipleScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII: func [l_this l_p_graphics l_p_index l_p_item l_p_dx l_p_dy /local l_l_graphics l_l_index l_l_item l_l_dx l_l_dy] [
+MultipleScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int: func [l_this l_p_graphics l_p_index l_p_item l_p_dx l_p_dy /local l_l_graphics l_l_index l_l_item l_l_dx l_l_dy] [
     l_l_graphics: 0.0 l_l_index: 0.0 l_l_item: 0.0 l_l_dx: 0.0 l_l_dy: 0.0
     l_l_graphics: l_p_graphics
     l_l_index: l_p_index
     l_l_item: l_p_item
     l_l_dx: l_p_dx
     l_l_dy: l_p_dy
-    return (jm_paintHorizontal_5__hOIOII (MultipleScrollSelectionFormHorizontalPaintable__uget_multipleScrollSelectionForm l_this) l_l_graphics l_l_index l_l_item l_l_dx l_l_dy)
+    return (jm_paintHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int (MultipleScrollSelectionFormHorizontalPaintable__uget_multipleScrollSelectionForm l_this) l_l_graphics l_l_index l_l_item l_l_dx l_l_dy)
     return 0.0
     0.0
 ]

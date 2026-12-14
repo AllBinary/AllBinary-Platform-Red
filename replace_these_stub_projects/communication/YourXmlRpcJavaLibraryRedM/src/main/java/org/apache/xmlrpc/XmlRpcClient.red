@@ -54,7 +54,7 @@ XmlRpcClient__m_setBasicAuthentication_2__pSS: func [l_this l_p_user l_p_passwor
     return 0.0
     0.0
 ]
-XmlRpcClient__m_execute_2__pSO: func [l_this l_p_method l_p_params /local l_l_method l_l_params] [
+XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList: func [l_this l_p_method l_p_params /local l_l_method l_l_params] [
     l_l_method: 0.0 l_l_params: 0.0
     l_l_method: l_p_method
     l_l_params: l_p_params
@@ -62,7 +62,7 @@ XmlRpcClient__m_execute_2__pSO: func [l_this l_p_method l_p_params /local l_l_me
     return 0.0
     0.0
 ]
-XmlRpcClient__m_executeWithCrypt_3__pSOO: func [l_this l_p_method l_p_params l_p_cryptInterface /local l_l_method l_l_params l_l_cryptInterface] [
+XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface: func [l_this l_p_method l_p_params l_p_cryptInterface /local l_l_method l_l_params l_l_cryptInterface] [
     l_l_method: 0.0 l_l_params: 0.0 l_l_cryptInterface: 0.0
     l_l_method: l_p_method
     l_l_params: l_p_params

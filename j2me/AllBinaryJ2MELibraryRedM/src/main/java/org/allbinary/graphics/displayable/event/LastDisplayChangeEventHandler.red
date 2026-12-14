@@ -68,12 +68,12 @@ LastDisplayChangeEventHandler__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-LastDisplayChangeEventHandler__m_process_2__pOO: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_displayChangeEventListener] [
+LastDisplayChangeEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_displayChangeEventListener] [
     l_l_eventObject: 0.0 l_l_eventListenerInterface: 0.0 l_l_displayChangeEventListener: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_eventListenerInterface: l_p_eventListenerInterface
     l_l_displayChangeEventListener: l_l_eventListenerInterface
-    (jm_onDisplayChangeEvent_1__hO l_l_displayChangeEventListener l_l_eventObject)
+    (jm_onDisplayChangeEvent_1__hO__xDisplayChangeEvent l_l_displayChangeEventListener l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

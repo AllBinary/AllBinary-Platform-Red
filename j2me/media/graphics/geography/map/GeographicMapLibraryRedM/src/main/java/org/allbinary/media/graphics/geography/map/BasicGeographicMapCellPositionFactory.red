@@ -135,7 +135,7 @@ BasicGeographicMapCellPositionFactory__m_init_0: func [l_this /local l_l_tiledLa
     return 0.0
     0.0
 ]
-BasicGeographicMapCellPositionFactory__m_visit_1__pO: func [l_this l_p_geographicMapCelPositionFactoryInitVisitorInterface /local l_l_geographicMapCelPositionFactoryInitVisitorInterface l_l_tiledLayer l_l_columns l_l_rows l_l_cellPosition l_l_column l_jfirst_N70970 l_l_row l_jfirst_N70978 l_l_e l_l_commonSeps] [
+BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface: func [l_this l_p_geographicMapCelPositionFactoryInitVisitorInterface /local l_l_geographicMapCelPositionFactoryInitVisitorInterface l_l_tiledLayer l_l_columns l_l_rows l_l_cellPosition l_l_column l_jfirst_N70970 l_l_row l_jfirst_N70978 l_l_e l_l_commonSeps] [
     l_l_geographicMapCelPositionFactoryInitVisitorInterface: 0.0 l_l_tiledLayer: 0.0 l_l_columns: 0.0 l_l_rows: 0.0 l_l_cellPosition: 0.0 l_l_column: 0.0 l_jfirst_N70970: 0.0 l_l_row: 0.0 l_jfirst_N70978: 0.0 l_l_e: 0.0 l_l_commonSeps: 0.0
     l_l_geographicMapCelPositionFactoryInitVisitorInterface: l_p_geographicMapCelPositionFactoryInitVisitorInterface
     l_l_tiledLayer: (BasicGeographicMapCellPositionFactory__uget_tiledLayer l_this)
@@ -173,7 +173,7 @@ BasicGeographicMapCellPositionFactory__m_visit_1__pO: func [l_this l_p_geographi
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                (jm_visit_2__hOO l_l_geographicMapCelPositionFactoryInitVisitorInterface l_l_tiledLayer l_l_cellPosition)
+                (jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition l_l_geographicMapCelPositionFactoryInitVisitorInterface l_l_tiledLayer l_l_cellPosition)
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -217,7 +217,7 @@ BasicGeographicMapCellPositionFactory__m_getAt_2__pII: func [l_this l_p_i_column
     return 0.0
     0.0
 ]
-BasicGeographicMapCellPositionFactory__m_getInstance_1__pO: func [l_this l_p_anotherMapGeographicMapCellPosition /local l_l_anotherMapGeographicMapCellPosition] [
+BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition: func [l_this l_p_anotherMapGeographicMapCellPosition /local l_l_anotherMapGeographicMapCellPosition] [
     l_l_anotherMapGeographicMapCellPosition: 0.0
     l_l_anotherMapGeographicMapCellPosition: l_p_anotherMapGeographicMapCellPosition
     return (jm_getAt_2__hII l_this (jm_getColumn_0 l_l_anotherMapGeographicMapCellPosition) (jm_getRow_0 l_l_anotherMapGeographicMapCellPosition))

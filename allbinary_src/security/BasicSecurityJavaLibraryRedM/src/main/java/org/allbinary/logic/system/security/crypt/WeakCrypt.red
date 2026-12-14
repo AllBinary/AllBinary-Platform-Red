@@ -112,11 +112,11 @@ WeakCrypt__m_encrypt_1__pS: func [l_this l_p_value /local l_l_value l_l_crypted 
     l_l_value: 0.0 l_l_crypted: 0.0 l_l_e: 0.0
     l_l_value: l_p_value
     forever [
-        l_l_crypted: (jm_encrypt_1__hU (WeakCrypt__uget_abCrypt l_this) (jm_getByteArray_1__hS (WeakCrypt__uget_tsUtil l_this) l_l_value))
+        l_l_crypted: (jm_encrypt_1__hU__xbyteA (WeakCrypt__uget_abCrypt l_this) (jm_getByteArray_1__hS (WeakCrypt__uget_tsUtil l_this) l_l_value))
         if (not (jexc == 0.0)) [
             break
         ]
-        return (DatabaseEncoder__s_encode_1__hA l_l_crypted)
+        return (DatabaseEncoder__s_encode_1__hA__xbyteA l_l_crypted)
         break
     ]
     if (all [(not (jexc == 0.0)) ((jr_catch jcid_Exception) <> 0.0)]) [
@@ -138,7 +138,7 @@ WeakCrypt__m_decrypt_1__pS: func [l_this l_p_value /local l_l_value l_l_decrypte
     l_l_value: 0.0 l_l_decrypted: 0.0 l_l_e: 0.0
     l_l_value: l_p_value
     forever [
-        l_l_decrypted: (jm_decrypt_1__hU (WeakCrypt__uget_abCrypt l_this) (DatabaseEncoder__s_decode_1__hS l_l_value))
+        l_l_decrypted: (jm_decrypt_1__hU__xbyteA (WeakCrypt__uget_abCrypt l_this) (DatabaseEncoder__s_decode_1__hS l_l_value))
         if (not (jexc == 0.0)) [
             break
         ]

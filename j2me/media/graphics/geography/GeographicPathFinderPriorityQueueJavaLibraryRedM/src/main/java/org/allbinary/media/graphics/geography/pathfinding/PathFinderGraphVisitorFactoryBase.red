@@ -48,7 +48,7 @@ PathFinderGraphVisitorFactoryBase__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO: func [l_this l_p_geographicMapInterface /local l_l_geographicMapInterface] [
+PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO__xBasicGeographicMap: func [l_this l_p_geographicMapInterface /local l_l_geographicMapInterface] [
     l_l_geographicMapInterface: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
     (jthrow (RuntimeException__new_0))

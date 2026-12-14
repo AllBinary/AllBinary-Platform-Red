@@ -51,7 +51,7 @@ SpecialAnalogLeftGameInputProcessor__new_1: func [l_p_collidableDestroyableDamag
     return l_this
     0.0
 ]
-SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent l_p_xAnalogValue /local l_l_allbinaryLayerManager l_l_gameKeyEvent l_l_xAnalogValue] [
+SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent l_p_xAnalogValue /local l_l_allbinaryLayerManager l_l_gameKeyEvent l_l_xAnalogValue] [
     l_l_allbinaryLayerManager: 0.0 l_l_gameKeyEvent: 0.0 l_l_xAnalogValue: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent

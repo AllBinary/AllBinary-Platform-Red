@@ -74,8 +74,8 @@ CheatGameInputProcessor__new_1: func [l_p_gameCanvas /local l_this] [
     return l_this
     0.0
 ]
-CheatGameInputProcessor__m_update_0: func [l_this /local l_l_gameLayerManager l_l_list l_l_size l_l_index l_jfirst_N83136 l_l_anyType l_l_key l_l_e] [
-    l_l_gameLayerManager: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N83136: 0.0 l_l_anyType: 0.0 l_l_key: 0.0 l_l_e: 0.0
+CheatGameInputProcessor__m_update_0: func [l_this /local l_l_gameLayerManager l_l_list l_l_size l_l_index l_jfirst_N83214 l_l_anyType l_l_key l_l_e] [
+    l_l_gameLayerManager: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N83214: 0.0 l_l_anyType: 0.0 l_l_key: 0.0 l_l_e: 0.0
     forever [
         l_l_gameLayerManager: (jm_getLayerManager_0 (CheatGameInputProcessor__uget_gameCanvas l_this))
         if (not (jexc == 0.0)) [
@@ -90,12 +90,12 @@ CheatGameInputProcessor__m_update_0: func [l_this /local l_l_gameLayerManager l_
             break
         ]
         l_l_index: 0.0
-        l_jfirst_N83136: 1.0
+        l_jfirst_N83214: 1.0
         forever [
-            if (not (l_jfirst_N83136 <> 0.0)) [
+            if (not (l_jfirst_N83214 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N83136: 0.0
+            l_jfirst_N83214: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -103,7 +103,7 @@ CheatGameInputProcessor__m_update_0: func [l_this /local l_l_gameLayerManager l_
             if (not (jexc == 0.0)) [
                 break
             ]
-            l_l_key: (GameKeyEventUtil__s_getKey_1__hO l_l_anyType)
+            l_l_key: (GameKeyEventUtil__s_getKey_1__hO__xAny l_l_anyType)
             if (not (jexc == 0.0)) [
                 break
             ]

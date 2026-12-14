@@ -48,7 +48,7 @@ OpenGLVUtilBase__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-OpenGLVUtilBase__m_glTexEnvix_4__pOIII: func [l_this l_p_gl l_p_target l_p_pname l_p_param /local l_l_gl l_l_target l_l_pname l_l_param] [
+OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int: func [l_this l_p_gl l_p_target l_p_pname l_p_param /local l_l_gl l_l_target l_l_pname l_l_param] [
     l_l_gl: 0.0 l_l_target: 0.0 l_l_pname: 0.0 l_l_param: 0.0
     l_l_gl: l_p_gl
     l_l_target: l_p_target
@@ -57,7 +57,7 @@ OpenGLVUtilBase__m_glTexEnvix_4__pOIII: func [l_this l_p_gl l_p_target l_p_pname
     return 0.0
     0.0
 ]
-OpenGLVUtilBase__m_glTexParameterix_4__pOIII: func [l_this l_p_gl l_p_target l_p_pname l_p_param /local l_l_gl l_l_target l_l_pname l_l_param] [
+OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int: func [l_this l_p_gl l_p_target l_p_pname l_p_param /local l_l_gl l_l_target l_l_pname l_l_param] [
     l_l_gl: 0.0 l_l_target: 0.0 l_l_pname: 0.0 l_l_param: 0.0
     l_l_gl: l_p_gl
     l_l_target: l_p_target
@@ -66,7 +66,7 @@ OpenGLVUtilBase__m_glTexParameterix_4__pOIII: func [l_this l_p_gl l_p_target l_p
     return 0.0
     0.0
 ]
-OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ: func [l_this l_p_gl l_p_textureId l_p_target l_p_generateMipMap /local l_l_gl l_l_textureId l_l_target l_l_generateMipMap] [
+OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean: func [l_this l_p_gl l_p_textureId l_p_target l_p_generateMipMap /local l_l_gl l_l_textureId l_l_target l_l_generateMipMap] [
     l_l_gl: 0.0 l_l_textureId: 0.0 l_l_target: 0.0 l_l_generateMipMap: 0.0
     l_l_gl: l_p_gl
     l_l_textureId: l_p_textureId

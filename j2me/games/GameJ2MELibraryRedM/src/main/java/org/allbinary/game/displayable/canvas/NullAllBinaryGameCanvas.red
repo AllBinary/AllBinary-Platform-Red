@@ -69,7 +69,7 @@ NullAllBinaryGameCanvas__m_getLayerManager_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullAllBinaryGameCanvas__m_addCommand_1__pO: func [l_this l_p_cmd /local l_l_cmd] [
+NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand: func [l_this l_p_cmd /local l_l_cmd] [
     l_l_cmd: 0.0
     l_l_cmd: l_p_cmd
     (jthrow (RuntimeException__new_0))
@@ -95,7 +95,7 @@ NullAllBinaryGameCanvas__m_getWidth_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullAllBinaryGameCanvas__m_removeCommand_1__pO: func [l_this l_p_cmd /local l_l_cmd] [
+NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand: func [l_this l_p_cmd /local l_l_cmd] [
     l_l_cmd: 0.0
     l_l_cmd: l_p_cmd
     (jthrow (RuntimeException__new_0))
@@ -105,7 +105,7 @@ NullAllBinaryGameCanvas__m_removeCommand_1__pO: func [l_this l_p_cmd /local l_l_
     return 0.0
     0.0
 ]
-NullAllBinaryGameCanvas__m_setCommandListener_1__pO: func [l_this l_p_l /local l_l_l] [
+NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener: func [l_this l_p_l /local l_l_l] [
     l_l_l: 0.0
     l_l_l: l_p_l
     (jthrow (RuntimeException__new_0))

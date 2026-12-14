@@ -87,14 +87,14 @@ TerrainEvent__m_getBasicTerrainInfo_0: func [l_this] [
     return 0.0
     0.0
 ]
-TerrainEvent__m_setBasicTerrainInfo_1__pO: func [l_this l_p_basicTerrainInfo /local l_l_basicTerrainInfo] [
+TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo: func [l_this l_p_basicTerrainInfo /local l_l_basicTerrainInfo] [
     l_l_basicTerrainInfo: 0.0
     l_l_basicTerrainInfo: l_p_basicTerrainInfo
     (TerrainEvent__uset_basicTerrainInfo l_this l_l_basicTerrainInfo)
     return 0.0
     0.0
 ]
-TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO: func [l_this l_p_basicTerrainInfo /local l_l_basicTerrainInfo] [
+TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo: func [l_this l_p_basicTerrainInfo /local l_l_basicTerrainInfo] [
     l_l_basicTerrainInfo: 0.0
     l_l_basicTerrainInfo: l_p_basicTerrainInfo
     (TerrainEvent__uset_basicTerrainInfo l_this l_l_basicTerrainInfo)

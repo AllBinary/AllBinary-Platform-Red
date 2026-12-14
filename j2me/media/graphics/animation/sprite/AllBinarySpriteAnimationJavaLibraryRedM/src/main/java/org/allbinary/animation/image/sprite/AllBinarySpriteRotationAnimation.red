@@ -81,24 +81,24 @@ AllBinarySpriteRotationAnimation__m_previousRotation_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO: func [l_this l_p_direction /local l_l_direction l_l_angle] [
+AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO__xDirection: func [l_this l_p_direction /local l_l_direction l_l_angle] [
     l_l_direction: 0.0 l_l_angle: 0.0
     l_l_direction: l_p_direction
-    l_l_angle: (jm_getFrameAngle_1__hO (AllBinarySpriteRotationAnimation__uget_directionUtil l_this) l_l_direction)
+    l_l_angle: (jm_getFrameAngle_1__hO__xDirection (AllBinarySpriteRotationAnimation__uget_directionUtil l_this) l_l_direction)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_adjustFrameToAngle_1__hO l_this l_l_angle)
+    (jm_adjustFrameToAngle_1__hO__xAngle l_this l_l_angle)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO: func [l_this l_p_angle /local l_l_angle] [
+AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO__xAngle: func [l_this l_p_angle /local l_l_angle] [
     l_l_angle: 0.0
     l_l_angle: l_p_angle
-    (jm_adjustFrameToAngle_1__hO l_this l_l_angle)
+    (jm_adjustFrameToAngle_1__hO__xAngle l_this l_l_angle)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -119,7 +119,7 @@ AllBinarySpriteRotationAnimation__m_setFrame_1__pI: func [l_this l_p_index /loca
     return 0.0
     0.0
 ]
-AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO: func [l_this l_p_angle /local l_l_angle] [
+AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle: func [l_this l_p_angle /local l_l_angle] [
     l_l_angle: 0.0
     l_l_angle: l_p_angle
     (jm_adjustFrame_1__hI l_this (jm_getValue_0 l_l_angle))

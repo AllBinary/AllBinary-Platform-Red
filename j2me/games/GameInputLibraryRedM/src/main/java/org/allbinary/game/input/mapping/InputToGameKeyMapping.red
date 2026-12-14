@@ -99,15 +99,15 @@ InputToGameKeyMapping__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-InputToGameKeyMapping__m_clear_0: func [l_this /local l_l_index l_jfirst_N75509] [
-    l_l_index: 0.0 l_jfirst_N75509: 0.0
+InputToGameKeyMapping__m_clear_0: func [l_this /local l_l_index l_jfirst_N75587] [
+    l_l_index: 0.0 l_jfirst_N75587: 0.0
     l_l_index: (ji ((jr_alen (InputToGameKeyMapping__uget_platformToGameKeyMapping l_this)) - 1.0))
-    l_jfirst_N75509: 1.0
+    l_jfirst_N75587: 1.0
     forever [
-        if (not (l_jfirst_N75509 <> 0.0)) [
+        if (not (l_jfirst_N75587 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N75509: 0.0
+        l_jfirst_N75587: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -134,16 +134,16 @@ InputToGameKeyMapping__m_removeAll_0: func [l_this] [
     return 0.0
     0.0
 ]
-InputToGameKeyMapping__m_addMapping_1__pO: func [l_this l_p_inputToGameKeyMapping /local l_l_inputToGameKeyMapping l_l_index l_jfirst_N75745 l_l_input] [
-    l_l_inputToGameKeyMapping: 0.0 l_l_index: 0.0 l_jfirst_N75745: 0.0 l_l_input: 0.0
+InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping: func [l_this l_p_inputToGameKeyMapping /local l_l_inputToGameKeyMapping l_l_index l_jfirst_N75823 l_l_input] [
+    l_l_inputToGameKeyMapping: 0.0 l_l_index: 0.0 l_jfirst_N75823: 0.0 l_l_input: 0.0
     l_l_inputToGameKeyMapping: l_p_inputToGameKeyMapping
     l_l_index: (ji ((jm_getMaxMappable_0 l_l_inputToGameKeyMapping) - 1.0))
-    l_jfirst_N75745: 1.0
+    l_jfirst_N75823: 1.0
     forever [
-        if (not (l_jfirst_N75745 <> 0.0)) [
+        if (not (l_jfirst_N75823 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N75745: 0.0
+        l_jfirst_N75823: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -152,7 +152,7 @@ InputToGameKeyMapping__m_addMapping_1__pO: func [l_this l_p_inputToGameKeyMappin
             break
         ]
         if ((either (not (l_l_input == (jgetf_NONE (InputToGameKeyMapping__uget_gameKeyFactory l_this)))) [1.0] [0.0]) <> 0.0) [
-            (jm_addAll_2__hOU l_this l_l_input (jm_getMappedInput_1__hO l_l_inputToGameKeyMapping l_l_input))
+            (jm_addAll_2__hOU l_this l_l_input (jm_getMappedInput_1__hO__xInput l_l_inputToGameKeyMapping l_l_input))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -164,17 +164,17 @@ InputToGameKeyMapping__m_addMapping_1__pO: func [l_this l_p_inputToGameKeyMappin
     return 0.0
     0.0
 ]
-InputToGameKeyMapping__m_addAll_2__pOO: func [l_this l_p_input l_p_list /local l_l_input l_l_list l_l_index l_jfirst_N76064 l_l_mappedToInput] [
-    l_l_input: 0.0 l_l_list: 0.0 l_l_index: 0.0 l_jfirst_N76064: 0.0 l_l_mappedToInput: 0.0
+InputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList: func [l_this l_p_input l_p_list /local l_l_input l_l_list l_l_index l_jfirst_N76142 l_l_mappedToInput] [
+    l_l_input: 0.0 l_l_list: 0.0 l_l_index: 0.0 l_jfirst_N76142: 0.0 l_l_mappedToInput: 0.0
     l_l_input: l_p_input
     l_l_list: l_p_list
     l_l_index: (ji ((jm_size_0 l_l_list) - 1.0))
-    l_jfirst_N76064: 1.0
+    l_jfirst_N76142: 1.0
     forever [
-        if (not (l_jfirst_N76064 <> 0.0)) [
+        if (not (l_jfirst_N76142 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N76064: 0.0
+        l_jfirst_N76142: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -182,7 +182,7 @@ InputToGameKeyMapping__m_addAll_2__pOO: func [l_this l_p_input l_p_list /local l
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_add_2__hOO l_this l_l_input l_l_mappedToInput)
+        (jm_add_2__hOO__xInput_Input l_this l_l_input l_l_mappedToInput)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -193,30 +193,30 @@ InputToGameKeyMapping__m_addAll_2__pOO: func [l_this l_p_input l_p_list /local l
     return 0.0
     0.0
 ]
-InputToGameKeyMapping__m_add_2__pOO: func [l_this l_p_input l_p_mappedToInput /local l_l_input l_l_mappedToInput] [
+InputToGameKeyMapping__m_add_2__pOO__xInput_Input: func [l_this l_p_input l_p_mappedToInput /local l_l_input l_l_mappedToInput] [
     l_l_input: 0.0 l_l_mappedToInput: 0.0
     l_l_input: l_p_input
     l_l_mappedToInput: l_p_mappedToInput
-    (InputMapping__m_add_2__hOO l_this l_l_input l_l_mappedToInput)
+    (InputMapping__m_add_2__hOO__xInput_Input l_this l_l_input l_l_mappedToInput)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_set_2__hOO l_this l_l_input l_l_mappedToInput)
+    (jm_set_2__hOO__xInput_Input l_this l_l_input l_l_mappedToInput)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-InputToGameKeyMapping__m_remove_2__pOO: func [l_this l_p_input l_p_mappedToInput /local l_l_input l_l_mappedToInput] [
+InputToGameKeyMapping__m_remove_2__pOO__xInput_Input: func [l_this l_p_input l_p_mappedToInput /local l_l_input l_l_mappedToInput] [
     l_l_input: 0.0 l_l_mappedToInput: 0.0
     l_l_input: l_p_input
     l_l_mappedToInput: l_p_mappedToInput
-    (jm_putF_3__hSOS (InputToGameKeyMapping__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_input)) (jr_str (jr_lit "jls_b94c0891000282f6"))) (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_mappedToInput))) l_this (jr_str (jr_lit "jls_bd716ea559e27a2a")))
+    (jm_putF_3__hSOS (InputToGameKeyMapping__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jm_toString_1__hO__xInput (StringUtil__s_getInstance_0) l_l_input)) (jr_str (jr_lit "jls_b94c0891000282f6"))) (jm_toString_1__hO__xInput (StringUtil__s_getInstance_0) l_l_mappedToInput))) l_this (jr_str (jr_lit "jls_bd716ea559e27a2a")))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (InputMapping__m_remove_2__hOO l_this l_l_input l_l_mappedToInput)
+    (InputMapping__m_remove_2__hOO__xInput_Input l_this l_l_input l_l_mappedToInput)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -227,7 +227,7 @@ InputToGameKeyMapping__m_remove_2__pOO: func [l_this l_p_input l_p_mappedToInput
     return 0.0
     0.0
 ]
-InputToGameKeyMapping__m_set_2__pOO: func [l_this l_p_input l_p_mappedToInput /local l_l_input l_l_mappedToInput l_l_id] [
+InputToGameKeyMapping__m_set_2__pOO__xInput_Input: func [l_this l_p_input l_p_mappedToInput /local l_l_input l_l_mappedToInput l_l_id] [
     l_l_input: 0.0 l_l_mappedToInput: 0.0 l_l_id: 0.0
     l_l_input: l_p_input
     l_l_mappedToInput: l_p_mappedToInput
@@ -249,8 +249,8 @@ InputToGameKeyMapping__m_getMaxMappable_0: func [l_this] [
     return 0.0
     0.0
 ]
-InputToGameKeyMapping__m_getReverseInstance_1__pI: func [l_this l_p_id /local l_l_id l_l_list l_l_inputFactory l_l_index l_jfirst_N77178 l_l_input] [
-    l_l_id: 0.0 l_l_list: 0.0 l_l_inputFactory: 0.0 l_l_index: 0.0 l_jfirst_N77178: 0.0 l_l_input: 0.0
+InputToGameKeyMapping__m_getReverseInstance_1__pI: func [l_this l_p_id /local l_l_id l_l_list l_l_inputFactory l_l_index l_jfirst_N77256 l_l_input] [
+    l_l_id: 0.0 l_l_list: 0.0 l_l_inputFactory: 0.0 l_l_index: 0.0 l_jfirst_N77256: 0.0 l_l_input: 0.0
     l_l_id: l_p_id
     l_l_list: (BasicArrayListD__new_0)
     if (not (jexc == 0.0)) [
@@ -261,12 +261,12 @@ InputToGameKeyMapping__m_getReverseInstance_1__pI: func [l_this l_p_id /local l_
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N77178: 1.0
+    l_jfirst_N77256: 1.0
     forever [
-        if (not (l_jfirst_N77178 <> 0.0)) [
+        if (not (l_jfirst_N77256 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N77178: 0.0
+        l_jfirst_N77256: 0.0
         if (not ((either (l_l_index < (jr_alen (InputToGameKeyMapping__uget_platformToGameKeyMapping l_this))) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -276,7 +276,7 @@ InputToGameKeyMapping__m_getReverseInstance_1__pI: func [l_this l_p_id /local l_
                 break
             ]
             if ((either (not (l_l_input == 0.0)) [1.0] [0.0]) <> 0.0) [
-                (jm_add_1__hO l_l_list l_l_input)
+                (jm_add_1__hO__xInput l_l_list l_l_input)
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -290,7 +290,7 @@ InputToGameKeyMapping__m_getReverseInstance_1__pI: func [l_this l_p_id /local l_
     return 0.0
     0.0
 ]
-InputToGameKeyMapping__m_initGameKey_2__pOO: func [l_this l_p_canvas l_p_gameKey /local l_l_canvas l_l_gameKey l_l_key] [
+InputToGameKeyMapping__m_initGameKey_2__pOO__xCanvas_GameKey: func [l_this l_p_canvas l_p_gameKey /local l_l_canvas l_l_gameKey l_l_key] [
     l_l_canvas: 0.0 l_l_gameKey: 0.0 l_l_key: 0.0
     l_l_canvas: l_p_canvas
     l_l_gameKey: l_p_gameKey
@@ -321,15 +321,15 @@ InputToGameKeyMapping__m_initGameKey_2__pOO: func [l_this l_p_canvas l_p_gameKey
     return 0.0
     0.0
 ]
-InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO: func [l_this l_p_canvas /local l_l_canvas l_l_nextKey l_l_smallestKey l_l_index l_jfirst_N78087] [
-    l_l_canvas: 0.0 l_l_nextKey: 0.0 l_l_smallestKey: 0.0 l_l_index: 0.0 l_jfirst_N78087: 0.0
+InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas: func [l_this l_p_canvas /local l_l_canvas l_l_nextKey l_l_smallestKey l_l_index l_jfirst_N78165] [
+    l_l_canvas: 0.0 l_l_nextKey: 0.0 l_l_smallestKey: 0.0 l_l_index: 0.0 l_jfirst_N78165: 0.0
     l_l_canvas: l_p_canvas
     l_l_nextKey: 0.0
     l_l_smallestKey: 0.0
     l_l_index: (jr_alen (InputToGameKeyMapping__uget_mappedGameKeys l_this))
-    l_jfirst_N78087: 1.0
+    l_jfirst_N78165: 1.0
     forever [
-        l_jfirst_N78087: 0.0
+        l_jfirst_N78165: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -348,15 +348,15 @@ InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO: func [l_this l_p_ca
     return 0.0
     0.0
 ]
-InputToGameKeyMapping__m_init_1__pO: func [l_this l_p_canvas /local l_l_canvas l_l_negativePlatformToGameKeyMapping l_l_smallestKey l_l_index l_jfirst_N78612 l_jfirst_N78762 l_l_t] [
-    l_l_canvas: 0.0 l_l_negativePlatformToGameKeyMapping: 0.0 l_l_smallestKey: 0.0 l_l_index: 0.0 l_jfirst_N78612: 0.0 l_jfirst_N78762: 0.0 l_l_t: 0.0
+InputToGameKeyMapping__m_init_1__pO__xCanvas: func [l_this l_p_canvas /local l_l_canvas l_l_negativePlatformToGameKeyMapping l_l_smallestKey l_l_index l_jfirst_N78690 l_jfirst_N78840 l_l_t] [
+    l_l_canvas: 0.0 l_l_negativePlatformToGameKeyMapping: 0.0 l_l_smallestKey: 0.0 l_l_index: 0.0 l_jfirst_N78690: 0.0 l_jfirst_N78840: 0.0 l_l_t: 0.0
     l_l_canvas: l_p_canvas
     forever [
         l_l_negativePlatformToGameKeyMapping: (jr_newArray 0.0)
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_smallestKey: (jm_getSmallestCanvasGameKeyCode_1__hO l_this l_l_canvas)
+        l_l_smallestKey: (jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas l_this l_l_canvas)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -370,9 +370,9 @@ InputToGameKeyMapping__m_init_1__pO: func [l_this l_p_canvas /local l_l_canvas l
                 break
             ]
             l_l_index: (jr_alen l_l_negativePlatformToGameKeyMapping)
-            l_jfirst_N78612: 1.0
+            l_jfirst_N78690: 1.0
             forever [
-                l_jfirst_N78612: 0.0
+                l_jfirst_N78690: 0.0
                 if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
                     break
                 ]
@@ -387,9 +387,9 @@ InputToGameKeyMapping__m_init_1__pO: func [l_this l_p_canvas /local l_l_canvas l
             (InputToGameKeyMapping__uset_negativePlatformToGameKeyMapping l_this l_l_negativePlatformToGameKeyMapping)
         ]
         l_l_index: (jr_alen (InputToGameKeyMapping__uget_mappedGameKeys l_this))
-        l_jfirst_N78762: 1.0
+        l_jfirst_N78840: 1.0
         forever [
-            l_jfirst_N78762: 0.0
+            l_jfirst_N78840: 0.0
             if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -417,7 +417,7 @@ InputToGameKeyMapping__m_init_1__pO: func [l_this l_p_canvas /local l_l_canvas l
     return 0.0
     0.0
 ]
-InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI: func [l_this l_p_canvas l_p_id /local l_l_canvas l_l_id] [
+InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI__xCanvas_int: func [l_this l_p_canvas l_p_id /local l_l_canvas l_l_id] [
     l_l_canvas: 0.0 l_l_id: 0.0
     l_l_canvas: l_p_canvas
     l_l_id: l_p_id

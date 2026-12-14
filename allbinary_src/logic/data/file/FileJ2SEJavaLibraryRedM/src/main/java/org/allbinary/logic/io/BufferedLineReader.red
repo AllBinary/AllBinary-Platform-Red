@@ -38,7 +38,7 @@ BufferedLineReader__init_1: func [l_this l_p_file /local l_l_file] [
         return 0.0
     ]
     (BufferedLineReader__initFields l_this)
-    (BufferedLineReader__uset_tmpIn l_this (BufferedReader__new_1 (FileReader__new_1 (AbFileNativeUtil__s_get_1__hO l_l_file))))
+    (BufferedLineReader__uset_tmpIn l_this (BufferedReader__new_1 (FileReader__new_1 (AbFileNativeUtil__s_get_1__hO__xAbFile l_l_file))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

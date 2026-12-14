@@ -48,26 +48,26 @@ LayerManagerLoggingBase__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-LayerManagerLoggingBase__m_append_1__pO: func [l_this l_p_layerInterface /local l_l_layerInterface] [
+LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer: func [l_this l_p_layerInterface /local l_l_layerInterface] [
     l_l_layerInterface: 0.0
     l_l_layerInterface: l_p_layerInterface
     return 0.0
     0.0
 ]
-LayerManagerLoggingBase__m_appendAt_2__pOI: func [l_this l_p_layerInterface l_p_index /local l_l_layerInterface l_l_index] [
+LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int: func [l_this l_p_layerInterface l_p_index /local l_l_layerInterface l_l_index] [
     l_l_layerInterface: 0.0 l_l_index: 0.0
     l_l_layerInterface: l_p_layerInterface
     l_l_index: l_p_index
     return 0.0
     0.0
 ]
-LayerManagerLoggingBase__m_remove_1__pO: func [l_this l_p_layerInterface /local l_l_layerInterface] [
+LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer: func [l_this l_p_layerInterface /local l_l_layerInterface] [
     l_l_layerInterface: 0.0
     l_l_layerInterface: l_p_layerInterface
     return 0.0
     0.0
 ]
-LayerManagerLoggingBase__m_removeResult_3__pOOZ: func [l_this l_p_layerManager l_p_layerInterface l_p_result /local l_l_layerManager l_l_layerInterface l_l_result] [
+LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean: func [l_this l_p_layerManager l_p_layerInterface l_p_result /local l_l_layerManager l_l_layerInterface l_l_result] [
     l_l_layerManager: 0.0 l_l_layerInterface: 0.0 l_l_result: 0.0
     l_l_layerManager: l_p_layerManager
     l_l_layerInterface: l_p_layerInterface

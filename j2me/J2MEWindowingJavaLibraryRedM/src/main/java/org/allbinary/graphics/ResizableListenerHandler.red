@@ -67,7 +67,7 @@ ResizableListenerHandler__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-ResizableListenerHandler__m_setListener_1__pO: func [l_this l_p_resizableListenerInterface /local l_l_resizableListenerInterface] [
+ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface: func [l_this l_p_resizableListenerInterface /local l_l_resizableListenerInterface] [
     l_l_resizableListenerInterface: 0.0
     l_l_resizableListenerInterface: l_p_resizableListenerInterface
     return 0.0

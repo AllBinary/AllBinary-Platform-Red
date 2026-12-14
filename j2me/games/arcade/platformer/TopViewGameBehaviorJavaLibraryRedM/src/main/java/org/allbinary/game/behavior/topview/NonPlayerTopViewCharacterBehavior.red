@@ -57,7 +57,7 @@ NonPlayerTopViewCharacterBehavior__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO: func [l_this l_p_layer l_p_direction l_p_x l_p_y l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPosition /local l_l_layer l_l_direction l_l_x l_l_y l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_geographicMapCellPosition l_l_maxColumns l_l_nextTerrainGeographicMapCellPosition l_l_geographicMapCellPositionFactory l_l_hasSolidBlock l_l_terrainEvent] [
+NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition: func [l_this l_p_layer l_p_direction l_p_x l_p_y l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPosition /local l_l_layer l_l_direction l_l_x l_l_y l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_geographicMapCellPosition l_l_maxColumns l_l_nextTerrainGeographicMapCellPosition l_l_geographicMapCellPositionFactory l_l_hasSolidBlock l_l_terrainEvent] [
     l_l_layer: 0.0 l_l_direction: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_geographicMapInterfaceArray: 0.0 l_l_geographicMapCellTypeArray: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_maxColumns: 0.0 l_l_nextTerrainGeographicMapCellPosition: 0.0 l_l_geographicMapCellPositionFactory: 0.0 l_l_hasSolidBlock: 0.0 l_l_terrainEvent: 0.0
     l_l_layer: l_p_layer
     l_l_direction: l_p_direction
@@ -89,11 +89,11 @@ NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO: func [l_this l_p_
                 ]
             ]
         ]
-        (jm_getCellTypeAt_3__hAAO (NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior l_this) l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_nextTerrainGeographicMapCellPosition)
+        (jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition (NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior l_this) l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_nextTerrainGeographicMapCellPosition)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        l_l_hasSolidBlock: (jm_hasSolidBlock_2__hAA l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray)
+        l_l_hasSolidBlock: (jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -102,7 +102,7 @@ NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO: func [l_this l_p_
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            (jm_fireEvent_1__hO (TerrainEventHandler__s_getInstance_1__hO l_l_layer) l_l_terrainEvent)
+            (jm_fireEvent_1__hO__xTerrainEvent (TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer l_l_layer) l_l_terrainEvent)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -111,7 +111,7 @@ NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO: func [l_this l_p_
     return 0.0
     0.0
 ]
-NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII: func [l_this l_p_layer l_p_geographicMapInterfaceArray l_p_x l_p_y /local l_l_layer l_l_geographicMapInterfaceArray l_l_x l_l_y] [
+NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int: func [l_this l_p_layer l_p_geographicMapInterfaceArray l_p_x l_p_y /local l_l_layer l_l_geographicMapInterfaceArray l_l_x l_l_y] [
     l_l_layer: 0.0 l_l_geographicMapInterfaceArray: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_layer: l_p_layer
     l_l_geographicMapInterfaceArray: l_p_geographicMapInterfaceArray

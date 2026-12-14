@@ -75,7 +75,7 @@ StringMaker__m_appendchar_1__pC: func [l_this l_p_c /local l_l_c] [
     return 0.0
     0.0
 ]
-StringMaker__m_appendCharArray_3__pAII: func [l_this l_p_charArray l_p_start l_p_end /local l_l_charArray l_l_start l_l_end l_l_index l_jfirst_N67312] [
+StringMaker__m_appendCharArray_3__pAII__xcharA_int_int: func [l_this l_p_charArray l_p_start l_p_end /local l_l_charArray l_l_start l_l_end l_l_index l_jfirst_N67312] [
     l_l_charArray: 0.0 l_l_start: 0.0 l_l_end: 0.0 l_l_index: 0.0 l_jfirst_N67312: 0.0
     l_l_charArray: l_p_charArray
     l_l_start: l_p_start

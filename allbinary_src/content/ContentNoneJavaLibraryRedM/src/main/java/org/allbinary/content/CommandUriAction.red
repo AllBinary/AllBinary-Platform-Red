@@ -72,14 +72,14 @@ CommandUriAction__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-CommandUriAction__m_add_2__pOS: func [l_this l_p_command l_p_url /local l_l_command l_l_url] [
+CommandUriAction__m_add_2__pOS__xCommand_String: func [l_this l_p_command l_p_url /local l_l_command l_l_url] [
     l_l_command: 0.0 l_l_url: 0.0
     l_l_command: l_p_command
     l_l_url: l_p_url
     return 0.0
     0.0
 ]
-CommandUriAction__m_process_1__pO: func [l_this l_p_command /local l_l_command] [
+CommandUriAction__m_process_1__pO__xCommand: func [l_this l_p_command /local l_l_command] [
     l_l_command: 0.0
     l_l_command: l_p_command
     return 0.0

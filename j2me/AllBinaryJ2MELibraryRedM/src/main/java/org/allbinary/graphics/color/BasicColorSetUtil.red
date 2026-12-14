@@ -68,7 +68,7 @@ BasicColorSetUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-BasicColorSetUtil__m_setBasicColorP_2__pOO: func [l_this l_p_graphics l_p_basicColor /local l_l_graphics l_l_basicColor] [
+BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor: func [l_this l_p_graphics l_p_basicColor /local l_l_graphics l_l_basicColor] [
     l_l_graphics: 0.0 l_l_basicColor: 0.0
     l_l_graphics: l_p_graphics
     l_l_basicColor: l_p_basicColor
@@ -79,7 +79,7 @@ BasicColorSetUtil__m_setBasicColorP_2__pOO: func [l_this l_p_graphics l_p_basicC
     return 0.0
     0.0
 ]
-BasicColorSetUtil__m_setBasicColorP3_3__pOOI: func [l_this l_p_graphics l_p_basicColor l_p_value /local l_l_graphics l_l_basicColor l_l_value] [
+BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int: func [l_this l_p_graphics l_p_basicColor l_p_value /local l_l_graphics l_l_basicColor l_l_value] [
     l_l_graphics: 0.0 l_l_basicColor: 0.0 l_l_value: 0.0
     l_l_graphics: l_p_graphics
     l_l_basicColor: l_p_basicColor

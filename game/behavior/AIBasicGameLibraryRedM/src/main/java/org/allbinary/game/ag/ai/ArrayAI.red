@@ -55,21 +55,21 @@ ArrayAI__new_3: func [l_p_artificialIntelligenceInterface l_p_ownerLayerInterfac
     return l_this
     0.0
 ]
-ArrayAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_size l_l_index l_jfirst_N70194] [
-    l_l_allBinaryLayerManager: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N70194: 0.0
+ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_size l_l_index l_jfirst_N70209] [
+    l_l_allBinaryLayerManager: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N70209: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     l_l_size: (jr_alen (ArrayAI__uget_artificialIntelligenceInterfaceArray l_this))
     l_l_index: 0.0
-    l_jfirst_N70194: 1.0
+    l_jfirst_N70209: 1.0
     forever [
-        if (not (l_jfirst_N70194 <> 0.0)) [
+        if (not (l_jfirst_N70209 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N70194: 0.0
+        l_jfirst_N70209: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_processAI_1__hO (jr_aget (ArrayAI__uget_artificialIntelligenceInterfaceArray l_this) l_l_index) l_l_allBinaryLayerManager)
+        (jm_processAI_1__hO__xAllBinaryLayerManager (jr_aget (ArrayAI__uget_artificialIntelligenceInterfaceArray l_this) l_l_index) l_l_allBinaryLayerManager)
         if (not (jexc == 0.0)) [
             break
         ]

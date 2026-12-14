@@ -150,7 +150,7 @@ NullGL10__m_glColorMask_4__pZZZZ: func [l_this l_p_red l_p_green l_p_blue l_p_al
     return 0.0
     0.0
 ]
-NullGL10__m_glColorPointer_4__pIIIO: func [l_this l_p_size l_p_type l_p_stride l_p_pointer /local l_l_size l_l_type l_l_stride l_l_pointer] [
+NullGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer: func [l_this l_p_size l_p_type l_p_stride l_p_pointer /local l_l_size l_l_type l_l_stride l_l_pointer] [
     l_l_size: 0.0 l_l_type: 0.0 l_l_stride: 0.0 l_l_pointer: 0.0
     l_l_size: l_p_size
     l_l_type: l_p_type
@@ -160,7 +160,7 @@ NullGL10__m_glColorPointer_4__pIIIO: func [l_this l_p_size l_p_type l_p_stride l
     return 0.0
     0.0
 ]
-NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO: func [l_this l_p_target l_p_level l_p_internalformat l_p_width l_p_height l_p_border l_p_imageSize l_p_data /local l_l_target l_l_level l_l_internalformat l_l_width l_l_height l_l_border l_l_imageSize l_l_data] [
+NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer: func [l_this l_p_target l_p_level l_p_internalformat l_p_width l_p_height l_p_border l_p_imageSize l_p_data /local l_l_target l_l_level l_l_internalformat l_l_width l_l_height l_l_border l_l_imageSize l_l_data] [
     l_l_target: 0.0 l_l_level: 0.0 l_l_internalformat: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_border: 0.0 l_l_imageSize: 0.0 l_l_data: 0.0
     l_l_target: l_p_target
     l_l_level: l_p_level
@@ -174,7 +174,7 @@ NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO: func [l_this l_p_target l_p_lev
     return 0.0
     0.0
 ]
-NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO: func [l_this l_p_target l_p_level l_p_xoffset l_p_yoffset l_p_width l_p_height l_p_format l_p_imageSize l_p_data /local l_l_target l_l_level l_l_xoffset l_l_yoffset l_l_width l_l_height l_l_format l_l_imageSize l_l_data] [
+NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer: func [l_this l_p_target l_p_level l_p_xoffset l_p_yoffset l_p_width l_p_height l_p_format l_p_imageSize l_p_data /local l_l_target l_l_level l_l_xoffset l_l_yoffset l_l_width l_l_height l_l_format l_l_imageSize l_l_data] [
     l_l_target: 0.0 l_l_level: 0.0 l_l_xoffset: 0.0 l_l_yoffset: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_format: 0.0 l_l_imageSize: 0.0 l_l_data: 0.0
     l_l_target: l_p_target
     l_l_level: l_p_level
@@ -224,7 +224,7 @@ NullGL10__m_glCullFace_1__pI: func [l_this l_p_mode /local l_l_mode] [
     return 0.0
     0.0
 ]
-NullGL10__m_glDeleteTextures_3__pIAI: func [l_this l_p_n l_p_textures l_p_offset /local l_l_n l_l_textures l_l_offset] [
+NullGL10__m_glDeleteTextures_3__pIAI__xint_intA_int: func [l_this l_p_n l_p_textures l_p_offset /local l_l_n l_l_textures l_l_offset] [
     l_l_n: 0.0 l_l_textures: 0.0 l_l_offset: 0.0
     l_l_n: l_p_n
     l_l_textures: l_p_textures
@@ -233,7 +233,7 @@ NullGL10__m_glDeleteTextures_3__pIAI: func [l_this l_p_n l_p_textures l_p_offset
     return 0.0
     0.0
 ]
-NullGL10__m_glDeleteTextures_2__pIO: func [l_this l_p_n l_p_textures /local l_l_n l_l_textures] [
+NullGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer: func [l_this l_p_n l_p_textures /local l_l_n l_l_textures] [
     l_l_n: 0.0 l_l_textures: 0.0
     l_l_n: l_p_n
     l_l_textures: l_p_textures
@@ -286,7 +286,7 @@ NullGL10__m_glDrawArrays_3__pIII: func [l_this l_p_mode l_p_first l_p_count /loc
     return 0.0
     0.0
 ]
-NullGL10__m_glDrawElements_4__pIIIO: func [l_this l_p_mode l_p_count l_p_type l_p_indices /local l_l_mode l_l_count l_l_type l_l_indices] [
+NullGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer: func [l_this l_p_mode l_p_count l_p_type l_p_indices /local l_l_mode l_l_count l_l_type l_l_indices] [
     l_l_mode: 0.0 l_l_count: 0.0 l_l_type: 0.0 l_l_indices: 0.0
     l_l_mode: l_p_mode
     l_l_count: l_p_count
@@ -328,7 +328,7 @@ NullGL10__m_glFogf_2__pID: func [l_this l_p_pname l_p_param /local l_l_pname l_l
     return 0.0
     0.0
 ]
-NullGL10__m_glFogfv_3__pIAI: func [l_this l_p_pname l_p_params l_p_offset /local l_l_pname l_l_params l_l_offset] [
+NullGL10__m_glFogfv_3__pIAI__xint_floatA_int: func [l_this l_p_pname l_p_params l_p_offset /local l_l_pname l_l_params l_l_offset] [
     l_l_pname: 0.0 l_l_params: 0.0 l_l_offset: 0.0
     l_l_pname: l_p_pname
     l_l_params: l_p_params
@@ -337,7 +337,7 @@ NullGL10__m_glFogfv_3__pIAI: func [l_this l_p_pname l_p_params l_p_offset /local
     return 0.0
     0.0
 ]
-NullGL10__m_glFogfv_2__pIO: func [l_this l_p_pname l_p_params /local l_l_pname l_l_params] [
+NullGL10__m_glFogfv_2__pIO__xint_FloatBuffer: func [l_this l_p_pname l_p_params /local l_l_pname l_l_params] [
     l_l_pname: 0.0 l_l_params: 0.0
     l_l_pname: l_p_pname
     l_l_params: l_p_params
@@ -364,7 +364,7 @@ NullGL10__m_glFrustumf_6__pDDDDDD: func [l_this l_p_left l_p_right l_p_bottom l_
     return 0.0
     0.0
 ]
-NullGL10__m_glGenTextures_3__pIAI: func [l_this l_p_n l_p_textures l_p_offset /local l_l_n l_l_textures l_l_offset] [
+NullGL10__m_glGenTextures_3__pIAI__xint_intA_int: func [l_this l_p_n l_p_textures l_p_offset /local l_l_n l_l_textures l_l_offset] [
     l_l_n: 0.0 l_l_textures: 0.0 l_l_offset: 0.0
     l_l_n: l_p_n
     l_l_textures: l_p_textures
@@ -373,7 +373,7 @@ NullGL10__m_glGenTextures_3__pIAI: func [l_this l_p_n l_p_textures l_p_offset /l
     return 0.0
     0.0
 ]
-NullGL10__m_glGenTextures_2__pIO: func [l_this l_p_n l_p_textures /local l_l_n l_l_textures] [
+NullGL10__m_glGenTextures_2__pIO__xint_IntBuffer: func [l_this l_p_n l_p_textures /local l_l_n l_l_textures] [
     l_l_n: 0.0 l_l_textures: 0.0
     l_l_n: l_p_n
     l_l_textures: l_p_textures
@@ -386,7 +386,7 @@ NullGL10__m_glGetError_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullGL10__m_glGetIntegerv_3__pIAI: func [l_this l_p_pname l_p_params l_p_offset /local l_l_pname l_l_params l_l_offset] [
+NullGL10__m_glGetIntegerv_3__pIAI__xint_intA_int: func [l_this l_p_pname l_p_params l_p_offset /local l_l_pname l_l_params l_l_offset] [
     l_l_pname: 0.0 l_l_params: 0.0 l_l_offset: 0.0
     l_l_pname: l_p_pname
     l_l_params: l_p_params
@@ -395,7 +395,7 @@ NullGL10__m_glGetIntegerv_3__pIAI: func [l_this l_p_pname l_p_params l_p_offset 
     return 0.0
     0.0
 ]
-NullGL10__m_glGetIntegerv_2__pIO: func [l_this l_p_pname l_p_params /local l_l_pname l_l_params] [
+NullGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer: func [l_this l_p_pname l_p_params /local l_l_pname l_l_params] [
     l_l_pname: 0.0 l_l_params: 0.0
     l_l_pname: l_p_pname
     l_l_params: l_p_params
@@ -426,7 +426,7 @@ NullGL10__m_glLightModelf_2__pID: func [l_this l_p_pname l_p_param /local l_l_pn
     return 0.0
     0.0
 ]
-NullGL10__m_glLightModelfv_3__pIAI: func [l_this l_p_pname l_p_params l_p_offset /local l_l_pname l_l_params l_l_offset] [
+NullGL10__m_glLightModelfv_3__pIAI__xint_floatA_int: func [l_this l_p_pname l_p_params l_p_offset /local l_l_pname l_l_params l_l_offset] [
     l_l_pname: 0.0 l_l_params: 0.0 l_l_offset: 0.0
     l_l_pname: l_p_pname
     l_l_params: l_p_params
@@ -435,7 +435,7 @@ NullGL10__m_glLightModelfv_3__pIAI: func [l_this l_p_pname l_p_params l_p_offset
     return 0.0
     0.0
 ]
-NullGL10__m_glLightModelfv_2__pIO: func [l_this l_p_pname l_p_params /local l_l_pname l_l_params] [
+NullGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer: func [l_this l_p_pname l_p_params /local l_l_pname l_l_params] [
     l_l_pname: 0.0 l_l_params: 0.0
     l_l_pname: l_p_pname
     l_l_params: l_p_params
@@ -452,7 +452,7 @@ NullGL10__m_glLightf_3__pIID: func [l_this l_p_light l_p_pname l_p_param /local 
     return 0.0
     0.0
 ]
-NullGL10__m_glLightfv_4__pIIAI: func [l_this l_p_light l_p_pname l_p_params l_p_offset /local l_l_light l_l_pname l_l_params l_l_offset] [
+NullGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int: func [l_this l_p_light l_p_pname l_p_params l_p_offset /local l_l_light l_l_pname l_l_params l_l_offset] [
     l_l_light: 0.0 l_l_pname: 0.0 l_l_params: 0.0 l_l_offset: 0.0
     l_l_light: l_p_light
     l_l_pname: l_p_pname
@@ -462,7 +462,7 @@ NullGL10__m_glLightfv_4__pIIAI: func [l_this l_p_light l_p_pname l_p_params l_p_
     return 0.0
     0.0
 ]
-NullGL10__m_glLightfv_3__pIIO: func [l_this l_p_light l_p_pname l_p_params /local l_l_light l_l_pname l_l_params] [
+NullGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer: func [l_this l_p_light l_p_pname l_p_params /local l_l_light l_l_pname l_l_params] [
     l_l_light: 0.0 l_l_pname: 0.0 l_l_params: 0.0
     l_l_light: l_p_light
     l_l_pname: l_p_pname
@@ -483,7 +483,7 @@ NullGL10__m_glLoadIdentity_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullGL10__m_glLoadMatrixf_2__pAI: func [l_this l_p_m l_p_offset /local l_l_m l_l_offset] [
+NullGL10__m_glLoadMatrixf_2__pAI__xfloatA_int: func [l_this l_p_m l_p_offset /local l_l_m l_l_offset] [
     l_l_m: 0.0 l_l_offset: 0.0
     l_l_m: l_p_m
     l_l_offset: l_p_offset
@@ -491,7 +491,7 @@ NullGL10__m_glLoadMatrixf_2__pAI: func [l_this l_p_m l_p_offset /local l_l_m l_l
     return 0.0
     0.0
 ]
-NullGL10__m_glLoadMatrixf_1__pO: func [l_this l_p_m /local l_l_m] [
+NullGL10__m_glLoadMatrixf_1__pO__xFloatBuffer: func [l_this l_p_m /local l_l_m] [
     l_l_m: 0.0
     l_l_m: l_p_m
     return 0.0
@@ -514,7 +514,7 @@ NullGL10__m_glMaterialf_3__pIID: func [l_this l_p_face l_p_pname l_p_param /loca
     return 0.0
     0.0
 ]
-NullGL10__m_glMaterialfv_4__pIIAI: func [l_this l_p_face l_p_pname l_p_params l_p_offset /local l_l_face l_l_pname l_l_params l_l_offset] [
+NullGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int: func [l_this l_p_face l_p_pname l_p_params l_p_offset /local l_l_face l_l_pname l_l_params l_l_offset] [
     l_l_face: 0.0 l_l_pname: 0.0 l_l_params: 0.0 l_l_offset: 0.0
     l_l_face: l_p_face
     l_l_pname: l_p_pname
@@ -524,7 +524,7 @@ NullGL10__m_glMaterialfv_4__pIIAI: func [l_this l_p_face l_p_pname l_p_params l_
     return 0.0
     0.0
 ]
-NullGL10__m_glMaterialfv_3__pIIO: func [l_this l_p_face l_p_pname l_p_params /local l_l_face l_l_pname l_l_params] [
+NullGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer: func [l_this l_p_face l_p_pname l_p_params /local l_l_face l_l_pname l_l_params] [
     l_l_face: 0.0 l_l_pname: 0.0 l_l_params: 0.0
     l_l_face: l_p_face
     l_l_pname: l_p_pname
@@ -540,7 +540,7 @@ NullGL10__m_glMatrixMode_1__pI: func [l_this l_p_mode /local l_l_mode] [
     return 0.0
     0.0
 ]
-NullGL10__m_glMultMatrixf_2__pAI: func [l_this l_p_m l_p_offset /local l_l_m l_l_offset] [
+NullGL10__m_glMultMatrixf_2__pAI__xfloatA_int: func [l_this l_p_m l_p_offset /local l_l_m l_l_offset] [
     l_l_m: 0.0 l_l_offset: 0.0
     l_l_m: l_p_m
     l_l_offset: l_p_offset
@@ -548,7 +548,7 @@ NullGL10__m_glMultMatrixf_2__pAI: func [l_this l_p_m l_p_offset /local l_l_m l_l
     return 0.0
     0.0
 ]
-NullGL10__m_glMultMatrixf_1__pO: func [l_this l_p_m /local l_l_m] [
+NullGL10__m_glMultMatrixf_1__pO__xFloatBuffer: func [l_this l_p_m /local l_l_m] [
     l_l_m: 0.0
     l_l_m: l_p_m
     return 0.0
@@ -575,7 +575,7 @@ NullGL10__m_glNormal3f_3__pDDD: func [l_this l_p_nx l_p_ny l_p_nz /local l_l_nx 
     return 0.0
     0.0
 ]
-NullGL10__m_glNormalPointer_3__pIIO: func [l_this l_p_type l_p_stride l_p_pointer /local l_l_type l_l_stride l_l_pointer] [
+NullGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer: func [l_this l_p_type l_p_stride l_p_pointer /local l_l_type l_l_stride l_l_pointer] [
     l_l_type: 0.0 l_l_stride: 0.0 l_l_pointer: 0.0
     l_l_type: l_p_type
     l_l_stride: l_p_stride
@@ -629,7 +629,7 @@ NullGL10__m_glPushMatrix_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullGL10__m_glReadPixels_7__pIIIIIIO: func [l_this l_p_x l_p_y l_p_width l_p_height l_p_format l_p_type l_p_pixels /local l_l_x l_l_y l_l_width l_l_height l_l_format l_l_type l_l_pixels] [
+NullGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer: func [l_this l_p_x l_p_y l_p_width l_p_height l_p_format l_p_type l_p_pixels /local l_l_x l_l_y l_l_width l_l_height l_l_format l_l_type l_l_pixels] [
     l_l_x: 0.0 l_l_y: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_format: 0.0 l_l_type: 0.0 l_l_pixels: 0.0
     l_l_x: l_p_x
     l_l_y: l_p_y
@@ -730,7 +730,7 @@ NullGL10__m_glStencilOp_3__pIII: func [l_this l_p_fail l_p_zfail l_p_zpass /loca
     return 0.0
     0.0
 ]
-NullGL10__m_glTexCoordPointer_4__pIIIO: func [l_this l_p_size l_p_type l_p_stride l_p_pointer /local l_l_size l_l_type l_l_stride l_l_pointer] [
+NullGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer: func [l_this l_p_size l_p_type l_p_stride l_p_pointer /local l_l_size l_l_type l_l_stride l_l_pointer] [
     l_l_size: 0.0 l_l_type: 0.0 l_l_stride: 0.0 l_l_pointer: 0.0
     l_l_size: l_p_size
     l_l_type: l_p_type
@@ -749,7 +749,7 @@ NullGL10__m_glTexEnvf_3__pIID: func [l_this l_p_target l_p_pname l_p_param /loca
     return 0.0
     0.0
 ]
-NullGL10__m_glTexEnvfv_4__pIIAI: func [l_this l_p_target l_p_pname l_p_params l_p_offset /local l_l_target l_l_pname l_l_params l_l_offset] [
+NullGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int: func [l_this l_p_target l_p_pname l_p_params l_p_offset /local l_l_target l_l_pname l_l_params l_l_offset] [
     l_l_target: 0.0 l_l_pname: 0.0 l_l_params: 0.0 l_l_offset: 0.0
     l_l_target: l_p_target
     l_l_pname: l_p_pname
@@ -759,7 +759,7 @@ NullGL10__m_glTexEnvfv_4__pIIAI: func [l_this l_p_target l_p_pname l_p_params l_
     return 0.0
     0.0
 ]
-NullGL10__m_glTexEnvfv_3__pIIO: func [l_this l_p_target l_p_pname l_p_params /local l_l_target l_l_pname l_l_params] [
+NullGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer: func [l_this l_p_target l_p_pname l_p_params /local l_l_target l_l_pname l_l_params] [
     l_l_target: 0.0 l_l_pname: 0.0 l_l_params: 0.0
     l_l_target: l_p_target
     l_l_pname: l_p_pname
@@ -768,7 +768,7 @@ NullGL10__m_glTexEnvfv_3__pIIO: func [l_this l_p_target l_p_pname l_p_params /lo
     return 0.0
     0.0
 ]
-NullGL10__m_glTexImage2D_9__pIIIIIIIIO: func [l_this l_p_target l_p_level l_p_internalformat l_p_width l_p_height l_p_border l_p_format l_p_type l_p_pixels /local l_l_target l_l_level l_l_internalformat l_l_width l_l_height l_l_border l_l_format l_l_type l_l_pixels] [
+NullGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer: func [l_this l_p_target l_p_level l_p_internalformat l_p_width l_p_height l_p_border l_p_format l_p_type l_p_pixels /local l_l_target l_l_level l_l_internalformat l_l_width l_l_height l_l_border l_l_format l_l_type l_l_pixels] [
     l_l_target: 0.0 l_l_level: 0.0 l_l_internalformat: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_border: 0.0 l_l_format: 0.0 l_l_type: 0.0 l_l_pixels: 0.0
     l_l_target: l_p_target
     l_l_level: l_p_level
@@ -801,7 +801,7 @@ NullGL10__m_glTexParameteri_3__pIII: func [l_this l_p_target l_p_pname l_p_param
     return 0.0
     0.0
 ]
-NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO: func [l_this l_p_target l_p_level l_p_xoffset l_p_yoffset l_p_width l_p_height l_p_format l_p_type l_p_pixels /local l_l_target l_l_level l_l_xoffset l_l_yoffset l_l_width l_l_height l_l_format l_l_type l_l_pixels] [
+NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer: func [l_this l_p_target l_p_level l_p_xoffset l_p_yoffset l_p_width l_p_height l_p_format l_p_type l_p_pixels /local l_l_target l_l_level l_l_xoffset l_l_yoffset l_l_width l_l_height l_l_format l_l_type l_l_pixels] [
     l_l_target: 0.0 l_l_level: 0.0 l_l_xoffset: 0.0 l_l_yoffset: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_format: 0.0 l_l_type: 0.0 l_l_pixels: 0.0
     l_l_target: l_p_target
     l_l_level: l_p_level
@@ -825,7 +825,7 @@ NullGL10__m_glTranslatef_3__pDDD: func [l_this l_p_x l_p_y l_p_z /local l_l_x l_
     return 0.0
     0.0
 ]
-NullGL10__m_glVertexPointer_4__pIIIO: func [l_this l_p_size l_p_type l_p_stride l_p_pointer /local l_l_size l_l_type l_l_stride l_l_pointer] [
+NullGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer: func [l_this l_p_size l_p_type l_p_stride l_p_pointer /local l_l_size l_l_type l_l_stride l_l_pointer] [
     l_l_size: 0.0 l_l_type: 0.0 l_l_stride: 0.0 l_l_pointer: 0.0
     l_l_size: l_p_size
     l_l_type: l_p_type

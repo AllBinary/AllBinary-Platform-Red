@@ -65,27 +65,27 @@ CustomTextBoxIndexedAnimation__new_1: func [l_p_customTextBox /local l_this] [
     return l_this
     0.0
 ]
-CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
-    (jm_setForegroundBasicColorP_1__hO (jm_getTextFieldItem_0 (CustomTextBoxIndexedAnimation__uget_customTextBox l_this)) l_l_basicColor)
+    (jm_setForegroundBasicColorP_1__hO__xBasicColor (jm_getTextFieldItem_0 (CustomTextBoxIndexedAnimation__uget_customTextBox l_this)) l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
-    (jm_setBackgroundBasicColorP_1__hO (jm_getTextFieldItem_0 (CustomTextBoxIndexedAnimation__uget_customTextBox l_this)) l_l_basicColor)
+    (jm_setBackgroundBasicColorP_1__hO__xBasicColor (jm_getTextFieldItem_0 (CustomTextBoxIndexedAnimation__uget_customTextBox l_this)) l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO: func [l_this l_p_text l_p_textChangeListener /local l_l_text l_l_textChangeListener] [
+CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener: func [l_this l_p_text l_p_textChangeListener /local l_l_text l_l_textChangeListener] [
     l_l_text: 0.0 l_l_textChangeListener: 0.0
     l_l_text: l_p_text
     l_l_textChangeListener: l_p_textChangeListener
@@ -97,7 +97,7 @@ CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO: func [l_this l_p_t
     return 0.0
     0.0
 ]
-CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -151,19 +151,19 @@ CustomTextBoxIndexedAnimation__m_getFontHeight_0: func [l_this] [
     return 0.0
     0.0
 ]
-CustomTextBoxIndexedAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
+CustomTextBoxIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
     l_l_y: l_p_y
-    (jm_paintXY_3__hOII (CustomTextBoxIndexedAnimation__uget_customTextBox l_this) l_l_graphics l_l_x l_l_y)
+    (jm_paintXY_3__hOII__xGraphics_int_int (CustomTextBoxIndexedAnimation__uget_customTextBox l_this) l_l_graphics l_l_x l_l_y)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII: func [l_this l_p_graphics l_p_x l_p_y l_p_z /local l_l_graphics l_l_x l_l_y l_l_z] [
+CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int: func [l_this l_p_graphics l_p_x l_p_y l_p_z /local l_l_graphics l_l_x l_l_y l_l_z] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x

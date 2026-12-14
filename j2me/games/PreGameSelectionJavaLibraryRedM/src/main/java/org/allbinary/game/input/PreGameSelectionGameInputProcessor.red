@@ -83,7 +83,7 @@ PreGameSelectionGameInputProcessor__m_process_0: func [l_this] [
     return 0.0
     0.0
 ]
-PreGameSelectionGameInputProcessor__m_onInput_1__pO: func [l_this l_p_list /local l_l_list l_l_size l_l_index l_jfirst_N85179 l_l_anyType l_l_key l_l_selectedIndex] [
+PreGameSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list l_l_size l_l_index l_jfirst_N85179 l_l_anyType l_l_key l_l_selectedIndex] [
     l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N85179: 0.0 l_l_anyType: 0.0 l_l_key: 0.0 l_l_selectedIndex: 0.0
     l_l_list: l_p_list
     l_l_size: (jm_size_0 l_l_list)
@@ -104,13 +104,13 @@ PreGameSelectionGameInputProcessor__m_onInput_1__pO: func [l_this l_p_list /loca
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_key: (GameKeyEventUtil__s_getKey_1__hO l_l_anyType)
+        l_l_key: (GameKeyEventUtil__s_getKey_1__hO__xAny l_l_anyType)
         if (not (jexc == 0.0)) [
             break
         ]
         either ((either (any [((either (any [((either (any [((either (l_l_key == (Canvas__sget_LEFT)) [1.0] [0.0]) <> 0.0) ((either (l_l_key == (Canvas__sget_RIGHT)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_key == (Canvas__sget_UP)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_key == (Canvas__sget_DOWN)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
             if ((jm_isTimeTNT_0 (PreGameSelectionGameInputProcessor__uget_inputTimeHelper l_this)) <> 0.0) [
-                (jm_add_1__hU (SecondaryPlayerQueueFactory__s_getInstance_0) (SelectSound__s_getInstance_0))
+                (jm_add_1__hU__xSound (SecondaryPlayerQueueFactory__s_getInstance_0) (SelectSound__s_getInstance_0))
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -132,7 +132,7 @@ PreGameSelectionGameInputProcessor__m_onInput_1__pO: func [l_this l_p_list /loca
                         if (not (jexc == 0.0)) [
                             break
                         ]
-                        (jm_processThread_1__hO (ThreadObjectUtil__s_getInstance_0) (PreGameSelectionGameInputProcessor__uget_abRunnable l_this))
+                        (jm_processThread_1__hO__xABRunnable (ThreadObjectUtil__s_getInstance_0) (PreGameSelectionGameInputProcessor__uget_abRunnable l_this))
                         if (not (jexc == 0.0)) [
                             break
                         ]
@@ -162,7 +162,7 @@ PreGameSelectionGameInputProcessor__m_getPreGameSelectorPaintable_0: func [l_thi
     return 0.0
     0.0
 ]
-PreGameSelectionGameInputProcessor__m_processInput_1__pO: func [l_this l_p_layerManager /local l_l_layerManager] [
+PreGameSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager: func [l_this l_p_layerManager /local l_l_layerManager] [
     l_l_layerManager: 0.0
     l_l_layerManager: l_p_layerManager
     return 0.0
@@ -182,7 +182,7 @@ PreGameSelectionGameInputProcessor__m_getPlayerGameInput_0: func [l_this] [
     return 0.0
     0.0
 ]
-; jclass PreGameSelectionRunnable extends Processor
+; jclass PreGameSelectionRunnable extends ABRunnable
 ; jfield PreGameSelectionRunnable jouter inputProcessor
 ; jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 PreGameSelectionRunnable__sinit: 0.0
@@ -191,7 +191,7 @@ PreGameSelectionRunnable__clinit: func [] [
         return 0.0
     ]
     PreGameSelectionRunnable__sinit: 1.0
-    (Processor__clinit)
+    (ABRunnable__clinit)
     return 0.0
     0.0
 ]
@@ -199,45 +199,46 @@ PreGameSelectionRunnable__initFields: func [l_this] [
     return 0.0
     0.0
 ]
-PreGameSelectionGameInputProcessor__init_1: func [l_this l_p_inputProcessor /local l_l_inputProcessor] [
+PreGameSelectionRunnable__init_2: func [l_this l_p_jouter l_p_inputProcessor /local l_l_inputProcessor] [
     l_l_inputProcessor: 0.0
+    (PreGameSelectionRunnable__uset_jouter l_this l_p_jouter)
     l_l_inputProcessor: l_p_inputProcessor
-    (Processor__init_0 l_this)
+    (ABRunnable__init_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (PreGameSelectionGameInputProcessor__initFields l_this)
-    (PreGameSelectionGameInputProcessor__uset_inputProcessor l_this l_l_inputProcessor)
+    (PreGameSelectionRunnable__initFields l_this)
+    (PreGameSelectionRunnable__uset_inputProcessor l_this l_l_inputProcessor)
     return 0.0
     0.0
 ]
-PreGameSelectionGameInputProcessor__new_1: func [l_p_inputProcessor /local l_this] [
+PreGameSelectionRunnable__new_2: func [l_p_jouter l_p_inputProcessor /local l_this] [
     l_this: 0.0
-    (PreGameSelectionGameInputProcessor__clinit)
-    l_this: (jnew jcid_PreGameSelectionGameInputProcessor jsize_PreGameSelectionGameInputProcessor)
-    (PreGameSelectionGameInputProcessor__init_1 l_this l_p_inputProcessor)
+    (PreGameSelectionRunnable__clinit)
+    l_this: (jnew jcid_PreGameSelectionRunnable jsize_PreGameSelectionRunnable)
+    (PreGameSelectionRunnable__init_2 l_this l_p_jouter l_p_inputProcessor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return l_this
     0.0
 ]
-PreGameSelectionGameInputProcessor__m_run_0: func [l_this /local l_l_e l_l_logUtil l_l_commonStrings] [
+PreGameSelectionRunnable__m_run_0: func [l_this /local l_l_e l_l_logUtil l_l_commonStrings] [
     l_l_e: 0.0 l_l_logUtil: 0.0 l_l_commonStrings: 0.0
     forever [
         (jm_setRunning_1__hZ l_this 1.0)
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_add_1__hU (SecondaryPlayerQueueFactory__s_getInstance_0) (SelectSound__s_getInstance_0))
+        (jm_add_1__hU__xSound (SecondaryPlayerQueueFactory__s_getInstance_0) (SelectSound__s_getInstance_0))
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_setGameState_1__hU (jgetf_gameCanvas (PreGameSelectionGameInputProcessor__uget_inputProcessor l_this)) (jgetf_nextGameState (PreGameSelectionGameInputProcessor__uget_inputProcessor l_this)))
+        (jm_setGameState_1__hU (jgetf_gameCanvas (PreGameSelectionRunnable__uget_inputProcessor l_this)) (jgetf_nextGameState (PreGameSelectionRunnable__uget_inputProcessor l_this)))
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_removeListener_1__hU (GameKeyEventHandler__s_getInstance_0) (jm_getPlayerGameInput_0 (PreGameSelectionGameInputProcessor__uget_inputProcessor l_this)))
+        (jm_removeListener_1__hU__xPlayerGameInput (GameKeyEventHandler__s_getInstance_0) (jm_getPlayerGameInput_0 (PreGameSelectionRunnable__uget_inputProcessor l_this)))
         if (not (jexc == 0.0)) [
             break
         ]

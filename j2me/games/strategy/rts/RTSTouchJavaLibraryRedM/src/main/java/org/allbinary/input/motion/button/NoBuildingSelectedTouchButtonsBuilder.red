@@ -64,11 +64,11 @@ NoBuildingSelectedTouchButtonsBuilder__m_getList_0: func [l_this /local l_l_list
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_addAllList_1__hU l_l_list (jm_getList_0 (BasicTouchButtonsBuilder__new_0)))
+        (jm_addAllList_1__hU__xBasicArrayList l_l_list (jm_getList_0 (BasicTouchButtonsBuilder__new_0)))
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_addAllList_1__hU l_l_list (jm_getList_0 (BuildingScrollTouchButtonsBuilder__new_0)))
+        (jm_addAllList_1__hU__xBasicArrayList l_l_list (jm_getList_0 (BuildingScrollTouchButtonsBuilder__new_0)))
         if (not (jexc == 0.0)) [
             break
         ]

@@ -127,7 +127,7 @@ ProgressCanvas__new_3: func [l_p_title l_p_backgroundBasicColor l_p_foregroundBa
     return l_this
     0.0
 ]
-ProgressCanvas__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+ProgressCanvas__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -145,20 +145,20 @@ ProgressCanvas__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_
     return 0.0
     0.0
 ]
-ProgressCanvas__m_init_1__pO: func [l_this l_p_gameMidlet /local l_l_gameMidlet] [
+ProgressCanvas__m_init_1__pO__xAllBinaryMidlet: func [l_this l_p_gameMidlet /local l_l_gameMidlet] [
     l_l_gameMidlet: 0.0
     l_l_gameMidlet: l_p_gameMidlet
     (ProgressCanvas__uset_allbinaryMidlet l_this l_l_gameMidlet)
     return 0.0
     0.0
 ]
-ProgressCanvas__m_update_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+ProgressCanvas__m_update_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0
     0.0
 ]
-ProgressCanvas__m_initCommands_1__pO: func [l_this l_p_cmdListener /local l_l_cmdListener] [
+ProgressCanvas__m_initCommands_1__pO__xCommandListener: func [l_this l_p_cmdListener /local l_l_cmdListener] [
     l_l_cmdListener: 0.0
     l_l_cmdListener: l_p_cmdListener
     return 0.0
@@ -370,20 +370,20 @@ ProgressCanvas__m_setValue_1__pI: func [l_this l_p_value /local l_l_value] [
     return 0.0
     0.0
 ]
-ProgressCanvas__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+ProgressCanvas__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paint_1__hO (ProgressCanvas__uget_paintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (ProgressCanvas__uget_paintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-ProgressCanvas__m_paint2_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+ProgressCanvas__m_paint2_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_process_1__hO (ProgressCanvas__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (ProgressCanvas__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -395,7 +395,7 @@ ProgressCanvas__m_paint2_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paintXY_3__hOII (ProgressCanvas__uget_gauge l_this) l_l_graphics 0.0 0.0)
+    (jm_paintXY_3__hOII__xGraphics_int_int (ProgressCanvas__uget_gauge l_this) l_l_graphics 0.0 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -403,7 +403,7 @@ ProgressCanvas__m_paint2_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
     return 0.0
     0.0
 ]
-ProgressCanvas__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+ProgressCanvas__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0

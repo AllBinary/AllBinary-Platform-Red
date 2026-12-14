@@ -73,7 +73,7 @@ LockedFeatureNotificationUtil__s_getInstance_0: func [] [
     0.0
 ]
 LockedFeatureNotificationUtil__m_fire_0: func [l_this] [
-    (jm_add_1__hU (PrimaryPlayerQueueFactory__s_getInstance_0) (ErrorSound__s_getInstance_0))
+    (jm_add_1__hU__xSound (PrimaryPlayerQueueFactory__s_getInstance_0) (ErrorSound__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -84,14 +84,14 @@ LockedFeatureNotificationUtil__m_fire_0: func [l_this] [
     return 0.0
     0.0
 ]
-LockedFeatureNotificationUtil__m_fireWithColor_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
-    (jm_add_1__hU (PrimaryPlayerQueueFactory__s_getInstance_0) (ErrorSound__s_getInstance_0))
+    (jm_add_1__hU__xSound (PrimaryPlayerQueueFactory__s_getInstance_0) (ErrorSound__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hO (LockedFeatureNotificationUtil__uget_gameNotificationEvent l_this) l_l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor (LockedFeatureNotificationUtil__uget_gameNotificationEvent l_this) l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

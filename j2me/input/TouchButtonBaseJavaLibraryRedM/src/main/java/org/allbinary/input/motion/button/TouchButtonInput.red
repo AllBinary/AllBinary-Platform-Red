@@ -77,7 +77,7 @@ TouchButtonInput__new_2: func [l_p_id l_p_name /local l_this] [
     return l_this
     0.0
 ]
-TouchButtonInput__m_update_1__pO: func [l_this l_p_inputToGameKeyMapping /local l_l_inputToGameKeyMapping l_l_gameKey l_l_e l_l_commonStrings] [
+TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping: func [l_this l_p_inputToGameKeyMapping /local l_l_inputToGameKeyMapping l_l_gameKey l_l_e l_l_commonStrings] [
     l_l_inputToGameKeyMapping: 0.0 l_l_gameKey: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_inputToGameKeyMapping: l_p_inputToGameKeyMapping
     forever [

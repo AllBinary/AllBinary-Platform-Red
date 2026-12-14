@@ -80,21 +80,21 @@ ABCustomForm__m_delete_1__pI: func [l_this l_p_itemNum /local l_l_itemNum] [
     return 0.0
     0.0
 ]
-ABCustomForm__m_append_1__pO: func [l_this l_p_item /local l_l_item] [
+ABCustomForm__m_append_1__pO__xABCustomItem: func [l_this l_p_item /local l_l_item] [
     l_l_item: 0.0
     l_l_item: l_p_item
     return (0.0 - 1.0)
     return 0.0
     0.0
 ]
-ABCustomForm__m_insert_2__pIO: func [l_this l_p_itemNum l_p_item /local l_l_itemNum l_l_item] [
+ABCustomForm__m_insert_2__pIO__xint_ABCustomItem: func [l_this l_p_itemNum l_p_item /local l_l_itemNum l_l_item] [
     l_l_itemNum: 0.0 l_l_item: 0.0
     l_l_itemNum: l_p_itemNum
     l_l_item: l_p_item
     return 0.0
     0.0
 ]
-ABCustomForm__m_set_2__pIO: func [l_this l_p_itemNum l_p_item /local l_l_itemNum l_l_item] [
+ABCustomForm__m_set_2__pIO__xint_ABCustomItem: func [l_this l_p_itemNum l_p_item /local l_l_itemNum l_l_item] [
     l_l_itemNum: 0.0 l_l_item: 0.0
     l_l_itemNum: l_p_itemNum
     l_l_item: l_p_item
@@ -116,7 +116,7 @@ ABCustomForm__m_getWidth_0: func [l_this] [
     return 0.0
     0.0
 ]
-ABCustomForm__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+ABCustomForm__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0

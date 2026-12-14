@@ -98,7 +98,7 @@ BasicEventHandler__m_toString_0: func [l_this /local l_l_stringBuffer l_l_LISTEN
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_eventListenerInterface))
+            (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO__xEventListenerInterface (StringUtil__s_getInstance_0) l_l_eventListenerInterface))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -136,11 +136,11 @@ BasicEventHandler__m_removeAllListeners_0: func [l_this] [
     return 0.0
     0.0
 ]
-BasicEventHandler__m_addListenerSingleThreaded_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
+BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
     l_l_eventListenerInterface: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    if ((jnot (jm_contains_1__hO (BasicEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)) <> 0.0) [
-        (jm_add_1__hO (BasicEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)
+    if ((jnot (jm_contains_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)) <> 0.0) [
+        (jm_add_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -148,11 +148,11 @@ BasicEventHandler__m_addListenerSingleThreaded_1__pO: func [l_this l_p_eventList
     return 0.0
     0.0
 ]
-BasicEventHandler__m_addListenerInterface_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
+BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
     l_l_eventListenerInterface: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    if ((jnot (jm_contains_1__hO (BasicEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)) <> 0.0) [
-        (jm_add_1__hO (BasicEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)
+    if ((jnot (jm_contains_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)) <> 0.0) [
+        (jm_add_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -160,27 +160,27 @@ BasicEventHandler__m_addListenerInterface_1__pO: func [l_this l_p_eventListenerI
     return 0.0
     0.0
 ]
-BasicEventHandler__m_removeListenerSingleThreaded_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
+BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
     l_l_eventListenerInterface: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    (jm_remove_1__hO (BasicEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BasicEventHandler__m_removeListener_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
+BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
     l_l_eventListenerInterface: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    (jm_remove_1__hO (BasicEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BasicEventHandler__m_fireEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject l_l_index l_l_eventListenerInterface l_l_e l_l_commonStrings] [
+BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject l_l_index l_l_eventListenerInterface l_l_e l_l_commonStrings] [
     l_l_eventObject: 0.0 l_l_index: 0.0 l_l_eventListenerInterface: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_index: 0.0
@@ -191,7 +191,7 @@ BasicEventHandler__m_fireEvent_1__pO: func [l_this l_p_eventObject /local l_l_ev
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_process_2__hOO l_this l_l_eventObject l_l_eventListenerInterface)
+            (jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface l_this l_l_eventObject l_l_eventListenerInterface)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -220,11 +220,11 @@ BasicEventHandler__m_fireEvent_1__pO: func [l_this l_p_eventObject /local l_l_ev
     return 0.0
     0.0
 ]
-BasicEventHandler__m_process_2__pOO: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface] [
+BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface] [
     l_l_eventObject: 0.0 l_l_eventListenerInterface: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    (jm_onEvent_1__hO l_l_eventListenerInterface l_l_eventObject)
+    (jm_onEvent_1__hO__xAllBinaryEventObject l_l_eventListenerInterface l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

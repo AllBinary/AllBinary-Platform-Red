@@ -53,7 +53,7 @@ ABRunnable__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-ABRunnable__m_setThread_1__pO: func [l_this l_p_thread /local l_l_thread] [
+ABRunnable__m_setThread_1__pO__xThread: func [l_this l_p_thread /local l_l_thread] [
     l_l_thread: 0.0
     l_l_thread: l_p_thread
     return 0.0

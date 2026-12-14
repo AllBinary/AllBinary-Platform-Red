@@ -174,14 +174,14 @@ WindowsHardware__m_toString_0: func [l_this] [
     return 0.0
     0.0
 ]
-WindowsHardware__m_compareTo_1__pO: func [l_this l_p_hardwareInterface /local l_l_hardwareInterface] [
+WindowsHardware__m_compareTo_1__pO__xHardwareInterface: func [l_this l_p_hardwareInterface /local l_l_hardwareInterface] [
     l_l_hardwareInterface: 0.0
     l_l_hardwareInterface: l_p_hardwareInterface
     return 1.0
     return 0.0
     0.0
 ]
-WindowsHardware__m_difference_1__pO: func [l_this l_p_hardwareInterface /local l_l_hardwareInterface] [
+WindowsHardware__m_difference_1__pO__xHardwareInterface: func [l_this l_p_hardwareInterface /local l_l_hardwareInterface] [
     l_l_hardwareInterface: 0.0
     l_l_hardwareInterface: l_p_hardwareInterface
     return (jgetf_NULL_TABLE (StdUtil__s_getInstance_0))

@@ -72,7 +72,7 @@ TimedFireAI__new_3: func [l_p_delay l_p_ownerLayerInterface l_p_gameInput /local
     return l_this
     0.0
 ]
-TimedFireAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_timeFiredInterface] [
+TimedFireAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_timeFiredInterface] [
     l_l_allBinaryLayerManager: 0.0 l_l_timeFiredInterface: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     l_l_timeFiredInterface: (jm_getOwnerLayerInterface_0 l_this)

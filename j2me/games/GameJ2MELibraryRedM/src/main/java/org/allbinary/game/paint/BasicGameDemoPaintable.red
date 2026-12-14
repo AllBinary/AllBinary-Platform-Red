@@ -45,7 +45,7 @@ BasicGameDemoPaintable__init_3: func [l_this l_p_mainDemoStatePaintable l_p_owne
     ]
     (BasicGameDemoPaintable__initFields l_this)
     (BasicGameDemoPaintable__uset_mainDemoStatePaintable l_this l_l_mainDemoStatePaintable)
-    (jm_setCurrentStatePaintable_1__hU l_this (NullPaintable__s_getInstance_0))
+    (jm_setCurrentStatePaintable_1__hU__xPaintable l_this (NullPaintable__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -89,10 +89,10 @@ BasicGameDemoPaintable__m_setState_1__pI: func [l_this l_p_state /local l_l_stat
     return 0.0
     0.0
 ]
-BasicGameDemoPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+BasicGameDemoPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paint_1__hO (jm_getCurrentStatePaintable_0 l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (jm_getCurrentStatePaintable_0 l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -104,7 +104,7 @@ BasicGameDemoPaintable__m_getHelpPaintableInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO: func [l_this l_p_currentStatePaintable /local l_l_currentStatePaintable] [
+BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable: func [l_this l_p_currentStatePaintable /local l_l_currentStatePaintable] [
     l_l_currentStatePaintable: 0.0
     l_l_currentStatePaintable: l_p_currentStatePaintable
     (BasicGameDemoPaintable__uset_currentStatePaintable l_this l_l_currentStatePaintable)

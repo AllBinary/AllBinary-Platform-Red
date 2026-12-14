@@ -72,34 +72,34 @@ PrimaryThreadPool__new_3: func [l_p_poolName l_p_numThreads l_p_priority /local 
     return l_this
     0.0
 ]
-PrimaryThreadPool__m_runTask_1__pO: func [l_this l_p_task /local l_l_task] [
+PrimaryThreadPool__m_runTask_1__pO__xRunnable: func [l_this l_p_task /local l_l_task] [
     l_l_task: 0.0
     l_l_task: l_p_task
-    (jm_putF_3__hSOS (PrimaryThreadPool__uget_logUtil l_this) (jm_toString_0 (jm_appendlong_1__hL (jm_append_1__hS (StringMaker__new_0) (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_task)) (System__s_currentTimeMillis_0))) l_this (jgetf_ADD_TASK (PrimaryThreadPool__uget_threadPoolStrings l_this)))
+    (jm_putF_3__hSOS (PrimaryThreadPool__uget_logUtil l_this) (jm_toString_0 (jm_appendlong_1__hL (jm_append_1__hS (StringMaker__new_0) (jm_toString_1__hO__xRunnable (StringUtil__s_getInstance_0) l_l_task)) (System__s_currentTimeMillis_0))) l_this (jgetf_ADD_TASK (PrimaryThreadPool__uget_threadPoolStrings l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (ThreadPool__m_runTask_1__hO l_this l_l_task)
-    if (not (jexc == 0.0)) [
-        return 0.0
-    ]
-    return 0.0
-    0.0
-]
-PrimaryThreadPool__m_startTask_1__pO: func [l_this l_p_task /local l_l_task] [
-    l_l_task: 0.0
-    l_l_task: l_p_task
-    (jm_putF_3__hSOS (PrimaryThreadPool__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_TASK (PrimaryThreadPool__uget_threadPoolStrings l_this))) (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_task))) l_this (jgetf_RUN (PrimaryThreadPool__uget_commonStrings l_this)))
+    (ThreadPool__m_runTask_1__hO__xRunnable l_this l_l_task)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-PrimaryThreadPool__m_completedTask_1__pO: func [l_this l_p_task /local l_l_task] [
+PrimaryThreadPool__m_startTask_1__pO__xRunnable: func [l_this l_p_task /local l_l_task] [
     l_l_task: 0.0
     l_l_task: l_p_task
-    (jm_putF_3__hSOS (PrimaryThreadPool__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_COMPLETE_TASK (PrimaryThreadPool__uget_threadPoolStrings l_this))) (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_task))) l_this (jgetf_RUN (PrimaryThreadPool__uget_commonStrings l_this)))
+    (jm_putF_3__hSOS (PrimaryThreadPool__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_TASK (PrimaryThreadPool__uget_threadPoolStrings l_this))) (jm_toString_1__hO__xRunnable (StringUtil__s_getInstance_0) l_l_task))) l_this (jgetf_RUN (PrimaryThreadPool__uget_commonStrings l_this)))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return 0.0
+    0.0
+]
+PrimaryThreadPool__m_completedTask_1__pO__xRunnable: func [l_this l_p_task /local l_l_task] [
+    l_l_task: 0.0
+    l_l_task: l_p_task
+    (jm_putF_3__hSOS (PrimaryThreadPool__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_COMPLETE_TASK (PrimaryThreadPool__uget_threadPoolStrings l_this))) (jm_toString_1__hO__xRunnable (StringUtil__s_getInstance_0) l_l_task))) l_this (jgetf_RUN (PrimaryThreadPool__uget_commonStrings l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

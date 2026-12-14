@@ -72,7 +72,7 @@ OpenGLESGraphicsCompositeFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-OpenGLESGraphicsCompositeFactory__m_set_1__pO: func [l_this l_p_openGLESGraphicsFactory /local l_l_openGLESGraphicsFactory] [
+OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory: func [l_this l_p_openGLESGraphicsFactory /local l_l_openGLESGraphicsFactory] [
     l_l_openGLESGraphicsFactory: 0.0
     l_l_openGLESGraphicsFactory: l_p_openGLESGraphicsFactory
     (OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory l_this l_l_openGLESGraphicsFactory)

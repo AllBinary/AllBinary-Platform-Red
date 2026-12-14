@@ -53,20 +53,20 @@ AnimationCompositePaintable__new_1: func [l_p_animationInterface /local l_this] 
     return l_this
     0.0
 ]
-AnimationCompositePaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+AnimationCompositePaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paintXY_3__hOII (AnimationCompositePaintable__uget_animationInterface l_this) l_l_graphics 0.0 0.0)
+    (jm_paintXY_3__hOII__xGraphics_int_int (AnimationCompositePaintable__uget_animationInterface l_this) l_l_graphics 0.0 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-AnimationCompositePaintable__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+AnimationCompositePaintable__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paintThreedXYZ_4__hOIII (AnimationCompositePaintable__uget_animationInterface l_this) l_l_graphics 0.0 0.0 0.0)
+    (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (AnimationCompositePaintable__uget_animationInterface l_this) l_l_graphics 0.0 0.0 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

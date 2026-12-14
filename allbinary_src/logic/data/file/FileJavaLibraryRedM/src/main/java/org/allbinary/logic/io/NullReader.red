@@ -66,7 +66,7 @@ NullReader__m_read_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullReader__m_read_3__pAII: func [l_this l_p_cbuf l_p_off l_p_len /local l_l_cbuf l_l_off l_l_len] [
+NullReader__m_read_3__pAII__xcharA_int_int: func [l_this l_p_cbuf l_p_off l_p_len /local l_l_cbuf l_l_off l_l_len] [
     l_l_cbuf: 0.0 l_l_off: 0.0 l_l_len: 0.0
     l_l_cbuf: l_p_cbuf
     l_l_off: l_p_off

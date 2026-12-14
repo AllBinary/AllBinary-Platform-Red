@@ -105,7 +105,7 @@ GLUtil__m_makeFloatBuffer3_3__pDDD: func [l_this l_p_p_a l_p_p_b l_p_p_c /local 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_position_2__hOI l_this l_l_buffer 0.0)
+    (jm_position_2__hOI__xFloatBuffer_int l_this l_l_buffer 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -147,7 +147,7 @@ GLUtil__m_makeFloatBuffer4_4__pDDDD: func [l_this l_p_p_a l_p_p_b l_p_p_c l_p_p_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_position_2__hOI l_this l_l_buffer 0.0)
+    (jm_position_2__hOI__xFloatBuffer_int l_this l_l_buffer 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -155,7 +155,7 @@ GLUtil__m_makeFloatBuffer4_4__pDDDD: func [l_this l_p_p_a l_p_p_b l_p_p_c l_p_p_
     return 0.0
     0.0
 ]
-GLUtil__m_makeFloatBuffer_1__pO: func [l_this l_p_byteBuffer /local l_l_byteBuffer l_l_b l_l_buffer l_l_unsigned l_l_v] [
+GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer: func [l_this l_p_byteBuffer /local l_l_byteBuffer l_l_b l_l_buffer l_l_unsigned l_l_v] [
     l_l_byteBuffer: 0.0 l_l_b: 0.0 l_l_buffer: 0.0 l_l_unsigned: 0.0 l_l_v: 0.0
     l_l_byteBuffer: l_p_byteBuffer
     l_l_b: (ByteBuffer__s_allocateDirect_1__hU (ji (jr_imul (jm_limit_0 l_l_byteBuffer) (GLUtil__uget_BYTES_PER_FLOAT l_this))))
@@ -186,7 +186,7 @@ GLUtil__m_makeFloatBuffer_1__pO: func [l_this l_p_byteBuffer /local l_l_byteBuff
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_position_2__hOI l_this l_l_buffer 0.0)
+    (jm_position_2__hOI__xFloatBuffer_int l_this l_l_buffer 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -194,7 +194,7 @@ GLUtil__m_makeFloatBuffer_1__pO: func [l_this l_p_byteBuffer /local l_l_byteBuff
     return 0.0
     0.0
 ]
-GLUtil__m_position_2__pOI: func [l_this l_p_buffer l_p_newPosition /local l_l_buffer l_l_newPosition] [
+GLUtil__m_position_2__pOI__xBuffer_int: func [l_this l_p_buffer l_p_newPosition /local l_l_buffer l_l_newPosition] [
     l_l_buffer: 0.0 l_l_newPosition: 0.0
     l_l_buffer: l_p_buffer
     l_l_newPosition: l_p_newPosition
@@ -202,7 +202,7 @@ GLUtil__m_position_2__pOI: func [l_this l_p_buffer l_p_newPosition /local l_l_bu
     return 0.0
     0.0
 ]
-GLUtil__m_rotateUVs_4__pADDD: func [l_this l_p_uvs l_p_angleDegrees l_p_pivotU l_p_pivotV /local l_l_uvs l_l_angleDegrees l_l_pivotU l_l_pivotV l_l_angleRad l_l_cosA l_l_sinA l_l_i l_jfirst_N67646 l_l_u l_l_v l_l_du l_l_dv l_l_ru l_l_rv] [
+GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float: func [l_this l_p_uvs l_p_angleDegrees l_p_pivotU l_p_pivotV /local l_l_uvs l_l_angleDegrees l_l_pivotU l_l_pivotV l_l_angleRad l_l_cosA l_l_sinA l_l_i l_jfirst_N67646 l_l_u l_l_v l_l_du l_l_dv l_l_ru l_l_rv] [
     l_l_uvs: 0.0 l_l_angleDegrees: 0.0 l_l_pivotU: 0.0 l_l_pivotV: 0.0 l_l_angleRad: 0.0 l_l_cosA: 0.0 l_l_sinA: 0.0 l_l_i: 0.0 l_jfirst_N67646: 0.0 l_l_u: 0.0 l_l_v: 0.0 l_l_du: 0.0 l_l_dv: 0.0 l_l_ru: 0.0 l_l_rv: 0.0
     l_l_uvs: l_p_uvs
     l_l_angleDegrees: l_p_angleDegrees

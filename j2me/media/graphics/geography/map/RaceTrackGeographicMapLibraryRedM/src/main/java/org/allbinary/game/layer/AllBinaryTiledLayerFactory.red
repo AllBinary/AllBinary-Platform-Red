@@ -48,12 +48,12 @@ AllBinaryTiledLayerFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-AllBinaryTiledLayerFactory__m_getInstance_2__pOO: func [l_this l_p_raceTrackInfo l_p_raceTrackData /local l_l_raceTrackInfo l_l_raceTrackData l_l_allbinaryTiledLayer l_l_tiledLayer] [
+AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData: func [l_this l_p_raceTrackInfo l_p_raceTrackData /local l_l_raceTrackInfo l_l_raceTrackData l_l_allbinaryTiledLayer l_l_tiledLayer] [
     l_l_raceTrackInfo: 0.0 l_l_raceTrackData: 0.0 l_l_allbinaryTiledLayer: 0.0 l_l_tiledLayer: 0.0
     l_l_raceTrackInfo: l_p_raceTrackInfo
     l_l_raceTrackData: l_p_raceTrackData
     l_l_allbinaryTiledLayer: 0.0
-    l_l_tiledLayer: (jm_getInstance_1__hO (TiledLayerFactory__new_0) l_l_raceTrackData)
+    l_l_tiledLayer: (jm_getInstance_1__hO__xRaceTrackData (TiledLayerFactory__new_0) l_l_raceTrackData)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -61,7 +61,7 @@ AllBinaryTiledLayerFactory__m_getInstance_2__pOO: func [l_this l_p_raceTrackInfo
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setCells_1__hU l_l_allbinaryTiledLayer (jm_getMapArray_0 l_l_raceTrackData))
+    (jm_setCells_1__hU__xintAA l_l_allbinaryTiledLayer (jm_getMapArray_0 l_l_raceTrackData))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -69,14 +69,14 @@ AllBinaryTiledLayerFactory__m_getInstance_2__pOO: func [l_this l_p_raceTrackInfo
     return 0.0
     0.0
 ]
-AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO: func [l_this l_p_raceTrackData /local l_l_raceTrackData l_l_smallIntegerSingletonFactory l_l_tiledLayer l_l_allbinaryTiledLayer] [
+AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData: func [l_this l_p_raceTrackData /local l_l_raceTrackData l_l_smallIntegerSingletonFactory l_l_tiledLayer l_l_allbinaryTiledLayer] [
     l_l_raceTrackData: 0.0 l_l_smallIntegerSingletonFactory: 0.0 l_l_tiledLayer: 0.0 l_l_allbinaryTiledLayer: 0.0
     l_l_raceTrackData: l_p_raceTrackData
     l_l_smallIntegerSingletonFactory: (SmallIntegerSingletonFactory__s_getInstance_0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_tiledLayer: (jm_getMiniInstance_1__hO (TiledLayerFactory__new_0) l_l_raceTrackData)
+    l_l_tiledLayer: (jm_getMiniInstance_1__hO__xRaceTrackData (TiledLayerFactory__new_0) l_l_raceTrackData)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -84,7 +84,7 @@ AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO: func [l_this l_p_raceTrackD
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setCells_1__hU l_l_allbinaryTiledLayer (jm_getMapArray_0 l_l_raceTrackData))
+    (jm_setCells_1__hU__xintAA l_l_allbinaryTiledLayer (jm_getMapArray_0 l_l_raceTrackData))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

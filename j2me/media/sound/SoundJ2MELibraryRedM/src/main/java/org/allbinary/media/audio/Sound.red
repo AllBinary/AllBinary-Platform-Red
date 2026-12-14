@@ -67,7 +67,7 @@ Sound__m_getPlayerP_0: func [l_this] [
     return 0.0
     0.0
 ]
-Sound__m_setPlayerP_1__pO: func [l_this l_p_player /local l_l_player] [
+Sound__m_setPlayerP_1__pO__xPlayer: func [l_this l_p_player /local l_l_player] [
     l_l_player: 0.0
     l_l_player: l_p_player
     (Sound__uset_player l_this l_l_player)

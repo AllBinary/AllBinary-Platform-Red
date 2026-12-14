@@ -58,10 +58,10 @@ CustomGravityConstantVelocityMovement__new_2: func [l_p_speedBasicDecimal l_p_cu
     return l_this
     0.0
 ]
-CustomGravityConstantVelocityMovement__m_process_1__pO: func [l_this l_p_layer /local l_l_layer l_l_velocityProperties] [
+CustomGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer: func [l_this l_p_layer /local l_l_layer l_l_velocityProperties] [
     l_l_layer: 0.0 l_l_velocityProperties: 0.0
     l_l_layer: l_p_layer
-    (BasicConstantVelocityMovement__m_process_1__hO l_this l_l_layer)
+    (BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer l_this l_l_layer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

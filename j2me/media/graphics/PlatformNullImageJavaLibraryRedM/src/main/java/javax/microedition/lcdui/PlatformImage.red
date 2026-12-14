@@ -48,14 +48,14 @@ PlatformImage__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-PlatformImage__m_getImage_1__pO: func [l_this l_p_graphicsSurface2 /local l_l_graphicsSurface2] [
+PlatformImage__m_getImage_1__pO__xAny: func [l_this l_p_graphicsSurface2 /local l_l_graphicsSurface2] [
     l_l_graphicsSurface2: 0.0
     l_l_graphicsSurface2: l_p_graphicsSurface2
     return (NullImage__sget_NULL_IMAGE)
     return 0.0
     0.0
 ]
-PlatformImage__m_getSurfaceWidth_2__pOI: func [l_this l_p_graphicsSurface2 l_p_width /local l_l_graphicsSurface2 l_l_width] [
+PlatformImage__m_getSurfaceWidth_2__pOI__xAny_int: func [l_this l_p_graphicsSurface2 l_p_width /local l_l_graphicsSurface2 l_l_width] [
     l_l_graphicsSurface2: 0.0 l_l_width: 0.0
     l_l_graphicsSurface2: l_p_graphicsSurface2
     l_l_width: l_p_width
@@ -63,7 +63,7 @@ PlatformImage__m_getSurfaceWidth_2__pOI: func [l_this l_p_graphicsSurface2 l_p_w
     return 0.0
     0.0
 ]
-PlatformImage__m_getSurfaceHeight_2__pOI: func [l_this l_p_graphicsSurface2 l_p_height /local l_l_graphicsSurface2 l_l_height] [
+PlatformImage__m_getSurfaceHeight_2__pOI__xAny_int: func [l_this l_p_graphicsSurface2 l_p_height /local l_l_graphicsSurface2 l_l_height] [
     l_l_graphicsSurface2: 0.0 l_l_height: 0.0
     l_l_graphicsSurface2: l_p_graphicsSurface2
     l_l_height: l_p_height
@@ -71,7 +71,7 @@ PlatformImage__m_getSurfaceHeight_2__pOI: func [l_this l_p_graphicsSurface2 l_p_
     return 0.0
     0.0
 ]
-PlatformImage__m_getWidth_2__pOI: func [l_this l_p_image l_p_width /local l_l_image l_l_width] [
+PlatformImage__m_getWidth_2__pOI__xImage_int: func [l_this l_p_image l_p_width /local l_l_image l_l_width] [
     l_l_image: 0.0 l_l_width: 0.0
     l_l_image: l_p_image
     l_l_width: l_p_width
@@ -79,7 +79,7 @@ PlatformImage__m_getWidth_2__pOI: func [l_this l_p_image l_p_width /local l_l_im
     return 0.0
     0.0
 ]
-PlatformImage__m_getHeight_2__pOI: func [l_this l_p_image l_p_height /local l_l_image l_l_height] [
+PlatformImage__m_getHeight_2__pOI__xImage_int: func [l_this l_p_image l_p_height /local l_l_image l_l_height] [
     l_l_image: 0.0 l_l_height: 0.0
     l_l_image: l_p_image
     l_l_height: l_p_height
@@ -87,7 +87,7 @@ PlatformImage__m_getHeight_2__pOI: func [l_this l_p_image l_p_height /local l_l_
     return 0.0
     0.0
 ]
-PlatformImage__m_getGraphics_4__pOIIO: func [l_this l_p_graphicsSurface l_p_width l_p_height l_p_image /local l_l_graphicsSurface l_l_width l_l_height l_l_image] [
+PlatformImage__m_getGraphics_4__pOIIO__xAny_int_int_Image: func [l_this l_p_graphicsSurface l_p_width l_p_height l_p_image /local l_l_graphicsSurface l_l_width l_l_height l_l_image] [
     l_l_graphicsSurface: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_image: 0.0
     l_l_graphicsSurface: l_p_graphicsSurface
     l_l_width: l_p_width
@@ -100,7 +100,7 @@ PlatformImage__m_getGraphics_4__pOIIO: func [l_this l_p_graphicsSurface l_p_widt
     return 0.0
     0.0
 ]
-PlatformImage__m_drawImage_6__pOIIIOO: func [l_this l_p_image l_p_x l_p_y l_p_anchor l_p_g2 l_p_g /local l_l_image l_l_x l_l_y l_l_anchor l_l_g2 l_l_g] [
+PlatformImage__m_drawImage_6__pOIIIOO__xImage_int_int_int_Graphics_Any: func [l_this l_p_image l_p_x l_p_y l_p_anchor l_p_g2 l_p_g /local l_l_image l_l_x l_l_y l_l_anchor l_l_g2 l_l_g] [
     l_l_image: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_anchor: 0.0 l_l_g2: 0.0 l_l_g: 0.0
     l_l_image: l_p_image
     l_l_x: l_p_x
@@ -111,7 +111,7 @@ PlatformImage__m_drawImage_6__pOIIIOO: func [l_this l_p_image l_p_x l_p_y l_p_an
     return 0.0
     0.0
 ]
-PlatformImage__m_drawRegion_10__pOIIIIIIIIO: func [l_this l_p_image l_p_x_src l_p_y_src l_p_width l_p_height l_p_transform l_p_x_dst l_p_y_dst l_p_anchor l_p_g /local l_l_image l_l_x_src l_l_y_src l_l_width l_l_height l_l_transform l_l_x_dst l_l_y_dst l_l_anchor l_l_g] [
+PlatformImage__m_drawRegion_10__pOIIIIIIIIO__xImage_int_int_int_int_int_int_int_int_Graphics: func [l_this l_p_image l_p_x_src l_p_y_src l_p_width l_p_height l_p_transform l_p_x_dst l_p_y_dst l_p_anchor l_p_g /local l_l_image l_l_x_src l_l_y_src l_l_width l_l_height l_l_transform l_l_x_dst l_l_y_dst l_l_anchor l_l_g] [
     l_l_image: 0.0 l_l_x_src: 0.0 l_l_y_src: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_transform: 0.0 l_l_x_dst: 0.0 l_l_y_dst: 0.0 l_l_anchor: 0.0 l_l_g: 0.0
     l_l_image: l_p_image
     l_l_x_src: l_p_x_src
@@ -126,7 +126,7 @@ PlatformImage__m_drawRegion_10__pOIIIIIIIIO: func [l_this l_p_image l_p_x_src l_
     return 0.0
     0.0
 ]
-PlatformImage__m_getRGB_8__pAIIIIIIO: func [l_this l_p_argb l_p_offset l_p_scanlength l_p_x l_p_y l_p_width l_p_height l_p_image /local l_l_argb l_l_offset l_l_scanlength l_l_x l_l_y l_l_width l_l_height l_l_image] [
+PlatformImage__m_getRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image: func [l_this l_p_argb l_p_offset l_p_scanlength l_p_x l_p_y l_p_width l_p_height l_p_image /local l_l_argb l_l_offset l_l_scanlength l_l_x l_l_y l_l_width l_l_height l_l_image] [
     l_l_argb: 0.0 l_l_offset: 0.0 l_l_scanlength: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_image: 0.0
     l_l_argb: l_p_argb
     l_l_offset: l_p_offset
@@ -139,7 +139,7 @@ PlatformImage__m_getRGB_8__pAIIIIIIO: func [l_this l_p_argb l_p_offset l_p_scanl
     return 0.0
     0.0
 ]
-PlatformImage__m_setRGB_8__pAIIIIIIO: func [l_this l_p_argb l_p_offset l_p_scanlength l_p_x l_p_y l_p_width l_p_height l_p_image /local l_l_argb l_l_offset l_l_scanlength l_l_x l_l_y l_l_width l_l_height l_l_image] [
+PlatformImage__m_setRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image: func [l_this l_p_argb l_p_offset l_p_scanlength l_p_x l_p_y l_p_width l_p_height l_p_image /local l_l_argb l_l_offset l_l_scanlength l_l_x l_l_y l_l_width l_l_height l_l_image] [
     l_l_argb: 0.0 l_l_offset: 0.0 l_l_scanlength: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_image: 0.0
     l_l_argb: l_p_argb
     l_l_offset: l_p_offset
@@ -152,7 +152,7 @@ PlatformImage__m_setRGB_8__pAIIIIIIO: func [l_this l_p_argb l_p_offset l_p_scanl
     return 0.0
     0.0
 ]
-PlatformImage__m_getData_1__pO: func [l_this l_p_image /local l_l_image] [
+PlatformImage__m_getData_1__pO__xImage: func [l_this l_p_image /local l_l_image] [
     l_l_image: 0.0
     l_l_image: l_p_image
     return (jgetf_NULL_INT_ARRAY (NullUtil__s_getInstance_0))

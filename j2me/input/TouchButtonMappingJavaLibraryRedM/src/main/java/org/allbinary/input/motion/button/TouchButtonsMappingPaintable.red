@@ -99,8 +99,8 @@ TouchButtonsMappingPaintable__m_init_0: func [l_this /local l_l_e l_l_commonStri
     return 0.0
     0.0
 ]
-TouchButtonsMappingPaintable__m_createPaintableTable_0: func [l_this /local l_l_totalColumns l_l_totalRows l_l_paintableTable l_l_cellPositionFactory l_l_commonButtons l_l_index l_jfirst_N70377 l_l_rowIndex l_jfirst_N70385] [
-    l_l_totalColumns: 0.0 l_l_totalRows: 0.0 l_l_paintableTable: 0.0 l_l_cellPositionFactory: 0.0 l_l_commonButtons: 0.0 l_l_index: 0.0 l_jfirst_N70377: 0.0 l_l_rowIndex: 0.0 l_jfirst_N70385: 0.0
+TouchButtonsMappingPaintable__m_createPaintableTable_0: func [l_this /local l_l_totalColumns l_l_totalRows l_l_paintableTable l_l_cellPositionFactory l_l_commonButtons l_l_index l_jfirst_N70404 l_l_rowIndex l_jfirst_N70412] [
+    l_l_totalColumns: 0.0 l_l_totalRows: 0.0 l_l_paintableTable: 0.0 l_l_cellPositionFactory: 0.0 l_l_commonButtons: 0.0 l_l_index: 0.0 l_jfirst_N70404: 0.0 l_l_rowIndex: 0.0 l_jfirst_N70412: 0.0
     l_l_totalColumns: (jm_getTotalColumns_0 (TouchButtonsMappingPaintable__uget_touchButtonLocationHelper l_this))
     if (not (jexc == 0.0)) [
         return 0.0
@@ -122,22 +122,22 @@ TouchButtonsMappingPaintable__m_createPaintableTable_0: func [l_this /local l_l_
         return 0.0
     ]
     l_l_index: (ji (l_l_totalColumns - 1.0))
-    l_jfirst_N70377: 1.0
+    l_jfirst_N70404: 1.0
     forever [
-        if (not (l_jfirst_N70377 <> 0.0)) [
+        if (not (l_jfirst_N70404 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N70377: 0.0
+        l_jfirst_N70404: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_rowIndex: (ji (l_l_totalRows - 1.0))
-        l_jfirst_N70385: 1.0
+        l_jfirst_N70412: 1.0
         forever [
-            if (not (l_jfirst_N70385 <> 0.0)) [
+            if (not (l_jfirst_N70412 <> 0.0)) [
                 l_l_rowIndex: (ji (l_l_rowIndex - 1.0))
             ]
-            l_jfirst_N70385: 0.0
+            l_jfirst_N70412: 0.0
             if (not ((either (l_l_rowIndex >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -157,8 +157,8 @@ TouchButtonsMappingPaintable__m_createPaintableTable_0: func [l_this /local l_l_
     return 0.0
     0.0
 ]
-TouchButtonsMappingPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_totalColumns l_l_totalRows l_l_index l_jfirst_N70882 l_l_rowIndex l_jfirst_N70890] [
-    l_l_graphics: 0.0 l_l_totalColumns: 0.0 l_l_totalRows: 0.0 l_l_index: 0.0 l_jfirst_N70882: 0.0 l_l_rowIndex: 0.0 l_jfirst_N70890: 0.0
+TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_totalColumns l_l_totalRows l_l_index l_jfirst_N70909 l_l_rowIndex l_jfirst_N70917] [
+    l_l_graphics: 0.0 l_l_totalColumns: 0.0 l_l_totalRows: 0.0 l_l_index: 0.0 l_jfirst_N70909: 0.0 l_l_rowIndex: 0.0 l_jfirst_N70917: 0.0
     l_l_graphics: l_p_graphics
     l_l_totalColumns: (jm_getTotalColumns_0 (TouchButtonsMappingPaintable__uget_touchButtonLocationHelper l_this))
     if (not (jexc == 0.0)) [
@@ -169,26 +169,26 @@ TouchButtonsMappingPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_
         return 0.0
     ]
     l_l_index: (ji (l_l_totalColumns - 1.0))
-    l_jfirst_N70882: 1.0
+    l_jfirst_N70909: 1.0
     forever [
-        if (not (l_jfirst_N70882 <> 0.0)) [
+        if (not (l_jfirst_N70909 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N70882: 0.0
+        l_jfirst_N70909: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_rowIndex: (ji (l_l_totalRows - 1.0))
-        l_jfirst_N70890: 1.0
+        l_jfirst_N70917: 1.0
         forever [
-            if (not (l_jfirst_N70890 <> 0.0)) [
+            if (not (l_jfirst_N70917 <> 0.0)) [
                 l_l_rowIndex: (ji (l_l_rowIndex - 1.0))
             ]
-            l_jfirst_N70890: 0.0
+            l_jfirst_N70917: 0.0
             if (not ((either (l_l_rowIndex >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
-            (jm_paint_1__hO (jr_aget (jr_aget (TouchButtonsMappingPaintable__uget_paintableTable l_this) l_l_index) l_l_rowIndex) l_l_graphics)
+            (jm_paint_1__hO__xGraphics (jr_aget (jr_aget (TouchButtonsMappingPaintable__uget_paintableTable l_this) l_l_index) l_l_rowIndex) l_l_graphics)
             if (not (jexc == 0.0)) [
                 break
             ]

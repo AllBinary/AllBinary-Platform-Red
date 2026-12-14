@@ -73,11 +73,11 @@ BuildingLayer__init_17: func [l_this l_p_remoteInfo l_p_buildingPropertiesFactor
         return 0.0
     ]
     (BuildingLayer__initFields l_this)
-    (jm_setCollidableInferface_1__hO l_this (CollidableRTSBehavior__new_1 1.0))
+    (jm_setCollidableInferface_1__hO__xCollidableRTSBehavior l_this (CollidableRTSBehavior__new_1 1.0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setWaypoint_1__hO (jm_getWaypointBehavior_0 l_this) (Waypoint__new_2 l_this (SelectSound__s_getInstance_0)))
+    (jm_setWaypoint_1__hO__xWaypoint (jm_getWaypointBehavior_0 l_this) (Waypoint__new_2 l_this (SelectSound__s_getInstance_0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -133,7 +133,7 @@ BuildingLayer__new_17: func [l_p_remoteInfo l_p_buildingPropertiesFactory l_p_ad
     return l_this
     0.0
 ]
-BuildingLayer__m_initVisibility_1__pO: func [l_this l_p_rtsPlayerLayerInterface /local l_l_rtsPlayerLayerInterface l_l_advancedRTSPlayerLayerInterface] [
+BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface: func [l_this l_p_rtsPlayerLayerInterface /local l_l_rtsPlayerLayerInterface l_l_advancedRTSPlayerLayerInterface] [
     l_l_rtsPlayerLayerInterface: 0.0 l_l_advancedRTSPlayerLayerInterface: 0.0
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
     l_l_advancedRTSPlayerLayerInterface: l_l_rtsPlayerLayerInterface
@@ -146,17 +146,17 @@ BuildingLayer__m_initVisibility_1__pO: func [l_this l_p_rtsPlayerLayerInterface 
     ] [
         (BuildingLayer__uset_local l_this 0.0)
     ]
-    (AdvancedRTSGameLayer__m_initVisibility_1__hO l_this l_l_rtsPlayerLayerInterface)
+    (AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface l_this l_l_rtsPlayerLayerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BuildingLayer__m_construct_1__pO: func [l_this l_p_rtsPlayerLayerInterface /local l_l_rtsPlayerLayerInterface] [
+BuildingLayer__m_construct_1__pO__xRTSPlayerLayerInterface: func [l_this l_p_rtsPlayerLayerInterface /local l_l_rtsPlayerLayerInterface] [
     l_l_rtsPlayerLayerInterface: 0.0
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
-    (AdvancedRTSGameLayer__m_construct_1__hO l_this l_l_rtsPlayerLayerInterface)
+    (AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface l_this l_l_rtsPlayerLayerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -167,7 +167,7 @@ BuildingLayer__m_construct_1__pO: func [l_this l_p_rtsPlayerLayerInterface /loca
     return 0.0
     0.0
 ]
-BuildingLayer__m_onMovement_1__pO: func [l_this l_p_trackingEvent /local l_l_trackingEvent l_l_layerInterface l_l_e] [
+BuildingLayer__m_onMovement_1__pO__xTrackingEvent: func [l_this l_p_trackingEvent /local l_l_trackingEvent l_l_layerInterface l_l_e] [
     l_l_trackingEvent: 0.0 l_l_layerInterface: 0.0 l_l_e: 0.0
     l_l_trackingEvent: l_p_trackingEvent
     forever [
@@ -197,7 +197,7 @@ BuildingLayer__m_onMovement_1__pO: func [l_this l_p_trackingEvent /local l_l_tra
     return 0.0
     0.0
 ]
-BuildingLayer__m_processBuiltTick_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_currentFrame l_l_size] [
+BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_currentFrame l_l_size] [
     l_l_allBinaryLayerManager: 0.0 l_l_currentFrame: 0.0 l_l_size: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     if ((jm_isDamaged_0 (jm_getHealthInterface_0 l_this)) <> 0.0) [
@@ -234,7 +234,7 @@ BuildingLayer__m_processBuiltTick_1__pO: func [l_this l_p_allBinaryLayerManager 
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            (jm_add_1__hU (SecondaryPlayerQueueFactory__s_getInstance_0) (ExplosionBasicSound__s_getInstance_0))
+            (jm_add_1__hU__xSound (SecondaryPlayerQueueFactory__s_getInstance_0) (ExplosionBasicSound__s_getInstance_0))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -256,7 +256,7 @@ BuildingLayer__m_processBuiltTick_1__pO: func [l_this l_p_allBinaryLayerManager 
             ]
         ]
     ] [
-        (AdvancedRTSGameLayer__m_processBuiltTick_1__hO l_this l_l_allBinaryLayerManager)
+        (AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager l_this l_l_allBinaryLayerManager)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -383,8 +383,8 @@ BuildingLayer__m_setEfficiency_1__pI: func [l_this l_p_efficiency /local l_l_eff
     return 0.0
     0.0
 ]
-BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0: func [l_this /local l_l_occupyList l_l_surroundList l_l_NO_DIRECTION l_l_geographicMapDirectionUtil l_l_pathsList l_l_occupyGeographicMapCellPosition l_l_surroundGeographicMapCellPosition l_l_list l_l_index2 l_jfirst_N90315 l_l_index l_jfirst_N90408] [
-    l_l_occupyList: 0.0 l_l_surroundList: 0.0 l_l_NO_DIRECTION: 0.0 l_l_geographicMapDirectionUtil: 0.0 l_l_pathsList: 0.0 l_l_occupyGeographicMapCellPosition: 0.0 l_l_surroundGeographicMapCellPosition: 0.0 l_l_list: 0.0 l_l_index2: 0.0 l_jfirst_N90315: 0.0 l_l_index: 0.0 l_jfirst_N90408: 0.0
+BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0: func [l_this /local l_l_occupyList l_l_surroundList l_l_NO_DIRECTION l_l_geographicMapDirectionUtil l_l_pathsList l_l_occupyGeographicMapCellPosition l_l_surroundGeographicMapCellPosition l_l_list l_l_index2 l_jfirst_N91561 l_l_index l_jfirst_N91654] [
+    l_l_occupyList: 0.0 l_l_surroundList: 0.0 l_l_NO_DIRECTION: 0.0 l_l_geographicMapDirectionUtil: 0.0 l_l_pathsList: 0.0 l_l_occupyGeographicMapCellPosition: 0.0 l_l_surroundGeographicMapCellPosition: 0.0 l_l_list: 0.0 l_l_index2: 0.0 l_jfirst_N91561: 0.0 l_l_index: 0.0 l_jfirst_N91654: 0.0
     l_l_occupyList: (jm_getOccupyingGeographicMapCellPositionList_0 (BuildingLayer__uget_geographicMapCellPositionAreaBase l_this))
     if (not (jexc == 0.0)) [
         return 0.0
@@ -406,12 +406,12 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0: func [l_this /local l_l_occu
     l_l_surroundGeographicMapCellPosition: 0.0
     l_l_list: 0.0
     l_l_index2: (ji ((jm_size_0 l_l_occupyList) - 1.0))
-    l_jfirst_N90315: 1.0
+    l_jfirst_N91561: 1.0
     forever [
-        if (not (l_jfirst_N90315 <> 0.0)) [
+        if (not (l_jfirst_N91561 <> 0.0)) [
             l_l_index2: (ji (l_l_index2 - 1.0))
         ]
-        l_jfirst_N90315: 0.0
+        l_jfirst_N91561: 0.0
         if (not ((either (l_l_index2 >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -424,12 +424,12 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0: func [l_this /local l_l_occu
             break
         ]
         l_l_index: (ji ((jm_size_0 l_l_surroundList) - 1.0))
-        l_jfirst_N90408: 1.0
+        l_jfirst_N91654: 1.0
         forever [
-            if (not (l_jfirst_N90408 <> 0.0)) [
+            if (not (l_jfirst_N91654 <> 0.0)) [
                 l_l_index: (ji (l_l_index - 1.0))
             ]
-            l_jfirst_N90408: 0.0
+            l_jfirst_N91654: 0.0
             if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -437,16 +437,16 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0: func [l_this /local l_l_occu
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either (not ((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO l_l_geographicMapDirectionUtil l_l_surroundGeographicMapCellPosition l_l_occupyGeographicMapCellPosition) == l_l_NO_DIRECTION)) [1.0] [0.0]) <> 0.0) [
+            if ((either (not ((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition l_l_geographicMapDirectionUtil l_l_surroundGeographicMapCellPosition l_l_occupyGeographicMapCellPosition) == l_l_NO_DIRECTION)) [1.0] [0.0]) <> 0.0) [
                 l_l_list: (BasicArrayListS__new_1 1.0)
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                (jm_add_1__hO l_l_list l_l_surroundGeographicMapCellPosition)
+                (jm_add_1__hO__xGeographicMapCellPosition l_l_list l_l_surroundGeographicMapCellPosition)
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                (jm_add_1__hO l_l_pathsList l_l_list)
+                (jm_add_1__hO__xBasicArrayList l_l_pathsList l_l_list)
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -455,7 +455,7 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0: func [l_this /local l_l_occu
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_put_2__hOO (BuildingLayer__uget_pathsHashtable l_this) l_l_occupyGeographicMapCellPosition l_l_pathsList)
+        (jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList (BuildingLayer__uget_pathsHashtable l_this) l_l_occupyGeographicMapCellPosition l_l_pathsList)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -466,10 +466,10 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0: func [l_this /local l_l_occu
     return 0.0
     0.0
 ]
-BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition l_l_pathsList] [
+BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition l_l_pathsList] [
     l_l_geographicMapCellPosition: 0.0 l_l_pathsList: 0.0
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
-    l_l_pathsList: (jm_get_1__hO (BuildingLayer__uget_pathsHashtable l_this) l_l_geographicMapCellPosition)
+    l_l_pathsList: (jm_get_1__hO__xGeographicMapCellPosition (BuildingLayer__uget_pathsHashtable l_this) l_l_geographicMapCellPosition)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -487,19 +487,19 @@ BuildingLayer__m_shouldHandleStartSameAsEnd_0: func [l_this] [
     return 0.0
     0.0
 ]
-BuildingLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+BuildingLayer__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     if ((jm_isVisible_0 l_this) <> 0.0) [
-        (AdvancedRTSGameLayer__m_paint_1__hO l_this l_l_graphics)
+        (AdvancedRTSGameLayer__m_paint_1__hO__xGraphics l_this l_l_graphics)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_paint_1__hO (BuildingLayer__uget_damageFloatersPaintableInterface l_this) l_l_graphics)
+        (jm_paint_1__hO__xGraphics (BuildingLayer__uget_damageFloatersPaintableInterface l_this) l_l_graphics)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_paint_1__hO (BuildingLayer__uget_healthBar l_this) l_l_graphics)
+        (jm_paint_1__hO__xGraphics (BuildingLayer__uget_healthBar l_this) l_l_graphics)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -542,7 +542,7 @@ BuildingLayer__m_addVisibility_0: func [l_this /local l_l_geographicMapCellPosit
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addStationaryCellPositions_1__hO (VisibleCellPositionsSingleton__s_getInstance_0) l_l_occupyList)
+    (jm_addStationaryCellPositions_1__hO__xBasicArrayList (VisibleCellPositionsSingleton__s_getInstance_0) l_l_occupyList)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -550,7 +550,7 @@ BuildingLayer__m_addVisibility_0: func [l_this /local l_l_geographicMapCellPosit
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addStationaryCellPositions_1__hO (VisibleCellPositionsSingleton__s_getInstance_0) l_l_surroundList)
+    (jm_addStationaryCellPositions_1__hO__xBasicArrayList (VisibleCellPositionsSingleton__s_getInstance_0) l_l_surroundList)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -563,7 +563,7 @@ BuildingLayer__m_removeVisibility_0: func [l_this /local l_l_occupyList l_l_surr
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_removeStationaryCellPositions_1__hO (VisibleCellPositionsSingleton__s_getInstance_0) l_l_occupyList)
+    (jm_removeStationaryCellPositions_1__hO__xBasicArrayList (VisibleCellPositionsSingleton__s_getInstance_0) l_l_occupyList)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -571,7 +571,7 @@ BuildingLayer__m_removeVisibility_0: func [l_this /local l_l_occupyList l_l_surr
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_removeStationaryCellPositions_1__hO (VisibleCellPositionsSingleton__s_getInstance_0) l_l_surroundList)
+    (jm_removeStationaryCellPositions_1__hO__xBasicArrayList (VisibleCellPositionsSingleton__s_getInstance_0) l_l_surroundList)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -606,7 +606,7 @@ BuildingLayer__m_setDestroyed_1__pZ: func [l_this l_p_destroyed /local l_l_destr
                 return 0.0
             ]
             if ((either (l_l_damage > 10.0) [1.0] [0.0]) <> 0.0) [
-                (jm_add_1__hU (SecondaryPlayerQueueFactory__s_getInstance_0) (ExplosionBasicSound__s_getInstance_0))
+                (jm_add_1__hU__xSound (SecondaryPlayerQueueFactory__s_getInstance_0) (ExplosionBasicSound__s_getInstance_0))
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]

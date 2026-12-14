@@ -76,7 +76,7 @@ CountedLayerInterfaceFactoryPart__init_2: func [l_this l_p_total l_p_countedPick
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_init_2__hIO l_this l_l_total l_l_countedPickedUpLayerInterfaceFactory)
+    (jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory l_this l_l_total l_l_countedPickedUpLayerInterfaceFactory)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -94,7 +94,7 @@ CountedLayerInterfaceFactoryPart__new_2: func [l_p_total l_p_countedPickedUpLaye
     return l_this
     0.0
 ]
-CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -112,11 +112,11 @@ CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO: func [l_this l_p_gr
     return 0.0
     0.0
 ]
-CountedLayerInterfaceFactoryPart__m_init_2__pIO: func [l_this l_p_total l_p_countedPickedUpLayerInterfaceFactory /local l_l_total l_l_countedPickedUpLayerInterfaceFactory] [
+CountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory: func [l_this l_p_total l_p_countedPickedUpLayerInterfaceFactory /local l_l_total l_l_countedPickedUpLayerInterfaceFactory] [
     l_l_total: 0.0 l_l_countedPickedUpLayerInterfaceFactory: 0.0
     l_l_total: l_p_total
     l_l_countedPickedUpLayerInterfaceFactory: l_p_countedPickedUpLayerInterfaceFactory
-    (jm_setCountedPickedUpLayerInterfaceFactory_1__hO l_this l_l_countedPickedUpLayerInterfaceFactory)
+    (jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory l_this l_l_countedPickedUpLayerInterfaceFactory)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -124,7 +124,7 @@ CountedLayerInterfaceFactoryPart__m_init_2__pIO: func [l_this l_p_total l_p_coun
     return 0.0
     0.0
 ]
-CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII: func [l_this l_p_hashtable l_p_x l_p_y l_p_z /local l_l_hashtable l_l_x l_l_y l_l_z] [
+CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int: func [l_this l_p_hashtable l_p_x l_p_y l_p_z /local l_l_hashtable l_l_x l_l_y l_l_z] [
     l_l_hashtable: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0
     l_l_hashtable: l_p_hashtable
     l_l_x: l_p_x
@@ -135,7 +135,7 @@ CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII: func [l_this l_p_hasht
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        return (jm_getNextInstance_4__hOIII (jm_getCountedPickedUpLayerInterfaceFactory_0 l_this) l_l_hashtable l_l_x l_l_y l_l_z)
+        return (jm_getNextInstance_4__hOIII__xABHashtable_int_int_int (jm_getCountedPickedUpLayerInterfaceFactory_0 l_this) l_l_hashtable l_l_x l_l_y l_l_z)
     ] [
         (jthrow (Exception__new_1 (jr_str (jr_lit "jls_041b17b5a75c10c9"))))
         if (not (jexc == 0.0)) [
@@ -162,17 +162,17 @@ CountedLayerInterfaceFactoryPart__m_setTotal_1__pI: func [l_this l_p_total /loca
     return 0.0
     0.0
 ]
-CountedLayerInterfaceFactoryPart__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+CountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_process_1__hO (CountedLayerInterfaceFactoryPart__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (CountedLayerInterfaceFactoryPart__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0
@@ -183,7 +183,7 @@ CountedLayerInterfaceFactoryPart__m_getAnimationInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO: func [l_this l_p_animationInterface /local l_l_animationInterface] [
+CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation: func [l_this l_p_animationInterface /local l_l_animationInterface] [
     l_l_animationInterface: 0.0
     l_l_animationInterface: l_p_animationInterface
     (CountedLayerInterfaceFactoryPart__uset_animationInterface l_this l_l_animationInterface)
@@ -212,7 +212,7 @@ CountedLayerInterfaceFactoryPart__m_getCountedPickedUpLayerInterfaceFactory_0: f
     return 0.0
     0.0
 ]
-CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO: func [l_this l_p_countedPickedUpLayerInterfaceFactory /local l_l_countedPickedUpLayerInterfaceFactory] [
+CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory: func [l_this l_p_countedPickedUpLayerInterfaceFactory /local l_l_countedPickedUpLayerInterfaceFactory] [
     l_l_countedPickedUpLayerInterfaceFactory: 0.0
     l_l_countedPickedUpLayerInterfaceFactory: l_p_countedPickedUpLayerInterfaceFactory
     (CountedLayerInterfaceFactoryPart__uset_countedPickedUpLayerInterfaceFactory l_this l_l_countedPickedUpLayerInterfaceFactory)

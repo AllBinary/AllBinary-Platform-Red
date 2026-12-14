@@ -81,20 +81,20 @@ GroupLayerManagerListener__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-GroupLayerManagerListener__m_clear_0: func [l_this /local l_l_groupList l_l_size l_l_index l_jfirst_N71357] [
-    l_l_groupList: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71357: 0.0
+GroupLayerManagerListener__m_clear_0: func [l_this /local l_l_groupList l_l_size l_l_index l_jfirst_N72567] [
+    l_l_groupList: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N72567: 0.0
     l_l_groupList: 0.0
     l_l_size: (jm_size_0 (GroupLayerManagerListener__uget_list l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_index: (ji (l_l_size - 1.0))
-    l_jfirst_N71357: 1.0
+    l_jfirst_N72567: 1.0
     forever [
-        if (not (l_jfirst_N71357 <> 0.0)) [
+        if (not (l_jfirst_N72567 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N71357: 0.0
+        l_jfirst_N72567: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -113,7 +113,7 @@ GroupLayerManagerListener__m_clear_0: func [l_this /local l_l_groupList l_l_size
     return 0.0
     0.0
 ]
-GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO: func [l_this l_p_groupInterfaceCompositeInterface /local l_l_groupInterfaceCompositeInterface l_l_groupInterfaceArray] [
+GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO__xGroupInterfaceCompositeInterface: func [l_this l_p_groupInterfaceCompositeInterface /local l_l_groupInterfaceCompositeInterface l_l_groupInterfaceArray] [
     l_l_groupInterfaceCompositeInterface: 0.0 l_l_groupInterfaceArray: 0.0
     l_l_groupInterfaceCompositeInterface: l_p_groupInterfaceCompositeInterface
     l_l_groupInterfaceArray: (jm_getGroupInterface_0 l_l_groupInterfaceCompositeInterface)
@@ -124,7 +124,7 @@ GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO: func [l_this l_p_g
     return 0.0
     0.0
 ]
-GroupLayerManagerListener__m_getGroupSize_1__pO: func [l_this l_p_groupInterface /local l_l_groupInterface l_l_id] [
+GroupLayerManagerListener__m_getGroupSize_1__pO__xGroup: func [l_this l_p_groupInterface /local l_l_groupInterface l_l_id] [
     l_l_groupInterface: 0.0 l_l_id: 0.0
     l_l_groupInterface: l_p_groupInterface
     l_l_id: (jm_getGroupId_0 l_l_groupInterface)
@@ -135,7 +135,7 @@ GroupLayerManagerListener__m_getGroupSize_1__pO: func [l_this l_p_groupInterface
     return 0.0
     0.0
 ]
-GroupLayerManagerListener__m_getList_1__pO: func [l_this l_p_groupInterface /local l_l_groupInterface l_l_id] [
+GroupLayerManagerListener__m_getList_1__pO__xGroup: func [l_this l_p_groupInterface /local l_l_groupInterface l_l_id] [
     l_l_groupInterface: 0.0 l_l_id: 0.0
     l_l_groupInterface: l_p_groupInterface
     l_l_id: (jm_getGroupId_0 l_l_groupInterface)
@@ -172,8 +172,8 @@ GroupLayerManagerListener__m_getGroupSizeById_1__pI: func [l_this l_p_groupId /l
     return 0.0
     0.0
 ]
-GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO: func [l_this l_p_groupInterface /local l_l_groupInterface l_l_id l_l_size l_l_index l_jfirst_N72390 l_l_groupSize] [
-    l_l_groupInterface: 0.0 l_l_id: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N72390: 0.0 l_l_groupSize: 0.0
+GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup: func [l_this l_p_groupInterface /local l_l_groupInterface l_l_id l_l_size l_l_index l_jfirst_N73600 l_l_groupSize] [
+    l_l_groupInterface: 0.0 l_l_id: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N73600: 0.0 l_l_groupSize: 0.0
     l_l_groupInterface: l_p_groupInterface
     l_l_id: (jm_getGroupId_0 l_l_groupInterface)
     if (not (jexc == 0.0)) [
@@ -184,12 +184,12 @@ GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO: func [l_this l_p_grou
         return 0.0
     ]
     l_l_index: (ji (l_l_size - 1.0))
-    l_jfirst_N72390: 1.0
+    l_jfirst_N73600: 1.0
     forever [
-        if (not (l_jfirst_N72390 <> 0.0)) [
+        if (not (l_jfirst_N73600 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N72390: 0.0
+        l_jfirst_N73600: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -214,8 +214,8 @@ GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO: func [l_this l_p_grou
     return 0.0
     0.0
 ]
-GroupLayerManagerListener__m_isIdInList_2__pIO: func [l_this l_p_id l_p_excludeGroupList /local l_l_id l_l_excludeGroupList l_l_size l_l_groupInterfaceArray l_l_groupInterface l_l_groupId l_l_index l_jfirst_N72862 l_l_size2 l_l_index2 l_jfirst_N72978] [
-    l_l_id: 0.0 l_l_excludeGroupList: 0.0 l_l_size: 0.0 l_l_groupInterfaceArray: 0.0 l_l_groupInterface: 0.0 l_l_groupId: 0.0 l_l_index: 0.0 l_jfirst_N72862: 0.0 l_l_size2: 0.0 l_l_index2: 0.0 l_jfirst_N72978: 0.0
+GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList: func [l_this l_p_id l_p_excludeGroupList /local l_l_id l_l_excludeGroupList l_l_size l_l_groupInterfaceArray l_l_groupInterface l_l_groupId l_l_index l_jfirst_N74072 l_l_size2 l_l_index2 l_jfirst_N74188] [
+    l_l_id: 0.0 l_l_excludeGroupList: 0.0 l_l_size: 0.0 l_l_groupInterfaceArray: 0.0 l_l_groupInterface: 0.0 l_l_groupId: 0.0 l_l_index: 0.0 l_jfirst_N74072: 0.0 l_l_size2: 0.0 l_l_index2: 0.0 l_jfirst_N74188: 0.0
     l_l_id: l_p_id
     l_l_excludeGroupList: l_p_excludeGroupList
     l_l_size: (jm_size_0 l_l_excludeGroupList)
@@ -226,12 +226,12 @@ GroupLayerManagerListener__m_isIdInList_2__pIO: func [l_this l_p_id l_p_excludeG
     l_l_groupInterface: 0.0
     l_l_groupId: 0.0
     l_l_index: (ji (l_l_size - 1.0))
-    l_jfirst_N72862: 1.0
+    l_jfirst_N74072: 1.0
     forever [
-        if (not (l_jfirst_N72862 <> 0.0)) [
+        if (not (l_jfirst_N74072 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N72862: 0.0
+        l_jfirst_N74072: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -241,12 +241,12 @@ GroupLayerManagerListener__m_isIdInList_2__pIO: func [l_this l_p_id l_p_excludeG
         ]
         l_l_size2: (jr_alen l_l_groupInterfaceArray)
         l_l_index2: 0.0
-        l_jfirst_N72978: 1.0
+        l_jfirst_N74188: 1.0
         forever [
-            if (not (l_jfirst_N72978 <> 0.0)) [
+            if (not (l_jfirst_N74188 <> 0.0)) [
                 l_l_index2: (ji (l_l_index2 + 1.0))
             ]
-            l_jfirst_N72978: 0.0
+            l_jfirst_N74188: 0.0
             if (not ((either (l_l_index2 < l_l_size2) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -273,8 +273,8 @@ GroupLayerManagerListener__m_isIdInList_2__pIO: func [l_this l_p_id l_p_excludeG
     return 0.0
     0.0
 ]
-GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI: func [l_this l_p_excludeGroupList l_p_maxSize /local l_l_excludeGroupList l_l_maxSize l_l_size l_l_index l_jfirst_N73379 l_l_groupSize] [
-    l_l_excludeGroupList: 0.0 l_l_maxSize: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N73379: 0.0 l_l_groupSize: 0.0
+GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_int: func [l_this l_p_excludeGroupList l_p_maxSize /local l_l_excludeGroupList l_l_maxSize l_l_size l_l_index l_jfirst_N74589 l_l_groupSize] [
+    l_l_excludeGroupList: 0.0 l_l_maxSize: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N74589: 0.0 l_l_groupSize: 0.0
     l_l_excludeGroupList: l_p_excludeGroupList
     l_l_maxSize: l_p_maxSize
     l_l_size: (jm_size_0 (GroupLayerManagerListener__uget_list l_this))
@@ -282,16 +282,16 @@ GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI: func [l_this l_p_
         return 0.0
     ]
     l_l_index: (ji (l_l_size - 1.0))
-    l_jfirst_N73379: 1.0
+    l_jfirst_N74589: 1.0
     forever [
-        if (not (l_jfirst_N73379 <> 0.0)) [
+        if (not (l_jfirst_N74589 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N73379: 0.0
+        l_jfirst_N74589: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        if ((jnot (jm_isIdInList_2__hIO l_this l_l_index l_l_excludeGroupList)) <> 0.0) [
+        if ((jnot (jm_isIdInList_2__hIO__xint_BasicArrayList l_this l_l_index l_l_excludeGroupList)) <> 0.0) [
             l_l_groupSize: (jm_getGroupSizeById_1__hI l_this l_l_index)
             if (not (jexc == 0.0)) [
                 break
@@ -312,7 +312,7 @@ GroupLayerManagerListener__m_init_1__pI: func [l_this l_p_total /local l_l_total
     l_l_total: 0.0
     l_l_total: l_p_total
     while [((either ((jm_size_0 (GroupLayerManagerListener__uget_list l_this)) <= (ji (l_l_total + 1.0))) [1.0] [0.0]) <> 0.0)] [
-        (jm_add_1__hO (GroupLayerManagerListener__uget_list l_this) (BasicArrayListD__new_0))
+        (jm_add_1__hO__xBasicArrayListD (GroupLayerManagerListener__uget_list l_this) (BasicArrayListD__new_0))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -323,7 +323,7 @@ GroupLayerManagerListener__m_init_1__pI: func [l_this l_p_total /local l_l_total
     return 0.0
     0.0
 ]
-GroupLayerManagerListener__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+GroupLayerManagerListener__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
@@ -333,8 +333,8 @@ GroupLayerManagerListener__m_onEvent_1__pO: func [l_this l_p_eventObject /local 
     return 0.0
     0.0
 ]
-GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO: func [l_this l_p_layerManagerEvent /local l_l_layerManagerEvent l_l_layerInterface l_l_groupInterfaceArray l_l_size l_l_id l_l_groupList l_l_index l_jfirst_N74131] [
-    l_l_layerManagerEvent: 0.0 l_l_layerInterface: 0.0 l_l_groupInterfaceArray: 0.0 l_l_size: 0.0 l_l_id: 0.0 l_l_groupList: 0.0 l_l_index: 0.0 l_jfirst_N74131: 0.0
+GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent: func [l_this l_p_layerManagerEvent /local l_l_layerManagerEvent l_l_layerInterface l_l_groupInterfaceArray l_l_size l_l_id l_l_groupList l_l_index l_jfirst_N75341] [
+    l_l_layerManagerEvent: 0.0 l_l_layerInterface: 0.0 l_l_groupInterfaceArray: 0.0 l_l_size: 0.0 l_l_id: 0.0 l_l_groupList: 0.0 l_l_index: 0.0 l_jfirst_N75341: 0.0
     l_l_layerManagerEvent: l_p_layerManagerEvent
     l_l_layerInterface: (jm_getLayerInterface_0 l_l_layerManagerEvent)
     if (not (jexc == 0.0)) [
@@ -348,12 +348,12 @@ GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO: func [l_this l_p_l
     l_l_id: 0.0
     l_l_groupList: 0.0
     l_l_index: 0.0
-    l_jfirst_N74131: 1.0
+    l_jfirst_N75341: 1.0
     forever [
-        if (not (l_jfirst_N74131 <> 0.0)) [
+        if (not (l_jfirst_N75341 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N74131: 0.0
+        l_jfirst_N75341: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -371,8 +371,8 @@ GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO: func [l_this l_p_l
                 break
             ]
         ]
-        either ((jnot (jm_contains_1__hO l_l_groupList l_l_layerInterface)) <> 0.0) [
-            (jm_add_1__hO l_l_groupList l_l_layerInterface)
+        either ((jnot (jm_contains_1__hO__xAllBinaryLayer l_l_groupList l_l_layerInterface)) <> 0.0) [
+            (jm_add_1__hO__xAllBinaryLayer l_l_groupList l_l_layerInterface)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -385,8 +385,8 @@ GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO: func [l_this l_p_l
     return 0.0
     0.0
 ]
-GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO: func [l_this l_p_layerManagerEvent /local l_l_layerManagerEvent l_l_layerInterface l_l_groupInterfaceArray l_l_size l_l_id l_l_groupList l_l_index l_jfirst_N74796] [
-    l_l_layerManagerEvent: 0.0 l_l_layerInterface: 0.0 l_l_groupInterfaceArray: 0.0 l_l_size: 0.0 l_l_id: 0.0 l_l_groupList: 0.0 l_l_index: 0.0 l_jfirst_N74796: 0.0
+GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent: func [l_this l_p_layerManagerEvent /local l_l_layerManagerEvent l_l_layerInterface l_l_groupInterfaceArray l_l_size l_l_id l_l_groupList l_l_index l_jfirst_N76006] [
+    l_l_layerManagerEvent: 0.0 l_l_layerInterface: 0.0 l_l_groupInterfaceArray: 0.0 l_l_size: 0.0 l_l_id: 0.0 l_l_groupList: 0.0 l_l_index: 0.0 l_jfirst_N76006: 0.0
     l_l_layerManagerEvent: l_p_layerManagerEvent
     l_l_layerInterface: (jm_getLayerInterface_0 l_l_layerManagerEvent)
     if (not (jexc == 0.0)) [
@@ -400,12 +400,12 @@ GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO: func [l_this l_p_l
     l_l_id: 0.0
     l_l_groupList: 0.0
     l_l_index: 0.0
-    l_jfirst_N74796: 1.0
+    l_jfirst_N76006: 1.0
     forever [
-        if (not (l_jfirst_N74796 <> 0.0)) [
+        if (not (l_jfirst_N76006 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N74796: 0.0
+        l_jfirst_N76006: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -417,7 +417,7 @@ GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO: func [l_this l_p_l
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_remove_1__hO l_l_groupList l_l_layerInterface)
+        (jm_remove_1__hO__xAllBinaryLayer l_l_groupList l_l_layerInterface)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -428,8 +428,8 @@ GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO: func [l_this l_p_l
     return 0.0
     0.0
 ]
-GroupLayerManagerListener__m_log_0: func [l_this /local l_l_stringBuffer l_l_GROUP l_l_SPACE l_l_TOTAL_LABEL l_l_size l_l_index l_jfirst_N75334 l_l_groupList] [
-    l_l_stringBuffer: 0.0 l_l_GROUP: 0.0 l_l_SPACE: 0.0 l_l_TOTAL_LABEL: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N75334: 0.0 l_l_groupList: 0.0
+GroupLayerManagerListener__m_log_0: func [l_this /local l_l_stringBuffer l_l_GROUP l_l_SPACE l_l_TOTAL_LABEL l_l_size l_l_index l_jfirst_N76544 l_l_groupList] [
+    l_l_stringBuffer: 0.0 l_l_GROUP: 0.0 l_l_SPACE: 0.0 l_l_TOTAL_LABEL: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N76544: 0.0 l_l_groupList: 0.0
     l_l_stringBuffer: (StringMaker__new_0)
     if (not (jexc == 0.0)) [
         return 0.0
@@ -448,12 +448,12 @@ GroupLayerManagerListener__m_log_0: func [l_this /local l_l_stringBuffer l_l_GRO
         return 0.0
     ]
     l_l_index: (ji (l_l_size - 1.0))
-    l_jfirst_N75334: 1.0
+    l_jfirst_N76544: 1.0
     forever [
-        if (not (l_jfirst_N75334 <> 0.0)) [
+        if (not (l_jfirst_N76544 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N75334: 0.0
+        l_jfirst_N76544: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]

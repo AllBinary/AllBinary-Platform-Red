@@ -61,10 +61,10 @@ SecretComposite__new_3: func [l_p_secretKey l_p_cipher l_p_key /local l_this] [
     return l_this
     0.0
 ]
-SecretComposite__m_encrypt_1__pA: func [l_this l_p_array /local l_l_array] [
+SecretComposite__m_encrypt_1__pA__xbyteA: func [l_this l_p_array /local l_l_array] [
     l_l_array: 0.0
     l_l_array: l_p_array
-    l_l_array: (jm_mutilate_1__hA l_this l_l_array)
+    l_l_array: (jm_mutilate_1__hA__xbyteA l_this l_l_array)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -72,22 +72,22 @@ SecretComposite__m_encrypt_1__pA: func [l_this l_p_array /local l_l_array] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    return (jm_doFinal_1__hA (SecretComposite__uget_cipher l_this) l_l_array)
+    return (jm_doFinal_1__hA__xbyteA (SecretComposite__uget_cipher l_this) l_l_array)
     return 0.0
     0.0
 ]
-SecretComposite__m_decrypt_1__pA: func [l_this l_p_array /local l_l_array] [
+SecretComposite__m_decrypt_1__pA__xbyteA: func [l_this l_p_array /local l_l_array] [
     l_l_array: 0.0
     l_l_array: l_p_array
     (jm_init_2__hUO (SecretComposite__uget_cipher l_this) (Cipher__sget_DECRYPT_MODE) (SecretComposite__uget_secretKey l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    return (jm_mutilate_1__hU l_this (jm_doFinal_1__hA (SecretComposite__uget_cipher l_this) l_l_array))
+    return (jm_mutilate_1__hU l_this (jm_doFinal_1__hA__xbyteA (SecretComposite__uget_cipher l_this) l_l_array))
     return 0.0
     0.0
 ]
-SecretComposite__m_mutilate_1__pA: func [l_this l_p_array /local l_l_array l_l_index l_jfirst_N66844 l_l_value] [
+SecretComposite__m_mutilate_1__pA__xbyteA: func [l_this l_p_array /local l_l_array l_l_index l_jfirst_N66844 l_l_value] [
     l_l_array: 0.0 l_l_index: 0.0 l_jfirst_N66844: 0.0 l_l_value: 0.0
     l_l_array: l_p_array
     l_l_index: 0.0
@@ -105,7 +105,7 @@ SecretComposite__m_mutilate_1__pA: func [l_this l_p_array /local l_l_array l_l_i
             break
         ]
         if ((either (all [((either (l_l_value < 8.0) [1.0] [0.0]) <> 0.0) ((either (l_l_value > 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-            l_l_array: (jm_xorByte_2__hAI (SecretComposite__uget_byteUtil l_this) l_l_array l_l_value)
+            l_l_array: (jm_xorByte_2__hAI__xbyteA_int (SecretComposite__uget_byteUtil l_this) l_l_array l_l_value)
             if (not (jexc == 0.0)) [
                 break
             ]

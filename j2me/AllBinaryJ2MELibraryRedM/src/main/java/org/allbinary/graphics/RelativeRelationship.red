@@ -99,7 +99,7 @@ RelativeRelationship__m_getTypesAllowedList_0: func [l_this] [
     return 0.0
     0.0
 ]
-RelativeRelationship__m_setTypesAllowedList_1__pO: func [l_this l_p_typesAllowedList /local l_l_typesAllowedList] [
+RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList: func [l_this l_p_typesAllowedList /local l_l_typesAllowedList] [
     l_l_typesAllowedList: 0.0
     l_l_typesAllowedList: l_p_typesAllowedList
     (RelativeRelationship__uset_typesAllowedList l_this l_l_typesAllowedList)

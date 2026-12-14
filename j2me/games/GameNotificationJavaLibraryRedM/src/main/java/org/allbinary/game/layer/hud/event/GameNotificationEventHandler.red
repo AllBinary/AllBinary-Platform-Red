@@ -82,7 +82,7 @@ GameNotificationEventHandler__m_removeAllListeners_0: func [l_this /local l_l_ev
         return 0.0
     ]
     if ((either (not (l_l_eventListenerInterface == (NullEventListener__sget_NULL_EVENT_LISTENER))) [1.0] [0.0]) <> 0.0) [
-        (jm_addListenerInterface_1__hO l_this l_l_eventListenerInterface)
+        (jm_addListenerInterface_1__hO__xEventListenerInterface l_this l_l_eventListenerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -96,7 +96,7 @@ GameNotificationEventHandler__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-GameNotificationEventHandler__m_process_2__pOO: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_gameNotificationListenerInterface] [
+GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_gameNotificationListenerInterface] [
     l_l_eventObject: 0.0 l_l_eventListenerInterface: 0.0 l_l_gameNotificationListenerInterface: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_eventListenerInterface: l_p_eventListenerInterface
@@ -104,7 +104,7 @@ GameNotificationEventHandler__m_process_2__pOO: func [l_this l_p_eventObject l_p
         return 0.0
     ]
     l_l_gameNotificationListenerInterface: l_l_eventListenerInterface
-    (jm_onGameNotificationEvent_1__hO l_l_gameNotificationListenerInterface l_l_eventObject)
+    (jm_onGameNotificationEvent_1__hO__xGameNotificationEvent l_l_gameNotificationListenerInterface l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

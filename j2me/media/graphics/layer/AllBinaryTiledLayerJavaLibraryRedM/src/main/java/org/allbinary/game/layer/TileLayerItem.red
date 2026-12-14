@@ -58,7 +58,7 @@ TileLayerItem__new_6: func [l_p_label l_p_tiledLayer l_p_layout l_p_altText l_p_
     return l_this
     0.0
 ]
-TileLayerItem__m_setOwner_1__pO: func [l_this l_p_owner /local l_l_owner] [
+TileLayerItem__m_setOwner_1__pO__xScreen: func [l_this l_p_owner /local l_l_owner] [
     l_l_owner: 0.0
     l_l_owner: l_p_owner
     return 0.0
@@ -98,7 +98,7 @@ TileLayerItem__m_getPrefContentWidth_1__pI: func [l_this l_p_height /local l_l_h
     return 0.0
     0.0
 ]
-TileLayerItem__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
+TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
@@ -107,14 +107,14 @@ TileLayerItem__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (TileLayerItem__uget_tiledLayer l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (TileLayerItem__uget_tiledLayer l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-TileLayerItem__m_paintUnselected_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
+TileLayerItem__m_paintUnselected_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x

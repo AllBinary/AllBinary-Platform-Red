@@ -137,7 +137,7 @@ SpriteIndexedAnimationFactory__m_getInstance_1__pI: func [l_this l_p_instanceId 
     return 0.0
     0.0
 ]
-SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO: func [l_this l_p_animationInterface /local l_l_animationInterface] [
+SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation: func [l_this l_p_animationInterface /local l_l_animationInterface] [
     l_l_animationInterface: 0.0
     l_l_animationInterface: l_p_animationInterface
     return (jm_getInstance_1__hI l_this 0.0)

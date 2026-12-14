@@ -59,45 +59,45 @@ PlayerGameInput__new_3: func [l_p_gameKeyEventList l_p_removalGameKeyEventList l
     return l_this
     0.0
 ]
-PlayerGameInput__m_onPressGameKeyEvent_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
+PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
     l_l_gameKeyEvent: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
-    (jm_add_1__hO l_this l_l_gameKeyEvent)
+    (jm_add_1__hO__xGameKeyEvent l_this l_l_gameKeyEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addForRemoval_1__hO l_this l_l_gameKeyEvent)
+    (jm_addForRemoval_1__hO__xGameKeyEvent l_this l_l_gameKeyEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-PlayerGameInput__m_onDownGameKeyEvent_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
+PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
     l_l_gameKeyEvent: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
-    (jm_add_1__hO l_this l_l_gameKeyEvent)
+    (jm_add_1__hO__xGameKeyEvent l_this l_l_gameKeyEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-PlayerGameInput__m_onDownKeyEvent_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
+PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
     l_l_gameKeyEvent: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
-    (jm_add_1__hO l_this l_l_gameKeyEvent)
+    (jm_add_1__hO__xGameKeyEvent l_this l_l_gameKeyEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addForRemoval_1__hO l_this l_l_gameKeyEvent)
+    (jm_addForRemoval_1__hO__xGameKeyEvent l_this l_l_gameKeyEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-PlayerGameInput__m_onDownKey_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
+PlayerGameInput__m_onDownKey_1__pO__xInteger: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
     l_l_gameKeyEvent: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
     (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jm_toString_0 l_l_gameKeyEvent))) l_this (jgetf_ON_DOWN_GAME_KEY (PlayerGameInput__uget_gameInputStrings l_this)))
@@ -107,23 +107,23 @@ PlayerGameInput__m_onDownKey_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gam
     return 0.0
     0.0
 ]
-PlayerGameInput__m_onUpGameKeyEvent_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
+PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
     l_l_gameKeyEvent: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
-    (jm_addForRemoval_1__hO l_this l_l_gameKeyEvent)
+    (jm_addForRemoval_1__hO__xGameKeyEvent l_this l_l_gameKeyEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-PlayerGameInput__m_onUpKeyEvent_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
+PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
     l_l_gameKeyEvent: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
     return 0.0
     0.0
 ]
-PlayerGameInput__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)

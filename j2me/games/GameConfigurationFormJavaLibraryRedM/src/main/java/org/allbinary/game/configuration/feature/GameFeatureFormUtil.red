@@ -76,8 +76,8 @@ GameFeatureFormUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-GameFeatureFormUtil__m_getChoiceGroup_3__pOSI: func [l_this l_p_hashtable l_p_name l_p_option /local l_l_hashtable l_l_name l_l_option l_l_stringMaker l_l_choiceGroup l_l_list l_l_features l_l_ADD_CHOICE l_l_GET_CHOICE_GROUP l_l_size l_l_index l_jfirst_N80676 l_l_gameFeature] [
-    l_l_hashtable: 0.0 l_l_name: 0.0 l_l_option: 0.0 l_l_stringMaker: 0.0 l_l_choiceGroup: 0.0 l_l_list: 0.0 l_l_features: 0.0 l_l_ADD_CHOICE: 0.0 l_l_GET_CHOICE_GROUP: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N80676: 0.0 l_l_gameFeature: 0.0
+GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int: func [l_this l_p_hashtable l_p_name l_p_option /local l_l_hashtable l_l_name l_l_option l_l_stringMaker l_l_choiceGroup l_l_list l_l_features l_l_ADD_CHOICE l_l_GET_CHOICE_GROUP l_l_size l_l_index l_jfirst_N81198 l_l_gameFeature] [
+    l_l_hashtable: 0.0 l_l_name: 0.0 l_l_option: 0.0 l_l_stringMaker: 0.0 l_l_choiceGroup: 0.0 l_l_list: 0.0 l_l_features: 0.0 l_l_ADD_CHOICE: 0.0 l_l_GET_CHOICE_GROUP: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N81198: 0.0 l_l_gameFeature: 0.0
     l_l_hashtable: l_p_hashtable
     l_l_name: l_p_name
     l_l_option: l_p_option
@@ -89,7 +89,7 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI: func [l_this l_p_hashtable l_p_na
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_list: (jm_get_1__hO l_l_hashtable l_l_name)
+    l_l_list: (jm_get_1__hO__xAny l_l_hashtable l_l_name)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -104,12 +104,12 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI: func [l_this l_p_hashtable l_p_na
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N80676: 1.0
+    l_jfirst_N81198: 1.0
     forever [
-        if (not (l_jfirst_N80676 <> 0.0)) [
+        if (not (l_jfirst_N81198 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N80676: 0.0
+        l_jfirst_N81198: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -129,7 +129,7 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI: func [l_this l_p_hashtable l_p_na
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((jm_isFeature_1__hO l_l_features l_l_gameFeature) <> 0.0) [
+        if ((jm_isFeature_1__hO__xFeature l_l_features l_l_gameFeature) <> 0.0) [
             (jm_setSelectedIndex_2__hIZ l_l_choiceGroup l_l_index 1.0)
             if (not (jexc == 0.0)) [
                 break
@@ -143,8 +143,8 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI: func [l_this l_p_hashtable l_p_na
     return 0.0
     0.0
 ]
-GameFeatureFormUtil__m_addChoiceGroup_3__pOOI: func [l_this l_p_form l_p_hashtable l_p_option /local l_l_form l_l_hashtable l_l_option l_l_stringMaker l_l_ADDING_CHOICE_GROUP l_l_ADD_CHOICE_GROUP l_l_size l_l_objectArray l_l_name l_l_index l_jfirst_N81493] [
-    l_l_form: 0.0 l_l_hashtable: 0.0 l_l_option: 0.0 l_l_stringMaker: 0.0 l_l_ADDING_CHOICE_GROUP: 0.0 l_l_ADD_CHOICE_GROUP: 0.0 l_l_size: 0.0 l_l_objectArray: 0.0 l_l_name: 0.0 l_l_index: 0.0 l_jfirst_N81493: 0.0
+GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int: func [l_this l_p_form l_p_hashtable l_p_option /local l_l_form l_l_hashtable l_l_option l_l_stringMaker l_l_ADDING_CHOICE_GROUP l_l_ADD_CHOICE_GROUP l_l_size l_l_objectArray l_l_name l_l_index l_jfirst_N82015] [
+    l_l_form: 0.0 l_l_hashtable: 0.0 l_l_option: 0.0 l_l_stringMaker: 0.0 l_l_ADDING_CHOICE_GROUP: 0.0 l_l_ADD_CHOICE_GROUP: 0.0 l_l_size: 0.0 l_l_objectArray: 0.0 l_l_name: 0.0 l_l_index: 0.0 l_jfirst_N82015: 0.0
     l_l_form: l_p_form
     l_l_hashtable: l_p_hashtable
     l_l_option: l_p_option
@@ -158,18 +158,18 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI: func [l_this l_p_form l_p_hashtab
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_objectArray: (jm_getKeysAsArray_1__hO (HashtableUtil__s_getInstance_0) l_l_hashtable)
+    l_l_objectArray: (jm_getKeysAsArray_1__hO__xABHashtable (HashtableUtil__s_getInstance_0) l_l_hashtable)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_name: 0.0
     l_l_index: 0.0
-    l_jfirst_N81493: 1.0
+    l_jfirst_N82015: 1.0
     forever [
-        if (not (l_jfirst_N81493 <> 0.0)) [
+        if (not (l_jfirst_N82015 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N81493: 0.0
+        l_jfirst_N82015: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -185,7 +185,7 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI: func [l_this l_p_form l_p_hashtab
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_appendItem_2__hOO (GameFeatureFormUtil__uget_meUtil l_this) l_l_form (jm_getChoiceGroup_3__hOSI l_this l_l_hashtable l_l_name l_l_option))
+        (jm_appendItem_2__hOO (GameFeatureFormUtil__uget_meUtil l_this) l_l_form (jm_getChoiceGroup_3__hOSI__xABHashtable_String_int l_this l_l_hashtable l_l_name l_l_option))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -196,20 +196,20 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI: func [l_this l_p_form l_p_hashtab
     return 0.0
     0.0
 ]
-GameFeatureFormUtil__m_setDefault_1__pO: func [l_this l_p_form /local l_l_form l_l_size l_l_index l_jfirst_N81983 l_l_item] [
-    l_l_form: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N81983: 0.0 l_l_item: 0.0
+GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm: func [l_this l_p_form /local l_l_form l_l_size l_l_index l_jfirst_N82505 l_l_item] [
+    l_l_form: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N82505: 0.0 l_l_item: 0.0
     l_l_form: l_p_form
     l_l_size: (jm_size_0 l_l_form)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N81983: 1.0
+    l_jfirst_N82505: 1.0
     forever [
-        if (not (l_jfirst_N81983 <> 0.0)) [
+        if (not (l_jfirst_N82505 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N81983: 0.0
+        l_jfirst_N82505: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -218,13 +218,13 @@ GameFeatureFormUtil__m_setDefault_1__pO: func [l_this l_p_form /local l_l_form l
             break
         ]
         either ((jisa (jclass l_l_item) jcid_GameConfigurationGauge) <> 0.0) [
-            (jm_setDefault_1__hO (GameConfigurationUtil__s_getInstance_0) l_l_item)
+            (jm_setDefault_1__hO__xGameConfigurationGauge (GameConfigurationUtil__s_getInstance_0) l_l_item)
             if (not (jexc == 0.0)) [
                 break
             ]
         ] [
             if ((jisa (jclass l_l_item) jcid_ChoiceGroup) <> 0.0) [
-                (jm_setDefault_1__hO (GameFeatureUtil__s_getInstance_0) l_l_item)
+                (jm_setDefault_1__hO__xChoiceGroup (GameFeatureUtil__s_getInstance_0) l_l_item)
                 if (not (jexc == 0.0)) [
                     break
                 ]

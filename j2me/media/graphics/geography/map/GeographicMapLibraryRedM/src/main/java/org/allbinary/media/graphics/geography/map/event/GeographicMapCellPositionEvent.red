@@ -58,17 +58,17 @@ GeographicMapCellPositionEvent__new_2: func [l_p_anyType l_p_geographicMapCellPo
     return l_this
     0.0
 ]
-GeographicMapCellPositionEvent__m_init_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+GeographicMapCellPositionEvent__m_init_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
-    (jm_setSource_1__hO l_this l_l_anyType)
+    (jm_setSource_1__hO__xAny l_this l_l_anyType)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
+GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO__xGeographicMapCellPosition: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
     l_l_geographicMapCellPosition: 0.0
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
     (GeographicMapCellPositionEvent__uset_geographicMapCellPosition l_this l_l_geographicMapCellPosition)

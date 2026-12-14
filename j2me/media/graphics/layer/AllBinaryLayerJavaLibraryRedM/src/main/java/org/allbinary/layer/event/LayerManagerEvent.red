@@ -63,7 +63,7 @@ LayerManagerEvent__m_getLayerInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-LayerManagerEvent__m_setLayerInterface_1__pO: func [l_this l_p_layerInterface /local l_l_layerInterface] [
+LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer: func [l_this l_p_layerInterface /local l_l_layerInterface] [
     l_l_layerInterface: 0.0
     l_l_layerInterface: l_p_layerInterface
     (LayerManagerEvent__uset_layerInterface l_this l_l_layerInterface)

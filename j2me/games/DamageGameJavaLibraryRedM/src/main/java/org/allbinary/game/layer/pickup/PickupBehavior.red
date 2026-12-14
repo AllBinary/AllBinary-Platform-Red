@@ -84,7 +84,7 @@ PickupBehavior__new_2: func [l_p_ownerLayerInterface l_p_countedIndex /local l_t
     return l_this
     0.0
 ]
-PickupBehavior__m_doPickup_1__pO: func [l_this l_p_pickupProcessorInterface /local l_l_pickupProcessorInterface l_l_healthInterfaceCompositeInterface l_l_e l_l_commonStrings] [
+PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface: func [l_this l_p_pickupProcessorInterface /local l_l_pickupProcessorInterface l_l_healthInterfaceCompositeInterface l_l_e l_l_commonStrings] [
     l_l_pickupProcessorInterface: 0.0 l_l_healthInterfaceCompositeInterface: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_pickupProcessorInterface: l_p_pickupProcessorInterface
     forever [
@@ -115,7 +115,7 @@ PickupBehavior__m_doPickup_1__pO: func [l_this l_p_pickupProcessorInterface /loc
     return 0.0
     0.0
 ]
-PickupBehavior__m_doPickupLayer_1__pO: func [l_this l_p_pickupLayerInterface /local l_l_pickupLayerInterface l_l_pickedUpLayerInterfaceFactoryInterface l_l_pickedUpLayerType l_l_pickedUpLayerTypeFactory l_l_collidableDestroyableDamageableLayer l_l_pickupProcessorInterface l_l_e l_l_commonStrings] [
+PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface: func [l_this l_p_pickupLayerInterface /local l_l_pickupLayerInterface l_l_pickedUpLayerInterfaceFactoryInterface l_l_pickedUpLayerType l_l_pickedUpLayerTypeFactory l_l_collidableDestroyableDamageableLayer l_l_pickupProcessorInterface l_l_e l_l_commonStrings] [
     l_l_pickupLayerInterface: 0.0 l_l_pickedUpLayerInterfaceFactoryInterface: 0.0 l_l_pickedUpLayerType: 0.0 l_l_pickedUpLayerTypeFactory: 0.0 l_l_collidableDestroyableDamageableLayer: 0.0 l_l_pickupProcessorInterface: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_pickupLayerInterface: l_p_pickupLayerInterface
     forever [
@@ -132,14 +132,14 @@ PickupBehavior__m_doPickupLayer_1__pO: func [l_this l_p_pickupLayerInterface /lo
             break
         ]
         either ((either (any [((either (any [((either (any [((either (l_l_pickedUpLayerType == (jgetf_BEAM l_l_pickedUpLayerTypeFactory)) [1.0] [0.0]) <> 0.0) ((either (l_l_pickedUpLayerType == (jgetf_MINE l_l_pickedUpLayerTypeFactory)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_pickedUpLayerType == (jgetf_PROJECTILE l_l_pickedUpLayerTypeFactory)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_pickedUpLayerType == (jgetf_ENHANCEMENT l_l_pickedUpLayerTypeFactory)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-            (jm_add_1__hO l_this l_l_pickedUpLayerInterfaceFactoryInterface)
+            (jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface l_this l_l_pickedUpLayerInterfaceFactoryInterface)
             if (not (jexc == 0.0)) [
                 break
             ]
         ] [
             either ((either ((jm_getPickedUpLayerType_0 l_l_pickedUpLayerInterfaceFactoryInterface) == (jgetf_PART l_l_pickedUpLayerTypeFactory)) [1.0] [0.0]) <> 0.0) [
                 l_l_collidableDestroyableDamageableLayer: (PickupBehavior__uget_ownerLayerInterface l_this)
-                (jm_addPart_1__hO l_l_collidableDestroyableDamageableLayer l_l_pickedUpLayerInterfaceFactoryInterface)
+                (jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface l_l_collidableDestroyableDamageableLayer l_l_pickedUpLayerInterfaceFactoryInterface)
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -147,7 +147,7 @@ PickupBehavior__m_doPickupLayer_1__pO: func [l_this l_p_pickupLayerInterface /lo
                 either ((either (l_l_pickedUpLayerType == (jgetf_NONE l_l_pickedUpLayerTypeFactory)) [1.0] [0.0]) <> 0.0) [
                 ] [
                     l_l_pickupProcessorInterface: l_l_pickedUpLayerInterfaceFactoryInterface
-                    (jm_doPickup_1__hO l_this l_l_pickupProcessorInterface)
+                    (jm_doPickup_1__hO__xPickupProcessorInterface l_this l_l_pickupProcessorInterface)
                     if (not (jexc == 0.0)) [
                         break
                     ]
@@ -178,21 +178,21 @@ PickupBehavior__m_doPickupLayer_1__pO: func [l_this l_p_pickupLayerInterface /lo
     return 0.0
     0.0
 ]
-PickupBehavior__m_add_1__pO: func [l_this l_p_countedPickedUpLayerInterfaceFactoryInterface /local l_l_countedPickedUpLayerInterfaceFactoryInterface l_l_partIndex] [
+PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface: func [l_this l_p_countedPickedUpLayerInterfaceFactoryInterface /local l_l_countedPickedUpLayerInterfaceFactoryInterface l_l_partIndex] [
     l_l_countedPickedUpLayerInterfaceFactoryInterface: 0.0 l_l_partIndex: 0.0
     l_l_countedPickedUpLayerInterfaceFactoryInterface: l_p_countedPickedUpLayerInterfaceFactoryInterface
     l_l_partIndex: (ji ((jm_getId_0 l_l_countedPickedUpLayerInterfaceFactoryInterface) + (PickupBehavior__uget_countedIndex l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addAt_2__hOI l_this l_l_countedPickedUpLayerInterfaceFactoryInterface l_l_partIndex)
+    (jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int l_this l_l_countedPickedUpLayerInterfaceFactoryInterface l_l_partIndex)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-PickupBehavior__m_addAt_2__pOI: func [l_this l_p_countedPickedUpLayerInterfaceFactoryInterface l_p_partIndex /local l_l_countedPickedUpLayerInterfaceFactoryInterface l_l_partIndex l_l_collidableDestroyableDamageableLayer l_l_countedLayerInterfaceFactory] [
+PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int: func [l_this l_p_countedPickedUpLayerInterfaceFactoryInterface l_p_partIndex /local l_l_countedPickedUpLayerInterfaceFactoryInterface l_l_partIndex l_l_collidableDestroyableDamageableLayer l_l_countedLayerInterfaceFactory] [
     l_l_countedPickedUpLayerInterfaceFactoryInterface: 0.0 l_l_partIndex: 0.0 l_l_collidableDestroyableDamageableLayer: 0.0 l_l_countedLayerInterfaceFactory: 0.0
     l_l_countedPickedUpLayerInterfaceFactoryInterface: l_p_countedPickedUpLayerInterfaceFactoryInterface
     l_l_partIndex: l_p_partIndex
@@ -208,8 +208,8 @@ PickupBehavior__m_addAt_2__pOI: func [l_this l_p_countedPickedUpLayerInterfaceFa
     return 0.0
     0.0
 ]
-PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA: func [l_this l_p_pickedUpLayerTypeArray /local l_l_pickedUpLayerTypeArray l_l_collidableDestroyableDamageableLayer l_l_partInterfaceArray l_l_size l_l_nextCountedLayerInterfaceFactory l_l_countedPickedUpLayerInterfaceFactory l_l_index l_jfirst_N74677 l_l_index2 l_jfirst_N74775] [
-    l_l_pickedUpLayerTypeArray: 0.0 l_l_collidableDestroyableDamageableLayer: 0.0 l_l_partInterfaceArray: 0.0 l_l_size: 0.0 l_l_nextCountedLayerInterfaceFactory: 0.0 l_l_countedPickedUpLayerInterfaceFactory: 0.0 l_l_index: 0.0 l_jfirst_N74677: 0.0 l_l_index2: 0.0 l_jfirst_N74775: 0.0
+PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA: func [l_this l_p_pickedUpLayerTypeArray /local l_l_pickedUpLayerTypeArray l_l_collidableDestroyableDamageableLayer l_l_partInterfaceArray l_l_size l_l_nextCountedLayerInterfaceFactory l_l_countedPickedUpLayerInterfaceFactory l_l_index l_jfirst_N74692 l_l_index2 l_jfirst_N74790] [
+    l_l_pickedUpLayerTypeArray: 0.0 l_l_collidableDestroyableDamageableLayer: 0.0 l_l_partInterfaceArray: 0.0 l_l_size: 0.0 l_l_nextCountedLayerInterfaceFactory: 0.0 l_l_countedPickedUpLayerInterfaceFactory: 0.0 l_l_index: 0.0 l_jfirst_N74692: 0.0 l_l_index2: 0.0 l_jfirst_N74790: 0.0
     l_l_pickedUpLayerTypeArray: l_p_pickedUpLayerTypeArray
     l_l_collidableDestroyableDamageableLayer: (PickupBehavior__uget_ownerLayerInterface l_this)
     l_l_partInterfaceArray: (jm_getPartInterfaceArray_0 l_l_collidableDestroyableDamageableLayer)
@@ -220,12 +220,12 @@ PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA: func [l_t
     l_l_nextCountedLayerInterfaceFactory: 0.0
     l_l_countedPickedUpLayerInterfaceFactory: 0.0
     l_l_index: (PickupBehavior__uget_countedIndex l_this)
-    l_jfirst_N74677: 1.0
+    l_jfirst_N74692: 1.0
     forever [
-        if (not (l_jfirst_N74677 <> 0.0)) [
+        if (not (l_jfirst_N74692 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N74677: 0.0
+        l_jfirst_N74692: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -238,9 +238,9 @@ PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA: func [l_t
             break
         ]
         l_l_index2: (jr_alen l_l_pickedUpLayerTypeArray)
-        l_jfirst_N74775: 1.0
+        l_jfirst_N74790: 1.0
         forever [
-            l_jfirst_N74775: 0.0
+            l_jfirst_N74790: 0.0
             if (not ((either ((l_l_index2: (ji (l_l_index2 - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -261,8 +261,8 @@ PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA: func [l_t
     return 0.0
     0.0
 ]
-PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI: func [l_this l_p_slotIndex /local l_l_slotIndex l_l_currentSlot l_l_collidableDestroyableDamageableLayer l_l_partInterfaceArray l_l_size l_l_nextCountedLayerInterfaceFactory l_l_index l_jfirst_N75310] [
-    l_l_slotIndex: 0.0 l_l_currentSlot: 0.0 l_l_collidableDestroyableDamageableLayer: 0.0 l_l_partInterfaceArray: 0.0 l_l_size: 0.0 l_l_nextCountedLayerInterfaceFactory: 0.0 l_l_index: 0.0 l_jfirst_N75310: 0.0
+PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI: func [l_this l_p_slotIndex /local l_l_slotIndex l_l_currentSlot l_l_collidableDestroyableDamageableLayer l_l_partInterfaceArray l_l_size l_l_nextCountedLayerInterfaceFactory l_l_index l_jfirst_N75325] [
+    l_l_slotIndex: 0.0 l_l_currentSlot: 0.0 l_l_collidableDestroyableDamageableLayer: 0.0 l_l_partInterfaceArray: 0.0 l_l_size: 0.0 l_l_nextCountedLayerInterfaceFactory: 0.0 l_l_index: 0.0 l_jfirst_N75325: 0.0
     l_l_slotIndex: l_p_slotIndex
     l_l_currentSlot: 0.0
     l_l_collidableDestroyableDamageableLayer: (PickupBehavior__uget_ownerLayerInterface l_this)
@@ -273,12 +273,12 @@ PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI: func [l_this l_p
     l_l_size: (jr_alen l_l_partInterfaceArray)
     l_l_nextCountedLayerInterfaceFactory: 0.0
     l_l_index: (PickupBehavior__uget_countedIndex l_this)
-    l_jfirst_N75310: 1.0
+    l_jfirst_N75325: 1.0
     forever [
-        if (not (l_jfirst_N75310 <> 0.0)) [
+        if (not (l_jfirst_N75325 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N75310: 0.0
+        l_jfirst_N75325: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]

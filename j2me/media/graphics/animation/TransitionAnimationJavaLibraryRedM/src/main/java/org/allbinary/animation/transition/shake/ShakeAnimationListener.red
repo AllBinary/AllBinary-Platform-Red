@@ -60,7 +60,7 @@ ShakeAnimationListener__m_onLargeShakeEvent_0: func [l_this] [
     return 0.0
     0.0
 ]
-ShakeAnimationListener__m_onShakeEvent_1__pO: func [l_this l_p_shakeEvent /local l_l_shakeEvent] [
+ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent: func [l_this l_p_shakeEvent /local l_l_shakeEvent] [
     l_l_shakeEvent: 0.0
     l_l_shakeEvent: l_p_shakeEvent
     return 0.0

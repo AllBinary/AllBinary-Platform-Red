@@ -71,7 +71,7 @@ BasicTerrainInfo__m_getAngle_0: func [l_this] [
     return 0.0
     0.0
 ]
-BasicTerrainInfo__m_setAngle_1__pO: func [l_this l_p_angle /local l_l_angle] [
+BasicTerrainInfo__m_setAngle_1__pO__xAngle: func [l_this l_p_angle /local l_l_angle] [
     l_l_angle: 0.0
     l_l_angle: l_p_angle
     (BasicTerrainInfo__uset_angle l_this l_l_angle)

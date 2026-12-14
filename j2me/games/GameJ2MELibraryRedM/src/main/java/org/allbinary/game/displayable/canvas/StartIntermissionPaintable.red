@@ -87,7 +87,7 @@ StartIntermissionPaintable__init_4: func [l_this l_p_gameCanvas l_p_stringArray 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hO l_this l_l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor l_this l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -114,7 +114,7 @@ StartIntermissionPaintable__new_4: func [l_p_gameCanvas l_p_stringArray l_p_basi
     return l_this
     0.0
 ]
-StartIntermissionPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -132,10 +132,10 @@ StartIntermissionPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics
     return 0.0
     0.0
 ]
-StartIntermissionPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_existingFont l_l_displayInfo l_l_beginWidth l_l_index l_jfirst_N83722] [
-    l_l_graphics: 0.0 l_l_existingFont: 0.0 l_l_displayInfo: 0.0 l_l_beginWidth: 0.0 l_l_index: 0.0 l_jfirst_N83722: 0.0
+StartIntermissionPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_existingFont l_l_displayInfo l_l_beginWidth l_l_index l_jfirst_N83800] [
+    l_l_graphics: 0.0 l_l_existingFont: 0.0 l_l_displayInfo: 0.0 l_l_beginWidth: 0.0 l_l_index: 0.0 l_jfirst_N83800: 0.0
     l_l_graphics: l_p_graphics
-    (jm_process_1__hO (StartIntermissionPaintable__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (StartIntermissionPaintable__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -157,12 +157,12 @@ StartIntermissionPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_
     ]
     l_l_beginWidth: 0.0
     l_l_index: (ji ((jr_alen (StartIntermissionPaintable__uget_lineYOffsetArray l_this)) - 1.0))
-    l_jfirst_N83722: 1.0
+    l_jfirst_N83800: 1.0
     forever [
-        if (not (l_jfirst_N83722 <> 0.0)) [
+        if (not (l_jfirst_N83800 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N83722: 0.0
+        l_jfirst_N83800: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -185,15 +185,15 @@ StartIntermissionPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_
         return 0.0
     ]
     (StartIntermissionPaintable__uset_hasChanged l_this 0.0)
-    (jm_setFont_2__hOO (StartIntermissionPaintable__uget_fontDebugFactory l_this) l_l_existingFont l_l_graphics)
+    (jm_setFont_2__hOO__xFont_Graphics (StartIntermissionPaintable__uget_fontDebugFactory l_this) l_l_existingFont l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-StartIntermissionPaintable__m_update_0: func [l_this /local l_l_level l_l_index l_jfirst_N84468] [
-    l_l_level: 0.0 l_l_index: 0.0 l_jfirst_N84468: 0.0
+StartIntermissionPaintable__m_update_0: func [l_this /local l_l_level l_l_index l_jfirst_N84546] [
+    l_l_level: 0.0 l_l_index: 0.0 l_jfirst_N84546: 0.0
     l_l_level: (jm_getCurrentLevel_0 (jm_getGameInfo_0 (jm_getLayerManager_0 (StartIntermissionPaintable__uget_gameCanvas l_this))))
     if (not (jexc == 0.0)) [
         return 0.0
@@ -203,12 +203,12 @@ StartIntermissionPaintable__m_update_0: func [l_this /local l_l_level l_l_index 
         return 0.0
     ]
     l_l_index: (ji ((jr_alen (StartIntermissionPaintable__uget_stringArray l_this)) - 1.0))
-    l_jfirst_N84468: 1.0
+    l_jfirst_N84546: 1.0
     forever [
-        if (not (l_jfirst_N84468 <> 0.0)) [
+        if (not (l_jfirst_N84546 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N84468: 0.0
+        l_jfirst_N84546: 0.0
         if (not ((either (l_l_index >= 1.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -223,7 +223,7 @@ StartIntermissionPaintable__m_update_0: func [l_this /local l_l_level l_l_index 
     return 0.0
     0.0
 ]
-StartIntermissionPaintable__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
     (StartIntermissionPaintable__uset_basicColor l_this l_l_basicColor)

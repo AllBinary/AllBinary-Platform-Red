@@ -83,7 +83,7 @@ TimeStampUtil__m_getAsString_0: func [l_this /local l_l_calendar l_l_date] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    return (jm_format_1__hO (TimeStampUtil__uget_simpleDataFormat l_this) l_l_date)
+    return (jm_format_1__hO__xDate (TimeStampUtil__uget_simpleDataFormat l_this) l_l_date)
     return 0.0
     0.0
 ]

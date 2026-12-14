@@ -111,7 +111,7 @@ BufferedGameCanvasPaintHelper__m_process_0: func [l_this /local l_l_myCanvas] [
     return 0.0
     0.0
 ]
-BufferedGameCanvasPaintHelper__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+BufferedGameCanvasPaintHelper__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     (BufferedGameCanvasPaintHelper__uset_previousImage l_this (jr_aget (BufferedGameCanvasPaintHelper__uget_offScreenImage l_this) (jm_getIndex_0 (BufferedGameCanvasPaintHelper__uget_drawCircularIndexUtil l_this))))

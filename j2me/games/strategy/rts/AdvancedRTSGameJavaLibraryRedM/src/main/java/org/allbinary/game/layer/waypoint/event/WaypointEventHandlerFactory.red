@@ -73,16 +73,16 @@ WaypointEventHandlerFactory__s_getInstance_1__pO: func [l_p_groupInterface /loca
     return 0.0
     0.0
 ]
-WaypointEventHandlerFactory__s_removeAll_0: func [/local l_l_index l_jfirst_N67895] [
-    l_l_index: 0.0 l_jfirst_N67895: 0.0
+WaypointEventHandlerFactory__s_removeAll_0: func [/local l_l_index l_jfirst_N69105] [
+    l_l_index: 0.0 l_jfirst_N69105: 0.0
     (WaypointEventHandlerFactory__clinit)
     l_l_index: (ji ((jr_alen (WaypointEventHandlerFactory__sget_eventHandlerArray)) - 1.0))
-    l_jfirst_N67895: 1.0
+    l_jfirst_N69105: 1.0
     forever [
-        if (not (l_jfirst_N67895 <> 0.0)) [
+        if (not (l_jfirst_N69105 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N67895: 0.0
+        l_jfirst_N69105: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]

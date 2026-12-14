@@ -49,14 +49,14 @@ SingleLayerLayerProcessor__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-SingleLayerLayerProcessor__m_process_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_layerManager] [
+SingleLayerLayerProcessor__m_process_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_layerManager] [
     l_l_allBinaryLayerManager: 0.0 l_l_layerManager: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     l_l_layerManager: (jm_getLayerManager_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_processAt_3__hOOI l_this l_l_allBinaryLayerManager (jm_getLayerAt_1__hI l_l_layerManager 0.0) 0.0)
+    (jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int l_this l_l_allBinaryLayerManager (jm_getLayerAt_1__hI l_l_layerManager 0.0) 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

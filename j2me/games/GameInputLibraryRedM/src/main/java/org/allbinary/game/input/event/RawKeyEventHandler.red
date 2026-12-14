@@ -111,7 +111,7 @@ RawKeyEventHandler__m_removeAllListeners_0: func [l_this] [
     return 0.0
     0.0
 ]
-RawKeyEventHandler__m_addListeners_1__pO: func [l_this l_p_vector /local l_l_vector l_l_eventListenerInterface l_l_size l_l_index l_jfirst_N68223] [
+RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList: func [l_this l_p_vector /local l_l_vector l_l_eventListenerInterface l_l_size l_l_index l_jfirst_N68223] [
     l_l_vector: 0.0 l_l_eventListenerInterface: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N68223: 0.0
     l_l_vector: l_p_vector
     l_l_eventListenerInterface: 0.0
@@ -133,7 +133,7 @@ RawKeyEventHandler__m_addListeners_1__pO: func [l_this l_p_vector /local l_l_vec
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_addListener_1__hO l_this l_l_eventListenerInterface)
+        (jm_addListener_1__hO__xRawKeyEventListener l_this l_l_eventListenerInterface)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -144,11 +144,11 @@ RawKeyEventHandler__m_addListeners_1__pO: func [l_this l_p_vector /local l_l_vec
     return 0.0
     0.0
 ]
-RawKeyEventHandler__m_addListenerSingleThreaded_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
+RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
     l_l_eventListenerInterface: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    if ((jnot (jm_contains_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)) <> 0.0) [
-        (jm_add_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)
+    if ((jnot (jm_contains_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)) <> 0.0) [
+        (jm_add_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -156,11 +156,11 @@ RawKeyEventHandler__m_addListenerSingleThreaded_1__pO: func [l_this l_p_eventLis
     return 0.0
     0.0
 ]
-RawKeyEventHandler__m_addListener_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
+RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
     l_l_eventListenerInterface: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    if ((jnot (jm_contains_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)) <> 0.0) [
-        (jm_add_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)
+    if ((jnot (jm_contains_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)) <> 0.0) [
+        (jm_add_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -168,20 +168,20 @@ RawKeyEventHandler__m_addListener_1__pO: func [l_this l_p_eventListenerInterface
     return 0.0
     0.0
 ]
-RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
+RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
     l_l_eventListenerInterface: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    (jm_remove_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)
+    (jm_remove_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-RawKeyEventHandler__m_removeListener_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
+RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
     l_l_eventListenerInterface: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    (jm_remove_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)
+    (jm_remove_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -201,7 +201,7 @@ RawKeyEventHandler__m_fireEvent_3__pIIZ: func [l_this l_p_keyCode l_p_deviceId l
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_process_4__hIIZO l_this l_l_keyCode l_l_deviceId l_l_repeated l_l_eventListenerInterface)
+            (jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener l_this l_l_keyCode l_l_deviceId l_l_repeated l_l_eventListenerInterface)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -230,7 +230,7 @@ RawKeyEventHandler__m_fireEvent_3__pIIZ: func [l_this l_p_keyCode l_p_deviceId l
     return 0.0
     0.0
 ]
-RawKeyEventHandler__m_process_4__pIIZO: func [l_this l_p_keyCode l_p_deviceId l_p_repeated l_p_eventListenerInterface /local l_l_keyCode l_l_deviceId l_l_repeated l_l_eventListenerInterface] [
+RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener: func [l_this l_p_keyCode l_p_deviceId l_p_repeated l_p_eventListenerInterface /local l_l_keyCode l_l_deviceId l_l_repeated l_l_eventListenerInterface] [
     l_l_keyCode: 0.0 l_l_deviceId: 0.0 l_l_repeated: 0.0 l_l_eventListenerInterface: 0.0
     l_l_keyCode: l_p_keyCode
     l_l_deviceId: l_p_deviceId

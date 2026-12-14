@@ -84,7 +84,7 @@ LayerUtil__s_toString_4__pOIII: func [l_p_hashtable l_p_x l_p_y l_p_z /local l_l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_hashtable))
+    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO__xABHashtable (StringUtil__s_getInstance_0) l_l_hashtable))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

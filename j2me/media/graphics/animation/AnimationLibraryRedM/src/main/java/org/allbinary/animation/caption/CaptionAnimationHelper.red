@@ -91,11 +91,11 @@ CaptionAnimationHelper__m_tick_0: func [l_this] [
     return 0.0
     0.0
 ]
-CaptionAnimationHelper__m_update_2__pSO: func [l_this l_p_message l_p_basicColor /local l_l_message l_l_basicColor] [
+CaptionAnimationHelper__m_update_2__pSO__xString_BasicColor: func [l_this l_p_message l_p_basicColor /local l_l_message l_l_basicColor] [
     l_l_message: 0.0 l_l_basicColor: 0.0
     l_l_message: l_p_message
     l_l_basicColor: l_p_basicColor
-    (jm_setBasicColorP_1__hO (CaptionAnimationHelper__uget_textAnimation l_this) l_l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor (CaptionAnimationHelper__uget_textAnimation l_this) l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -111,12 +111,12 @@ CaptionAnimationHelper__m_update_2__pSO: func [l_this l_p_message l_p_basicColor
     return 0.0
     0.0
 ]
-CaptionAnimationHelper__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
+CaptionAnimationHelper__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
     l_l_y: l_p_y
-    (jm_paintXY_3__hOII (CaptionAnimationHelper__uget_animation l_this) l_l_graphics l_l_x l_l_y)
+    (jm_paintXY_3__hOII__xGraphics_int_int (CaptionAnimationHelper__uget_animation l_this) l_l_graphics l_l_x l_l_y)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -66,12 +66,12 @@ GeographicMapCellPositionTracking__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO: func [l_this l_p_geographicMap /local l_l_geographicMap l_l_geographicMapCellPosition] [
+GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO__xBasicGeographicMap: func [l_this l_p_geographicMap /local l_l_geographicMap l_l_geographicMapCellPosition] [
     l_l_geographicMap: 0.0 l_l_geographicMapCellPosition: 0.0
     l_l_geographicMap: l_p_geographicMap
     l_l_geographicMapCellPosition: (GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition l_this)
     if ((either (not (l_l_geographicMapCellPosition == (GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition l_this))) [1.0] [0.0]) <> 0.0) [
-        (GeographicMapCellPositionTracking__uset_currentCellType l_this (jm_getCellTypeAt_1__hO l_l_geographicMap l_l_geographicMapCellPosition))
+        (GeographicMapCellPositionTracking__uset_currentCellType l_this (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition l_l_geographicMap l_l_geographicMapCellPosition))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -80,7 +80,7 @@ GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO: func [l_this 
     return 0.0
     0.0
 ]
-GeographicMapCellPositionTracking__m_updateStart_2__pOO: func [l_this l_p_gameCanvasInterface l_p_layer /local l_l_gameCanvasInterface l_l_layer l_l_geographicMapCompositeInterface l_l_geographicMapInterface] [
+GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInterface_AllBinaryLayer: func [l_this l_p_gameCanvasInterface l_p_layer /local l_l_gameCanvasInterface l_l_layer l_l_geographicMapCompositeInterface l_l_geographicMapInterface] [
     l_l_gameCanvasInterface: 0.0 l_l_layer: 0.0 l_l_geographicMapCompositeInterface: 0.0 l_l_geographicMapInterface: 0.0
     l_l_gameCanvasInterface: l_p_gameCanvasInterface
     l_l_layer: l_p_layer

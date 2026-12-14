@@ -67,7 +67,7 @@ AllBinaryRenderer__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-AllBinaryRenderer__m_setRunnable_1__pO: func [l_this l_p_runnable /local l_l_runnable] [
+AllBinaryRenderer__m_setRunnable_1__pO__xRunnable: func [l_this l_p_runnable /local l_l_runnable] [
     l_l_runnable: 0.0
     l_l_runnable: l_p_runnable
     return 0.0

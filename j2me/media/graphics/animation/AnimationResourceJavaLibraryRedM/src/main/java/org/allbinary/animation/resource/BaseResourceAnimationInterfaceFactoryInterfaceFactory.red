@@ -90,24 +90,24 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI: func [l_thi
     return 0.0
     0.0
 ]
-BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI: func [l_this l_p_imageCache l_p_level /local l_l_imageCache l_l_level] [
+BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int: func [l_this l_p_imageCache l_p_level /local l_l_imageCache l_l_level] [
     l_l_imageCache: 0.0 l_l_level: 0.0
     l_l_imageCache: l_p_imageCache
     l_l_level: l_p_level
     return 0.0
     0.0
 ]
-BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO: func [l_this l_p_resource l_p_animationInterfaceFactoryInterface /local l_l_resource l_l_animationInterfaceFactoryInterface] [
+BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface: func [l_this l_p_resource l_p_animationInterfaceFactoryInterface /local l_l_resource l_l_animationInterfaceFactoryInterface] [
     l_l_resource: 0.0 l_l_animationInterfaceFactoryInterface: 0.0
     l_l_resource: l_p_resource
     l_l_animationInterfaceFactoryInterface: l_p_animationInterfaceFactoryInterface
-    if ((jm_containsKey_1__hO (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable l_this) l_l_resource) <> 0.0) [
+    if ((jm_containsKey_1__hO__xAny (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable l_this) l_l_resource) <> 0.0) [
         (jthrow (Exception__new_1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_6b489aa3cb1cbc56"))) l_l_resource))))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ]
-    (jm_put_2__hSO (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable l_this) l_l_resource l_l_animationInterfaceFactoryInterface)
+    (jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable l_this) l_l_resource l_l_animationInterfaceFactoryInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -142,11 +142,11 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS: fun
     return 0.0
     0.0
 ]
-BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO: func [l_this l_p_resource l_p_rectangle /local l_l_resource l_l_rectangle] [
+BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle: func [l_this l_p_resource l_p_rectangle /local l_l_resource l_l_rectangle] [
     l_l_resource: 0.0 l_l_rectangle: 0.0
     l_l_resource: l_p_resource
     l_l_rectangle: l_p_rectangle
-    (jm_put_2__hSO (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable l_this) l_l_resource l_l_rectangle)
+    (jm_put_2__hSO__xString_Rectangle (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable l_this) l_l_resource l_l_rectangle)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -169,11 +169,11 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfArra
     return 0.0
     0.0
 ]
-BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA: func [l_this l_p_resource l_p_rectangleArrayOfArrays /local l_l_resource l_l_rectangleArrayOfArrays] [
+BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA: func [l_this l_p_resource l_p_rectangleArrayOfArrays /local l_l_resource l_l_rectangleArrayOfArrays] [
     l_l_resource: 0.0 l_l_rectangleArrayOfArrays: 0.0
     l_l_resource: l_p_resource
     l_l_rectangleArrayOfArrays: l_p_rectangleArrayOfArrays
-    (jm_put_2__hSA (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable l_this) l_l_resource l_l_rectangleArrayOfArrays)
+    (jm_put_2__hSA__xString_RectangleAA (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable l_this) l_l_resource l_l_rectangleArrayOfArrays)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

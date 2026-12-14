@@ -55,7 +55,7 @@ CommandCurrentSelectionForm__init_6: func [l_this l_p_title l_p_items l_p_border
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addAll_1__hA l_this l_l_items)
+    (jm_addAll_1__hA__xABCustomItemA l_this l_l_items)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -73,30 +73,30 @@ CommandCurrentSelectionForm__new_6: func [l_p_title l_p_items l_p_border l_p_mov
     return l_this
     0.0
 ]
-CommandCurrentSelectionForm__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     (jm_updateAll_2__hOU l_this l_l_graphics (jm_getAllitems_0 l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (ScrollCurrentSelectionForm__m_updateMeasurement_1__hO l_this l_l_graphics)
+    (ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CommandCurrentSelectionForm__m_initAnimations_0: func [l_this /local l_l_nullAnimation l_l_index l_jfirst_N75324 l_jfirst_N75438] [
-    l_l_nullAnimation: 0.0 l_l_index: 0.0 l_jfirst_N75324: 0.0 l_jfirst_N75438: 0.0
+CommandCurrentSelectionForm__m_initAnimations_0: func [l_this /local l_l_nullAnimation l_l_index l_jfirst_N75437 l_jfirst_N75551] [
+    l_l_nullAnimation: 0.0 l_l_index: 0.0 l_jfirst_N75437: 0.0 l_jfirst_N75551: 0.0
     l_l_nullAnimation: (jm_getInstance_1__hI (NullAnimationFactory__s_getFactoryInstance_0) 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_index: (jr_alen (CommandCurrentSelectionForm__uget_selectedAnimationArray l_this))
-    l_jfirst_N75324: 1.0
+    l_jfirst_N75437: 1.0
     forever [
-        l_jfirst_N75324: 0.0
+        l_jfirst_N75437: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -109,9 +109,9 @@ CommandCurrentSelectionForm__m_initAnimations_0: func [l_this /local l_l_nullAni
         return 0.0
     ]
     l_l_index: (jr_alen (CommandCurrentSelectionForm__uget_unSelectedAnimationArray l_this))
-    l_jfirst_N75438: 1.0
+    l_jfirst_N75551: 1.0
     forever [
-        l_jfirst_N75438: 0.0
+        l_jfirst_N75551: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -126,13 +126,13 @@ CommandCurrentSelectionForm__m_initAnimations_0: func [l_this /local l_l_nullAni
     return 0.0
     0.0
 ]
-CommandCurrentSelectionForm__m_addAll_1__pA: func [l_this l_p_items /local l_l_items l_l_index l_jfirst_N75577] [
-    l_l_items: 0.0 l_l_index: 0.0 l_jfirst_N75577: 0.0
+CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA: func [l_this l_p_items /local l_l_items l_l_index l_jfirst_N75690] [
+    l_l_items: 0.0 l_l_index: 0.0 l_jfirst_N75690: 0.0
     l_l_items: l_p_items
     l_l_index: (jr_alen l_l_items)
-    l_jfirst_N75577: 1.0
+    l_jfirst_N75690: 1.0
     forever [
-        l_jfirst_N75577: 0.0
+        l_jfirst_N75690: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -147,7 +147,7 @@ CommandCurrentSelectionForm__m_addAll_1__pA: func [l_this l_p_items /local l_l_i
     return 0.0
     0.0
 ]
-CommandCurrentSelectionForm__m_addAt_2__pIO: func [l_this l_p_index l_p_item /local l_l_index l_l_item l_l_basicColorFactory l_l_buttonColor l_l_selectedButtonColor l_l_width l_l_height l_l_adjustedBorder l_l_offset l_l_rectWidth l_l_rectHeight] [
+CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem: func [l_this l_p_index l_p_item /local l_l_index l_l_item l_l_basicColorFactory l_l_buttonColor l_l_selectedButtonColor l_l_width l_l_height l_l_adjustedBorder l_l_offset l_l_rectWidth l_l_rectHeight] [
     l_l_index: 0.0 l_l_item: 0.0 l_l_basicColorFactory: 0.0 l_l_buttonColor: 0.0 l_l_selectedButtonColor: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_adjustedBorder: 0.0 l_l_offset: 0.0 l_l_rectWidth: 0.0 l_l_rectHeight: 0.0
     l_l_index: l_p_index
     l_l_item: l_p_item
@@ -195,18 +195,18 @@ CommandCurrentSelectionForm__m_addAt_2__pIO: func [l_this l_p_index l_p_item /lo
     return 0.0
     0.0
 ]
-CommandCurrentSelectionForm__m_updateAll_2__pOA: func [l_this l_p_graphics l_p_items /local l_l_graphics l_l_items l_l_index l_jfirst_N76762] [
-    l_l_graphics: 0.0 l_l_items: 0.0 l_l_index: 0.0 l_jfirst_N76762: 0.0
+CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA: func [l_this l_p_graphics l_p_items /local l_l_graphics l_l_items l_l_index l_jfirst_N76875] [
+    l_l_graphics: 0.0 l_l_items: 0.0 l_l_index: 0.0 l_jfirst_N76875: 0.0
     l_l_graphics: l_p_graphics
     l_l_items: l_p_items
     l_l_index: (jr_alen l_l_items)
-    l_jfirst_N76762: 1.0
+    l_jfirst_N76875: 1.0
     forever [
-        l_jfirst_N76762: 0.0
+        l_jfirst_N76875: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_preMeasurement_1__hO (jr_aget l_l_items l_l_index) l_l_graphics)
+        (jm_preMeasurement_1__hO__xGraphics (jr_aget l_l_items l_l_index) l_l_graphics)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -221,7 +221,7 @@ CommandCurrentSelectionForm__m_updateAll_2__pOA: func [l_this l_p_graphics l_p_i
     return 0.0
     0.0
 ]
-CommandCurrentSelectionForm__m_updateAt_2__pIO: func [l_this l_p_index l_p_item /local l_l_index l_l_item l_l_basicColorFactory l_l_buttonColor l_l_selectedButtonColor l_l_width l_l_height l_l_adjustedBorder l_l_offset l_l_rectWidth l_l_rectHeight l_l_rectangleAdjustedAnimation] [
+CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem: func [l_this l_p_index l_p_item /local l_l_index l_l_item l_l_basicColorFactory l_l_buttonColor l_l_selectedButtonColor l_l_width l_l_height l_l_adjustedBorder l_l_offset l_l_rectWidth l_l_rectHeight l_l_rectangleAdjustedAnimation] [
     l_l_index: 0.0 l_l_item: 0.0 l_l_basicColorFactory: 0.0 l_l_buttonColor: 0.0 l_l_selectedButtonColor: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_adjustedBorder: 0.0 l_l_offset: 0.0 l_l_rectWidth: 0.0 l_l_rectHeight: 0.0 l_l_rectangleAdjustedAnimation: 0.0
     l_l_index: l_p_index
     l_l_item: l_p_item
@@ -264,7 +264,7 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO: func [l_this l_p_index l_p_item 
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_setBasicColorP_1__hO l_l_rectangleAdjustedAnimation l_l_selectedButtonColor)
+        (jm_setBasicColorP_1__hO__xBasicColor l_l_rectangleAdjustedAnimation l_l_selectedButtonColor)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -289,7 +289,7 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO: func [l_this l_p_index l_p_item 
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_setBasicColorP_1__hO l_l_rectangleAdjustedAnimation l_l_selectedButtonColor)
+        (jm_setBasicColorP_1__hO__xBasicColor l_l_rectangleAdjustedAnimation l_l_selectedButtonColor)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -316,7 +316,7 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO: func [l_this l_p_index l_p_item 
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_setBasicColorP_1__hO l_l_rectangleAdjustedAnimation l_l_buttonColor)
+        (jm_setBasicColorP_1__hO__xBasicColor l_l_rectangleAdjustedAnimation l_l_buttonColor)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -341,7 +341,7 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO: func [l_this l_p_index l_p_item 
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_setBasicColorP_1__hO l_l_rectangleAdjustedAnimation l_l_buttonColor)
+        (jm_setBasicColorP_1__hO__xBasicColor l_l_rectangleAdjustedAnimation l_l_buttonColor)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -363,14 +363,14 @@ CommandCurrentSelectionForm__m_getSelectedCommand_0: func [l_this /local l_l_ind
     return 0.0
     0.0
 ]
-CommandCurrentSelectionForm__m_append_1__pO: func [l_this l_p_item /local l_l_item l_l_result] [
+CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem: func [l_this l_p_item /local l_l_item l_l_result] [
     l_l_item: 0.0 l_l_result: 0.0
     l_l_item: l_p_item
-    l_l_result: (ScrollCurrentSelectionForm__m_append_1__hO l_this l_l_item)
+    l_l_result: (ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem l_this l_l_item)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addAt_2__hIO l_this l_l_result l_l_item)
+    (jm_addAt_2__hIO__xint_ABCustomItem l_this l_l_result l_l_item)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -400,69 +400,69 @@ CommandCurrentSelectionForm__m_deleteAll_0: func [l_this] [
     return 0.0
     0.0
 ]
-CommandCurrentSelectionForm__m_insert_2__pIO: func [l_this l_p_itemNum l_p_item /local l_l_itemNum l_l_item] [
+CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem: func [l_this l_p_itemNum l_p_item /local l_l_itemNum l_l_item] [
     l_l_itemNum: 0.0 l_l_item: 0.0
     l_l_itemNum: l_p_itemNum
     l_l_item: l_p_item
-    (ScrollCurrentSelectionForm__m_insert_2__hIO l_this l_l_itemNum l_l_item)
+    (ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem l_this l_l_itemNum l_l_item)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CommandCurrentSelectionForm__m_set_2__pIO: func [l_this l_p_itemNum l_p_item /local l_l_itemNum l_l_item] [
+CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem: func [l_this l_p_itemNum l_p_item /local l_l_itemNum l_l_item] [
     l_l_itemNum: 0.0 l_l_item: 0.0
     l_l_itemNum: l_p_itemNum
     l_l_item: l_p_item
-    (ScrollCurrentSelectionForm__m_set_2__hIO l_this l_l_itemNum l_l_item)
+    (ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem l_this l_l_itemNum l_l_item)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CommandCurrentSelectionForm__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+CommandCurrentSelectionForm__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_process_1__hO (CommandCurrentSelectionForm__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (CommandCurrentSelectionForm__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (ScrollCurrentSelectionForm__m_paint_1__hO l_this l_l_graphics)
+    (ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CommandCurrentSelectionForm__m_paintItem_5__pOIOII: func [l_this l_p_graphics l_p_index l_p_item l_p_x l_p_y /local l_l_graphics l_l_index l_l_item l_l_x l_l_y] [
+CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int: func [l_this l_p_graphics l_p_index l_p_item l_p_x l_p_y /local l_l_graphics l_l_index l_l_item l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_index: 0.0 l_l_item: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_index: l_p_index
     l_l_item: l_p_item
     l_l_x: l_p_x
     l_l_y: l_p_y
-    (jm_paintXY_3__hOII (jr_aget (CommandCurrentSelectionForm__uget_selectedAnimationArray l_this) l_l_index) l_l_graphics l_l_x l_l_y)
+    (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (CommandCurrentSelectionForm__uget_selectedAnimationArray l_this) l_l_index) l_l_graphics l_l_x l_l_y)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    return (ScrollCurrentSelectionForm__m_paintItem_5__hOIOII l_this l_l_graphics l_l_index l_l_item l_l_x l_l_y)
+    return (ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int l_this l_l_graphics l_l_index l_l_item l_l_x l_l_y)
     return 0.0
     0.0
 ]
-CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII: func [l_this l_p_graphics l_p_index l_p_item l_p_x l_p_y /local l_l_graphics l_l_index l_l_item l_l_x l_l_y] [
+CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int: func [l_this l_p_graphics l_p_index l_p_item l_p_x l_p_y /local l_l_graphics l_l_index l_l_item l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_index: 0.0 l_l_item: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_index: l_p_index
     l_l_item: l_p_item
     l_l_x: l_p_x
     l_l_y: l_p_y
-    (jm_paintXY_3__hOII (jr_aget (CommandCurrentSelectionForm__uget_unSelectedAnimationArray l_this) l_l_index) l_l_graphics l_l_x l_l_y)
+    (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (CommandCurrentSelectionForm__uget_unSelectedAnimationArray l_this) l_l_index) l_l_graphics l_l_x l_l_y)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    return (ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII l_this l_l_graphics l_l_index l_l_item l_l_x l_l_y)
+    return (ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int l_this l_l_graphics l_l_index l_l_item l_l_x l_l_y)
     return 0.0
     0.0
 ]

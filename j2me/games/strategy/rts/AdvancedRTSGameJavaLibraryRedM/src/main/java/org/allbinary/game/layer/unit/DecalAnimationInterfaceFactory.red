@@ -67,7 +67,7 @@ DecalAnimationInterfaceFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO: func [l_this l_p_basicGameResources l_p_basicColor /local l_l_basicGameResources l_l_basicColor l_l_animationInterfaceFactoryInterface] [
+DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor: func [l_this l_p_basicGameResources l_p_basicColor /local l_l_basicGameResources l_l_basicColor l_l_animationInterfaceFactoryInterface] [
     l_l_basicGameResources: 0.0 l_l_basicColor: 0.0 l_l_animationInterfaceFactoryInterface: 0.0
     l_l_basicGameResources: l_p_basicGameResources
     l_l_basicColor: l_p_basicColor

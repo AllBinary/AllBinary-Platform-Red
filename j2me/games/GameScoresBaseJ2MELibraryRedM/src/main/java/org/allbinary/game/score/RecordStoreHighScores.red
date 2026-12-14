@@ -110,7 +110,7 @@ RecordStoreHighScores__s_getInstance_6__pOOSSSO: func [l_p_abeClientInformation 
     l_l_heading: l_p_heading
     l_l_columnTwoHeading: l_p_columnTwoHeading
     l_l_recordComparatorInterface: l_p_recordComparatorInterface
-    l_l_highScoresCanBeNull: (jm_get_1__hO (RecordStoreHighScores__sget_hashTable) l_l_highScoreName)
+    l_l_highScoresCanBeNull: (jm_get_1__hO__xAny (RecordStoreHighScores__sget_hashTable) l_l_highScoreName)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -119,7 +119,7 @@ RecordStoreHighScores__s_getInstance_6__pOOSSSO: func [l_p_abeClientInformation 
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_put_2__hSO (RecordStoreHighScores__sget_hashTable) (jm_getName_0 l_l_highScores) l_l_highScores)
+        (jm_put_2__hSO__xString_HighScores (RecordStoreHighScores__sget_hashTable) (jm_getName_0 l_l_highScores) l_l_highScores)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -129,15 +129,15 @@ RecordStoreHighScores__s_getInstance_6__pOOSSSO: func [l_p_abeClientInformation 
     return 0.0
     0.0
 ]
-RecordStoreHighScores__m_getRecordId_1__pO: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
+RecordStoreHighScores__m_getRecordId_1__pO__xAbeClientInformationInterface: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
     l_l_abeClientInformation: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
-    return (jm_getRecordId_2__hOS (RecordStoreHighScores__uget_platformRecordIdUtil l_this) l_l_abeClientInformation (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_UNDERSCORE (CommonSeps__s_getInstance_0))) (jm_getName_0 l_this)) (RecordStoreHighScores__uget_RECORD_ID l_this))))
+    return (jm_getRecordId_2__hOS__xAbeClientInformationInterface_String (RecordStoreHighScores__uget_platformRecordIdUtil l_this) l_l_abeClientInformation (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_UNDERSCORE (CommonSeps__s_getInstance_0))) (jm_getName_0 l_this)) (RecordStoreHighScores__uget_RECORD_ID l_this))))
     return 0.0
     0.0
 ]
-RecordStoreHighScores__m_addHighScore_1__pO: func [l_this l_p_newHighScore /local l_l_newHighScore l_l_recordStore l_l_highScoreBytes l_l_recordId l_l_e l_jsave_N74206] [
-    l_l_newHighScore: 0.0 l_l_recordStore: 0.0 l_l_highScoreBytes: 0.0 l_l_recordId: 0.0 l_l_e: 0.0 l_jsave_N74206: 0.0
+RecordStoreHighScores__m_addHighScore_1__pO__xHighScore: func [l_this l_p_newHighScore /local l_l_newHighScore l_l_recordStore l_l_highScoreBytes l_l_recordId l_l_e l_jsave_N74249] [
+    l_l_newHighScore: 0.0 l_l_recordStore: 0.0 l_l_highScoreBytes: 0.0 l_l_recordId: 0.0 l_l_e: 0.0 l_jsave_N74249: 0.0
     l_l_newHighScore: l_p_newHighScore
     l_l_recordStore: (NullRecordStore__sget_NULL_RECORD_STORE)
     forever [
@@ -163,7 +163,7 @@ RecordStoreHighScores__m_addHighScore_1__pO: func [l_this l_p_newHighScore /loca
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_recordId: (jm_addRecord_3__hAII l_l_recordStore l_l_highScoreBytes 0.0 (jr_alen l_l_highScoreBytes))
+        l_l_recordId: (jm_addRecord_3__hAII__xbyteA_int_int l_l_recordStore l_l_highScoreBytes 0.0 (jr_alen l_l_highScoreBytes))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -199,7 +199,7 @@ RecordStoreHighScores__m_addHighScore_1__pO: func [l_this l_p_newHighScore /loca
             ]
         ]
     ]
-    l_jsave_N74206: jexc
+    l_jsave_N74249: jexc
     jexc: 0.0
     forever [
         if ((either (not (l_l_recordStore == 0.0)) [1.0] [0.0]) <> 0.0) [
@@ -226,7 +226,7 @@ RecordStoreHighScores__m_addHighScore_1__pO: func [l_this l_p_newHighScore /loca
         return 0.0
     ]
     if (jexc == 0.0) [
-        jexc: l_jsave_N74206
+        jexc: l_jsave_N74249
     ]
     if (not (jexc == 0.0)) [
         return 0.0
@@ -234,8 +234,8 @@ RecordStoreHighScores__m_addHighScore_1__pO: func [l_this l_p_newHighScore /loca
     return 0.0
     0.0
 ]
-RecordStoreHighScores__m_removeLowestHighScore_0: func [l_this /local l_l_recordStore l_l_recordEnum l_l_scoreComparator l_l_bestHighScore l_l_recordAsBytes l_l_byteArrayInputStream l_l_inputStream l_l_id l_l_name l_l_nextScore l_l_nextCurrentHighScore l_l_e l_jsave_N75288] [
-    l_l_recordStore: 0.0 l_l_recordEnum: 0.0 l_l_scoreComparator: 0.0 l_l_bestHighScore: 0.0 l_l_recordAsBytes: 0.0 l_l_byteArrayInputStream: 0.0 l_l_inputStream: 0.0 l_l_id: 0.0 l_l_name: 0.0 l_l_nextScore: 0.0 l_l_nextCurrentHighScore: 0.0 l_l_e: 0.0 l_jsave_N75288: 0.0
+RecordStoreHighScores__m_removeLowestHighScore_0: func [l_this /local l_l_recordStore l_l_recordEnum l_l_scoreComparator l_l_bestHighScore l_l_recordAsBytes l_l_byteArrayInputStream l_l_inputStream l_l_id l_l_name l_l_nextScore l_l_nextCurrentHighScore l_l_e l_jsave_N75331] [
+    l_l_recordStore: 0.0 l_l_recordEnum: 0.0 l_l_scoreComparator: 0.0 l_l_bestHighScore: 0.0 l_l_recordAsBytes: 0.0 l_l_byteArrayInputStream: 0.0 l_l_inputStream: 0.0 l_l_id: 0.0 l_l_name: 0.0 l_l_nextScore: 0.0 l_l_nextCurrentHighScore: 0.0 l_l_e: 0.0 l_jsave_N75331: 0.0
     l_l_recordStore: (NullRecordStore__sget_NULL_RECORD_STORE)
     forever [
         l_l_recordStore: (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO l_this (RecordStoreHighScores__uget_abeClientInformation l_this)) 1.0)
@@ -259,7 +259,7 @@ RecordStoreHighScores__m_removeLowestHighScore_0: func [l_this /local l_l_record
             if (not (jexc == 0.0)) [
                 break
             ]
-            l_l_recordAsBytes: (jm_getRecord_2__hOI (RecordStoreHighScores__uget_tsUtil l_this) l_l_recordStore l_l_id)
+            l_l_recordAsBytes: (jm_getRecord_2__hOI__xRecordStore_int (RecordStoreHighScores__uget_tsUtil l_this) l_l_recordStore l_l_id)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -284,7 +284,7 @@ RecordStoreHighScores__m_removeLowestHighScore_0: func [l_this /local l_l_record
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                if ((either ((jm_compare_2__hUU (RecordStoreHighScores__uget_recordComparatorInterface l_this) (jm_getAsBytes_0 l_l_nextCurrentHighScore) (jm_getAsBytes_0 l_l_bestHighScore)) == (RecordComparator__sget_FOLLOWS)) [1.0] [0.0]) <> 0.0) [
+                if ((either ((jm_compare_2__hUU__xbyteA_byteA (RecordStoreHighScores__uget_recordComparatorInterface l_this) (jm_getAsBytes_0 l_l_nextCurrentHighScore) (jm_getAsBytes_0 l_l_bestHighScore)) == (RecordComparator__sget_FOLLOWS)) [1.0] [0.0]) <> 0.0) [
                     l_l_bestHighScore: l_l_nextCurrentHighScore
                 ]
             ]
@@ -321,7 +321,7 @@ RecordStoreHighScores__m_removeLowestHighScore_0: func [l_this /local l_l_record
             ]
         ]
     ]
-    l_jsave_N75288: jexc
+    l_jsave_N75331: jexc
     jexc: 0.0
     forever [
         if ((either (not (l_l_recordStore == 0.0)) [1.0] [0.0]) <> 0.0) [
@@ -348,7 +348,7 @@ RecordStoreHighScores__m_removeLowestHighScore_0: func [l_this /local l_l_record
         return 0.0
     ]
     if (jexc == 0.0) [
-        jexc: l_jsave_N75288
+        jexc: l_jsave_N75331
     ]
     if (not (jexc == 0.0)) [
         return 0.0
@@ -356,15 +356,15 @@ RecordStoreHighScores__m_removeLowestHighScore_0: func [l_this /local l_l_record
     return 0.0
     0.0
 ]
-RecordStoreHighScores__m_load_0: func [l_this /local l_l_recordStore l_l_recordEnum l_l_recordAsBytes l_l_byteArrayInputStream l_l_inputStream l_l_id l_l_name l_l_score l_l_newHighScore l_l_list l_l_size l_l_lastIndex l_l_index l_jfirst_N77882 l_l_highScore l_l_e l_jsave_N76851] [
-    l_l_recordStore: 0.0 l_l_recordEnum: 0.0 l_l_recordAsBytes: 0.0 l_l_byteArrayInputStream: 0.0 l_l_inputStream: 0.0 l_l_id: 0.0 l_l_name: 0.0 l_l_score: 0.0 l_l_newHighScore: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_lastIndex: 0.0 l_l_index: 0.0 l_jfirst_N77882: 0.0 l_l_highScore: 0.0 l_l_e: 0.0 l_jsave_N76851: 0.0
+RecordStoreHighScores__m_load_0: func [l_this /local l_l_recordStore l_l_recordEnum l_l_recordAsBytes l_l_byteArrayInputStream l_l_inputStream l_l_id l_l_name l_l_score l_l_newHighScore l_l_list l_l_size l_l_lastIndex l_l_index l_jfirst_N77925 l_l_highScore l_l_e l_jsave_N76894] [
+    l_l_recordStore: 0.0 l_l_recordEnum: 0.0 l_l_recordAsBytes: 0.0 l_l_byteArrayInputStream: 0.0 l_l_inputStream: 0.0 l_l_id: 0.0 l_l_name: 0.0 l_l_score: 0.0 l_l_newHighScore: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_lastIndex: 0.0 l_l_index: 0.0 l_jfirst_N77925: 0.0 l_l_highScore: 0.0 l_l_e: 0.0 l_jsave_N76894: 0.0
     l_l_recordStore: (NullRecordStore__sget_NULL_RECORD_STORE)
     forever [
         l_l_recordStore: (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO l_this (RecordStoreHighScores__uget_abeClientInformation l_this)) 1.0)
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_setList_1__hO l_this (BasicArrayListD__new_0))
+        (jm_setList_1__hO__xBasicArrayListD l_this (BasicArrayListD__new_0))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -380,7 +380,7 @@ RecordStoreHighScores__m_load_0: func [l_this /local l_l_recordStore l_l_recordE
             if (not (jexc == 0.0)) [
                 break
             ]
-            l_l_recordAsBytes: (jm_getRecord_2__hOI (RecordStoreHighScores__uget_tsUtil l_this) l_l_recordStore l_l_id)
+            l_l_recordAsBytes: (jm_getRecord_2__hOI__xRecordStore_int (RecordStoreHighScores__uget_tsUtil l_this) l_l_recordStore l_l_id)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -416,12 +416,12 @@ RecordStoreHighScores__m_load_0: func [l_this /local l_l_recordStore l_l_recordE
                     ]
                     l_l_lastIndex: l_l_size
                     l_l_index: 0.0
-                    l_jfirst_N77882: 1.0
+                    l_jfirst_N77925: 1.0
                     forever [
-                        if (not (l_jfirst_N77882 <> 0.0)) [
+                        if (not (l_jfirst_N77925 <> 0.0)) [
                             l_l_index: (ji (l_l_index + 1.0))
                         ]
-                        l_jfirst_N77882: 0.0
+                        l_jfirst_N77925: 0.0
                         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                             break
                         ]
@@ -429,7 +429,7 @@ RecordStoreHighScores__m_load_0: func [l_this /local l_l_recordStore l_l_recordE
                         if (not (jexc == 0.0)) [
                             break
                         ]
-                        if ((either ((jm_compare_2__hUU (RecordStoreHighScores__uget_recordComparatorInterface l_this) (jm_getAsBytes_0 l_l_newHighScore) (jm_getAsBytes_0 l_l_highScore)) == (RecordComparator__sget_PRECEDES)) [1.0] [0.0]) <> 0.0) [
+                        if ((either ((jm_compare_2__hUU__xbyteA_byteA (RecordStoreHighScores__uget_recordComparatorInterface l_this) (jm_getAsBytes_0 l_l_newHighScore) (jm_getAsBytes_0 l_l_highScore)) == (RecordComparator__sget_PRECEDES)) [1.0] [0.0]) <> 0.0) [
                             l_l_lastIndex: l_l_index
                             break
                         ]
@@ -437,7 +437,7 @@ RecordStoreHighScores__m_load_0: func [l_this /local l_l_recordStore l_l_recordE
                     if (not (jexc == 0.0)) [
                         break
                     ]
-                    (jm_addAt_2__hIO l_l_list l_l_lastIndex l_l_newHighScore)
+                    (jm_addAt_2__hIO__xint_HighScore l_l_list l_l_lastIndex l_l_newHighScore)
                     if (not (jexc == 0.0)) [
                         break
                     ]
@@ -500,7 +500,7 @@ RecordStoreHighScores__m_load_0: func [l_this /local l_l_recordStore l_l_recordE
             ]
         ]
     ]
-    l_jsave_N76851: jexc
+    l_jsave_N76894: jexc
     jexc: 0.0
     forever [
         if ((either (not (l_l_recordStore == 0.0)) [1.0] [0.0]) <> 0.0) [
@@ -527,7 +527,7 @@ RecordStoreHighScores__m_load_0: func [l_this /local l_l_recordStore l_l_recordE
         return 0.0
     ]
     if (jexc == 0.0) [
-        jexc: l_jsave_N76851
+        jexc: l_jsave_N76894
     ]
     if (not (jexc == 0.0)) [
         return 0.0
@@ -548,8 +548,8 @@ RecordStoreHighScores__m_isTooManyHighScores_0: func [l_this] [
     return 0.0
     0.0
 ]
-RecordStoreHighScores__m_isBestScore_1__pO: func [l_this l_p_newHighScore /local l_l_newHighScore l_l_list l_l_size l_l_index l_jfirst_N79105 l_l_highScore l_l_e] [
-    l_l_newHighScore: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N79105: 0.0 l_l_highScore: 0.0 l_l_e: 0.0
+RecordStoreHighScores__m_isBestScore_1__pO__xHighScore: func [l_this l_p_newHighScore /local l_l_newHighScore l_l_list l_l_size l_l_index l_jfirst_N79148 l_l_highScore l_l_e] [
+    l_l_newHighScore: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N79148: 0.0 l_l_highScore: 0.0 l_l_e: 0.0
     l_l_newHighScore: l_p_newHighScore
     forever [
         either ((jnot (jm_isTooManyHighScores_0 l_this)) <> 0.0) [
@@ -568,12 +568,12 @@ RecordStoreHighScores__m_isBestScore_1__pO: func [l_this l_p_newHighScore /local
                 break
             ]
             l_l_index: 0.0
-            l_jfirst_N79105: 1.0
+            l_jfirst_N79148: 1.0
             forever [
-                if (not (l_jfirst_N79105 <> 0.0)) [
+                if (not (l_jfirst_N79148 <> 0.0)) [
                     l_l_index: (ji (l_l_index + 1.0))
                 ]
-                l_jfirst_N79105: 0.0
+                l_jfirst_N79148: 0.0
                 if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                     break
                 ]
@@ -581,7 +581,7 @@ RecordStoreHighScores__m_isBestScore_1__pO: func [l_this l_p_newHighScore /local
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                if ((either ((jm_compare_2__hUU (RecordStoreHighScores__uget_recordComparatorInterface l_this) (jm_getAsBytes_0 l_l_newHighScore) (jm_getAsBytes_0 l_l_highScore)) == (RecordComparator__sget_FOLLOWS)) [1.0] [0.0]) <> 0.0) [
+                if ((either ((jm_compare_2__hUU__xbyteA_byteA (RecordStoreHighScores__uget_recordComparatorInterface l_this) (jm_getAsBytes_0 l_l_newHighScore) (jm_getAsBytes_0 l_l_highScore)) == (RecordComparator__sget_FOLLOWS)) [1.0] [0.0]) <> 0.0) [
                     (jm_putF_3__hSOS (RecordStoreHighScores__uget_logUtil l_this) (jr_str (jr_lit "jls_327f9ec4c8fcf42e")) l_this (jr_str (jr_lit "jls_6bee4b1a6cba0d78")))
                     if (not (jexc == 0.0)) [
                         break
@@ -618,8 +618,8 @@ RecordStoreHighScores__m_isBestScore_1__pO: func [l_this l_p_newHighScore /local
     return 0.0
     0.0
 ]
-RecordStoreHighScores__m_toString_0: func [l_this /local l_l_stringBuffer l_l_list l_l_size l_l_index l_jfirst_N79856 l_l_highScore] [
-    l_l_stringBuffer: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N79856: 0.0 l_l_highScore: 0.0
+RecordStoreHighScores__m_toString_0: func [l_this /local l_l_stringBuffer l_l_list l_l_size l_l_index l_jfirst_N79899 l_l_highScore] [
+    l_l_stringBuffer: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N79899: 0.0 l_l_highScore: 0.0
     l_l_stringBuffer: (StringMaker__new_0)
     if (not (jexc == 0.0)) [
         return 0.0
@@ -637,12 +637,12 @@ RecordStoreHighScores__m_toString_0: func [l_this /local l_l_stringBuffer l_l_li
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N79856: 1.0
+    l_jfirst_N79899: 1.0
     forever [
-        if (not (l_jfirst_N79856 <> 0.0)) [
+        if (not (l_jfirst_N79899 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N79856: 0.0
+        l_jfirst_N79899: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]

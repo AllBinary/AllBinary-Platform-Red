@@ -58,7 +58,7 @@ OpenGLBitmapFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-OpenGLBitmapFactory__m_createBitmap_3__pIIO: func [l_this l_p_width l_p_height l_p_config /local l_l_width l_l_height l_l_config] [
+OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig: func [l_this l_p_width l_p_height l_p_config /local l_l_width l_l_height l_l_config] [
     l_l_width: 0.0 l_l_height: 0.0 l_l_config: 0.0
     l_l_width: l_p_width
     l_l_height: l_p_height
@@ -67,14 +67,14 @@ OpenGLBitmapFactory__m_createBitmap_3__pIIO: func [l_this l_p_width l_p_height l
     return 0.0
     0.0
 ]
-OpenGLBitmapFactory__m_decodeStream_1__pO: func [l_this l_p_inputStream /local l_l_inputStream] [
+OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream: func [l_this l_p_inputStream /local l_l_inputStream] [
     l_l_inputStream: 0.0
     l_l_inputStream: l_p_inputStream
     return (OpenGLBitmap__new_1 (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0)))
     return 0.0
     0.0
 ]
-OpenGLBitmapFactory__m_createBitmap_1__pO: func [l_this l_p_image /local l_l_image] [
+OpenGLBitmapFactory__m_createBitmap_1__pO__xImage: func [l_this l_p_image /local l_l_image] [
     l_l_image: 0.0
     l_l_image: l_p_image
     return (OpenGLBitmap__new_1 (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0)))

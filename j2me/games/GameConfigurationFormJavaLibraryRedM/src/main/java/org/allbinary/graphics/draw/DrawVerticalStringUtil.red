@@ -80,7 +80,7 @@ DrawVerticalStringUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-DrawVerticalStringUtil__m_updateMeasurement_2__pOS: func [l_this l_p_graphics l_p_string /local l_l_graphics l_l_string l_l_openGLFeatureUtil l_l_font l_l_size l_l_aChar l_l_offsetXArray l_l_index l_jfirst_N69181] [
+DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String: func [l_this l_p_graphics l_p_string /local l_l_graphics l_l_string l_l_openGLFeatureUtil l_l_font l_l_size l_l_aChar l_l_offsetXArray l_l_index l_jfirst_N69181] [
     l_l_graphics: 0.0 l_l_string: 0.0 l_l_openGLFeatureUtil: 0.0 l_l_font: 0.0 l_l_size: 0.0 l_l_aChar: 0.0 l_l_offsetXArray: 0.0 l_l_index: 0.0 l_jfirst_N69181: 0.0
     l_l_graphics: l_p_graphics
     l_l_string: l_p_string
@@ -145,7 +145,7 @@ DrawVerticalStringUtil__m_updateMeasurement_2__pOS: func [l_this l_p_graphics l_
     return 0.0
     0.0
 ]
-DrawVerticalStringUtil__m_paintVerticle_5__pOSIII: func [l_this l_p_graphics l_p_string l_p_x l_p_y l_p_anchor /local l_l_graphics l_l_string l_l_x l_l_y l_l_anchor l_l_size l_l_aChar l_l_index l_jfirst_N69573] [
+DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int: func [l_this l_p_graphics l_p_string l_p_x l_p_y l_p_anchor /local l_l_graphics l_l_string l_l_x l_l_y l_l_anchor l_l_size l_l_aChar l_l_index l_jfirst_N69573] [
     l_l_graphics: 0.0 l_l_string: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_anchor: 0.0 l_l_size: 0.0 l_l_aChar: 0.0 l_l_index: 0.0 l_jfirst_N69573: 0.0
     l_l_graphics: l_p_graphics
     l_l_string: l_p_string
@@ -182,7 +182,7 @@ DrawVerticalStringUtil__m_paintVerticle_5__pOSIII: func [l_this l_p_graphics l_p
     return 0.0
     0.0
 ]
-DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII: func [l_this l_p_graphics l_p_string l_p_offset l_p_length l_p_x l_p_y /local l_l_graphics l_l_string l_l_offset l_l_length l_l_x l_l_y l_l_width l_l_e] [
+DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int: func [l_this l_p_graphics l_p_string l_p_offset l_p_length l_p_x l_p_y /local l_l_graphics l_l_string l_l_offset l_l_length l_l_x l_l_y l_l_width l_l_e] [
     l_l_graphics: 0.0 l_l_string: 0.0 l_l_offset: 0.0 l_l_length: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_width: 0.0 l_l_e: 0.0
     l_l_graphics: l_p_graphics
     l_l_string: l_p_string
@@ -215,7 +215,7 @@ DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII: func [l_this l_p_graphics
     return 0.0
     0.0
 ]
-DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII: func [l_this l_p_graphics l_p_stringArray l_p_maxWidth l_p_x l_p_y /local l_l_graphics l_l_stringArray l_l_maxWidth l_l_x l_l_y l_l_extraLines l_l_index l_jfirst_N70517 l_l_string l_l_width l_l_minTotalLines l_l_linePortion l_l_offset l_l_currentLength l_l_size] [
+DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int: func [l_this l_p_graphics l_p_stringArray l_p_maxWidth l_p_x l_p_y /local l_l_graphics l_l_stringArray l_l_maxWidth l_l_x l_l_y l_l_extraLines l_l_index l_jfirst_N70517 l_l_string l_l_width l_l_minTotalLines l_l_linePortion l_l_offset l_l_currentLength l_l_size] [
     l_l_graphics: 0.0 l_l_stringArray: 0.0 l_l_maxWidth: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_extraLines: 0.0 l_l_index: 0.0 l_jfirst_N70517: 0.0 l_l_string: 0.0 l_l_width: 0.0 l_l_minTotalLines: 0.0 l_l_linePortion: 0.0 l_l_offset: 0.0 l_l_currentLength: 0.0 l_l_size: 0.0
     l_l_graphics: l_p_graphics
     l_l_stringArray: l_p_stringArray
@@ -271,7 +271,7 @@ DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII: func [l_this l_p_graphics
                         l_l_currentLength: l_l_linePortion
                     ]
                 ]
-                (jm_drawCenterString_6__hOSIIII l_this l_l_graphics l_l_string l_l_offset l_l_currentLength l_l_x (ji (l_l_y + (ji (jr_imul (ji (l_l_index + (ji ((l_l_extraLines: (ji (l_l_extraLines + 1.0))) - 1.0)))) (DrawVerticalStringUtil__uget_charHeight l_this))))))
+                (jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int l_this l_l_graphics l_l_string l_l_offset l_l_currentLength l_l_x (ji (l_l_y + (ji (jr_imul (ji (l_l_index + (ji ((l_l_extraLines: (ji (l_l_extraLines + 1.0))) - 1.0)))) (DrawVerticalStringUtil__uget_charHeight l_this))))))
                 if (not (jexc == 0.0)) [
                     break
                 ]

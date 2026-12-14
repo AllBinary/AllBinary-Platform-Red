@@ -70,7 +70,7 @@ BasicGeographicMapExtractedPathCacheFactory__m_init_2__pII: func [l_this l_p_max
             if (not ((either (l_l_index >= (BasicGeographicMapExtractedPathCacheFactory__uget_maxConcurrentPaths l_this)) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
-            (jm_add_1__hO (BasicGeographicMapExtractedPathCacheFactory__uget_list l_this) (BasicArrayListS__new_1 l_l_maxPaths))
+            (jm_add_1__hO__xBasicArrayListS (BasicGeographicMapExtractedPathCacheFactory__uget_list l_this) (BasicArrayListS__new_1 l_l_maxPaths))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -93,14 +93,14 @@ BasicGeographicMapExtractedPathCacheFactory__m_getPath_0: func [l_this] [
     return 0.0
     0.0
 ]
-BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO: func [l_this l_p_list /local l_l_list] [
+BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list] [
     l_l_list: 0.0
     l_l_list: l_p_list
     (jm_clear_0 l_l_list)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_add_1__hO (BasicGeographicMapExtractedPathCacheFactory__uget_list l_this) l_l_list)
+    (jm_add_1__hO__xBasicArrayList (BasicGeographicMapExtractedPathCacheFactory__uget_list l_this) l_l_list)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

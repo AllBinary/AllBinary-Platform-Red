@@ -74,7 +74,7 @@ AnalogLocationInputFactory__m_addPlayer_1__pI: func [l_this l_p_playerInputId /l
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_add_1__hO (AnalogLocationInputFactory__uget_list l_this) l_l_analogLocationInput)
+        (jm_add_1__hO__xAnalogLocationInput (AnalogLocationInputFactory__uget_list l_this) l_l_analogLocationInput)
         if (not (jexc == 0.0)) [
             return 0.0
         ]

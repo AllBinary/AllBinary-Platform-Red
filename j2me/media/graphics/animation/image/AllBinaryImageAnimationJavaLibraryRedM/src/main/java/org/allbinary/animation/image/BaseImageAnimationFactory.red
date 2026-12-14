@@ -106,7 +106,7 @@ BaseImageAnimationFactory__m_getSequenceArray_0: func [l_this] [
     return 0.0
     0.0
 ]
-BaseImageAnimationFactory__m_setInitialScale_1__pO: func [l_this l_p_scaleProperties /local l_l_scaleProperties] [
+BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties: func [l_this l_p_scaleProperties /local l_l_scaleProperties] [
     l_l_scaleProperties: 0.0
     l_l_scaleProperties: l_p_scaleProperties
     (BaseImageAnimationFactory__uset_scaleProperties l_this l_l_scaleProperties)

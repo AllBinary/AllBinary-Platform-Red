@@ -68,8 +68,8 @@ AllBinaryCollisionManager__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-AllBinaryCollisionManager__m_process_3__pOOI: func [l_this l_p_layerManager l_p_collidableInterfaceCompositeInterface l_p_startIndex /local l_l_layerManager l_l_collidableInterfaceCompositeInterface l_l_startIndex l_l_size l_l_index l_jfirst_N69963 l_l_collidableInterfaceCompositeInterface2] [
-    l_l_layerManager: 0.0 l_l_collidableInterfaceCompositeInterface: 0.0 l_l_startIndex: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N69963: 0.0 l_l_collidableInterfaceCompositeInterface2: 0.0
+AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int: func [l_this l_p_layerManager l_p_collidableInterfaceCompositeInterface l_p_startIndex /local l_l_layerManager l_l_collidableInterfaceCompositeInterface l_l_startIndex l_l_size l_l_index l_jfirst_N69978 l_l_collidableInterfaceCompositeInterface2] [
+    l_l_layerManager: 0.0 l_l_collidableInterfaceCompositeInterface: 0.0 l_l_startIndex: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N69978: 0.0 l_l_collidableInterfaceCompositeInterface2: 0.0
     l_l_layerManager: l_p_layerManager
     l_l_collidableInterfaceCompositeInterface: l_p_collidableInterfaceCompositeInterface
     l_l_startIndex: l_p_startIndex
@@ -78,12 +78,12 @@ AllBinaryCollisionManager__m_process_3__pOOI: func [l_this l_p_layerManager l_p_
         return 0.0
     ]
     l_l_index: (ji (l_l_startIndex + 1.0))
-    l_jfirst_N69963: 1.0
+    l_jfirst_N69978: 1.0
     forever [
-        if (not (l_jfirst_N69963 <> 0.0)) [
+        if (not (l_jfirst_N69978 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N69963: 0.0
+        l_jfirst_N69978: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -91,7 +91,7 @@ AllBinaryCollisionManager__m_process_3__pOOI: func [l_this l_p_layerManager l_p_
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_collide_3__hOOO l_this l_l_layerManager l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2)
+        (jm_collide_3__hOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface l_this l_l_layerManager l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -102,7 +102,7 @@ AllBinaryCollisionManager__m_process_3__pOOI: func [l_this l_p_layerManager l_p_
     return 0.0
     0.0
 ]
-AllBinaryCollisionManager__m_collide_3__pOOO: func [l_this l_p_layerManager l_p_collidableInterfaceCompositeInterface l_p_collidableInterfaceCompositeInterface2 /local l_l_layerManager l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2 l_l_collidableBase2 l_l_collidableBase] [
+AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface: func [l_this l_p_layerManager l_p_collidableInterfaceCompositeInterface l_p_collidableInterfaceCompositeInterface2 /local l_l_layerManager l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2 l_l_collidableBase2 l_l_collidableBase] [
     l_l_layerManager: 0.0 l_l_collidableInterfaceCompositeInterface: 0.0 l_l_collidableInterfaceCompositeInterface2: 0.0 l_l_collidableBase2: 0.0 l_l_collidableBase: 0.0
     l_l_layerManager: l_p_layerManager
     l_l_collidableInterfaceCompositeInterface: l_p_collidableInterfaceCompositeInterface
@@ -115,13 +115,13 @@ AllBinaryCollisionManager__m_collide_3__pOOO: func [l_this l_p_layerManager l_p_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((jm_isCollidable_1__hO l_l_collidableBase2 l_l_collidableInterfaceCompositeInterface) <> 0.0) [
-        if ((jm_isCollisionInterface_2__hOO l_l_collidableBase l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2) <> 0.0) [
-            (jm_collideInterface_2__hOO l_l_collidableBase l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2)
+    if ((jm_isCollidable_1__hO__xCollidableCompositeLayer l_l_collidableBase2 l_l_collidableInterfaceCompositeInterface) <> 0.0) [
+        if ((jm_isCollisionInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface l_l_collidableBase l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2) <> 0.0) [
+            (jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface l_l_collidableBase l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            (jm_collideInterface_2__hOO l_l_collidableBase2 l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface)
+            (jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface l_l_collidableBase2 l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]

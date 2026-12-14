@@ -56,7 +56,7 @@ CustomGameMenuUtil__s_add_1__pO: func [l_p_canvas /local l_l_canvas l_l_gameComm
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((AppletUtil__s_isAppletLoader_1__hO l_l_canvas) <> 0.0) [
+    either ((AppletUtil__s_isAppletLoader_1__hO__xMyCanvas l_l_canvas) <> 0.0) [
     ] [
         either ((J2MEUtil__s_isHTML_0) <> 0.0) [
         ] [

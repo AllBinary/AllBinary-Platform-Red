@@ -44,14 +44,14 @@ FillAnimation__new_4: func [l_p_pixelBuffer l_p_width l_p_height l_p_animationBe
     return l_this
     0.0
 ]
-FillAnimation__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor l_l_changed] [
+FillAnimation__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor l_l_changed] [
     l_l_basicColor: 0.0 l_l_changed: 0.0
     l_l_basicColor: l_p_basicColor
     l_l_changed: 0.0
     if ((either (any [((either ((jm_getBasicColorP_0 l_this) == 0.0) [1.0] [0.0]) <> 0.0) ((either (not ((jm_intValue_0 (jm_getBasicColorP_0 l_this)) == (jm_intValue_0 l_l_basicColor))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
         l_l_changed: 1.0
     ]
-    (IndexedAnimation__m_setBasicColorP_1__hO l_this l_l_basicColor)
+    (IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor l_this l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -64,14 +64,14 @@ FillAnimation__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_ba
     return 0.0
     0.0
 ]
-FillAnimation__m_changeBasicColor_1__pO: func [l_this l_p_basicColor /local l_l_basicColor l_l_changed] [
+FillAnimation__m_changeBasicColor_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor l_l_changed] [
     l_l_basicColor: 0.0 l_l_changed: 0.0
     l_l_basicColor: l_p_basicColor
     l_l_changed: 0.0
     if ((either (any [((either ((jm_getChangeBasicColor_0 l_this) == 0.0) [1.0] [0.0]) <> 0.0) ((either (not ((jm_intValue_0 (jm_getChangeBasicColor_0 l_this)) == (jm_intValue_0 l_l_basicColor))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
         l_l_changed: 1.0
     ]
-    (IndexedAnimation__m_changeBasicColor_1__hO l_this l_l_basicColor)
+    (IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor l_this l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -122,10 +122,10 @@ FillAnimation__m_updateModifiers_0: func [l_this] [
     return 0.0
     0.0
 ]
-FillAnimation__m_paint_1__pO: func [l_this l_p_g /local l_l_g] [
+FillAnimation__m_paint_1__pO__xGraphics: func [l_this l_p_g /local l_l_g] [
     l_l_g: 0.0
     l_l_g: l_p_g
-    (jm_drawRGB_8__hAIIIIIIZ l_l_g (FillAnimation__uget_pixelBuffer l_this) 0.0 (FillAnimation__uget_width l_this) 0.0 0.0 (FillAnimation__uget_width l_this) (FillAnimation__uget_height l_this) 1.0)
+    (jm_drawRGB_8__hAIIIIIIZ__xintA_int_int_int_int_int_int_boolean l_l_g (FillAnimation__uget_pixelBuffer l_this) 0.0 (FillAnimation__uget_width l_this) 0.0 0.0 (FillAnimation__uget_width l_this) (FillAnimation__uget_height l_this) 1.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

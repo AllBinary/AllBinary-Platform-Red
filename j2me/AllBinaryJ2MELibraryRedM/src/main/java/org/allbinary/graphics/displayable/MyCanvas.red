@@ -135,22 +135,22 @@ MyCanvas__m_getCommandStack_0: func [l_this] [
     return 0.0
     0.0
 ]
-MyCanvas__m_isCommand_1__pO: func [l_this l_p_command /local l_l_command] [
+MyCanvas__m_isCommand_1__pO__xCommand: func [l_this l_p_command /local l_l_command] [
     l_l_command: 0.0
     l_l_command: l_p_command
-    return (jm_contains_1__hO (MyCanvas__uget_commandStack l_this) l_l_command)
+    return (jm_contains_1__hO__xCommand (MyCanvas__uget_commandStack l_this) l_l_command)
     return 0.0
     0.0
 ]
-MyCanvas__m_addCommand_1__pO: func [l_this l_p_command /local l_l_command] [
+MyCanvas__m_addCommand_1__pO__xCommand: func [l_this l_p_command /local l_l_command] [
     l_l_command: 0.0
     l_l_command: l_p_command
-    if ((jnot (jm_contains_1__hO (MyCanvas__uget_commandStack l_this) l_l_command)) <> 0.0) [
-        (jm_push_1__hO (MyCanvas__uget_commandStack l_this) l_l_command)
+    if ((jnot (jm_contains_1__hO__xCommand (MyCanvas__uget_commandStack l_this) l_l_command)) <> 0.0) [
+        (jm_push_1__hO__xCommand (MyCanvas__uget_commandStack l_this) l_l_command)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (Canvas__m_addCommand_1__hO l_this l_l_command)
+        (Canvas__m_addCommand_1__hO__xCommand l_this l_l_command)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -158,37 +158,37 @@ MyCanvas__m_addCommand_1__pO: func [l_this l_p_command /local l_l_command] [
     return 0.0
     0.0
 ]
-MyCanvas__m_removeCommand_1__pO: func [l_this l_p_command /local l_l_command] [
+MyCanvas__m_removeCommand_1__pO__xCommand: func [l_this l_p_command /local l_l_command] [
     l_l_command: 0.0
     l_l_command: l_p_command
-    (jm_removeElement_1__hO (MyCanvas__uget_commandStack l_this) l_l_command)
+    (jm_removeElement_1__hO__xCommand (MyCanvas__uget_commandStack l_this) l_l_command)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (Canvas__m_removeCommand_1__hO l_this l_l_command)
+    (Canvas__m_removeCommand_1__hO__xCommand l_this l_l_command)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-MyCanvas__m_removeAllCommands_0: func [l_this /local l_l_size l_l_index l_jfirst_N80596] [
-    l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N80596: 0.0
+MyCanvas__m_removeAllCommands_0: func [l_this /local l_l_size l_l_index l_jfirst_N80708] [
+    l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N80708: 0.0
     l_l_size: (jm_size_0 (MyCanvas__uget_commandStack l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N80596: 1.0
+    l_jfirst_N80708: 1.0
     forever [
-        if (not (l_jfirst_N80596 <> 0.0)) [
+        if (not (l_jfirst_N80708 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N80596: 0.0
+        l_jfirst_N80708: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (Canvas__m_removeCommand_1__hO l_this (jm_pop_0 (MyCanvas__uget_commandStack l_this)))
+        (Canvas__m_removeCommand_1__hO__xCommand l_this (jm_pop_0 (MyCanvas__uget_commandStack l_this)))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -199,10 +199,10 @@ MyCanvas__m_removeAllCommands_0: func [l_this /local l_l_size l_l_index l_jfirst
     return 0.0
     0.0
 ]
-MyCanvas__m_setCommandListener_1__pO: func [l_this l_p_l /local l_l_l] [
+MyCanvas__m_setCommandListener_1__pO__xCommandListener: func [l_this l_p_l /local l_l_l] [
     l_l_l: 0.0
     l_l_l: l_p_l
-    (Canvas__m_setCommandListener_1__hO l_this l_l_l)
+    (Canvas__m_setCommandListener_1__hO__xCommandListener l_this l_l_l)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -276,19 +276,19 @@ MyCanvas__m_process_0: func [l_this] [
     return 0.0
     0.0
 ]
-MyCanvas__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+MyCanvas__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0
     0.0
 ]
-MyCanvas__m_draw_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+MyCanvas__m_draw_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0
     0.0
 ]
-MyCanvas__m_hasChild_1__pO: func [l_this l_p_displayable /local l_l_displayable] [
+MyCanvas__m_hasChild_1__pO__xMyCanvas: func [l_this l_p_displayable /local l_l_displayable] [
     l_l_displayable: 0.0
     l_l_displayable: l_p_displayable
     return (jm_contains_1__hS (MyCanvas__uget_childNameList l_this) (jgetf_name l_l_displayable))
@@ -364,7 +364,7 @@ MyCanvas__m_pointerReleased_2__pII: func [l_this l_p_x l_p_y /local l_l_x l_l_y]
     return 0.0
     0.0
 ]
-MyCanvas__m_nextSong_3__pOII: func [l_this l_p_nextSongSound l_p_leftVolume l_p_rightVolume /local l_l_nextSongSound l_l_leftVolume l_l_rightVolume] [
+MyCanvas__m_nextSong_3__pOII__xSound_int_int: func [l_this l_p_nextSongSound l_p_leftVolume l_p_rightVolume /local l_l_nextSongSound l_l_leftVolume l_l_rightVolume] [
     l_l_nextSongSound: 0.0 l_l_leftVolume: 0.0 l_l_rightVolume: 0.0
     l_l_nextSongSound: l_p_nextSongSound
     l_l_leftVolume: l_p_leftVolume

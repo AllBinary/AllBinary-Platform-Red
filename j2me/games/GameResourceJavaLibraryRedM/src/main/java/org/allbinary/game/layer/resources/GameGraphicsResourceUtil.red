@@ -140,11 +140,11 @@ GameGraphicsResourceUtil__m_getString_0: func [l_this /local l_l_graphicsFeature
             ]
         ]
     ]
-    return (jm_getStringForFeature_1__hO l_this l_l_graphicsFeature)
+    return (jm_getStringForFeature_1__hO__xGraphicsFeature l_this l_l_graphicsFeature)
     return 0.0
     0.0
 ]
-GameGraphicsResourceUtil__m_getStringForFeature_1__pO: func [l_this l_p_graphicsFeature /local l_l_graphicsFeature l_l_stringBuffer l_l_graphicsFeatureFactory l_l_features] [
+GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature: func [l_this l_p_graphicsFeature /local l_l_graphicsFeature l_l_stringBuffer l_l_graphicsFeatureFactory l_l_features] [
     l_l_graphicsFeature: 0.0 l_l_stringBuffer: 0.0 l_l_graphicsFeatureFactory: 0.0 l_l_features: 0.0
     l_l_graphicsFeature: l_p_graphicsFeature
     l_l_stringBuffer: (StringMaker__new_0)

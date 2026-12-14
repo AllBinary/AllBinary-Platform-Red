@@ -67,42 +67,42 @@ BaseMenuBehavior__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO: func [l_this l_p_allBinaryGameCanvas l_p_displayChangeEvent /local l_l_allBinaryGameCanvas l_l_displayChangeEvent] [
+BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent: func [l_this l_p_allBinaryGameCanvas l_p_displayChangeEvent /local l_l_allBinaryGameCanvas l_l_displayChangeEvent] [
     l_l_allBinaryGameCanvas: 0.0 l_l_displayChangeEvent: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
     l_l_displayChangeEvent: l_p_displayChangeEvent
     return 0.0
     0.0
 ]
-BaseMenuBehavior__m_initSpecialPaint_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
+BaseMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
     l_l_allBinaryGameCanvas: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
-    (jm_setNonBotPaintableP_1__hU l_l_allBinaryGameCanvas (NullPaintable__s_getInstance_0))
+    (jm_setNonBotPaintableP_1__hU__xPaintable l_l_allBinaryGameCanvas (NullPaintable__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BaseMenuBehavior__m_initMenu_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
+BaseMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
     l_l_allBinaryGameCanvas: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
     return 0.0
     0.0
 ]
-BaseMenuBehavior__m_updateMenu_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
+BaseMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
     l_l_allBinaryGameCanvas: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
     return 0.0
     0.0
 ]
-BaseMenuBehavior__m_popupMenu_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
+BaseMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
     l_l_allBinaryGameCanvas: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
     return 0.0
     0.0
 ]
-BaseMenuBehavior__m_closeMenu_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
+BaseMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
     l_l_allBinaryGameCanvas: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
     return 0.0

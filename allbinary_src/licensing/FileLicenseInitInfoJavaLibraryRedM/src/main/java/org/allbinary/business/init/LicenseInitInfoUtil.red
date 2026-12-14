@@ -99,8 +99,8 @@ LicenseInitInfoUtil__m_setFilePath_1__pS: func [l_this l_p_filePath /local l_l_f
     return 0.0
     0.0
 ]
-LicenseInitInfoUtil__m_write_1__pO: func [l_this l_p_initData /local l_l_initData l_l_tsUtil l_l_dataOutputStream l_l_licenseIdCrypted l_l_numberOfLicenseServers l_l_licenseServerCrypted l_l_index l_jfirst_N71528 l_l_e] [
-    l_l_initData: 0.0 l_l_tsUtil: 0.0 l_l_dataOutputStream: 0.0 l_l_licenseIdCrypted: 0.0 l_l_numberOfLicenseServers: 0.0 l_l_licenseServerCrypted: 0.0 l_l_index: 0.0 l_jfirst_N71528: 0.0 l_l_e: 0.0
+LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo: func [l_this l_p_initData /local l_l_initData l_l_tsUtil l_l_dataOutputStream l_l_licenseIdCrypted l_l_numberOfLicenseServers l_l_licenseServerCrypted l_l_index l_jfirst_N71648 l_l_e] [
+    l_l_initData: 0.0 l_l_tsUtil: 0.0 l_l_dataOutputStream: 0.0 l_l_licenseIdCrypted: 0.0 l_l_numberOfLicenseServers: 0.0 l_l_licenseServerCrypted: 0.0 l_l_index: 0.0 l_jfirst_N71648: 0.0 l_l_e: 0.0
     l_l_initData: l_p_initData
     if ((either ((LicenseInitInfoUtil__uget_filePath l_this) == (jgetf_EMPTY_STRING (LicenseInitInfoUtil__uget_stringUtil l_this))) [1.0] [0.0]) <> 0.0) [
         (LicenseInitInfoUtil__uset_filePath l_this (jr_concat (URLGLOBALS__s_getMainPath_0) (jgetf_INIT_PATH (PATH_GLOBALS__s_getInstance_0))))
@@ -117,11 +117,11 @@ LicenseInitInfoUtil__m_write_1__pO: func [l_this l_p_initData /local l_l_initDat
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_licenseIdCrypted: (jm_getByteArray_1__hU l_l_tsUtil (jm_encrypt_1__hS (WeakCrypt__new_1 1.0) (jm_getLicenseId_0 l_l_initData)))
+        l_l_licenseIdCrypted: (jm_getByteArray_1__hU__xString l_l_tsUtil (jm_encrypt_1__hS (WeakCrypt__new_1 1.0) (jm_getLicenseId_0 l_l_initData)))
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_writeUTF_1__hS l_l_dataOutputStream (DatabaseEncoder__s_encode_1__hA l_l_licenseIdCrypted))
+        (jm_writeUTF_1__hS l_l_dataOutputStream (DatabaseEncoder__s_encode_1__hA__xbyteA l_l_licenseIdCrypted))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -135,20 +135,20 @@ LicenseInitInfoUtil__m_write_1__pO: func [l_this l_p_initData /local l_l_initDat
         ]
         l_l_licenseServerCrypted: 0.0
         l_l_index: 0.0
-        l_jfirst_N71528: 1.0
+        l_jfirst_N71648: 1.0
         forever [
-            if (not (l_jfirst_N71528 <> 0.0)) [
+            if (not (l_jfirst_N71648 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N71528: 0.0
+            l_jfirst_N71648: 0.0
             if (not ((either (l_l_index < l_l_numberOfLicenseServers) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
-            l_l_licenseServerCrypted: (jm_getByteArray_1__hU l_l_tsUtil (jm_encrypt_1__hS (WeakCrypt__new_1 3.0) (jm_getServer_1__hI l_l_initData l_l_index)))
+            l_l_licenseServerCrypted: (jm_getByteArray_1__hU__xString l_l_tsUtil (jm_encrypt_1__hS (WeakCrypt__new_1 3.0) (jm_getServer_1__hI l_l_initData l_l_index)))
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_writeUTF_1__hS l_l_dataOutputStream (DatabaseEncoder__s_encode_1__hA l_l_licenseServerCrypted))
+            (jm_writeUTF_1__hS l_l_dataOutputStream (DatabaseEncoder__s_encode_1__hA__xbyteA l_l_licenseServerCrypted))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -185,8 +185,8 @@ LicenseInitInfoUtil__m_read_0: func [l_this] [
     return 0.0
     0.0
 ]
-LicenseInitInfoUtil__m_readAgain_1__pI: func [l_this l_p_initializeCounter /local l_l_initializeCounter l_l_METHOD_NAME l_l_fileStreamFactory l_l_iFile l_l_iData l_l_initInfo l_l_decodedByteArray l_l_licenseIdDecoded l_l_numberOfLicenseServers l_l_NEXT_FILE l_l_licenseServerDecoded l_l_index l_jfirst_N72911 l_l_e l_l_e2] [
-    l_l_initializeCounter: 0.0 l_l_METHOD_NAME: 0.0 l_l_fileStreamFactory: 0.0 l_l_iFile: 0.0 l_l_iData: 0.0 l_l_initInfo: 0.0 l_l_decodedByteArray: 0.0 l_l_licenseIdDecoded: 0.0 l_l_numberOfLicenseServers: 0.0 l_l_NEXT_FILE: 0.0 l_l_licenseServerDecoded: 0.0 l_l_index: 0.0 l_jfirst_N72911: 0.0 l_l_e: 0.0 l_l_e2: 0.0
+LicenseInitInfoUtil__m_readAgain_1__pI: func [l_this l_p_initializeCounter /local l_l_initializeCounter l_l_METHOD_NAME l_l_fileStreamFactory l_l_iFile l_l_iData l_l_initInfo l_l_decodedByteArray l_l_licenseIdDecoded l_l_numberOfLicenseServers l_l_NEXT_FILE l_l_licenseServerDecoded l_l_index l_jfirst_N73031 l_l_e l_l_e2] [
+    l_l_initializeCounter: 0.0 l_l_METHOD_NAME: 0.0 l_l_fileStreamFactory: 0.0 l_l_iFile: 0.0 l_l_iData: 0.0 l_l_initInfo: 0.0 l_l_decodedByteArray: 0.0 l_l_licenseIdDecoded: 0.0 l_l_numberOfLicenseServers: 0.0 l_l_NEXT_FILE: 0.0 l_l_licenseServerDecoded: 0.0 l_l_index: 0.0 l_jfirst_N73031: 0.0 l_l_e: 0.0 l_l_e2: 0.0
     l_l_initializeCounter: l_p_initializeCounter
     l_l_METHOD_NAME: (jr_str (jr_lit "jls_68a525982e204dcf"))
     if ((either ((LicenseInitInfoUtil__uget_filePath l_this) == (jgetf_EMPTY_STRING (LicenseInitInfoUtil__uget_stringUtil l_this))) [1.0] [0.0]) <> 0.0) [
@@ -225,7 +225,7 @@ LicenseInitInfoUtil__m_readAgain_1__pI: func [l_this l_p_initializeCounter /loca
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_setLicenseId_1__hU l_l_initInfo (jm_decrypt_1__hS (WeakCrypt__new_1 1.0) l_l_licenseIdDecoded))
+            (jm_setLicenseId_1__hU__xString l_l_initInfo (jm_decrypt_1__hS (WeakCrypt__new_1 1.0) l_l_licenseIdDecoded))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -239,12 +239,12 @@ LicenseInitInfoUtil__m_readAgain_1__pI: func [l_this l_p_initializeCounter /loca
             ]
             l_l_licenseServerDecoded: 0.0
             l_l_index: 0.0
-            l_jfirst_N72911: 1.0
+            l_jfirst_N73031: 1.0
             forever [
-                if (not (l_jfirst_N72911 <> 0.0)) [
+                if (not (l_jfirst_N73031 <> 0.0)) [
                     l_l_index: (ji (l_l_index + 1.0))
                 ]
-                l_jfirst_N72911: 0.0
+                l_jfirst_N73031: 0.0
                 if (not ((either (l_l_index < l_l_numberOfLicenseServers) [1.0] [0.0]) <> 0.0)) [
                     break
                 ]
@@ -256,7 +256,7 @@ LicenseInitInfoUtil__m_readAgain_1__pI: func [l_this l_p_initializeCounter /loca
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                (jm_setServer_2__hUI l_l_initInfo (jm_decrypt_1__hS (WeakCrypt__new_1 3.0) l_l_licenseServerDecoded) l_l_index)
+                (jm_setServer_2__hUI__xString_int l_l_initInfo (jm_decrypt_1__hS (WeakCrypt__new_1 3.0) l_l_licenseServerDecoded) l_l_index)
                 if (not (jexc == 0.0)) [
                     break
                 ]

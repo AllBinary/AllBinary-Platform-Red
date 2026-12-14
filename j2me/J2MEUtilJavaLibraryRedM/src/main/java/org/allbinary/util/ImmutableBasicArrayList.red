@@ -54,7 +54,7 @@ ImmutableBasicArrayList__new_2: func [l_p_name l_p_size /local l_this] [
     return l_this
     0.0
 ]
-ImmutableBasicArrayList__m_add_1__pO: func [l_this l_p_e /local l_l_e] [
+ImmutableBasicArrayList__m_add_1__pO__xAny: func [l_this l_p_e /local l_l_e] [
     l_l_e: 0.0
     l_l_e: l_p_e
     (ForcedLogUtil__s_log_2__hSO (ImmutableBasicArrayList__uget_name l_this) l_this)
@@ -65,7 +65,7 @@ ImmutableBasicArrayList__m_add_1__pO: func [l_this l_p_e /local l_l_e] [
     return 0.0
     0.0
 ]
-ImmutableBasicArrayList__m_addAt_2__pIO: func [l_this l_p_index l_p_element /local l_l_index l_l_element] [
+ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any: func [l_this l_p_index l_p_element /local l_l_index l_l_element] [
     l_l_index: 0.0 l_l_element: 0.0
     l_l_index: l_p_index
     l_l_element: l_p_element

@@ -86,7 +86,7 @@ CreateGameRunnable__m_run_0: func [l_this /local l_l_progressCanvas l_l_e] [
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_setGameCanvasRunnableInterface_1__hU (CreateGameRunnable__uget_demoGameMidlet l_this) (jm_createGameCanvasRunnableInterface_0 (CreateGameRunnable__uget_demoGameMidlet l_this)))
+        (jm_setGameCanvasRunnableInterface_1__hU__xGameCanvasRunnableInterface (CreateGameRunnable__uget_demoGameMidlet l_this) (jm_createGameCanvasRunnableInterface_0 (CreateGameRunnable__uget_demoGameMidlet l_this)))
         if (not (jexc == 0.0)) [
             break
         ]

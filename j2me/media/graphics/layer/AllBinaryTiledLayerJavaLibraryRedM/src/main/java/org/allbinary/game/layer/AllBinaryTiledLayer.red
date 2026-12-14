@@ -81,7 +81,7 @@ AllBinaryTiledLayer__new_5: func [l_p_dataId l_p_width l_p_height l_p_cellWidth 
     return l_this
     0.0
 ]
-AllBinaryTiledLayer__m_setCells_1__pA: func [l_this l_p_mapTwoDArray /local l_l_mapTwoDArray l_l_stringBuffer l_l_rows l_l_columns l_l_col l_jfirst_N70274 l_l_row l_jfirst_N70282] [
+AllBinaryTiledLayer__m_setCells_1__pA__xintAA: func [l_this l_p_mapTwoDArray /local l_l_mapTwoDArray l_l_stringBuffer l_l_rows l_l_columns l_l_col l_jfirst_N70274 l_l_row l_jfirst_N70282] [
     l_l_mapTwoDArray: 0.0 l_l_stringBuffer: 0.0 l_l_rows: 0.0 l_l_columns: 0.0 l_l_col: 0.0 l_jfirst_N70274: 0.0 l_l_row: 0.0 l_jfirst_N70282: 0.0
     l_l_mapTwoDArray: l_p_mapTwoDArray
     l_l_stringBuffer: (StringMaker__new_0)
@@ -167,7 +167,7 @@ AllBinaryTiledLayer__m_setCells_1__pA: func [l_this l_p_mapTwoDArray /local l_l_
     return 0.0
     0.0
 ]
-AllBinaryTiledLayer__m_updateCells_3__pAII: func [l_this l_p_mapTwoDArray l_p_fromTileId l_p_toTileId /local l_l_mapTwoDArray l_l_fromTileId l_l_toTileId l_l_rows l_l_columns l_l_col l_jfirst_N70632 l_l_row l_jfirst_N70640] [
+AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int: func [l_this l_p_mapTwoDArray l_p_fromTileId l_p_toTileId /local l_l_mapTwoDArray l_l_fromTileId l_l_toTileId l_l_rows l_l_columns l_l_col l_jfirst_N70632 l_l_row l_jfirst_N70640] [
     l_l_mapTwoDArray: 0.0 l_l_fromTileId: 0.0 l_l_toTileId: 0.0 l_l_rows: 0.0 l_l_columns: 0.0 l_l_col: 0.0 l_jfirst_N70632: 0.0 l_l_row: 0.0 l_jfirst_N70640: 0.0
     l_l_mapTwoDArray: l_p_mapTwoDArray
     l_l_fromTileId: l_p_fromTileId
@@ -226,13 +226,13 @@ AllBinaryTiledLayer__m_getName_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryTiledLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+AllBinaryTiledLayer__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0
     0.0
 ]
-AllBinaryTiledLayer__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0

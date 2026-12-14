@@ -48,7 +48,7 @@ RaceTracksPathPrinter__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-RaceTracksPathPrinter__m_printPath_1__pO: func [l_this l_p_list /local l_l_list l_l_size l_l_index l_jfirst_N67053 l_l_anyType] [
+RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list l_l_size l_l_index l_jfirst_N67053 l_l_anyType] [
     l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N67053: 0.0 l_l_anyType: 0.0
     l_l_list: l_p_list
     l_l_size: (jm_size_0 l_l_list)
@@ -80,7 +80,7 @@ RaceTracksPathPrinter__m_printPath_1__pO: func [l_this l_p_list /local l_l_list 
     return 0.0
     0.0
 ]
-RaceTracksPathPrinter__m_printPaths_1__pO: func [l_this l_p_list /local l_l_list l_l_size l_l_index l_jfirst_N67383] [
+RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list l_l_size l_l_index l_jfirst_N67383] [
     l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N67383: 0.0
     l_l_list: l_p_list
     l_l_size: (jm_size_0 l_l_list)
@@ -101,7 +101,7 @@ RaceTracksPathPrinter__m_printPaths_1__pO: func [l_this l_p_list /local l_l_list
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_printPath_1__hO l_this (jm_get_1__hI l_l_list l_l_index))
+        (jm_printPath_1__hO__xBasicArrayList l_this (jm_get_1__hI l_l_list l_l_index))
         if (not (jexc == 0.0)) [
             break
         ]

@@ -80,7 +80,7 @@ ProgressMidlet__m_exitProgress_1__pZ: func [l_this l_p_isProgress /local l_l_isP
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_runTask_1__hO l_l_primaryThreadPool l_l_runnable)
+        (jm_runTask_1__hO__xRunnable l_l_primaryThreadPool l_l_runnable)
         if (not (jexc == 0.0)) [
             break
         ]

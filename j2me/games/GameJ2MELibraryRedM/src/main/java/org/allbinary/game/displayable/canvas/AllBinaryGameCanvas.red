@@ -345,7 +345,7 @@ AllBinaryGameCanvas__init_5: func [l_this l_p_commandListener l_p_gameLayerManag
         return 0.0
     ]
     (AllBinaryGameCanvas__uset_gameInitializationInterfaceFactoryInterface l_this l_l_gameInitializationInterfaceFactoryInterface)
-    (jm_init_2__hOZ l_this l_l_gameLayerManager l_l_buffered)
+    (jm_init_2__hOZ__xAllBinaryGameLayerManager_boolean l_this l_l_gameLayerManager l_l_buffered)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -399,7 +399,7 @@ AllBinaryGameCanvas__new_5: func [l_p_commandListener l_p_gameLayerManager l_p_h
     return l_this
     0.0
 ]
-AllBinaryGameCanvas__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_popupMenuRectangle l_l_basicPopupMenuPaintable l_l_popupMenuInputProcessor l_l_e] [
+AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_popupMenuRectangle l_l_basicPopupMenuPaintable l_l_popupMenuInputProcessor l_l_e] [
     l_l_graphics: 0.0 l_l_font: 0.0 l_l_popupMenuRectangle: 0.0 l_l_basicPopupMenuPaintable: 0.0 l_l_popupMenuInputProcessor: 0.0 l_l_e: 0.0
     l_l_graphics: l_p_graphics
     forever [
@@ -407,7 +407,7 @@ AllBinaryGameCanvas__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil l_this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START (AllBinaryGameCanvas__uget_commonStrings l_this))) (jgetf_FD_WIDTH (AllBinaryGameCanvas__uget_canvasStrings l_this))) (MyFontProcessor__s_defaultCharWidth_1__hO l_l_font)) (jgetf_FD_HEIGHT (AllBinaryGameCanvas__uget_canvasStrings l_this))) (jm_getHeight_0 l_l_font))) l_this (jgetf_UPDATE_MEASUREMENT (AllBinaryGameCanvas__uget_canvasStrings l_this)))
+        (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil l_this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START (AllBinaryGameCanvas__uget_commonStrings l_this))) (jgetf_FD_WIDTH (AllBinaryGameCanvas__uget_canvasStrings l_this))) (MyFontProcessor__s_defaultCharWidth_1__hO__xFont l_l_font)) (jgetf_FD_HEIGHT (AllBinaryGameCanvas__uget_canvasStrings l_this))) (jm_getHeight_0 l_l_font))) l_this (jgetf_UPDATE_MEASUREMENT (AllBinaryGameCanvas__uget_canvasStrings l_this)))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -415,7 +415,7 @@ AllBinaryGameCanvas__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_updateMeasurement_1__hO (AllBinaryGameCanvas__uget_myFormUtil l_this) l_l_graphics)
+        (jm_updateMeasurement_1__hO__xGraphics (AllBinaryGameCanvas__uget_myFormUtil l_this) l_l_graphics)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -427,7 +427,7 @@ AllBinaryGameCanvas__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_init_1__hO l_l_basicPopupMenuPaintable l_l_popupMenuRectangle)
+        (jm_init_1__hO__xRectangle l_l_basicPopupMenuPaintable l_l_popupMenuRectangle)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -436,7 +436,7 @@ AllBinaryGameCanvas__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_init_1__hO l_l_popupMenuInputProcessor l_l_popupMenuRectangle)
+            (jm_init_1__hO__xRectangle l_l_popupMenuInputProcessor l_l_popupMenuRectangle)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -481,7 +481,7 @@ AllBinaryGameCanvas__m_setCurrentThread_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+AllBinaryGameCanvas__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
@@ -491,7 +491,7 @@ AllBinaryGameCanvas__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_ev
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO: func [l_this l_p_displayChangeEvent /local l_l_displayChangeEvent l_l_e] [
+AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent: func [l_this l_p_displayChangeEvent /local l_l_displayChangeEvent l_l_e] [
     l_l_displayChangeEvent: 0.0 l_l_e: 0.0
     l_l_displayChangeEvent: l_p_displayChangeEvent
     forever [
@@ -520,7 +520,7 @@ AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO: func [l_this l_p_displayChang
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO: func [l_this l_p_displayChangeEvent /local l_l_displayChangeEvent l_l_formType l_l_rectangle] [
+AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO__xDisplayChangeEvent: func [l_this l_p_displayChangeEvent /local l_l_displayChangeEvent l_l_formType l_l_rectangle] [
     l_l_displayChangeEvent: 0.0 l_l_formType: 0.0 l_l_rectangle: 0.0
     l_l_displayChangeEvent: l_p_displayChangeEvent
     l_l_formType: (jm_getFormType_0 (FormTypeFactory__s_getInstance_0))
@@ -531,12 +531,12 @@ AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO: func [l_this l_p_displayChange
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_init_2__hOO (AllBinaryGameCanvas__uget_menuForm l_this) l_l_rectangle l_l_formType)
+    (jm_init_2__hOO__xRectangle_FormType (AllBinaryGameCanvas__uget_menuForm l_this) l_l_rectangle l_l_formType)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     if ((either (not ((AllBinaryGameCanvas__uget_currentTouchInputFactory l_this) == (NoButtonsTouchInputFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
-        (jm_toggle_2__hZU (AllBinaryGameCanvas__uget_touchButtonFactory l_this) (jm_isPaused_0 l_this) (jm_getList_0 (AllBinaryGameCanvas__uget_currentTouchInputFactory l_this)))
+        (jm_toggle_2__hZU__xboolean_BasicArrayList (AllBinaryGameCanvas__uget_touchButtonFactory l_this) (jm_isPaused_0 l_this) (jm_getList_0 (AllBinaryGameCanvas__uget_currentTouchInputFactory l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -579,11 +579,11 @@ AllBinaryGameCanvas__m_initPopupMenu_0: func [l_this /local l_l_features l_l_pop
             return 0.0
         ]
         if ((jm_isFeature_1__hU l_l_features (jgetf_TOUCH_ENABLED (AllBinaryGameCanvas__uget_touchFeatureFactory l_this))) <> 0.0) [
-            (jm_setOpenMenuPaintable_1__hO l_this (BasicPopupMenuPaintable__new_3 l_l_popupMenuRectangle (jm_getBackgroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this)) (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this))))
+            (jm_setOpenMenuPaintable_1__hO__xBasicPopupMenuPaintable l_this (BasicPopupMenuPaintable__new_3 l_l_popupMenuRectangle (jm_getBackgroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this)) (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this))))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            (jm_setPopupMenuInputProcessor_1__hO l_this (PopupMenuInputProcessor__new_4 (BasicArrayListD__new_0) (0.0 - 1.0) l_this l_l_popupMenuRectangle))
+            (jm_setPopupMenuInputProcessor_1__hO__xPopupMenuInputProcessor l_this (PopupMenuInputProcessor__new_4 (BasicArrayListD__new_0) (0.0 - 1.0) l_this l_l_popupMenuRectangle))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -642,7 +642,7 @@ AllBinaryGameCanvas__m_initMenu2_0: func [l_this /local l_l_formType l_l_gameLim
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setMenuForm_1__hU l_this (CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) l_l_items l_l_rectangle l_l_formType 25.0 0.0 (jm_getBackgroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this)) (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this))))
+    (jm_setMenuForm_1__hU__xScrollSelectionForm l_this (CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU__xString_ABCustomItemA_Rectangle_FormType_int_boolean_BasicColor_BasicColor (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) l_l_items l_l_rectangle l_l_formType 25.0 0.0 (jm_getBackgroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this)) (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -666,7 +666,7 @@ AllBinaryGameCanvas__m_initMenu2_0: func [l_this /local l_l_formType l_l_gameLim
         return 0.0
     ]
     either ((either (not (l_l_scrollSelectionForm == (ScrollSelectionFormNoneFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
-        (jm_setFormPaintable_1__hO l_this (FormPaintable__new_1 l_l_scrollSelectionForm))
+        (jm_setFormPaintable_1__hO__xFormPaintable l_this (FormPaintable__new_1 l_l_scrollSelectionForm))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -702,8 +702,8 @@ AllBinaryGameCanvas__m_updateMenu_0: func [l_this /local l_l_e] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_updateMenu2_0: func [l_this /local l_l_scrollSelectionForm l_l_gameLimitedCommandTextItemArrayFactory l_l_commandTextItemArrayFactory l_l_items l_l_size l_l_index l_jfirst_N112075 l_l_formType l_l_rectangle] [
-    l_l_scrollSelectionForm: 0.0 l_l_gameLimitedCommandTextItemArrayFactory: 0.0 l_l_commandTextItemArrayFactory: 0.0 l_l_items: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N112075: 0.0 l_l_formType: 0.0 l_l_rectangle: 0.0
+AllBinaryGameCanvas__m_updateMenu2_0: func [l_this /local l_l_scrollSelectionForm l_l_gameLimitedCommandTextItemArrayFactory l_l_commandTextItemArrayFactory l_l_items l_l_size l_l_index l_jfirst_N112531 l_l_formType l_l_rectangle] [
+    l_l_scrollSelectionForm: 0.0 l_l_gameLimitedCommandTextItemArrayFactory: 0.0 l_l_commandTextItemArrayFactory: 0.0 l_l_items: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N112531: 0.0 l_l_formType: 0.0 l_l_rectangle: 0.0
     l_l_scrollSelectionForm: (jm_getMenuForm_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
@@ -726,12 +726,12 @@ AllBinaryGameCanvas__m_updateMenu2_0: func [l_this /local l_l_scrollSelectionFor
     ]
     l_l_size: (jr_alen l_l_items)
     l_l_index: 0.0
-    l_jfirst_N112075: 1.0
+    l_jfirst_N112531: 1.0
     forever [
-        if (not (l_jfirst_N112075 <> 0.0)) [
+        if (not (l_jfirst_N112531 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N112075: 0.0
+        l_jfirst_N112531: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -751,7 +751,7 @@ AllBinaryGameCanvas__m_updateMenu2_0: func [l_this /local l_l_scrollSelectionFor
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_init_2__hOO l_l_scrollSelectionForm l_l_rectangle l_l_formType)
+    (jm_init_2__hOO__xRectangle_FormType l_l_scrollSelectionForm l_l_rectangle l_l_formType)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -771,7 +771,7 @@ AllBinaryGameCanvas__m_pause_0: func [l_this] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_toggle_2__hZU (AllBinaryGameCanvas__uget_touchButtonFactory l_this) (jm_isPaused_0 l_this) (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0)))
+    (jm_toggle_2__hZU__xboolean_BasicArrayList (AllBinaryGameCanvas__uget_touchButtonFactory l_this) (jm_isPaused_0 l_this) (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -799,7 +799,7 @@ AllBinaryGameCanvas__m_unPause_0: func [l_this] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_toggle_2__hZU (AllBinaryGameCanvas__uget_touchButtonFactory l_this) (jm_isPaused_0 l_this) (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0)))
+    (jm_toggle_2__hZU__xboolean_BasicArrayList (AllBinaryGameCanvas__uget_touchButtonFactory l_this) (jm_isPaused_0 l_this) (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -828,7 +828,7 @@ AllBinaryGameCanvas__m_popupMenu_0: func [l_this] [
     0.0
 ]
 AllBinaryGameCanvas__m_popupMenu2_0: func [l_this] [
-    (jm_add_1__hU (AllBinaryGameCanvas__uget_primaryPlayerQueue l_this) (SelectSound__s_getInstance_0))
+    (jm_add_1__hU__xSound (AllBinaryGameCanvas__uget_primaryPlayerQueue l_this) (SelectSound__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -871,7 +871,7 @@ AllBinaryGameCanvas__m_toggleMenu_0: func [l_this] [
         ]
     ] [
         if ((either ((jm_getMenuPaintable_0 l_this) == (jm_getFormPaintable_0 l_this)) [1.0] [0.0]) <> 0.0) [
-            (jm_add_1__hU (AllBinaryGameCanvas__uget_primaryPlayerQueue l_this) (SelectSound__s_getInstance_0))
+            (jm_add_1__hU__xSound (AllBinaryGameCanvas__uget_primaryPlayerQueue l_this) (SelectSound__s_getInstance_0))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -945,7 +945,7 @@ AllBinaryGameCanvas__m_close_0: func [l_this] [
     0.0
 ]
 AllBinaryGameCanvas__m_processorInit_0: func [l_this] [
-    (jm_setMainStateProcessor_1__hU l_this (Processor__s_getInstance_0))
+    (jm_setMainStateProcessor_1__hU__xProcessor l_this (Processor__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -957,7 +957,7 @@ AllBinaryGameCanvas__m_processorInit_0: func [l_this] [
     0.0
 ]
 AllBinaryGameCanvas__m_setProcessGameProcessorInit_0: func [l_this] [
-    (jm_setProcessGameProcessor_1__hO l_this (GameProcessor__new_1 l_this))
+    (jm_setProcessGameProcessor_1__hO__xGameProcessor l_this (GameProcessor__new_1 l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -972,7 +972,7 @@ AllBinaryGameCanvas__m_initSpecialPaint_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_init_2__pOZ: func [l_this l_p_gameLayerManager l_p_buffered /local l_l_gameLayerManager l_l_buffered l_l_BUFF_MESSAGE l_l_features] [
+AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean: func [l_this l_p_gameLayerManager l_p_buffered /local l_l_gameLayerManager l_l_buffered l_l_BUFF_MESSAGE l_l_features] [
     l_l_gameLayerManager: 0.0 l_l_buffered: 0.0 l_l_BUFF_MESSAGE: 0.0 l_l_features: 0.0
     l_l_gameLayerManager: l_p_gameLayerManager
     l_l_buffered: l_p_buffered
@@ -984,7 +984,7 @@ AllBinaryGameCanvas__m_init_2__pOZ: func [l_this l_p_gameLayerManager l_p_buffer
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setLayerManager_1__hO l_this l_l_gameLayerManager)
+    (jm_setLayerManager_1__hO__xAllBinaryGameLayerManager l_this l_l_gameLayerManager)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -1000,7 +1000,7 @@ AllBinaryGameCanvas__m_init_2__pOZ: func [l_this l_p_gameLayerManager l_p_buffer
             return 0.0
         ]
     ]
-    (jm_setGameInputProcessor_1__hU l_this (Processor__s_getInstance_0))
+    (jm_setGameInputProcessor_1__hU__xProcessor l_this (Processor__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -1029,7 +1029,7 @@ AllBinaryGameCanvas__m_init_2__pOZ: func [l_this l_p_gameLayerManager l_p_buffer
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setEndGameProcessor_1__hU l_this (Processor__s_getInstance_0))
+    (jm_setEndGameProcessor_1__hU__xProcessor l_this (Processor__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -1041,15 +1041,15 @@ AllBinaryGameCanvas__m_init_2__pOZ: func [l_this l_p_gameLayerManager l_p_buffer
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setEndGameStatePaintable_1__hO l_this (EndGamePaintable__new_1 l_this))
+    (jm_setEndGameStatePaintable_1__hO__xEndGamePaintable l_this (EndGamePaintable__new_1 l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setEndGamePaintable_1__hU l_this (NullPaintable__s_getInstance_0))
+    (jm_setEndGamePaintable_1__hU__xPaintable l_this (NullPaintable__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setIntermissionPaintable_1__hU l_this (NullPaintable__s_getInstance_0))
+    (jm_setIntermissionPaintable_1__hU__xPaintable l_this (NullPaintable__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -1077,7 +1077,7 @@ AllBinaryGameCanvas__m_notifyIntermission_1__pZ: func [l_this l_p_enable /local 
             return 0.0
         ]
     ] [
-        (jm_setIntermissionPaintable_1__hU l_this (NullPaintable__s_getInstance_0))
+        (jm_setIntermissionPaintable_1__hU__xPaintable l_this (NullPaintable__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -1093,7 +1093,7 @@ AllBinaryGameCanvas__m_mediaInit_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_initConfigurable_1__pO: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation l_l_progressCanvas l_l_gameFeatureFactory l_l_changedGameFeatureListener l_l_features l_l_sensorFeatureFactory l_l_resourceLoadingLevelFactory] [
+AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation l_l_progressCanvas l_l_gameFeatureFactory l_l_changedGameFeatureListener l_l_features l_l_sensorFeatureFactory l_l_resourceLoadingLevelFactory] [
     l_l_abeClientInformation: 0.0 l_l_progressCanvas: 0.0 l_l_gameFeatureFactory: 0.0 l_l_changedGameFeatureListener: 0.0 l_l_features: 0.0 l_l_sensorFeatureFactory: 0.0 l_l_resourceLoadingLevelFactory: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     l_l_progressCanvas: (ProgressCanvasFactory__s_getInstance_0)
@@ -1163,10 +1163,10 @@ AllBinaryGameCanvas__m_initConfigurable_1__pO: func [l_this l_p_abeClientInforma
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_initApp_1__pO: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
+AllBinaryGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
     l_l_abeClientInformation: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
-    (jm_initConfigurable_1__hO l_this l_l_abeClientInformation)
+    (jm_initConfigurable_1__hO__xAbeClientInformationInterface l_this l_l_abeClientInformation)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -1203,7 +1203,7 @@ AllBinaryGameCanvas__m_initTouch_0: func [l_this /local l_l_gameInitializedEvent
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_fireEvent_1__hO (GameInitializedEventHandler__s_getInstance_0) l_l_gameInitializedEvent)
+    (jm_fireEvent_1__hO__xGameInitializedEvent (GameInitializedEventHandler__s_getInstance_0) l_l_gameInitializedEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -1222,7 +1222,7 @@ AllBinaryGameCanvas__m_initTouch_0: func [l_this /local l_l_gameInitializedEvent
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO: func [l_this l_p_nextTouchInput /local l_l_nextTouchInput] [
+AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO__xBaseTouchInput: func [l_this l_p_nextTouchInput /local l_l_nextTouchInput] [
     l_l_nextTouchInput: 0.0
     l_l_nextTouchInput: l_p_nextTouchInput
     if ((either (not (l_l_nextTouchInput == (AllBinaryGameCanvas__uget_currentTouchInputFactory l_this))) [1.0] [0.0]) <> 0.0) [
@@ -1231,7 +1231,7 @@ AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO: func [l_this l_p_ne
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_toggle_2__hZU (AllBinaryGameCanvas__uget_touchButtonFactory l_this) (jm_isPaused_0 l_this) (jm_getList_0 (AllBinaryGameCanvas__uget_currentTouchInputFactory l_this)))
+        (jm_toggle_2__hZU__xboolean_BasicArrayList (AllBinaryGameCanvas__uget_touchButtonFactory l_this) (jm_isPaused_0 l_this) (jm_getList_0 (AllBinaryGameCanvas__uget_currentTouchInputFactory l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -1255,7 +1255,7 @@ AllBinaryGameCanvas__m_updateTouch2_0: func [l_this /local l_l_features] [
     ]
     if ((jm_isFeature_1__hU l_l_features (jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS (AllBinaryGameCanvas__uget_touchFeatureFactory l_this))) <> 0.0) [
         if ((either ((ji ((jm_getCurrentLevel_0 (jm_getGameInfo_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this))) - (jm_getStartLevel_0 l_this))) == 1.0) [1.0] [0.0]) <> 0.0) [
-            (jm_setTouchPaintableP_1__hU l_this (NullPaintable__s_getInstance_0))
+            (jm_setTouchPaintableP_1__hU__xPaintable l_this (NullPaintable__s_getInstance_0))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -1265,7 +1265,7 @@ AllBinaryGameCanvas__m_updateTouch2_0: func [l_this /local l_l_features] [
     0.0
 ]
 AllBinaryGameCanvas__m_postInitTouch_0: func [l_this] [
-    (jm_setTouchButtonsPaintable_1__hU l_this (TouchButtonsPaintableFactory__s_getInstance_1__hU (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this))))
+    (jm_setTouchButtonsPaintable_1__hU__xPaintable l_this (TouchButtonsPaintableFactory__s_getInstance_1__hU__xBasicColor (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -1276,7 +1276,7 @@ AllBinaryGameCanvas__m_postInitTouch_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_initCommands_1__pO: func [l_this l_p_cmdListener /local l_l_cmdListener] [
+AllBinaryGameCanvas__m_initCommands_1__pO__xCommandListener: func [l_this l_p_cmdListener /local l_l_cmdListener] [
     l_l_cmdListener: 0.0
     l_l_cmdListener: l_p_cmdListener
     (jm_removeAllCommands_0 l_this)
@@ -1287,7 +1287,7 @@ AllBinaryGameCanvas__m_initCommands_1__pO: func [l_this l_p_cmdListener /local l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setCommandListener_1__hO l_this l_l_cmdListener)
+    (jm_setCommandListener_1__hO__xCommandListener l_this l_l_cmdListener)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -1351,7 +1351,7 @@ AllBinaryGameCanvas__m_addCommands_0: func [l_this /local l_l_gameCommandsFactor
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_itemStateChanged_1__pO: func [l_this l_p_item /local l_l_item l_l_itemLabel l_l_gameFeatureUtil l_l_e] [
+AllBinaryGameCanvas__m_itemStateChanged_1__pO__xLcduiItem: func [l_this l_p_item /local l_l_item l_l_itemLabel l_l_gameFeatureUtil l_l_e] [
     l_l_item: 0.0 l_l_itemLabel: 0.0 l_l_gameFeatureUtil: 0.0 l_l_e: 0.0
     l_l_item: l_p_item
     forever [
@@ -1369,12 +1369,12 @@ AllBinaryGameCanvas__m_itemStateChanged_1__pO: func [l_this l_p_item /local l_l_
                 break
             ]
             either ((jm_isExclusive_1__hS l_l_gameFeatureUtil l_l_itemLabel) <> 0.0) [
-                (jm_updateExclusiveForChoiceGroup_1__hO l_l_gameFeatureUtil l_l_item)
+                (jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup l_l_gameFeatureUtil l_l_item)
                 if (not (jexc == 0.0)) [
                     break
                 ]
             ] [
-                (jm_updateMultiple_1__hO l_l_gameFeatureUtil l_l_item)
+                (jm_updateMultiple_1__hO__xChoiceGroup l_l_gameFeatureUtil l_l_item)
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -1443,12 +1443,12 @@ AllBinaryGameCanvas__m_updateScreenButtonPaintable2_0: func [l_this /local l_l_f
             ]
         ] [
             either ((jm_isFeature_1__hU l_l_features (jgetf_HIDE_SCREEN_BUTTONS (AllBinaryGameCanvas__uget_touchFeatureFactory l_this))) <> 0.0) [
-                (jm_setTouchPaintableP_1__hU l_this (NullPaintable__s_getInstance_0))
+                (jm_setTouchPaintableP_1__hU__xPaintable l_this (NullPaintable__s_getInstance_0))
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
             ] [
-                (jm_setTouchPaintableP_1__hU l_this (NullPaintable__s_getInstance_0))
+                (jm_setTouchPaintableP_1__hU__xPaintable l_this (NullPaintable__s_getInstance_0))
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
@@ -1463,7 +1463,7 @@ AllBinaryGameCanvas__m_getLayerManager_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setLayerManager_1__pO: func [l_this l_p_layerManager /local l_l_layerManager] [
+AllBinaryGameCanvas__m_setLayerManager_1__pO__xAllBinaryGameLayerManager: func [l_this l_p_layerManager /local l_l_layerManager] [
     l_l_layerManager: 0.0
     l_l_layerManager: l_p_layerManager
     (AllBinaryGameCanvas__uset_gameLayerManager l_this l_l_layerManager)
@@ -1516,7 +1516,7 @@ AllBinaryGameCanvas__m_setHighScoreSubmitted_1__pZ: func [l_this l_p_highScoreSu
     l_l_highScoreSubmitted: l_p_highScoreSubmitted
     (AllBinaryGameCanvas__uset_highScoreSubmitted l_this l_l_highScoreSubmitted)
     if (l_l_highScoreSubmitted <> 0.0) [
-        (jm_setSelectedHighScores_1__hU (AllBinaryGameCanvas__uget_highScoresHelper l_this) (NullHighScoresSingletonFactory__s_getInstance_0))
+        (jm_setSelectedHighScores_1__hU__xHighScores (AllBinaryGameCanvas__uget_highScoresHelper l_this) (NullHighScoresSingletonFactory__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -1533,10 +1533,10 @@ AllBinaryGameCanvas__m_getGameState_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setGameState_1__pO: func [l_this l_p_gameState /local l_l_gameState] [
+AllBinaryGameCanvas__m_setGameState_1__pO__xGameState: func [l_this l_p_gameState /local l_l_gameState] [
     l_l_gameState: 0.0
     l_l_gameState: l_p_gameState
-    (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_GAME_STATE (AllBinaryGameCanvas__uget_gameStrings l_this))) (jm_toString_1__hO (AllBinaryGameCanvas__uget_stringUtil l_this) l_l_gameState))) l_this (jgetf_SET_GAME_STATE (AllBinaryGameCanvas__uget_gameStrings l_this)))
+    (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_GAME_STATE (AllBinaryGameCanvas__uget_gameStrings l_this))) (jm_toString_1__hO__xGameState (AllBinaryGameCanvas__uget_stringUtil l_this) l_l_gameState))) l_this (jgetf_SET_GAME_STATE (AllBinaryGameCanvas__uget_gameStrings l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -1602,19 +1602,19 @@ AllBinaryGameCanvas__m_removeAllGameKeyInputListeners_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0: func [l_this /local l_l_index l_jfirst_N120916 l_l_playerGameInput] [
-    l_l_index: 0.0 l_jfirst_N120916: 0.0 l_l_playerGameInput: 0.0
+AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0: func [l_this /local l_l_index l_jfirst_N121372 l_l_playerGameInput] [
+    l_l_index: 0.0 l_jfirst_N121372: 0.0 l_l_playerGameInput: 0.0
     (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil l_this) (jr_str (jr_lit "jls_45ec409956035912")) l_this (jr_str (jr_lit "jls_b7633a2b25d1df9b")))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_index: (ji ((jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList l_this)) - 1.0))
-    l_jfirst_N120916: 1.0
+    l_jfirst_N121372: 1.0
     forever [
-        if (not (l_jfirst_N120916 <> 0.0)) [
+        if (not (l_jfirst_N121372 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N120916: 0.0
+        l_jfirst_N121372: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -1622,7 +1622,7 @@ AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0: func [l_this /local l_
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_removeKeyInputListener_1__hO l_this l_l_playerGameInput)
+        (jm_removeKeyInputListener_1__hO__xPlayerGameInput l_this l_l_playerGameInput)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -1637,10 +1637,10 @@ AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0: func [l_this /local l_
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_removeKeyInputListener_1__pO: func [l_this l_p_playerGameInput /local l_l_playerGameInput] [
+AllBinaryGameCanvas__m_removeKeyInputListener_1__pO__xPlayerGameInput: func [l_this l_p_playerGameInput /local l_l_playerGameInput] [
     l_l_playerGameInput: 0.0
     l_l_playerGameInput: l_p_playerGameInput
-    (jm_removeListener_1__hO (AllBinaryGameCanvas__uget_gameKeyEventHandler l_this) l_l_playerGameInput)
+    (jm_removeListener_1__hO__xPlayerGameInput (AllBinaryGameCanvas__uget_gameKeyEventHandler l_this) l_l_playerGameInput)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -1662,7 +1662,7 @@ AllBinaryGameCanvas__m_updateEndGameProcessor2_0: func [l_this] [
             return 0.0
         ]
     ] [
-        (jm_setEndGameProcessor_1__hU l_this (Processor__s_getInstance_0))
+        (jm_setEndGameProcessor_1__hU__xProcessor l_this (Processor__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -1705,18 +1705,18 @@ AllBinaryGameCanvas__m_cleanupGame_0: func [l_this /local l_l_progressCanvas] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO: func [l_this l_p_resourceLoadingLevel /local l_l_resourceLoadingLevel l_l_gameInitializedEvent] [
+AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO__xResourceLoadingLevel: func [l_this l_p_resourceLoadingLevel /local l_l_resourceLoadingLevel l_l_gameInitializedEvent] [
     l_l_resourceLoadingLevel: 0.0 l_l_gameInitializedEvent: 0.0
     l_l_resourceLoadingLevel: l_p_resourceLoadingLevel
     l_l_gameInitializedEvent: (jgetf_EVENT (GameInitializationUtil__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setResourceLoadingLevel_1__hO l_l_gameInitializedEvent l_l_resourceLoadingLevel)
+    (jm_setResourceLoadingLevel_1__hO__xResourceLoadingLevel l_l_gameInitializedEvent l_l_resourceLoadingLevel)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_fireEvent_1__hO (GameInitializedEventHandler__s_getInstance_0) l_l_gameInitializedEvent)
+    (jm_fireEvent_1__hO__xGameInitializedEvent (GameInitializedEventHandler__s_getInstance_0) l_l_gameInitializedEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -1734,7 +1734,7 @@ AllBinaryGameCanvas__m_loadResources_1__pI: func [l_this l_p_level /local l_l_le
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_fireEvent_1__hO (GameInitializedEventHandler__s_getInstance_0) l_l_gameInitializedEvent)
+    (jm_fireEvent_1__hO__xGameInitializedEvent (GameInitializedEventHandler__s_getInstance_0) l_l_gameInitializedEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -1784,7 +1784,7 @@ AllBinaryGameCanvas__m_buildGame_1__pI: func [l_this l_p_portion /local l_l_port
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setHighScoresPaintable_1__hU l_this (NullPaintable__s_getInstance_0))
+    (jm_setHighScoresPaintable_1__hU__xPaintable l_this (NullPaintable__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -1857,7 +1857,7 @@ AllBinaryGameCanvas__m_buildGame_1__pI: func [l_this l_p_portion /local l_l_port
             return 0.0
         ]
     ]
-    (jm_setBasicColorP_1__hU (AllBinaryGameCanvas__uget_colorFillPaintable l_this) (jm_getBackgroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this)))
+    (jm_setBasicColorP_1__hU__xBasicColor (AllBinaryGameCanvas__uget_colorFillPaintable l_this) (jm_getBackgroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -1868,20 +1868,20 @@ AllBinaryGameCanvas__m_buildGame_1__pI: func [l_this l_p_portion /local l_l_port
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_buildGame2_0: func [l_this /local l_l_playerGameInput l_l_index l_jfirst_N123512] [
-    l_l_playerGameInput: 0.0 l_l_index: 0.0 l_jfirst_N123512: 0.0
+AllBinaryGameCanvas__m_buildGame2_0: func [l_this /local l_l_playerGameInput l_l_index l_jfirst_N123968] [
+    l_l_playerGameInput: 0.0 l_l_index: 0.0 l_jfirst_N123968: 0.0
     (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_ENABLE_PLAYER_GAME_INPUTS (AllBinaryGameCanvas__uget_gameInputStrings l_this))) (jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList l_this)))) l_this (AllBinaryGameCanvas__uget_BUILD_GAME l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_playerGameInput: 0.0
     l_l_index: (ji ((jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList l_this)) - 1.0))
-    l_jfirst_N123512: 1.0
+    l_jfirst_N123968: 1.0
     forever [
-        if (not (l_jfirst_N123512 <> 0.0)) [
+        if (not (l_jfirst_N123968 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N123512: 0.0
+        l_jfirst_N123968: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -1897,7 +1897,7 @@ AllBinaryGameCanvas__m_buildGame2_0: func [l_this /local l_l_playerGameInput l_l
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_addKeyInputListener_1__hO l_this l_l_playerGameInput)
+        (jm_addKeyInputListener_1__hO__xPlayerGameInput l_this l_l_playerGameInput)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -1908,17 +1908,17 @@ AllBinaryGameCanvas__m_buildGame2_0: func [l_this /local l_l_playerGameInput l_l
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_addKeyInputListener_1__pO: func [l_this l_p_playerGameInput /local l_l_playerGameInput] [
+AllBinaryGameCanvas__m_addKeyInputListener_1__pO__xPlayerGameInput: func [l_this l_p_playerGameInput /local l_l_playerGameInput] [
     l_l_playerGameInput: 0.0
     l_l_playerGameInput: l_p_playerGameInput
-    (jm_addListenerForPlayer_2__hOI (GameKeyEventHandler__s_getInstance_0) l_l_playerGameInput (jm_getPlayerInputId_0 l_l_playerGameInput))
+    (jm_addListenerForPlayer_2__hOI__xPlayerGameInput_int (GameKeyEventHandler__s_getInstance_0) l_l_playerGameInput (jm_getPlayerInputId_0 l_l_playerGameInput))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO: func [l_this l_p_gameCanvasStartListener /local l_l_gameCanvasStartListener] [
+AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO__xDemoPaintableInterface: func [l_this l_p_gameCanvasStartListener /local l_l_gameCanvasStartListener] [
     l_l_gameCanvasStartListener: 0.0
     l_l_gameCanvasStartListener: l_p_gameCanvasStartListener
     (AllBinaryGameCanvas__uset_gameCanvasStartListener l_this l_l_gameCanvasStartListener)
@@ -1936,7 +1936,7 @@ AllBinaryGameCanvas__m_loadState_0: func [l_this /local l_l_hashtable l_l_levelA
         return 0.0
     ]
     if ((either (all [((either (not (l_l_hashtable == 0.0)) [1.0] [0.0]) <> 0.0) ((either ((jm_size_0 l_l_hashtable) > 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-        l_l_levelAsString: (jm_get_1__hO l_l_hashtable (GameInfo__sget_LEVEL_NAME))
+        l_l_levelAsString: (jm_get_1__hO__xAny l_l_hashtable (GameInfo__sget_LEVEL_NAME))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -1965,10 +1965,10 @@ AllBinaryGameCanvas__m_getLoadStateHashtable_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO: func [l_this l_p_hashtable /local l_l_hashtable] [
+AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO__xABHashtable: func [l_this l_p_hashtable /local l_l_hashtable] [
     l_l_hashtable: 0.0
     l_l_hashtable: l_p_hashtable
-    (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (AllBinaryGameCanvas__uget_commonLabels l_this))) (jm_toString_1__hO (AllBinaryGameCanvas__uget_stringUtil l_this) l_l_hashtable))) l_this (jr_str (jr_lit "jls_e48f269ad7358895")))
+    (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (AllBinaryGameCanvas__uget_commonLabels l_this))) (jm_toString_1__hO__xABHashtable (AllBinaryGameCanvas__uget_stringUtil l_this) l_l_hashtable))) l_this (jr_str (jr_lit "jls_e48f269ad7358895")))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -1990,7 +1990,7 @@ AllBinaryGameCanvas__m_getCurrentStateHashtable_0: func [l_this /local l_l_hasht
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_1ea65a061fba19a8"))) (jm_toString_1__hO (AllBinaryGameCanvas__uget_stringUtil l_this) l_l_hashtable))) l_this (jr_str (jr_lit "jls_c945a774a27a7f75")))
+    (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_1ea65a061fba19a8"))) (jm_toString_1__hO__xABHashtable (AllBinaryGameCanvas__uget_stringUtil l_this) l_l_hashtable))) l_this (jr_str (jr_lit "jls_c945a774a27a7f75")))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -1998,7 +1998,7 @@ AllBinaryGameCanvas__m_getCurrentStateHashtable_0: func [l_this /local l_l_hasht
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_paintGameOver_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+AllBinaryGameCanvas__m_paintGameOver_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     (ForcedLogUtil__s_log_2__hSO (jgetf_NOT_IMPLEMENTED (AllBinaryGameCanvas__uget_commonStrings l_this)) l_this)
@@ -2008,38 +2008,38 @@ AllBinaryGameCanvas__m_paintGameOver_1__pO: func [l_this l_p_graphics /local l_l
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_draw_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+AllBinaryGameCanvas__m_draw_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paint_1__hO (AllBinaryGameCanvas__uget_colorFillPaintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_colorFillPaintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_2__hOU (AllBinaryGameCanvas__uget_basicSetColorUtil l_this) l_l_graphics (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this)))
+    (jm_setBasicColorP_2__hOU__xGraphics_BasicColor (AllBinaryGameCanvas__uget_basicSetColorUtil l_this) l_l_graphics (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (AllBinaryGameCanvas__uget_gameSpecificPaintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_gameSpecificPaintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_clear_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+AllBinaryGameCanvas__m_clear_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paint_1__hO (AllBinaryGameCanvas__uget_colorFillPaintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_colorFillPaintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+AllBinaryGameCanvas__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_process_1__hO (AllBinaryGameCanvas__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (AllBinaryGameCanvas__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -2047,22 +2047,22 @@ AllBinaryGameCanvas__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphic
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_draw_1__hO l_this l_l_graphics)
+    (jm_draw_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (AllBinaryGameCanvas__uget_menuPaintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_menuPaintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (AllBinaryGameCanvas__uget_progressPaintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_progressPaintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+AllBinaryGameCanvas__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0
@@ -2072,29 +2072,29 @@ AllBinaryGameCanvas__m_processEndLevelIntermissionGameState_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_nonBotPaint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+AllBinaryGameCanvas__m_nonBotPaint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paint_1__hO (AllBinaryGameCanvas__uget_endGamePaintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_endGamePaintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (AllBinaryGameCanvas__uget_intermissionPaintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_intermissionPaintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paintIntermission_1__hO l_this l_l_graphics)
+    (jm_paintIntermission_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (AllBinaryGameCanvas__uget_touchPaintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_touchPaintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_paintIntermission_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+AllBinaryGameCanvas__m_paintIntermission_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0
@@ -2593,7 +2593,7 @@ AllBinaryGameCanvas__m_createHighScore_1__pL: func [l_this l_p_score /local l_l_
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ: func [l_this l_p_abeClientInformation l_p_name l_p_score l_p_autoSubmit l_p_isLast /local l_l_abeClientInformation l_l_name l_l_score l_l_autoSubmit l_l_isLast] [
+AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean: func [l_this l_p_abeClientInformation l_p_name l_p_score l_p_autoSubmit l_p_isLast /local l_l_abeClientInformation l_l_name l_l_score l_l_autoSubmit l_l_isLast] [
     l_l_abeClientInformation: 0.0 l_l_name: 0.0 l_l_score: 0.0 l_l_autoSubmit: 0.0 l_l_isLast: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     l_l_name: l_p_name
@@ -2607,7 +2607,7 @@ AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ: func [l_this l_p_abeClientInforma
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ: func [l_this l_p_abeClientInformation l_p_name l_p_score l_p_autoSubmit l_p_isLast /local l_l_abeClientInformation l_l_name l_l_score l_l_autoSubmit l_l_isLast l_l_highScore l_l_textBox] [
+AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean: func [l_this l_p_abeClientInformation l_p_name l_p_score l_p_autoSubmit l_p_isLast /local l_l_abeClientInformation l_l_name l_l_score l_l_autoSubmit l_l_isLast l_l_highScore l_l_textBox] [
     l_l_abeClientInformation: 0.0 l_l_name: 0.0 l_l_score: 0.0 l_l_autoSubmit: 0.0 l_l_isLast: 0.0 l_l_highScore: 0.0 l_l_textBox: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     l_l_name: l_p_name
@@ -2629,7 +2629,7 @@ AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ: func [l_this l_p_abeClientInform
         ]
     ]
     if (l_l_autoSubmit <> 0.0) [
-        (jm_runTask_1__hO (SecondaryThreadPool__s_getInstance_0) (SaveHighScoreRunnable__new_2 l_l_isLast l_l_textBox))
+        (jm_runTask_1__hO__xSaveHighScoreRunnable (SecondaryThreadPool__s_getInstance_0) (SaveHighScoreRunnable__new_2 l_l_isLast l_l_textBox))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -2659,7 +2659,7 @@ AllBinaryGameCanvas__m_getSourceId_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setProgressPaintable_1__pO: func [l_this l_p_paintable /local l_l_paintable] [
+AllBinaryGameCanvas__m_setProgressPaintable_1__pO__xPaintableInterface: func [l_this l_p_paintable /local l_l_paintable] [
     l_l_paintable: 0.0
     l_l_paintable: l_p_paintable
     (AllBinaryGameCanvas__uset_progressPaintable l_this l_l_paintable)
@@ -2676,7 +2676,7 @@ AllBinaryGameCanvas__m_getEndLevelIntermissionInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setTouchPaintableP_1__pO: func [l_this l_p_paintable /local l_l_paintable] [
+AllBinaryGameCanvas__m_setTouchPaintableP_1__pO__xPaintable: func [l_this l_p_paintable /local l_l_paintable] [
     l_l_paintable: 0.0
     l_l_paintable: l_p_paintable
     (AllBinaryGameCanvas__uset_touchPaintable l_this l_l_paintable)
@@ -2688,7 +2688,7 @@ AllBinaryGameCanvas__m_getTouchPaintableP_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setEndGamePaintable_1__pO: func [l_this l_p_endGamePaintable /local l_l_endGamePaintable] [
+AllBinaryGameCanvas__m_setEndGamePaintable_1__pO__xPaintable: func [l_this l_p_endGamePaintable /local l_l_endGamePaintable] [
     l_l_endGamePaintable: 0.0
     l_l_endGamePaintable: l_p_endGamePaintable
     (AllBinaryGameCanvas__uset_endGamePaintable l_this l_l_endGamePaintable)
@@ -2700,7 +2700,7 @@ AllBinaryGameCanvas__m_getEndGamePaintable_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO: func [l_this l_p_intermissionPaintable /local l_l_intermissionPaintable] [
+AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO__xPaintable: func [l_this l_p_intermissionPaintable /local l_l_intermissionPaintable] [
     l_l_intermissionPaintable: 0.0
     l_l_intermissionPaintable: l_p_intermissionPaintable
     (AllBinaryGameCanvas__uset_intermissionPaintable l_this l_l_intermissionPaintable)
@@ -2717,7 +2717,7 @@ AllBinaryGameCanvas__m_getEndGameInfoP_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO: func [l_this l_p_highScoresPaintable /local l_l_highScoresPaintable] [
+AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO__xPaintable: func [l_this l_p_highScoresPaintable /local l_l_highScoresPaintable] [
     l_l_highScoresPaintable: 0.0
     l_l_highScoresPaintable: l_p_highScoresPaintable
     (AllBinaryGameCanvas__uset_highScoresPaintable l_this l_l_highScoresPaintable)
@@ -2734,16 +2734,16 @@ AllBinaryGameCanvas__m_getRealHighScoresPaintable_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_clearPlayerGameInputList_0: func [l_this /local l_l_playerGameInput l_l_index l_jfirst_N132911] [
-    l_l_playerGameInput: 0.0 l_l_index: 0.0 l_jfirst_N132911: 0.0
+AllBinaryGameCanvas__m_clearPlayerGameInputList_0: func [l_this /local l_l_playerGameInput l_l_index l_jfirst_N133367] [
+    l_l_playerGameInput: 0.0 l_l_index: 0.0 l_jfirst_N133367: 0.0
     l_l_playerGameInput: 0.0
     l_l_index: (ji ((jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList l_this)) - 1.0))
-    l_jfirst_N132911: 1.0
+    l_jfirst_N133367: 1.0
     forever [
-        if (not (l_jfirst_N132911 <> 0.0)) [
+        if (not (l_jfirst_N133367 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N132911: 0.0
+        l_jfirst_N133367: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -2751,7 +2751,7 @@ AllBinaryGameCanvas__m_clearPlayerGameInputList_0: func [l_this /local l_l_playe
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_removeListener_1__hO (AllBinaryGameCanvas__uget_gameKeyEventHandler l_this) l_l_playerGameInput)
+        (jm_removeListener_1__hO__xPlayerGameInput (AllBinaryGameCanvas__uget_gameKeyEventHandler l_this) l_l_playerGameInput)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -2766,17 +2766,17 @@ AllBinaryGameCanvas__m_clearPlayerGameInputList_0: func [l_this /local l_l_playe
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_addPlayerGameInput_1__pO: func [l_this l_p_playerGameInput /local l_l_playerGameInput] [
+AllBinaryGameCanvas__m_addPlayerGameInput_1__pO__xPlayerGameInput: func [l_this l_p_playerGameInput /local l_l_playerGameInput] [
     l_l_playerGameInput: 0.0
     l_l_playerGameInput: l_p_playerGameInput
-    (jm_add_1__hO (AllBinaryGameCanvas__uget_localPlayerGameInputList l_this) l_l_playerGameInput)
+    (jm_add_1__hO__xPlayerGameInput (AllBinaryGameCanvas__uget_localPlayerGameInputList l_this) l_l_playerGameInput)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO: func [l_this l_p_menuInputProcessor /local l_l_menuInputProcessor] [
+AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor: func [l_this l_p_menuInputProcessor /local l_l_menuInputProcessor] [
     l_l_menuInputProcessor: 0.0
     l_l_menuInputProcessor: l_p_menuInputProcessor
     (AllBinaryGameCanvas__uset_menuInputProcessor l_this l_l_menuInputProcessor)
@@ -2793,7 +2793,7 @@ AllBinaryGameCanvas__m_getMenuForm_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setMenuForm_1__pO: func [l_this l_p_menuForm /local l_l_menuForm] [
+AllBinaryGameCanvas__m_setMenuForm_1__pO__xScrollSelectionForm: func [l_this l_p_menuForm /local l_l_menuForm] [
     l_l_menuForm: 0.0
     l_l_menuForm: l_p_menuForm
     (AllBinaryGameCanvas__uset_menuForm l_this l_l_menuForm)
@@ -2812,7 +2812,7 @@ AllBinaryGameCanvas__m_setStartLevel_1__pI: func [l_this l_p_startLevel /local l
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO: func [l_this l_p_touchButtonsPaintable /local l_l_touchButtonsPaintable] [
+AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO__xPaintable: func [l_this l_p_touchButtonsPaintable /local l_l_touchButtonsPaintable] [
     l_l_touchButtonsPaintable: 0.0
     l_l_touchButtonsPaintable: l_p_touchButtonsPaintable
     (AllBinaryGameCanvas__uset_touchButtonsPaintable l_this l_l_touchButtonsPaintable)
@@ -2824,7 +2824,7 @@ AllBinaryGameCanvas__m_getTouchButtonsPaintable_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setGameInputProcessor_1__pO: func [l_this l_p_gameInputProcessor /local l_l_gameInputProcessor] [
+AllBinaryGameCanvas__m_setGameInputProcessor_1__pO__xProcessor: func [l_this l_p_gameInputProcessor /local l_l_gameInputProcessor] [
     l_l_gameInputProcessor: 0.0
     l_l_gameInputProcessor: l_p_gameInputProcessor
     (AllBinaryGameCanvas__uset_gameInputProcessor l_this l_l_gameInputProcessor)
@@ -2836,7 +2836,7 @@ AllBinaryGameCanvas__m_getGameInputProcessor_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setEndGameProcessor_1__pO: func [l_this l_p_endGameProcessor /local l_l_endGameProcessor] [
+AllBinaryGameCanvas__m_setEndGameProcessor_1__pO__xProcessor: func [l_this l_p_endGameProcessor /local l_l_endGameProcessor] [
     l_l_endGameProcessor: 0.0
     l_l_endGameProcessor: l_p_endGameProcessor
     (AllBinaryGameCanvas__uset_endGameProcessor l_this l_l_endGameProcessor)
@@ -2848,7 +2848,7 @@ AllBinaryGameCanvas__m_getEndGameProcessor_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO: func [l_this l_p_endGameStatePaintable /local l_l_endGameStatePaintable] [
+AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO__xPaintable: func [l_this l_p_endGameStatePaintable /local l_l_endGameStatePaintable] [
     l_l_endGameStatePaintable: 0.0
     l_l_endGameStatePaintable: l_p_endGameStatePaintable
     (AllBinaryGameCanvas__uset_endGameStatePaintable l_this l_l_endGameStatePaintable)
@@ -2860,7 +2860,7 @@ AllBinaryGameCanvas__m_getEndGameStatePaintable_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO: func [l_this l_p_nonBotPaintable /local l_l_nonBotPaintable] [
+AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO__xPaintable: func [l_this l_p_nonBotPaintable /local l_l_nonBotPaintable] [
     l_l_nonBotPaintable: 0.0
     l_l_nonBotPaintable: l_p_nonBotPaintable
     (AllBinaryGameCanvas__uset_nonBotPaintable l_this l_l_nonBotPaintable)
@@ -2872,7 +2872,7 @@ AllBinaryGameCanvas__m_getNonBotPaintableP_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO: func [l_this l_p_startIntermissionPaintable /local l_l_startIntermissionPaintable] [
+AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO__xInitUpdatePaintable: func [l_this l_p_startIntermissionPaintable /local l_l_startIntermissionPaintable] [
     l_l_startIntermissionPaintable: 0.0
     l_l_startIntermissionPaintable: l_p_startIntermissionPaintable
     (AllBinaryGameCanvas__uset_startIntermissionPaintable l_this l_l_startIntermissionPaintable)
@@ -2884,7 +2884,7 @@ AllBinaryGameCanvas__m_getStartIntermissionPaintable_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setMainStateProcessor_1__pO: func [l_this l_p_mainStateProcessor /local l_l_mainStateProcessor] [
+AllBinaryGameCanvas__m_setMainStateProcessor_1__pO__xProcessor: func [l_this l_p_mainStateProcessor /local l_l_mainStateProcessor] [
     l_l_mainStateProcessor: 0.0
     l_l_mainStateProcessor: l_p_mainStateProcessor
     (AllBinaryGameCanvas__uset_mainStateProcessor l_this l_l_mainStateProcessor)
@@ -2896,7 +2896,7 @@ AllBinaryGameCanvas__m_getMainStateProcessor_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO: func [l_this l_p_processGameProcessor /local l_l_processGameProcessor] [
+AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO__xProcessor: func [l_this l_p_processGameProcessor /local l_l_processGameProcessor] [
     l_l_processGameProcessor: 0.0
     l_l_processGameProcessor: l_p_processGameProcessor
     (AllBinaryGameCanvas__uset_processGameProcessor l_this l_l_processGameProcessor)
@@ -2908,7 +2908,7 @@ AllBinaryGameCanvas__m_getProcessGameProcessor_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO: func [l_this l_p_openMenuPaintable /local l_l_openMenuPaintable] [
+AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO__xPaintable: func [l_this l_p_openMenuPaintable /local l_l_openMenuPaintable] [
     l_l_openMenuPaintable: 0.0
     l_l_openMenuPaintable: l_p_openMenuPaintable
     (AllBinaryGameCanvas__uset_openMenuPaintable l_this l_l_openMenuPaintable)
@@ -2920,7 +2920,7 @@ AllBinaryGameCanvas__m_getOpenMenuPaintable_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO: func [l_this l_p_popupMenuInputProcessor /local l_l_popupMenuInputProcessor] [
+AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO__xBasicMenuInputProcessor: func [l_this l_p_popupMenuInputProcessor /local l_l_popupMenuInputProcessor] [
     l_l_popupMenuInputProcessor: 0.0
     l_l_popupMenuInputProcessor: l_p_popupMenuInputProcessor
     (AllBinaryGameCanvas__uset_popupMenuInputProcessor l_this l_l_popupMenuInputProcessor)
@@ -2947,7 +2947,7 @@ AllBinaryGameCanvas__m_getRawInputProcessor_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setInputProcessor_1__pO: func [l_this l_p_inputProcessor /local l_l_inputProcessor] [
+AllBinaryGameCanvas__m_setInputProcessor_1__pO__xInputProcessor: func [l_this l_p_inputProcessor /local l_l_inputProcessor] [
     l_l_inputProcessor: 0.0
     l_l_inputProcessor: l_p_inputProcessor
     (AllBinaryGameCanvas__uset_inputProcessor l_this l_l_inputProcessor)
@@ -2959,7 +2959,7 @@ AllBinaryGameCanvas__m_getInputProcessor_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setMenuPaintable_1__pO: func [l_this l_p_menuPaintable /local l_l_menuPaintable] [
+AllBinaryGameCanvas__m_setMenuPaintable_1__pO__xPaintable: func [l_this l_p_menuPaintable /local l_l_menuPaintable] [
     l_l_menuPaintable: 0.0
     l_l_menuPaintable: l_p_menuPaintable
     (AllBinaryGameCanvas__uset_menuPaintable l_this l_l_menuPaintable)
@@ -2971,7 +2971,7 @@ AllBinaryGameCanvas__m_getMenuPaintable_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setFormPaintable_1__pO: func [l_this l_p_formPaintable /local l_l_formPaintable] [
+AllBinaryGameCanvas__m_setFormPaintable_1__pO__xPaintable: func [l_this l_p_formPaintable /local l_l_formPaintable] [
     l_l_formPaintable: 0.0
     l_l_formPaintable: l_p_formPaintable
     (AllBinaryGameCanvas__uset_formPaintable l_this l_l_formPaintable)
@@ -2983,7 +2983,7 @@ AllBinaryGameCanvas__m_getFormPaintable_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO: func [l_this l_p_gameSpecificPaintable /local l_l_gameSpecificPaintable] [
+AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO__xPaintable: func [l_this l_p_gameSpecificPaintable /local l_l_gameSpecificPaintable] [
     l_l_gameSpecificPaintable: 0.0
     l_l_gameSpecificPaintable: l_p_gameSpecificPaintable
     (AllBinaryGameCanvas__uset_gameSpecificPaintable l_this l_l_gameSpecificPaintable)

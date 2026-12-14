@@ -53,7 +53,7 @@ OpenGLUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-OpenGLUtil__m_addImage_1__pO: func [l_this l_p_image /local l_l_image] [
+OpenGLUtil__m_addImage_1__pO__xImage: func [l_this l_p_image /local l_l_image] [
     l_l_image: 0.0
     l_l_image: l_p_image
     return l_l_image
@@ -64,7 +64,7 @@ OpenGLUtil__m_clear_0: func [l_this] [
     return 0.0
     0.0
 ]
-OpenGLUtil__m_addRunnable_1__pO: func [l_this l_p_runnable /local l_l_runnable] [
+OpenGLUtil__m_addRunnable_1__pO__xRunnable: func [l_this l_p_runnable /local l_l_runnable] [
     l_l_runnable: 0.0
     l_l_runnable: l_p_runnable
     return 0.0

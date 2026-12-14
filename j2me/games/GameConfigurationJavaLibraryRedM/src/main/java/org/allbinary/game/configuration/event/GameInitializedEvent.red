@@ -72,7 +72,7 @@ GameInitializedEvent__m_getLevel_0: func [l_this] [
     return 0.0
     0.0
 ]
-GameInitializedEvent__m_setResourceLoadingLevel_1__pO: func [l_this l_p_resourceLoadingLevel /local l_l_resourceLoadingLevel] [
+GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel: func [l_this l_p_resourceLoadingLevel /local l_l_resourceLoadingLevel] [
     l_l_resourceLoadingLevel: 0.0
     l_l_resourceLoadingLevel: l_p_resourceLoadingLevel
     (GameInitializedEvent__uset_resourceLoadingLevel l_this l_l_resourceLoadingLevel)

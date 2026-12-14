@@ -77,7 +77,7 @@ OrderedIntArrayPermutationUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-OrderedIntArrayPermutationUtil__m_getNext_1__pA: func [l_this l_p_data /local l_l_data l_l_length l_l_i l_l_j] [
+OrderedIntArrayPermutationUtil__m_getNext_1__pA__xintA: func [l_this l_p_data /local l_l_data l_l_length l_l_i l_l_j] [
     l_l_data: 0.0 l_l_length: 0.0 l_l_i: 0.0 l_l_j: 0.0
     l_l_data: l_p_data
     l_l_length: (jr_alen l_l_data)
@@ -95,14 +95,14 @@ OrderedIntArrayPermutationUtil__m_getNext_1__pA: func [l_this l_p_data /local l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_swap_3__hAII l_this l_l_data (ji (l_l_i - 1.0)) (ji (l_l_j - 1.0)))
+    (jm_swap_3__hAII__xintA_int_int l_this l_l_data (ji (l_l_i - 1.0)) (ji (l_l_j - 1.0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_i: (ji (l_l_i + 1.0))
     l_l_j: l_l_length
     while [((either (l_l_i < l_l_j) [1.0] [0.0]) <> 0.0)] [
-        (jm_swap_3__hAII l_this l_l_data (ji (l_l_i - 1.0)) (ji (l_l_j - 1.0)))
+        (jm_swap_3__hAII__xintA_int_int l_this l_l_data (ji (l_l_i - 1.0)) (ji (l_l_j - 1.0)))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -115,7 +115,7 @@ OrderedIntArrayPermutationUtil__m_getNext_1__pA: func [l_this l_p_data /local l_
     return 0.0
     0.0
 ]
-OrderedIntArrayPermutationUtil__m_swap_3__pAII: func [l_this l_p_data l_p_a l_p_b /local l_l_data l_l_a l_l_b l_l_temp] [
+OrderedIntArrayPermutationUtil__m_swap_3__pAII__xintA_int_int: func [l_this l_p_data l_p_a l_p_b /local l_l_data l_l_a l_l_b l_l_temp] [
     l_l_data: 0.0 l_l_a: 0.0 l_l_b: 0.0 l_l_temp: 0.0
     l_l_data: l_p_data
     l_l_a: l_p_a
@@ -157,7 +157,7 @@ OrderedIntArrayPermutationUtil__m_factorial_1__pI: func [l_this l_p_dataLength /
     return 0.0
     0.0
 ]
-OrderedIntArrayPermutationUtil__m_generate_2__pAO: func [l_this l_p_data l_p_visitor /local l_l_data l_l_visitor l_l_iterations l_l_count l_jfirst_N67980] [
+OrderedIntArrayPermutationUtil__m_generate_2__pAO__xintA_Visitor: func [l_this l_p_data l_p_visitor /local l_l_data l_l_visitor l_l_iterations l_l_count l_jfirst_N67980] [
     l_l_data: 0.0 l_l_visitor: 0.0 l_l_iterations: 0.0 l_l_count: 0.0 l_jfirst_N67980: 0.0
     l_l_data: l_p_data
     l_l_visitor: l_p_visitor
@@ -183,7 +183,7 @@ OrderedIntArrayPermutationUtil__m_generate_2__pAO: func [l_this l_p_data l_p_vis
         if (not ((either (l_l_count < (jlsub l_l_iterations 1.0)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_getNext_1__hA l_this l_l_data)
+        (jm_getNext_1__hA__xintA l_this l_l_data)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -238,11 +238,11 @@ OrderedIntArrayPermutationUtil__s_main_1__pA: func [l_p_args /local l_l_args l_l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_print_2__hAO l_l_permutationVisitor l_l_data (StringMaker__new_0))
+    (jm_print_2__hAO__xintA_StringMaker l_l_permutationVisitor l_l_data (StringMaker__new_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_generate_2__hAO (OrderedIntArrayPermutationUtil__s_getInstance_0) l_l_data l_l_permutationVisitor)
+    (jm_generate_2__hAO__xintA_IntPermutationVisitor (OrderedIntArrayPermutationUtil__s_getInstance_0) l_l_data l_l_permutationVisitor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

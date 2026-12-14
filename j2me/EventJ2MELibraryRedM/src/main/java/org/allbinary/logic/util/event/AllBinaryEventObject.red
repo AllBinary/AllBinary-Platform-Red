@@ -71,7 +71,7 @@ AllBinaryEventObject__m_getSource_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryEventObject__m_setSource_1__pO: func [l_this l_p_source /local l_l_source] [
+AllBinaryEventObject__m_setSource_1__pO__xAny: func [l_this l_p_source /local l_l_source] [
     l_l_source: 0.0
     l_l_source: l_p_source
     (AllBinaryEventObject__uset_source l_this l_l_source)

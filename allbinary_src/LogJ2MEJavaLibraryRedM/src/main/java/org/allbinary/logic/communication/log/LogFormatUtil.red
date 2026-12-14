@@ -121,7 +121,7 @@ LogFormatUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-LogFormatUtil__m_get_4__pSSSO: func [l_this l_p_className l_p_functionName l_p_specialMessage l_p_exception /local l_l_className l_l_functionName l_l_specialMessage l_l_exception l_l_stringBuffer] [
+LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any: func [l_this l_p_className l_p_functionName l_p_specialMessage l_p_exception /local l_l_className l_l_functionName l_l_specialMessage l_l_exception l_l_stringBuffer] [
     l_l_className: 0.0 l_l_functionName: 0.0 l_l_specialMessage: 0.0 l_l_exception: 0.0 l_l_stringBuffer: 0.0
     l_l_className: l_p_className
     l_l_functionName: l_p_functionName
@@ -131,7 +131,7 @@ LogFormatUtil__m_get_4__pSSSO: func [l_this l_p_className l_p_functionName l_p_s
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1 l_l_stringBuffer (jr_strOf (jm_getO_1__hO l_this l_l_exception)))
+    (jm_append_1 l_l_stringBuffer (jr_strOf (jm_getO_1__hO__xAny l_this l_l_exception)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -212,7 +212,7 @@ LogFormatUtil__m_getF_2__pSS: func [l_this l_p_className l_p_functionName /local
     return 0.0
     0.0
 ]
-LogFormatUtil__m_getO_1__pO: func [l_this l_p_exception /local l_l_exception l_l_stringBuffer l_l_exceptionAsString] [
+LogFormatUtil__m_getO_1__pO__xAny: func [l_this l_p_exception /local l_l_exception l_l_stringBuffer l_l_exceptionAsString] [
     l_l_exception: 0.0 l_l_stringBuffer: 0.0 l_l_exceptionAsString: 0.0
     l_l_exception: l_p_exception
     either ((either (not (l_l_exception == (jgetf_NULL_OBJECT (LogFormatUtil__uget_nullUtil l_this)))) [1.0] [0.0]) <> 0.0) [
@@ -237,7 +237,7 @@ LogFormatUtil__m_getO_1__pO: func [l_this l_p_exception /local l_l_exception l_l
             return 0.0
         ]
         either ((either (not (l_l_exception == (jgetf_NULL_OBJECT (LogFormatUtil__uget_nullUtil l_this)))) [1.0] [0.0]) <> 0.0) [
-            (jm_append_1__hS l_l_stringBuffer (jm_getStackTrace_1__hO (LogFormatUtil__uget_exceptionUtil l_this) l_l_exception))
+            (jm_append_1__hS l_l_stringBuffer (jm_getStackTrace_1__hO__xThrowable (LogFormatUtil__uget_exceptionUtil l_this) l_l_exception))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]

@@ -68,7 +68,7 @@ PickupLayerCircularStaticPool__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII: func [l_this l_p_pickedUpLayerInterfaceFactoryInterface l_p_x l_p_y l_p_z /local l_l_pickedUpLayerInterfaceFactoryInterface l_l_x l_l_y l_l_z l_l_pickupLayer] [
+PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int: func [l_this l_p_pickedUpLayerInterfaceFactoryInterface l_p_x l_p_y l_p_z /local l_l_pickedUpLayerInterfaceFactoryInterface l_l_x l_l_y l_l_z l_l_pickupLayer] [
     l_l_pickedUpLayerInterfaceFactoryInterface: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0 l_l_pickupLayer: 0.0
     l_l_pickedUpLayerInterfaceFactoryInterface: l_p_pickedUpLayerInterfaceFactoryInterface
     l_l_x: l_p_x
@@ -82,7 +82,7 @@ PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII: func [l_this l_p_picke
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_init_2__hOU l_l_pickupLayer l_l_pickedUpLayerInterfaceFactoryInterface (jm_getAnimationInterface_0 l_l_pickedUpLayerInterfaceFactoryInterface))
+    (jm_init_2__hOU__xPickedUpLayerInterfaceFactoryInterface_Animation l_l_pickupLayer l_l_pickedUpLayerInterfaceFactoryInterface (jm_getAnimationInterface_0 l_l_pickedUpLayerInterfaceFactoryInterface))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

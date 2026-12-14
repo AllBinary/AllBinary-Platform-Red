@@ -59,7 +59,7 @@ LimitCommandsVisitor__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-LimitCommandsVisitor__m_visit_1__pO: func [l_this l_p_anyType /local l_l_anyType l_l_command l_l_booleanFactory] [
+LimitCommandsVisitor__m_visit_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType l_l_command l_l_booleanFactory] [
     l_l_anyType: 0.0 l_l_command: 0.0 l_l_booleanFactory: 0.0
     l_l_anyType: l_p_anyType
     l_l_command: l_l_anyType

@@ -80,7 +80,7 @@ WebCommandProcessor__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-WebCommandProcessor__m_process_3__pOOO: func [l_this l_p_midletCommandListener l_p_command l_p_canvas /local l_l_midletCommandListener l_l_command l_l_canvas l_l_e l_l_commonStrings] [
+WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas: func [l_this l_p_midletCommandListener l_p_command l_p_canvas /local l_l_midletCommandListener l_l_command l_l_canvas l_l_e l_l_commonStrings] [
     l_l_midletCommandListener: 0.0 l_l_command: 0.0 l_l_canvas: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_midletCommandListener: l_p_midletCommandListener
     l_l_command: l_p_command

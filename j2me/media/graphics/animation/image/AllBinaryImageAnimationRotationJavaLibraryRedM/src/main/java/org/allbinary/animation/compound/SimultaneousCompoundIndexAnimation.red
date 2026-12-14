@@ -130,7 +130,7 @@ SimultaneousCompoundIndexAnimation__m_nextFrame_0: func [l_this /local l_l_index
     return 0.0
     0.0
 ]
-SimultaneousCompoundIndexAnimation__m_setSequence_1__pA: func [l_this l_p_sequence /local l_l_sequence] [
+SimultaneousCompoundIndexAnimation__m_setSequence_1__pA__xintA: func [l_this l_p_sequence /local l_l_sequence] [
     l_l_sequence: 0.0
     l_l_sequence: l_p_sequence
     return 0.0
@@ -141,7 +141,7 @@ SimultaneousCompoundIndexAnimation__m_getSequence_0: func [l_this] [
     return 0.0
     0.0
 ]
-SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_index l_jfirst_N68965] [
+SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_index l_jfirst_N68965] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_index: 0.0 l_jfirst_N68965: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
@@ -153,7 +153,7 @@ SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_paintXY_3__hOII (jr_aget (SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_graphics l_l_x l_l_y)
+        (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_graphics l_l_x l_l_y)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -164,7 +164,7 @@ SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics
     return 0.0
     0.0
 ]
-SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII: func [l_this l_p_graphics l_p_x l_p_y l_p_z /local l_l_graphics l_l_x l_l_y l_l_z l_l_index l_jfirst_N69204] [
+SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int: func [l_this l_p_graphics l_p_x l_p_y l_p_z /local l_l_graphics l_l_x l_l_y l_l_z l_l_index l_jfirst_N69204] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0 l_l_index: 0.0 l_jfirst_N69204: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
@@ -177,7 +177,7 @@ SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII: func [l_this l_p_
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_paintThreedXYZ_4__hOIII (jr_aget (SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_graphics l_l_x l_l_y l_l_z)
+        (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (jr_aget (SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_graphics l_l_x l_l_y l_l_z)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -188,7 +188,7 @@ SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII: func [l_this l_p_
     return 0.0
     0.0
 ]
-SimultaneousCompoundIndexAnimation__m_set_1__pO: func [l_this l_p_gl /local l_l_gl l_l_index l_jfirst_N69471] [
+SimultaneousCompoundIndexAnimation__m_set_1__pO__xGL: func [l_this l_p_gl /local l_l_gl l_l_index l_jfirst_N69471] [
     l_l_gl: 0.0 l_l_index: 0.0 l_jfirst_N69471: 0.0
     l_l_gl: l_p_gl
     l_l_index: (jr_alen (SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray l_this))
@@ -198,7 +198,7 @@ SimultaneousCompoundIndexAnimation__m_set_1__pO: func [l_this l_p_gl /local l_l_
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_set_1__hO (jr_aget (SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_gl)
+        (jm_set_1__hO__xGL (jr_aget (SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_gl)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -214,7 +214,7 @@ SimultaneousCompoundIndexAnimation__m_getAnimationInterfaceArray_0: func [l_this
     return 0.0
     0.0
 ]
-SimultaneousCompoundIndexAnimation__m_setAnimationInterfaceArray_1__pA: func [l_this l_p_animationInterfaceArray /local l_l_animationInterfaceArray] [
+SimultaneousCompoundIndexAnimation__m_setAnimationInterfaceArray_1__pA__xIndexedAnimationA: func [l_this l_p_animationInterfaceArray /local l_l_animationInterfaceArray] [
     l_l_animationInterfaceArray: 0.0
     l_l_animationInterfaceArray: l_p_animationInterfaceArray
     (SimultaneousCompoundIndexAnimation__uset_animationInterfaceArray l_this l_l_animationInterfaceArray)

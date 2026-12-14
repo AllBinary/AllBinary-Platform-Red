@@ -57,24 +57,24 @@ VectorRotationAnimation__new_3: func [l_p_currentPoints l_p_basicColor l_p_anima
     return l_this
     0.0
 ]
-VectorRotationAnimation__m_setFrameByDirection_1__pO: func [l_this l_p_direction /local l_l_direction l_l_angle] [
+VectorRotationAnimation__m_setFrameByDirection_1__pO__xDirection: func [l_this l_p_direction /local l_l_direction l_l_angle] [
     l_l_direction: 0.0 l_l_angle: 0.0
     l_l_direction: l_p_direction
-    l_l_angle: (jm_getFrameAngle_1__hO (VectorRotationAnimation__uget_directionUtil l_this) l_l_direction)
+    l_l_angle: (jm_getFrameAngle_1__hO__xDirection (VectorRotationAnimation__uget_directionUtil l_this) l_l_direction)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_adjustFrameToAngle_1__hO l_this l_l_angle)
+    (jm_adjustFrameToAngle_1__hO__xAngle l_this l_l_angle)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-VectorRotationAnimation__m_setFrameToAngle_1__pO: func [l_this l_p_angle /local l_l_angle] [
+VectorRotationAnimation__m_setFrameToAngle_1__pO__xAngle: func [l_this l_p_angle /local l_l_angle] [
     l_l_angle: 0.0
     l_l_angle: l_p_angle
-    (jm_adjustFrameToAngle_1__hO l_this l_l_angle)
+    (jm_adjustFrameToAngle_1__hO__xAngle l_this l_l_angle)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -105,7 +105,7 @@ VectorRotationAnimation__m_adjustFrame_1__pI: func [l_this l_p_newAngle /local l
     return 0.0
     0.0
 ]
-VectorRotationAnimation__m_adjustFrameToAngle_1__pO: func [l_this l_p_newAngle /local l_l_newAngle] [
+VectorRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle: func [l_this l_p_newAngle /local l_l_newAngle] [
     l_l_newAngle: 0.0
     l_l_newAngle: l_p_newAngle
     (jm_adjustFrame_1__hI l_this (jm_getValue_0 l_l_newAngle))

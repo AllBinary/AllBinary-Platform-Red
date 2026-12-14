@@ -83,7 +83,7 @@ BasicGeographicMap__new_9: func [l_p_id l_p_name l_p_cellTypeIdToGeographicMapCe
     return l_this
     0.0
 ]
-BasicGeographicMap__m_getCellPosition_2__pIO: func [l_this l_p_direction l_p_oldGeographicMapCellPosition /local l_l_direction l_l_oldGeographicMapCellPosition l_jcont_N69613 l_jswitch_N69613] [
+BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition: func [l_this l_p_direction l_p_oldGeographicMapCellPosition /local l_l_direction l_l_oldGeographicMapCellPosition l_jcont_N69613 l_jswitch_N69613] [
     l_l_direction: 0.0 l_l_oldGeographicMapCellPosition: 0.0 l_jcont_N69613: 0.0 l_jswitch_N69613: 0.0
     l_l_direction: l_p_direction
     l_l_oldGeographicMapCellPosition: l_p_oldGeographicMapCellPosition
@@ -118,7 +118,7 @@ BasicGeographicMap__m_getCellPosition_2__pIO: func [l_this l_p_direction l_p_old
     return 0.0
     0.0
 ]
-BasicGeographicMap__m_getCellPositionNoThrow_2__pIO: func [l_this l_p_direction l_p_oldGeographicMapCellPosition /local l_l_direction l_l_oldGeographicMapCellPosition l_jcont_N70084 l_jswitch_N70084] [
+BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition: func [l_this l_p_direction l_p_oldGeographicMapCellPosition /local l_l_direction l_l_oldGeographicMapCellPosition l_jcont_N70084 l_jswitch_N70084] [
     l_l_direction: 0.0 l_l_oldGeographicMapCellPosition: 0.0 l_jcont_N70084: 0.0 l_jswitch_N70084: 0.0
     l_l_direction: l_p_direction
     l_l_oldGeographicMapCellPosition: l_p_oldGeographicMapCellPosition
@@ -131,6 +131,22 @@ BasicGeographicMap__m_getCellPositionNoThrow_2__pIO: func [l_this l_p_direction 
             ] [
                 return (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
             ]
+            either ((either ((ji ((jm_getColumn_0 l_l_oldGeographicMapCellPosition) + 1.0)) < (jm_getColumns_0 (jm_getAllBinaryTiledLayer_0 l_this))) [1.0] [0.0]) <> 0.0) [
+                return (jm_getAt_2__hII (BasicGeographicMap__uget_geographicMapCellPositionFactory l_this) (ji ((jm_getColumn_0 l_l_oldGeographicMapCellPosition) + 1.0)) (jm_getRow_0 l_l_oldGeographicMapCellPosition))
+            ] [
+                return (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
+            ]
+            either ((either ((ji ((jm_getRow_0 l_l_oldGeographicMapCellPosition) - 1.0)) >= 0.0) [1.0] [0.0]) <> 0.0) [
+                return (jm_getAt_2__hII (BasicGeographicMap__uget_geographicMapCellPositionFactory l_this) (jm_getColumn_0 l_l_oldGeographicMapCellPosition) (ji ((jm_getRow_0 l_l_oldGeographicMapCellPosition) - 1.0)))
+            ] [
+                return (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
+            ]
+            either ((either ((ji ((jm_getRow_0 l_l_oldGeographicMapCellPosition) + 1.0)) < (jm_getRows_0 (jm_getAllBinaryTiledLayer_0 l_this))) [1.0] [0.0]) <> 0.0) [
+                return (jm_getAt_2__hII (BasicGeographicMap__uget_geographicMapCellPositionFactory l_this) (jm_getColumn_0 l_l_oldGeographicMapCellPosition) (ji ((jm_getRow_0 l_l_oldGeographicMapCellPosition) + 1.0)))
+            ] [
+                return (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
+            ]
+            return (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
         ] [
             either (l_jswitch_N70084 == 1.0) [
                 either ((either ((ji ((jm_getColumn_0 l_l_oldGeographicMapCellPosition) + 1.0)) < (jm_getColumns_0 (jm_getAllBinaryTiledLayer_0 l_this))) [1.0] [0.0]) <> 0.0) [
@@ -138,6 +154,17 @@ BasicGeographicMap__m_getCellPositionNoThrow_2__pIO: func [l_this l_p_direction 
                 ] [
                     return (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
                 ]
+                either ((either ((ji ((jm_getRow_0 l_l_oldGeographicMapCellPosition) - 1.0)) >= 0.0) [1.0] [0.0]) <> 0.0) [
+                    return (jm_getAt_2__hII (BasicGeographicMap__uget_geographicMapCellPositionFactory l_this) (jm_getColumn_0 l_l_oldGeographicMapCellPosition) (ji ((jm_getRow_0 l_l_oldGeographicMapCellPosition) - 1.0)))
+                ] [
+                    return (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
+                ]
+                either ((either ((ji ((jm_getRow_0 l_l_oldGeographicMapCellPosition) + 1.0)) < (jm_getRows_0 (jm_getAllBinaryTiledLayer_0 l_this))) [1.0] [0.0]) <> 0.0) [
+                    return (jm_getAt_2__hII (BasicGeographicMap__uget_geographicMapCellPositionFactory l_this) (jm_getColumn_0 l_l_oldGeographicMapCellPosition) (ji ((jm_getRow_0 l_l_oldGeographicMapCellPosition) + 1.0)))
+                ] [
+                    return (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
+                ]
+                return (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
             ] [
                 either (l_jswitch_N70084 == 2.0) [
                     either ((either ((ji ((jm_getRow_0 l_l_oldGeographicMapCellPosition) - 1.0)) >= 0.0) [1.0] [0.0]) <> 0.0) [
@@ -145,6 +172,12 @@ BasicGeographicMap__m_getCellPositionNoThrow_2__pIO: func [l_this l_p_direction 
                     ] [
                         return (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
                     ]
+                    either ((either ((ji ((jm_getRow_0 l_l_oldGeographicMapCellPosition) + 1.0)) < (jm_getRows_0 (jm_getAllBinaryTiledLayer_0 l_this))) [1.0] [0.0]) <> 0.0) [
+                        return (jm_getAt_2__hII (BasicGeographicMap__uget_geographicMapCellPositionFactory l_this) (jm_getColumn_0 l_l_oldGeographicMapCellPosition) (ji ((jm_getRow_0 l_l_oldGeographicMapCellPosition) + 1.0)))
+                    ] [
+                        return (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
+                    ]
+                    return (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
                 ] [
                     either (l_jswitch_N70084 == 3.0) [
                         either ((either ((ji ((jm_getRow_0 l_l_oldGeographicMapCellPosition) + 1.0)) < (jm_getRows_0 (jm_getAllBinaryTiledLayer_0 l_this))) [1.0] [0.0]) <> 0.0) [
@@ -152,6 +185,7 @@ BasicGeographicMap__m_getCellPositionNoThrow_2__pIO: func [l_this l_p_direction 
                         ] [
                             return (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
                         ]
+                        return (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
                     ] [
                         return (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
                     ]
@@ -166,7 +200,7 @@ BasicGeographicMap__m_getCellPositionNoThrow_2__pIO: func [l_this l_p_direction 
     return 0.0
     0.0
 ]
-BasicGeographicMap__m_isOfFourDirections_2__pOO: func [l_this l_p_oldGeographicMapCellPosition l_p_newGeographicMapCellPosition /local l_l_oldGeographicMapCellPosition l_l_newGeographicMapCellPosition l_l_index l_jfirst_N70866] [
+BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition: func [l_this l_p_oldGeographicMapCellPosition l_p_newGeographicMapCellPosition /local l_l_oldGeographicMapCellPosition l_l_newGeographicMapCellPosition l_l_index l_jfirst_N70866] [
     l_l_oldGeographicMapCellPosition: 0.0 l_l_newGeographicMapCellPosition: 0.0 l_l_index: 0.0 l_jfirst_N70866: 0.0
     l_l_oldGeographicMapCellPosition: l_p_oldGeographicMapCellPosition
     l_l_newGeographicMapCellPosition: l_p_newGeographicMapCellPosition
@@ -180,7 +214,7 @@ BasicGeographicMap__m_isOfFourDirections_2__pOO: func [l_this l_p_oldGeographicM
         if (not ((either (l_l_index < 4.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        if ((either (l_l_newGeographicMapCellPosition == (jm_getCellPositionNoThrow_2__hIO l_this l_l_index l_l_oldGeographicMapCellPosition)) [1.0] [0.0]) <> 0.0) [
+        if ((either (l_l_newGeographicMapCellPosition == (jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition l_this l_l_index l_l_oldGeographicMapCellPosition)) [1.0] [0.0]) <> 0.0) [
             return 1.0
         ]
     ]
@@ -246,7 +280,7 @@ BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII: func [l_this l_p_x l_p_
     return 0.0
     0.0
 ]
-BasicGeographicMap__m_isOnMap_1__pO: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition l_l_allBinaryTiledLayer l_l_i_column l_l_i_row] [
+BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition l_l_allBinaryTiledLayer l_l_i_column l_l_i_row] [
     l_l_geographicMapCellPosition: 0.0 l_l_allBinaryTiledLayer: 0.0 l_l_i_column: 0.0 l_l_i_row: 0.0
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
     l_l_allBinaryTiledLayer: (jm_getAllBinaryTiledLayer_0 l_this)
@@ -269,7 +303,7 @@ BasicGeographicMap__m_isOnMap_1__pO: func [l_this l_p_geographicMapCellPosition 
     return 0.0
     0.0
 ]
-BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO: func [l_this l_p_x l_p_y l_p_x2 l_p_y2 l_p_geographicMapCellPositionList /local l_l_x l_l_y l_l_x2 l_l_y2 l_l_geographicMapCellPositionList l_l_allBinaryTiledLayer l_l_i_columnMin l_l_i_rowMin l_l_i_columnMax l_l_i_rowMax l_l_columnIndex l_jfirst_N72639 l_l_rowIndex l_jfirst_N72647] [
+BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList: func [l_this l_p_x l_p_y l_p_x2 l_p_y2 l_p_geographicMapCellPositionList /local l_l_x l_l_y l_l_x2 l_l_y2 l_l_geographicMapCellPositionList l_l_allBinaryTiledLayer l_l_i_columnMin l_l_i_rowMin l_l_i_columnMax l_l_i_rowMax l_l_columnIndex l_jfirst_N72639 l_l_rowIndex l_jfirst_N72647] [
     l_l_x: 0.0 l_l_y: 0.0 l_l_x2: 0.0 l_l_y2: 0.0 l_l_geographicMapCellPositionList: 0.0 l_l_allBinaryTiledLayer: 0.0 l_l_i_columnMin: 0.0 l_l_i_rowMin: 0.0 l_l_i_columnMax: 0.0 l_l_i_rowMax: 0.0 l_l_columnIndex: 0.0 l_jfirst_N72639: 0.0 l_l_rowIndex: 0.0 l_jfirst_N72647: 0.0
     l_l_x: l_p_x
     l_l_y: l_p_y
@@ -321,7 +355,7 @@ BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO: func [l_this l_p_x l_p
                 break
             ]
             if ((either (all [((either ((jm_getColumns_0 l_l_allBinaryTiledLayer) > l_l_columnIndex) [1.0] [0.0]) <> 0.0) ((either ((jm_getRows_0 l_l_allBinaryTiledLayer) > l_l_rowIndex) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-                (jm_add_1__hU l_l_geographicMapCellPositionList (jm_getAt_2__hII (BasicGeographicMap__uget_geographicMapCellPositionFactory l_this) l_l_columnIndex l_l_rowIndex))
+                (jm_add_1__hU__xGeographicMapCellPosition l_l_geographicMapCellPositionList (jm_getAt_2__hII (BasicGeographicMap__uget_geographicMapCellPositionFactory l_this) l_l_columnIndex l_l_rowIndex))
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -338,7 +372,7 @@ BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO: func [l_this l_p_x l_p
     return 0.0
     0.0
 ]
-BasicGeographicMap__m_getCellPositionsAt_3__pOAA: func [l_this l_p_layer l_p_currentCellPositionArray l_p_cellPositionArray /local l_l_layer l_l_currentCellPositionArray l_l_cellPositionArray l_l_hasChanged l_l_size l_l_size2 l_l_xPortion l_l_yPortion l_l_index l_jfirst_N73361 l_l_index2 l_jfirst_N73369 l_l_x l_l_y] [
+BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA: func [l_this l_p_layer l_p_currentCellPositionArray l_p_cellPositionArray /local l_l_layer l_l_currentCellPositionArray l_l_cellPositionArray l_l_hasChanged l_l_size l_l_size2 l_l_xPortion l_l_yPortion l_l_index l_jfirst_N73361 l_l_index2 l_jfirst_N73369 l_l_x l_l_y] [
     l_l_layer: 0.0 l_l_currentCellPositionArray: 0.0 l_l_cellPositionArray: 0.0 l_l_hasChanged: 0.0 l_l_size: 0.0 l_l_size2: 0.0 l_l_xPortion: 0.0 l_l_yPortion: 0.0 l_l_index: 0.0 l_jfirst_N73361: 0.0 l_l_index2: 0.0 l_jfirst_N73369: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_layer: l_p_layer
     l_l_currentCellPositionArray: l_p_currentCellPositionArray
@@ -406,7 +440,7 @@ BasicGeographicMap__m_getCellTypeAtXY_2__pII: func [l_this l_p_x l_p_y /local l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    return (jm_getCellTypeAt_1__hO l_this l_l_cellPosition)
+    return (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition l_this l_l_cellPosition)
     return 0.0
     0.0
 ]
@@ -455,10 +489,10 @@ BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI: func [l_this l_p_cell
     return 0.0
     0.0
 ]
-BasicGeographicMap__m_getCellTypeAt_1__pO: func [l_this l_p_cellPosition /local l_l_cellPosition] [
+BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition: func [l_this l_p_cellPosition /local l_l_cellPosition] [
     l_l_cellPosition: 0.0
     l_l_cellPosition: l_p_cellPosition
-    return (SimpleGeographicMap__m_getCellTypeAt_1__hO l_this l_l_cellPosition)
+    return (SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition l_this l_l_cellPosition)
     return 0.0
     0.0
 ]

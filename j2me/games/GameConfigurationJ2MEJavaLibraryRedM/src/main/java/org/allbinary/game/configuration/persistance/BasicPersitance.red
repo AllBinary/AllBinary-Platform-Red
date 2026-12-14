@@ -77,17 +77,17 @@ BasicPersitance__new_1: func [l_p_recordId /local l_this] [
     return l_this
     0.0
 ]
-BasicPersitance__m_deleteRecoreStore_1__pO: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
+BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
     l_l_abeClientInformation: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
-    (RecordStore__s_deleteRecordStore_1__hO (jm_getRecordId_1__hO l_this l_l_abeClientInformation))
+    (RecordStore__s_deleteRecordStore_1__hO (jm_getRecordId_1__hO__xAbeClientInformationInterface l_this l_l_abeClientInformation))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BasicPersitance__m_deleteAll_1__pO: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation l_l_size l_l_index l_jfirst_N69509 l_l_integer] [
+BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation l_l_size l_l_index l_jfirst_N69509 l_l_integer] [
     l_l_abeClientInformation: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N69509: 0.0 l_l_integer: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     l_l_size: (jm_size_0 (BasicPersitance__uget_idList l_this))
@@ -108,7 +108,7 @@ BasicPersitance__m_deleteAll_1__pO: func [l_this l_p_abeClientInformation /local
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_delete_2__hOI l_this l_l_abeClientInformation (jm_intValue_0 l_l_integer))
+        (jm_delete_2__hOI__xAbeClientInformationInterface_int l_this l_l_abeClientInformation (jm_intValue_0 l_l_integer))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -123,7 +123,7 @@ BasicPersitance__m_deleteAll_1__pO: func [l_this l_p_abeClientInformation /local
     return 0.0
     0.0
 ]
-BasicPersitance__m_delete_2__pOI: func [l_this l_p_abeClientInformation l_p_deleteId /local l_l_abeClientInformation l_l_deleteId l_l_recordStore l_l_e l_jsave_N69820] [
+BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int: func [l_this l_p_abeClientInformation l_p_deleteId /local l_l_abeClientInformation l_l_deleteId l_l_recordStore l_l_e l_jsave_N69820] [
     l_l_abeClientInformation: 0.0 l_l_deleteId: 0.0 l_l_recordStore: 0.0 l_l_e: 0.0 l_jsave_N69820: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     l_l_deleteId: l_p_deleteId
@@ -133,7 +133,7 @@ BasicPersitance__m_delete_2__pOI: func [l_this l_p_abeClientInformation l_p_dele
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_recordStore: (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO l_this l_l_abeClientInformation) 1.0)
+        l_l_recordStore: (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO__xAbeClientInformationInterface l_this l_l_abeClientInformation) 1.0)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -172,10 +172,10 @@ BasicPersitance__m_delete_2__pOI: func [l_this l_p_abeClientInformation l_p_dele
     return 0.0
     0.0
 ]
-BasicPersitance__m_getRecordId_1__pO: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
+BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
     l_l_abeClientInformation: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
-    return (jm_getRecordId_2__hOS (BasicPersitance__uget_platformRecordIdUtil l_this) l_l_abeClientInformation (BasicPersitance__uget_recordId l_this))
+    return (jm_getRecordId_2__hOS__xAbeClientInformationInterface_String (BasicPersitance__uget_platformRecordIdUtil l_this) l_l_abeClientInformation (BasicPersitance__uget_recordId l_this))
     return 0.0
     0.0
 ]

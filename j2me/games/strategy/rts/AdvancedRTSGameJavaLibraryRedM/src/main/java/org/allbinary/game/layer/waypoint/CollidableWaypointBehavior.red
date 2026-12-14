@@ -51,7 +51,7 @@ CollidableWaypointBehavior__new_1: func [l_p_collidable /local l_this] [
     return l_this
     0.0
 ]
-CollidableWaypointBehavior__m_isCollision_2__pOO: func [l_this l_p_ownerLayer l_p_collisionLayer /local l_l_ownerLayer l_l_collisionLayer] [
+CollidableWaypointBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: func [l_this l_p_ownerLayer l_p_collisionLayer /local l_l_ownerLayer l_l_collisionLayer] [
     l_l_ownerLayer: 0.0 l_l_collisionLayer: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collisionLayer: l_p_collisionLayer
@@ -59,14 +59,14 @@ CollidableWaypointBehavior__m_isCollision_2__pOO: func [l_this l_p_ownerLayer l_
     return 0.0
     0.0
 ]
-CollidableWaypointBehavior__m_collide_2__pOO: func [l_this l_p_ownerLayer l_p_collisionLayer /local l_l_ownerLayer l_l_collisionLayer] [
+CollidableWaypointBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: func [l_this l_p_ownerLayer l_p_collisionLayer /local l_l_ownerLayer l_l_collisionLayer] [
     l_l_ownerLayer: 0.0 l_l_collisionLayer: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collisionLayer: l_p_collisionLayer
     return 0.0
     0.0
 ]
-CollidableWaypointBehavior__m_isCollisionInterface_2__pOO: func [l_this l_p_ownerLayer l_p_collidableInterface /local l_l_ownerLayer l_l_collidableInterface] [
+CollidableWaypointBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: func [l_this l_p_ownerLayer l_p_collidableInterface /local l_l_ownerLayer l_l_collidableInterface] [
     l_l_ownerLayer: 0.0 l_l_collidableInterface: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collidableInterface: l_p_collidableInterface
@@ -74,7 +74,7 @@ CollidableWaypointBehavior__m_isCollisionInterface_2__pOO: func [l_this l_p_owne
     return 0.0
     0.0
 ]
-CollidableWaypointBehavior__m_collideInterface_2__pOO: func [l_this l_p_ownerLayer l_p_collidableInterface /local l_l_ownerLayer l_l_collidableInterface] [
+CollidableWaypointBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: func [l_this l_p_ownerLayer l_p_collidableInterface /local l_l_ownerLayer l_l_collidableInterface] [
     l_l_ownerLayer: 0.0 l_l_collidableInterface: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collidableInterface: l_p_collidableInterface

@@ -43,7 +43,7 @@ IntPermutationVisitor__new_1: func [l_p_data /local l_this] [
     return l_this
     0.0
 ]
-IntPermutationVisitor__m_visit_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+IntPermutationVisitor__m_visit_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
     (jm_delete_2__hII (IntPermutationVisitor__uget_stringBuilder l_this) 0.0 (jm_length_0 (IntPermutationVisitor__uget_stringBuilder l_this)))
@@ -58,21 +58,21 @@ IntPermutationVisitor__m_visit_1__pO: func [l_this l_p_anyType /local l_l_anyTyp
     return 0.0
     0.0
 ]
-IntPermutationVisitor__m_print_1__pA: func [l_this l_p_data /local l_l_data l_l_stringBuilder] [
+IntPermutationVisitor__m_print_1__pA__xintA: func [l_this l_p_data /local l_l_data l_l_stringBuilder] [
     l_l_data: 0.0 l_l_stringBuilder: 0.0
     l_l_data: l_p_data
     l_l_stringBuilder: (StringMaker__new_0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_print_2__hAO l_this l_l_data l_l_stringBuilder)
+    (jm_print_2__hAO__xintA_StringMaker l_this l_l_data l_l_stringBuilder)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-IntPermutationVisitor__m_print_2__pAO: func [l_this l_p_data l_p_stringBuilder /local l_l_data l_l_stringBuilder l_l_commonSeps l_l_size l_l_i l_jfirst_N67422] [
+IntPermutationVisitor__m_print_2__pAO__xintA_StringMaker: func [l_this l_p_data l_p_stringBuilder /local l_l_data l_l_stringBuilder l_l_commonSeps l_l_size l_l_i l_jfirst_N67422] [
     l_l_data: 0.0 l_l_stringBuilder: 0.0 l_l_commonSeps: 0.0 l_l_size: 0.0 l_l_i: 0.0 l_jfirst_N67422: 0.0
     l_l_data: l_p_data
     l_l_stringBuilder: l_p_stringBuilder

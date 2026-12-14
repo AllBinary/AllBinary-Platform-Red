@@ -79,7 +79,7 @@ DemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-DemoGameMidlet__m_createGameCanvasRunnable_1__pO: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager] [
+DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager] [
     l_l_allBinaryGameLayerManager: 0.0
     l_l_allBinaryGameLayerManager: l_p_allBinaryGameLayerManager
     (jthrow (Exception__new_1 (jgetf_NOT_IMPLEMENTED (DemoGameMidlet__uget_commonStrings l_this))))
@@ -116,7 +116,7 @@ DemoGameMidlet__m_setDemo_0: func [l_this /local l_l_progressCanvas] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_runTask_1__hO (PrimaryThreadPool__s_getInstance_0) (DemoRunnable__new_1 l_this))
+    (jm_runTask_1__hO__xDemoRunnable (PrimaryThreadPool__s_getInstance_0) (DemoRunnable__new_1 l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -146,7 +146,7 @@ DemoGameMidlet__m_createGame_0: func [l_this /local l_l_CREATE_GAME l_l_progress
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_runTask_1__hO (PrimaryThreadPool__s_getInstance_0) (CreateGameRunnable__new_2 l_this l_l_hashtable))
+    (jm_runTask_1__hO__xCreateGameRunnable (PrimaryThreadPool__s_getInstance_0) (CreateGameRunnable__new_2 l_this l_l_hashtable))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

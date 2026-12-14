@@ -92,7 +92,7 @@ HighScoreUtil__new_7: func [l_p_highScoresFactoryInterface l_p_highScoresHelper 
     return l_this
     0.0
 ]
-HighScoreUtil__m_setHighScoresArray_1__pA: func [l_this l_p_highScoresArray /local l_l_highScoresArray] [
+HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA: func [l_this l_p_highScoresArray /local l_l_highScoresArray] [
     l_l_highScoresArray: 0.0
     l_l_highScoresArray: l_p_highScoresArray
     (HighScoreUtil__uset_highScoresArray l_this l_l_highScoresArray)
@@ -118,8 +118,8 @@ HighScoreUtil__m_update_1__pS: func [l_this l_p_name /local l_l_name] [
     return 0.0
     0.0
 ]
-HighScoreUtil__m_saveHighScore_0: func [l_this /local l_l_size l_l_highScores l_l_highScoresAsString l_l_index l_jfirst_N80081] [
-    l_l_size: 0.0 l_l_highScores: 0.0 l_l_highScoresAsString: 0.0 l_l_index: 0.0 l_jfirst_N80081: 0.0
+HighScoreUtil__m_saveHighScore_0: func [l_this /local l_l_size l_l_highScores l_l_highScoresAsString l_l_index l_jfirst_N80167] [
+    l_l_size: 0.0 l_l_highScores: 0.0 l_l_highScoresAsString: 0.0 l_l_index: 0.0 l_jfirst_N80167: 0.0
     (jm_putF_3__hSOS (HighScoreUtil__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START (HighScoreUtil__uget_commonStrings l_this))) (jm_toString_1__hO (StringUtil__s_getInstance_0) (HighScoreUtil__uget_highScore l_this)))) l_this (jr_str (jr_lit "jls_a3e56dd859883685")))
     if (not (jexc == 0.0)) [
         return 0.0
@@ -139,12 +139,12 @@ HighScoreUtil__m_saveHighScore_0: func [l_this /local l_l_size l_l_highScores l_
     l_l_highScores: 0.0
     l_l_highScoresAsString: 0.0
     l_l_index: 0.0
-    l_jfirst_N80081: 1.0
+    l_jfirst_N80167: 1.0
     forever [
-        if (not (l_jfirst_N80081 <> 0.0)) [
+        if (not (l_jfirst_N80167 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N80081: 0.0
+        l_jfirst_N80167: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -175,7 +175,7 @@ HighScoreUtil__m_saveHighScore_0: func [l_this /local l_l_size l_l_highScores l_
     return 0.0
     0.0
 ]
-HighScoreUtil__m_submit_1__pO: func [l_this l_p_myCanvas /local l_l_myCanvas l_l_commandListener] [
+HighScoreUtil__m_submit_1__pO__xMyCanvas: func [l_this l_p_myCanvas /local l_l_myCanvas l_l_commandListener] [
     l_l_myCanvas: 0.0 l_l_commandListener: 0.0
     l_l_myCanvas: l_p_myCanvas
     l_l_commandListener: (jm_getCustomCommandListener_0 l_l_myCanvas)

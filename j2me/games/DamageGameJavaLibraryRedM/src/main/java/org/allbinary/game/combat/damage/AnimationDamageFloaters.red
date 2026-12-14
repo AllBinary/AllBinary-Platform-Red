@@ -34,8 +34,8 @@ AnimationDamageFloaters__initFields: func [l_this] [
     return 0.0
     0.0
 ]
-AnimationDamageFloaters__init_4: func [l_this l_p_layerInterface l_p_animationInterfaceArray l_p_dx l_p_dy /local l_l_layerInterface l_l_animationInterfaceArray l_l_dx l_l_dy l_l_index l_jfirst_N71420] [
-    l_l_layerInterface: 0.0 l_l_animationInterfaceArray: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_index: 0.0 l_jfirst_N71420: 0.0
+AnimationDamageFloaters__init_4: func [l_this l_p_layerInterface l_p_animationInterfaceArray l_p_dx l_p_dy /local l_l_layerInterface l_l_animationInterfaceArray l_l_dx l_l_dy l_l_index l_jfirst_N71435] [
+    l_l_layerInterface: 0.0 l_l_animationInterfaceArray: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_index: 0.0 l_jfirst_N71435: 0.0
     l_l_layerInterface: l_p_layerInterface
     l_l_animationInterfaceArray: l_p_animationInterfaceArray
     l_l_dx: l_p_dx
@@ -47,12 +47,12 @@ AnimationDamageFloaters__init_4: func [l_this l_p_layerInterface l_p_animationIn
     (AnimationDamageFloaters__initFields l_this)
     (AnimationDamageFloaters__uset_animationInterfaceArray l_this l_l_animationInterfaceArray)
     l_l_index: (ji ((jr_alen (AnimationDamageFloaters__uget_animationInterfaceArray l_this)) - 1.0))
-    l_jfirst_N71420: 1.0
+    l_jfirst_N71435: 1.0
     forever [
-        if (not (l_jfirst_N71420 <> 0.0)) [
+        if (not (l_jfirst_N71435 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N71420: 0.0
+        l_jfirst_N71435: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -103,8 +103,8 @@ AnimationDamageFloaters__m_add_1__pI: func [l_this l_p_damage /local l_l_damage 
     return 0.0
     0.0
 ]
-AnimationDamageFloaters__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition l_l_x l_l_y l_l_index l_jfirst_N72148 l_l_animationInterface l_l_delta l_l_e l_l_commonStrings l_l_canvasStrings] [
-    l_l_graphics: 0.0 l_l_viewPosition: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_index: 0.0 l_jfirst_N72148: 0.0 l_l_animationInterface: 0.0 l_l_delta: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0 l_l_canvasStrings: 0.0
+AnimationDamageFloaters__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition l_l_x l_l_y l_l_index l_jfirst_N72163 l_l_animationInterface l_l_delta l_l_e l_l_commonStrings l_l_canvasStrings] [
+    l_l_graphics: 0.0 l_l_viewPosition: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_index: 0.0 l_jfirst_N72163: 0.0 l_l_animationInterface: 0.0 l_l_delta: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0 l_l_canvasStrings: 0.0
     l_l_graphics: l_p_graphics
     forever [
         l_l_viewPosition: (jm_getViewPosition_0 (AnimationDamageFloaters__uget_layerInterface l_this))
@@ -120,12 +120,12 @@ AnimationDamageFloaters__m_paint_1__pO: func [l_this l_p_graphics /local l_l_gra
             break
         ]
         l_l_index: 0.0
-        l_jfirst_N72148: 1.0
+        l_jfirst_N72163: 1.0
         forever [
-            if (not (l_jfirst_N72148 <> 0.0)) [
+            if (not (l_jfirst_N72163 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N72148: 0.0
+            l_jfirst_N72163: 0.0
             if (not ((either (l_l_index < (jr_alen (AnimationDamageFloaters__uget_animationInterfaceArray l_this))) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -138,7 +138,7 @@ AnimationDamageFloaters__m_paint_1__pO: func [l_this l_p_graphics /local l_l_gra
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                (jm_paintXY_3__hOII l_l_animationInterface l_l_graphics (ji (l_l_x + (AnimationDamageFloaters__uget_dx l_this))) (ji ((ji (l_l_y - l_l_delta)) + (AnimationDamageFloaters__uget_dy l_this))))
+                (jm_paintXY_3__hOII__xGraphics_int_int l_l_animationInterface l_l_graphics (ji (l_l_x + (AnimationDamageFloaters__uget_dx l_this))) (ji ((ji (l_l_y - l_l_delta)) + (AnimationDamageFloaters__uget_dy l_this))))
                 if (not (jexc == 0.0)) [
                     break
                 ]

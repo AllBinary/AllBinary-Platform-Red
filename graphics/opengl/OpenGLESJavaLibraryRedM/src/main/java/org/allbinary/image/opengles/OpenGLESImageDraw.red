@@ -67,7 +67,7 @@ OpenGLESImageDraw__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII: func [l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z /local l_l_gl l_l_viewHeight l_l_x_src l_l_y_src l_l_width l_l_height l_l_x l_l_y l_l_z] [
+OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int: func [l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z /local l_l_gl l_l_viewHeight l_l_x_src l_l_y_src l_l_width l_l_height l_l_x l_l_y l_l_z] [
     l_l_gl: 0.0 l_l_viewHeight: 0.0 l_l_x_src: 0.0 l_l_y_src: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0
     l_l_gl: l_p_gl
     l_l_viewHeight: l_p_viewHeight
@@ -81,7 +81,7 @@ OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII: func [l_this l_p_gl l_p_viewHeigh
     return 0.0
     0.0
 ]
-OpenGLESImageDraw__m_draw_4__pOIII: func [l_this l_p_gl l_p_x l_p_y l_p_z /local l_l_gl l_l_x l_l_y l_l_z] [
+OpenGLESImageDraw__m_draw_4__pOIII__xGL10_int_int_int: func [l_this l_p_gl l_p_x l_p_y l_p_z /local l_l_gl l_l_x l_l_y l_l_z] [
     l_l_gl: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0
     l_l_gl: l_p_gl
     l_l_x: l_p_x

@@ -73,7 +73,7 @@ ImageRotationUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-ImageRotationUtil__m_createRotatedImage_2__pOI: func [l_this l_p_originalImage l_p_rotationInDegrees /local l_l_originalImage l_l_rotationInDegrees] [
+ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int: func [l_this l_p_originalImage l_p_rotationInDegrees /local l_l_originalImage l_l_rotationInDegrees] [
     l_l_originalImage: 0.0 l_l_rotationInDegrees: 0.0
     l_l_originalImage: l_p_originalImage
     l_l_rotationInDegrees: l_p_rotationInDegrees

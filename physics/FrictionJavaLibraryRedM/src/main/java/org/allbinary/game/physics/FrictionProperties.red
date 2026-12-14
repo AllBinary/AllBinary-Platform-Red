@@ -49,11 +49,11 @@ FrictionProperties__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-FrictionProperties__m_friction_2__pOI: func [l_this l_p_velocityProperties l_p_nominator /local l_l_velocityProperties l_l_nominator] [
+FrictionProperties__m_friction_2__pOI__xVelocityProperties_int: func [l_this l_p_velocityProperties l_p_nominator /local l_l_velocityProperties l_l_nominator] [
     l_l_velocityProperties: 0.0 l_l_nominator: 0.0
     l_l_velocityProperties: l_p_velocityProperties
     l_l_nominator: l_p_nominator
-    (jm_reduce_3__hOII (DragVelocityBehavior__sget_instance) l_l_velocityProperties l_l_nominator (FrictionData__s_getFrictionDenominator_0))
+    (jm_reduce_3__hOII__xVelocityProperties_int_int (DragVelocityBehavior__sget_instance) l_l_velocityProperties l_l_nominator (FrictionData__s_getFrictionDenominator_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

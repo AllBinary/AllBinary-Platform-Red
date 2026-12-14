@@ -73,21 +73,21 @@ TrackingEventCircularStaticPool__s_getInstance_0: func [] [
     0.0
 ]
 TrackingEventCircularStaticPool__m_init_0: func [l_this] [
-    (jm_initAllBinaryEventCircularPool_1__hO (TrackingEventCircularStaticPool__uget_EVENT_POOL l_this) (TrackingEventFactory__new_0))
+    (jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory (TrackingEventCircularStaticPool__uget_EVENT_POOL l_this) (TrackingEventFactory__new_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-TrackingEventCircularStaticPool__m_getNextInstance_1__pO: func [l_this l_p_layerInterface /local l_l_layerInterface l_l_trackingEvent] [
+TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer: func [l_this l_p_layerInterface /local l_l_layerInterface l_l_trackingEvent] [
     l_l_layerInterface: 0.0 l_l_trackingEvent: 0.0
     l_l_layerInterface: l_p_layerInterface
     l_l_trackingEvent: (jm_getNextInstance_0 (TrackingEventCircularStaticPool__uget_EVENT_POOL l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setLayerInterfaceForCircularStaticPool_1__hO l_l_trackingEvent l_l_layerInterface)
+    (jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer l_l_trackingEvent l_l_layerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

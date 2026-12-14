@@ -51,7 +51,7 @@ GameInputMapping__init_2: func [l_this l_p_name l_p_gameKey /local l_l_name l_l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setGameKey_1__hO l_this l_l_gameKey)
+    (jm_setGameKey_1__hO__xGameKey l_this l_l_gameKey)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -69,7 +69,7 @@ GameInputMapping__new_2: func [l_p_name l_p_gameKey /local l_this] [
     return l_this
     0.0
 ]
-GameInputMapping__m_setGameKey_1__pO: func [l_this l_p_gameKey /local l_l_gameKey] [
+GameInputMapping__m_setGameKey_1__pO__xGameKey: func [l_this l_p_gameKey /local l_l_gameKey] [
     l_l_gameKey: 0.0
     l_l_gameKey: l_p_gameKey
     (GameInputMapping__uset_gameKey l_this l_l_gameKey)

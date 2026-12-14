@@ -48,7 +48,7 @@ NumberLayersSequenceAIFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO: func [l_this l_p_numberOfEnemiesLeft l_p_artificialIntelligenceInterface l_p_ownerLayerInterface l_p_gameInput /local l_l_numberOfEnemiesLeft l_l_artificialIntelligenceInterface l_l_ownerLayerInterface l_l_gameInput] [
+NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput: func [l_this l_p_numberOfEnemiesLeft l_p_artificialIntelligenceInterface l_p_ownerLayerInterface l_p_gameInput /local l_l_numberOfEnemiesLeft l_l_artificialIntelligenceInterface l_l_ownerLayerInterface l_l_gameInput] [
     l_l_numberOfEnemiesLeft: 0.0 l_l_artificialIntelligenceInterface: 0.0 l_l_ownerLayerInterface: 0.0 l_l_gameInput: 0.0
     l_l_numberOfEnemiesLeft: l_p_numberOfEnemiesLeft
     l_l_artificialIntelligenceInterface: l_p_artificialIntelligenceInterface

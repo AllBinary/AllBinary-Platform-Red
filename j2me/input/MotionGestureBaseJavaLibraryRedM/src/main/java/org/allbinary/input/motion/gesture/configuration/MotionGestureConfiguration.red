@@ -82,11 +82,11 @@ MotionGestureConfiguration__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-MotionGestureConfiguration__m_addMotionGestureAction_2__pOO: func [l_this l_p_list l_p_commandAction /local l_l_list l_l_commandAction] [
+MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent: func [l_this l_p_list l_p_commandAction /local l_l_list l_l_commandAction] [
     l_l_list: 0.0 l_l_commandAction: 0.0
     l_l_list: l_p_list
     l_l_commandAction: l_p_commandAction
-    (jm_add_1__hO (MotionGestureConfiguration__uget_activeCommands l_this) (MotionGestureToMotionGestureActionAssociation__new_2 l_l_list l_l_commandAction))
+    (jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation (MotionGestureConfiguration__uget_activeCommands l_this) (MotionGestureToMotionGestureActionAssociation__new_2 l_l_list l_l_commandAction))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -171,7 +171,7 @@ MotionGestureConfiguration__m_getColor_0: func [l_this] [
     return 0.0
     0.0
 ]
-MotionGestureConfiguration__m_setColor_1__pO: func [l_this l_p_color /local l_l_color] [
+MotionGestureConfiguration__m_setColor_1__pO__xBasicColor: func [l_this l_p_color /local l_l_color] [
     l_l_color: 0.0
     l_l_color: l_p_color
     (MotionGestureConfiguration__uset_color l_this l_l_color)

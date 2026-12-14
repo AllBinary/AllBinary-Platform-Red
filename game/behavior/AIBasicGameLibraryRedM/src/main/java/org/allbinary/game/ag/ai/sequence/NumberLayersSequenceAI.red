@@ -56,7 +56,7 @@ NumberLayersSequenceAI__new_4: func [l_p_numberOfEnemiesLeft l_p_artificialIntel
     return l_this
     0.0
 ]
-NumberLayersSequenceAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
+NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
     l_l_allBinaryLayerManager: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     if ((either ((jm_getIndex_0 l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
@@ -67,7 +67,7 @@ NumberLayersSequenceAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManage
             ]
         ]
     ]
-    (SequenceAI__m_processAI_1__hO l_this l_l_allBinaryLayerManager)
+    (SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager l_this l_l_allBinaryLayerManager)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

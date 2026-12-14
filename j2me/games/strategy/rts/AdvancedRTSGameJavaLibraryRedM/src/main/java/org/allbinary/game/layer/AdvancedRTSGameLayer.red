@@ -82,14 +82,14 @@ AdvancedRTSGameLayer__init_18: func [l_this l_p_remoteInfo l_p_parentLayer l_p_a
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setWaypointBehavior_1__hO l_this (WaypointBehaviorBase__new_0))
+    (jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase l_this (WaypointBehaviorBase__new_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     (AdvancedRTSGameLayer__uset_shakeListener l_this (jgetf_shakeListener l_l_advancedRTSProperties))
     (AdvancedRTSGameLayer__uset_vibration l_this (jgetf_vibration l_l_advancedRTSProperties))
     (AdvancedRTSGameLayer__uset_duration l_this (jgetf_duration l_l_advancedRTSProperties))
-    (jm_setParentLayer_1__hO l_this l_l_parentLayer)
+    (jm_setParentLayer_1__hO__xPathFindingLayerInterface l_this l_l_parentLayer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -107,10 +107,10 @@ AdvancedRTSGameLayer__new_18: func [l_p_remoteInfo l_p_parentLayer l_p_advancedR
     return l_this
     0.0
 ]
-AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO: func [l_this l_p_geographicMapInterface /local l_l_geographicMapInterface] [
+AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap: func [l_this l_p_geographicMapInterface /local l_l_geographicMapInterface] [
     l_l_geographicMapInterface: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
-    (RTSLayer__m_updateWaypointBehavior_1__hO l_this l_l_geographicMapInterface)
+    (RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap l_this l_l_geographicMapInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -121,7 +121,7 @@ AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO: func [l_this l_p_geographi
     return 0.0
     0.0
 ]
-AdvancedRTSGameLayer__m_initVisibility_1__pO: func [l_this l_p_rtsPlayerLayerInterface /local l_l_rtsPlayerLayerInterface l_l_advancedRTSPlayerLayerInterface] [
+AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface: func [l_this l_p_rtsPlayerLayerInterface /local l_l_rtsPlayerLayerInterface l_l_advancedRTSPlayerLayerInterface] [
     l_l_rtsPlayerLayerInterface: 0.0 l_l_advancedRTSPlayerLayerInterface: 0.0
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
     l_l_advancedRTSPlayerLayerInterface: l_l_rtsPlayerLayerInterface
@@ -139,18 +139,18 @@ AdvancedRTSGameLayer__m_initVisibility_1__pO: func [l_this l_p_rtsPlayerLayerInt
     return 0.0
     0.0
 ]
-AdvancedRTSGameLayer__m_construct_1__pO: func [l_this l_p_rtsPlayerLayerInterface /local l_l_rtsPlayerLayerInterface] [
+AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface: func [l_this l_p_rtsPlayerLayerInterface /local l_l_rtsPlayerLayerInterface] [
     l_l_rtsPlayerLayerInterface: 0.0
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
-    (RTSLayer__m_construct_1__hO l_this l_l_rtsPlayerLayerInterface)
+    (RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface l_this l_l_rtsPlayerLayerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_initVisibility_1__hO l_this l_l_rtsPlayerLayerInterface)
+    (jm_initVisibility_1__hO__xRTSPlayerLayerInterface l_this l_l_rtsPlayerLayerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addListenerInterface_1__hU (BuildingEventHandler__s_getInstance_0) (jm_getWaypoint_0 (jm_getWaypointBehavior_0 l_this)))
+    (jm_addListenerInterface_1__hU__xWaypointBase (BuildingEventHandler__s_getInstance_0) (jm_getWaypoint_0 (jm_getWaypointBehavior_0 l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -165,7 +165,7 @@ AdvancedRTSGameLayer__m_setDestroyed_1__pZ: func [l_this l_p_destroyed /local l_
         return 0.0
     ]
     if ((jm_isDestroyed_0 l_this) <> 0.0) [
-        (jm_removeListener_1__hU (BuildingEventHandler__s_getInstance_0) (jm_getWaypoint_0 (jm_getWaypointBehavior_0 l_this)))
+        (jm_removeListener_1__hU__xWaypointBase (BuildingEventHandler__s_getInstance_0) (jm_getWaypoint_0 (jm_getWaypointBehavior_0 l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -177,7 +177,7 @@ AdvancedRTSGameLayer__m_setDestroyed_1__pZ: func [l_this l_p_destroyed /local l_
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_destroyAndClear_1__hU (RTSLayerUtil__s_getInstance_0) (jm_getOwnedWaypointList_0 (jm_getWaypointBehavior_0 l_this)))
+        (jm_destroyAndClear_1__hU__xBasicArrayList (RTSLayerUtil__s_getInstance_0) (jm_getOwnedWaypointList_0 (jm_getWaypointBehavior_0 l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -190,7 +190,7 @@ AdvancedRTSGameLayer__m_getParentLayer_0: func [l_this] [
     return 0.0
     0.0
 ]
-AdvancedRTSGameLayer__m_setParentLayer_1__pO: func [l_this l_p_parentLayer /local l_l_parentLayer] [
+AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface: func [l_this l_p_parentLayer /local l_l_parentLayer] [
     l_l_parentLayer: 0.0
     l_l_parentLayer: l_p_parentLayer
     (AdvancedRTSGameLayer__uset_parentLayer l_this l_l_parentLayer)
@@ -202,7 +202,7 @@ AdvancedRTSGameLayer__m_getWaypointBehavior_0: func [l_this] [
     return 0.0
     0.0
 ]
-AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO: func [l_this l_p_unitWaypointHelper /local l_l_unitWaypointHelper] [
+AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase: func [l_this l_p_unitWaypointHelper /local l_l_unitWaypointHelper] [
     l_l_unitWaypointHelper: 0.0
     l_l_unitWaypointHelper: l_p_unitWaypointHelper
     (AdvancedRTSGameLayer__uset_waypointBehaviorBase l_this l_l_unitWaypointHelper)
@@ -244,7 +244,7 @@ AdvancedRTSGameLayer__m_isWaypointListEmptyOrOnlyTargets_0: func [l_this] [
     return 0.0
     0.0
 ]
-AdvancedRTSGameLayer__m_buildingChase_2__pOO: func [l_this l_p_allbinaryLayer l_p_cellPosition /local l_l_allbinaryLayer l_l_cellPosition l_l_geographicMapCellPosition l_l_buildingDirection l_l_angleInfo l_l_angle l_l_gameKeyEventFactory] [
+AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition: func [l_this l_p_allbinaryLayer l_p_cellPosition /local l_l_allbinaryLayer l_l_cellPosition l_l_geographicMapCellPosition l_l_buildingDirection l_l_angleInfo l_l_angle l_l_gameKeyEventFactory] [
     l_l_allbinaryLayer: 0.0 l_l_cellPosition: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_buildingDirection: 0.0 l_l_angleInfo: 0.0 l_l_angle: 0.0 l_l_gameKeyEventFactory: 0.0
     l_l_allbinaryLayer: l_p_allbinaryLayer
     l_l_cellPosition: l_p_cellPosition
@@ -252,7 +252,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO: func [l_this l_p_allbinaryLayer l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_buildingDirection: (jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO (GeographicMapDirectionUtil__s_getInstance_0) l_l_geographicMapCellPosition l_l_cellPosition)
+    l_l_buildingDirection: (jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (GeographicMapDirectionUtil__s_getInstance_0) l_l_geographicMapCellPosition l_l_cellPosition)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -278,7 +278,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO: func [l_this l_p_allbinaryLayer l_
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            (jm_add_1__hU (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_LEFT)))
+            (jm_add_1__hU__xGameKeyEvent (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_LEFT)))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -290,7 +290,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO: func [l_this l_p_allbinaryLayer l_
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            (jm_add_1__hU (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_RIGHT)))
+            (jm_add_1__hU__xGameKeyEvent (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_RIGHT)))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -309,7 +309,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO: func [l_this l_p_allbinaryLayer l_
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
-                (jm_add_1__hU (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_RIGHT)))
+                (jm_add_1__hU__xGameKeyEvent (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_RIGHT)))
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
@@ -321,7 +321,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO: func [l_this l_p_allbinaryLayer l_
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
-                (jm_add_1__hU (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_LEFT)))
+                (jm_add_1__hU__xGameKeyEvent (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_LEFT)))
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
@@ -340,7 +340,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO: func [l_this l_p_allbinaryLayer l_
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
-                    (jm_add_1__hU (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_LEFT)))
+                    (jm_add_1__hU__xGameKeyEvent (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_LEFT)))
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
@@ -352,7 +352,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO: func [l_this l_p_allbinaryLayer l_
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
-                    (jm_add_1__hU (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_RIGHT)))
+                    (jm_add_1__hU__xGameKeyEvent (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_RIGHT)))
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
@@ -371,7 +371,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO: func [l_this l_p_allbinaryLayer l_
                         if (not (jexc == 0.0)) [
                             return 0.0
                         ]
-                        (jm_add_1__hU (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_RIGHT)))
+                        (jm_add_1__hU__xGameKeyEvent (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_RIGHT)))
                         if (not (jexc == 0.0)) [
                             return 0.0
                         ]
@@ -383,7 +383,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO: func [l_this l_p_allbinaryLayer l_
                         if (not (jexc == 0.0)) [
                             return 0.0
                         ]
-                        (jm_add_1__hU (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_LEFT)))
+                        (jm_add_1__hU__xGameKeyEvent (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_LEFT)))
                         if (not (jexc == 0.0)) [
                             return 0.0
                         ]
@@ -408,7 +408,7 @@ AdvancedRTSGameLayer__m_getSurroundingGeographicMapCellPositionList_0: func [l_t
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_update_1__hO (AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase l_this) l_l_geographicMapInterface)
+    (jm_update_1__hO__xBasicGeographicMap (AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase l_this) l_l_geographicMapInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -455,7 +455,7 @@ AdvancedRTSGameLayer__m_setSelected_1__pZ: func [l_this l_p_selected /local l_l_
     return 0.0
     0.0
 ]
-AdvancedRTSGameLayer__m_onDestroyed_1__pO: func [l_this l_p_destroyedEvent /local l_l_destroyedEvent l_l_layerInterface l_l_waypoint l_l_e] [
+AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent: func [l_this l_p_destroyedEvent /local l_l_destroyedEvent l_l_layerInterface l_l_waypoint l_l_e] [
     l_l_destroyedEvent: 0.0 l_l_layerInterface: 0.0 l_l_waypoint: 0.0 l_l_e: 0.0
     l_l_destroyedEvent: l_p_destroyedEvent
     forever [

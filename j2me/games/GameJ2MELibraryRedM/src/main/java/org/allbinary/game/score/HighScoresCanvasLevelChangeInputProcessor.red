@@ -72,7 +72,7 @@ HighScoresCanvasLevelChangeInputProcessor__new_1: func [l_p_highScoresCanvas /lo
     return l_this
     0.0
 ]
-HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -106,8 +106,8 @@ HighScoresCanvasLevelChangeInputProcessor__m_close_0: func [l_this] [
     return 0.0
     0.0
 ]
-HighScoresCanvasLevelChangeInputProcessor__m_update_0: func [l_this /local l_l_list l_l_size l_l_index l_jfirst_N79925 l_l_anyType l_l_key] [
-    l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N79925: 0.0 l_l_anyType: 0.0 l_l_key: 0.0
+HighScoresCanvasLevelChangeInputProcessor__m_update_0: func [l_this /local l_l_list l_l_size l_l_index l_jfirst_N80030 l_l_anyType l_l_key] [
+    l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N80030: 0.0 l_l_anyType: 0.0 l_l_key: 0.0
     l_l_list: (jm_getGameKeyEventList_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
@@ -117,12 +117,12 @@ HighScoresCanvasLevelChangeInputProcessor__m_update_0: func [l_this /local l_l_l
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N79925: 1.0
+    l_jfirst_N80030: 1.0
     forever [
-        if (not (l_jfirst_N79925 <> 0.0)) [
+        if (not (l_jfirst_N80030 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N79925: 0.0
+        l_jfirst_N80030: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -130,7 +130,7 @@ HighScoresCanvasLevelChangeInputProcessor__m_update_0: func [l_this /local l_l_l
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_key: (GameKeyEventUtil__s_getKey_1__hO l_l_anyType)
+        l_l_key: (GameKeyEventUtil__s_getKey_1__hO__xAny l_l_anyType)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -162,10 +162,10 @@ HighScoresCanvasLevelChangeInputProcessor__m_update_0: func [l_this /local l_l_l
     return 0.0
     0.0
 ]
-HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_width l_l_topScoresWidth] [
+HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_width l_l_topScoresWidth] [
     l_l_graphics: 0.0 l_l_width: 0.0 l_l_topScoresWidth: 0.0
     l_l_graphics: l_p_graphics
-    (jm_process_1__hO (HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -65,7 +65,7 @@ AboutPaintableFactory__init_0: func [l_this /local l_l_INFO l_l_DEVELOPERS] [
         return 0.0
     ]
     l_l_DEVELOPERS: (jr_arrayOfL (reduce [(jr_str (jr_lit "jls_abe8ae2389e1b860")) (jr_str (jr_lit "jls_e70c855a557ce186"))]))
-    (AboutPaintableFactory__uset_paintableArray l_this (jm_getPaintableArrayInstance_0 (AboutPaintable__s_getInstance_2__hAA l_l_INFO l_l_DEVELOPERS)))
+    (AboutPaintableFactory__uset_paintableArray l_this (jm_getPaintableArrayInstance_0 (AboutPaintable__s_getInstance_2__hAA__xStringA_StringA l_l_INFO l_l_DEVELOPERS)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

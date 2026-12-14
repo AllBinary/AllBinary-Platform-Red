@@ -81,12 +81,12 @@ SystemHardwareFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-SystemHardwareFactory__m_getInstance_1__pO: func [l_this l_p_operatingSystemInterface /local l_l_operatingSystemInterface l_l_e] [
+SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem: func [l_this l_p_operatingSystemInterface /local l_l_operatingSystemInterface l_l_e] [
     l_l_operatingSystemInterface: 0.0 l_l_e: 0.0
     l_l_operatingSystemInterface: l_p_operatingSystemInterface
     forever [
         if ((either ((SystemHardwareFactory__uget_hardwareInterface l_this) == (NoHardware__s_getInstance_0)) [1.0] [0.0]) <> 0.0) [
-            (SystemHardwareFactory__uset_hardwareInterface l_this (jm_getInstance_1__hO (HardwareFactory__s_getInstance_0) l_l_operatingSystemInterface))
+            (SystemHardwareFactory__uset_hardwareInterface l_this (jm_getInstance_1__hO__xGenericOperatingSystem (HardwareFactory__s_getInstance_0) l_l_operatingSystemInterface))
             if (not (jexc == 0.0)) [
                 break
             ]

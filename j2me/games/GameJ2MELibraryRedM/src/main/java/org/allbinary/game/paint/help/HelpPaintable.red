@@ -80,7 +80,7 @@ HelpPaintable__new_3: func [l_p_title l_p_backgroundBasicColor l_p_basicColor /l
     return l_this
     0.0
 ]
-HelpPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_size l_l_index l_jfirst_N70491] [
+HelpPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_size l_l_index l_jfirst_N70491] [
     l_l_graphics: 0.0 l_l_font: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N70491: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -121,7 +121,7 @@ HelpPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_g
     return 0.0
     0.0
 ]
-HelpPaintable__m_setInputInfoP_1__pA: func [l_this l_p_inputInfo /local l_l_inputInfo] [
+HelpPaintable__m_setInputInfoP_1__pA__xStringA: func [l_this l_p_inputInfo /local l_l_inputInfo] [
     l_l_inputInfo: 0.0
     l_l_inputInfo: l_p_inputInfo
     (HelpPaintable__uset_inputInfo l_this l_l_inputInfo)
@@ -133,10 +133,10 @@ HelpPaintable__m_setInputInfoP_1__pA: func [l_this l_p_inputInfo /local l_l_inpu
     return 0.0
     0.0
 ]
-HelpPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_halfWidth l_l_size l_l_index l_jfirst_N71179] [
+HelpPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_halfWidth l_l_size l_l_index l_jfirst_N71179] [
     l_l_graphics: 0.0 l_l_halfWidth: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71179: 0.0
     l_l_graphics: l_p_graphics
-    (jm_process_1__hO (HelpPaintable__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (HelpPaintable__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -81,7 +81,7 @@ GeographicMapDirectionUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO: func [l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition /local l_l_fromGeographicMapCellPosition l_l_toGeographicMapCellPosition l_l_fromColumn l_l_fromRow l_l_goColumn l_l_goRow l_l_directionFactory] [
+GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition: func [l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition /local l_l_fromGeographicMapCellPosition l_l_toGeographicMapCellPosition l_l_fromColumn l_l_fromRow l_l_goColumn l_l_goRow l_l_directionFactory] [
     l_l_fromGeographicMapCellPosition: 0.0 l_l_toGeographicMapCellPosition: 0.0 l_l_fromColumn: 0.0 l_l_fromRow: 0.0 l_l_goColumn: 0.0 l_l_goRow: 0.0 l_l_directionFactory: 0.0
     l_l_fromGeographicMapCellPosition: l_p_fromGeographicMapCellPosition
     l_l_toGeographicMapCellPosition: l_p_toGeographicMapCellPosition
@@ -135,7 +135,7 @@ GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition
     return 0.0
     0.0
 ]
-GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO: func [l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition /local l_l_fromGeographicMapCellPosition l_l_toGeographicMapCellPosition l_l_fromColumn l_l_fromRow l_l_goColumn l_l_goRow l_l_directionFactory] [
+GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition: func [l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition /local l_l_fromGeographicMapCellPosition l_l_toGeographicMapCellPosition l_l_fromColumn l_l_fromRow l_l_goColumn l_l_goRow l_l_directionFactory] [
     l_l_fromGeographicMapCellPosition: 0.0 l_l_toGeographicMapCellPosition: 0.0 l_l_fromColumn: 0.0 l_l_fromRow: 0.0 l_l_goColumn: 0.0 l_l_goRow: 0.0 l_l_directionFactory: 0.0
     l_l_fromGeographicMapCellPosition: l_p_fromGeographicMapCellPosition
     l_l_toGeographicMapCellPosition: l_p_toGeographicMapCellPosition
@@ -209,7 +209,7 @@ GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPos
     return 0.0
     0.0
 ]
-GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO: func [l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition /local l_l_fromGeographicMapCellPosition l_l_toGeographicMapCellPosition l_l_fromColumn l_l_fromRow l_l_goColumn l_l_goRow l_l_directionFactory l_l_stringMaker l_l_string] [
+GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition: func [l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition /local l_l_fromGeographicMapCellPosition l_l_toGeographicMapCellPosition l_l_fromColumn l_l_fromRow l_l_goColumn l_l_goRow l_l_directionFactory l_l_stringMaker l_l_string] [
     l_l_fromGeographicMapCellPosition: 0.0 l_l_toGeographicMapCellPosition: 0.0 l_l_fromColumn: 0.0 l_l_fromRow: 0.0 l_l_goColumn: 0.0 l_l_goRow: 0.0 l_l_directionFactory: 0.0 l_l_stringMaker: 0.0 l_l_string: 0.0
     l_l_fromGeographicMapCellPosition: l_p_fromGeographicMapCellPosition
     l_l_toGeographicMapCellPosition: l_p_toGeographicMapCellPosition
@@ -252,7 +252,7 @@ GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO:
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_string: (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS l_l_stringMaker (CellPosition__s_toStringCellPosition_1__hO l_l_fromGeographicMapCellPosition)) (jr_str (jr_lit "jls_b94c0891000282f6"))) (CellPosition__s_toStringCellPosition_1__hO l_l_toGeographicMapCellPosition)))
+    l_l_string: (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS l_l_stringMaker (CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition l_l_fromGeographicMapCellPosition)) (jr_str (jr_lit "jls_b94c0891000282f6"))) (CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition l_l_toGeographicMapCellPosition)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -267,7 +267,7 @@ GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO:
     return 0.0
     0.0
 ]
-GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO: func [l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition /local l_l_fromGeographicMapCellPosition l_l_toGeographicMapCellPosition l_l_fromColumn l_l_fromRow l_l_goColumn l_l_goRow l_l_directionFactory l_l_stringBuffer] [
+GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition: func [l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition /local l_l_fromGeographicMapCellPosition l_l_toGeographicMapCellPosition l_l_fromColumn l_l_fromRow l_l_goColumn l_l_goRow l_l_directionFactory l_l_stringBuffer] [
     l_l_fromGeographicMapCellPosition: 0.0 l_l_toGeographicMapCellPosition: 0.0 l_l_fromColumn: 0.0 l_l_fromRow: 0.0 l_l_goColumn: 0.0 l_l_goRow: 0.0 l_l_directionFactory: 0.0 l_l_stringBuffer: 0.0
     l_l_fromGeographicMapCellPosition: l_p_fromGeographicMapCellPosition
     l_l_toGeographicMapCellPosition: l_p_toGeographicMapCellPosition
@@ -340,7 +340,7 @@ GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (CellPosition__s_toStringCellPosition_1__hO l_l_fromGeographicMapCellPosition))
+    (jm_append_1__hS l_l_stringBuffer (CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition l_l_fromGeographicMapCellPosition))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -348,7 +348,7 @@ GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (CellPosition__s_toStringCellPosition_1__hO l_l_toGeographicMapCellPosition))
+    (jm_append_1__hS l_l_stringBuffer (CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition l_l_toGeographicMapCellPosition))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

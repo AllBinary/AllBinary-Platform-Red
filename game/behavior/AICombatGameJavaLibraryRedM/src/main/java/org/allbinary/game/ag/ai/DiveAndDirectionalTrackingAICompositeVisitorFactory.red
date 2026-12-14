@@ -48,7 +48,7 @@ DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0: func [/local l_this]
     return l_this
     0.0
 ]
-DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO: func [l_this l_p_diveBombAI /local l_l_diveBombAI] [
+DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI: func [l_this l_p_diveBombAI /local l_l_diveBombAI] [
     l_l_diveBombAI: 0.0
     l_l_diveBombAI: l_p_diveBombAI
     return (Visitor__s_getInstance_0)

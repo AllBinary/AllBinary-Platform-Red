@@ -95,7 +95,7 @@ PartnerIdentifierFileUtil__m_get_0: func [l_this /local l_l_resourceUtil l_l_inp
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_size: (jm_read_1__hA l_l_inputStreamReader l_l_chars)
+        l_l_size: (jm_read_1__hA__xcharA l_l_inputStreamReader l_l_chars)
         if (not (jexc == 0.0)) [
             break
         ]

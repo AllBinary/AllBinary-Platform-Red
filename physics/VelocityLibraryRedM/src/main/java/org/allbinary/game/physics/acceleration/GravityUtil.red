@@ -76,7 +76,7 @@ GravityUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-GravityUtil__m_process_2__pOI: func [l_this l_p_velocityProperties l_p_customGravity /local l_l_velocityProperties l_l_customGravity] [
+GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int: func [l_this l_p_velocityProperties l_p_customGravity /local l_l_velocityProperties l_l_customGravity] [
     l_l_velocityProperties: 0.0 l_l_customGravity: 0.0
     l_l_velocityProperties: l_p_velocityProperties
     l_l_customGravity: l_p_customGravity

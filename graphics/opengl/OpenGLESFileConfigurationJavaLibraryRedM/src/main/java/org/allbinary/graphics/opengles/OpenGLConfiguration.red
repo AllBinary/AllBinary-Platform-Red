@@ -286,8 +286,8 @@ OpenGLConfiguration__m_read_0: func [l_this /local l_l_openGLFeatureFactory l_l_
     return 0.0
     0.0
 ]
-OpenGLConfiguration__m_write_0: func [l_this /local l_l_closeable l_l_fileInputStreamFactory l_l_fileOutputStream l_l_dataOutputStream l_l_e l_jsave_N75077] [
-    l_l_closeable: 0.0 l_l_fileInputStreamFactory: 0.0 l_l_fileOutputStream: 0.0 l_l_dataOutputStream: 0.0 l_l_e: 0.0 l_jsave_N75077: 0.0
+OpenGLConfiguration__m_write_0: func [l_this /local l_l_closeable l_l_fileInputStreamFactory l_l_fileOutputStream l_l_dataOutputStream l_l_e l_jsave_N75197] [
+    l_l_closeable: 0.0 l_l_fileInputStreamFactory: 0.0 l_l_fileOutputStream: 0.0 l_l_dataOutputStream: 0.0 l_l_e: 0.0 l_jsave_N75197: 0.0
     l_l_closeable: (NullCloseable__sget_NULL_CLOSEABLE)
     forever [
         (PreLogUtil__s_put_3__hSOS (jr_concat (jr_str (jr_lit "jls_6bcb755cd2c2cbdb")) (jm_toString_0 l_this)) l_this (jr_str (jr_lit "jls_80d0afcb851477df")))
@@ -348,14 +348,14 @@ OpenGLConfiguration__m_write_0: func [l_this /local l_l_closeable l_l_fileInputS
             return 0.0
         ]
     ]
-    l_jsave_N75077: jexc
+    l_jsave_N75197: jexc
     jexc: 0.0
-    (jm_close_1__hO (StreamUtil__s_getInstance_0) l_l_closeable)
+    (jm_close_1__hO__xCloseable (StreamUtil__s_getInstance_0) l_l_closeable)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     if (jexc == 0.0) [
-        jexc: l_jsave_N75077
+        jexc: l_jsave_N75197
     ]
     if (not (jexc == 0.0)) [
         return 0.0
@@ -445,7 +445,7 @@ OpenGLConfiguration__m_init_0: func [l_this /local l_l_features l_l_openGLFeatur
     return 0.0
     0.0
 ]
-OpenGLConfiguration__m_update_2__pOZ: func [l_this l_p_gameFeature l_p_colorLocked /local l_l_gameFeature l_l_colorLocked l_l_features l_l_openGLFeatureFactory l_l_modified] [
+OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean: func [l_this l_p_gameFeature l_p_colorLocked /local l_l_gameFeature l_l_colorLocked l_l_features l_l_openGLFeatureFactory l_l_modified] [
     l_l_gameFeature: 0.0 l_l_colorLocked: 0.0 l_l_features: 0.0 l_l_openGLFeatureFactory: 0.0 l_l_modified: 0.0
     l_l_gameFeature: l_p_gameFeature
     l_l_colorLocked: l_p_colorLocked
@@ -459,7 +459,7 @@ OpenGLConfiguration__m_update_2__pOZ: func [l_this l_p_gameFeature l_p_colorLock
     ]
     l_l_modified: 0.0
     if ((either (l_l_gameFeature == (jgetf_OPENGL l_l_openGLFeatureFactory)) [1.0] [0.0]) <> 0.0) [
-        either ((jm_isFeature_1__hO l_l_features l_l_gameFeature) <> 0.0) [
+        either ((jm_isFeature_1__hO__xFeature l_l_features l_l_gameFeature) <> 0.0) [
             if ((jnot (jm_isOpenGL_0 l_this)) <> 0.0) [
                 (jm_setOpenGL_1__hZ l_this 1.0)
                 if (not (jexc == 0.0)) [
@@ -478,9 +478,9 @@ OpenGLConfiguration__m_update_2__pOZ: func [l_this l_p_gameFeature l_p_colorLock
         ]
     ]
     if ((either (any [((either (l_l_gameFeature == (jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS l_l_openGLFeatureFactory)) [1.0] [0.0]) <> 0.0) ((either (l_l_gameFeature == (jgetf_OPENGL_AS_GAME_THREAD l_l_openGLFeatureFactory)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-        if ((jm_isFeature_1__hO l_l_features l_l_gameFeature) <> 0.0) [
+        if ((jm_isFeature_1__hO__xFeature l_l_features l_l_gameFeature) <> 0.0) [
             if ((either (not (l_l_gameFeature == (jm_getType_0 l_this))) [1.0] [0.0]) <> 0.0) [
-                (jm_setType_1__hO l_this l_l_gameFeature)
+                (jm_setType_1__hO__xOpenGLFeature l_this l_l_gameFeature)
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
@@ -489,9 +489,9 @@ OpenGLConfiguration__m_update_2__pOZ: func [l_this l_p_gameFeature l_p_colorLock
         ]
     ]
     if ((either (any [((either (any [((either (l_l_gameFeature == (jgetf_IMAGE_COLOR_DEPTH_4444 l_l_openGLFeatureFactory)) [1.0] [0.0]) <> 0.0) ((either (l_l_gameFeature == (jgetf_IMAGE_COLOR_DEPTH_565 l_l_openGLFeatureFactory)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_gameFeature == (jgetf_IMAGE_COLOR_DEPTH_8888 l_l_openGLFeatureFactory)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-        if ((jm_isFeature_1__hO l_l_features l_l_gameFeature) <> 0.0) [
+        if ((jm_isFeature_1__hO__xFeature l_l_features l_l_gameFeature) <> 0.0) [
             if ((either (not ((jm_getImageColor_0 l_this) == l_l_gameFeature)) [1.0] [0.0]) <> 0.0) [
-                (jm_setImageColor_1__hO l_this l_l_gameFeature)
+                (jm_setImageColor_1__hO__xOpenGLFeature l_this l_l_gameFeature)
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
@@ -522,9 +522,9 @@ OpenGLConfiguration__m_update_2__pOZ: func [l_this l_p_gameFeature l_p_colorLock
         ]
     ]
     if ((either (any [((either (any [((either (l_l_gameFeature == (jgetf_OPENGL_COLOR_DEPTH_4444 l_l_openGLFeatureFactory)) [1.0] [0.0]) <> 0.0) ((either (l_l_gameFeature == (jgetf_OPENGL_COLOR_DEPTH_565 l_l_openGLFeatureFactory)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_gameFeature == (jgetf_OPENGL_COLOR_DEPTH_8888 l_l_openGLFeatureFactory)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-        if ((jm_isFeature_1__hO l_l_features l_l_gameFeature) <> 0.0) [
+        if ((jm_isFeature_1__hO__xFeature l_l_features l_l_gameFeature) <> 0.0) [
             if ((either (not ((jm_getColor_0 l_this) == l_l_gameFeature)) [1.0] [0.0]) <> 0.0) [
-                (jm_setColor_1__hO l_this l_l_gameFeature)
+                (jm_setColor_1__hO__xOpenGLFeature l_this l_l_gameFeature)
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
@@ -533,8 +533,8 @@ OpenGLConfiguration__m_update_2__pOZ: func [l_this l_p_gameFeature l_p_colorLock
         ]
     ]
     if ((either (any [((either (l_l_gameFeature == (jgetf_OPENGL_AUTO_SELECT l_l_openGLFeatureFactory)) [1.0] [0.0]) <> 0.0) ((either (l_l_gameFeature == (jgetf_OPENGL_MINIMUM l_l_openGLFeatureFactory)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-        if ((jm_isFeature_1__hO l_l_features l_l_gameFeature) <> 0.0) [
-            (jm_setVersionSelector_1__hO l_this l_l_gameFeature)
+        if ((jm_isFeature_1__hO__xFeature l_l_features l_l_gameFeature) <> 0.0) [
+            (jm_setVersionSelector_1__hO__xOpenGLFeature l_this l_l_gameFeature)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -562,7 +562,7 @@ OpenGLConfiguration__m_isOpenGL_0: func [l_this] [
     return 0.0
     0.0
 ]
-OpenGLConfiguration__m_setImageColor_1__pO: func [l_this l_p_imageColor /local l_l_imageColor] [
+OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature: func [l_this l_p_imageColor /local l_l_imageColor] [
     l_l_imageColor: 0.0
     l_l_imageColor: l_p_imageColor
     (OpenGLConfiguration__uset_imageColor l_this l_l_imageColor)
@@ -574,7 +574,7 @@ OpenGLConfiguration__m_getImageColor_0: func [l_this] [
     return 0.0
     0.0
 ]
-OpenGLConfiguration__m_setColor_1__pO: func [l_this l_p_color /local l_l_color] [
+OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature: func [l_this l_p_color /local l_l_color] [
     l_l_color: 0.0
     l_l_color: l_p_color
     (OpenGLConfiguration__uset_color l_this l_l_color)
@@ -586,7 +586,7 @@ OpenGLConfiguration__m_getColor_0: func [l_this] [
     return 0.0
     0.0
 ]
-OpenGLConfiguration__m_setVersionSelector_1__pO: func [l_this l_p_versionSelector /local l_l_versionSelector] [
+OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature: func [l_this l_p_versionSelector /local l_l_versionSelector] [
     l_l_versionSelector: 0.0
     l_l_versionSelector: l_p_versionSelector
     (OpenGLConfiguration__uset_versionSelector l_this l_l_versionSelector)
@@ -598,7 +598,7 @@ OpenGLConfiguration__m_getVersionSelector_0: func [l_this] [
     return 0.0
     0.0
 ]
-OpenGLConfiguration__m_setType_1__pO: func [l_this l_p_type /local l_l_type] [
+OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature: func [l_this l_p_type /local l_l_type] [
     l_l_type: 0.0
     l_l_type: l_p_type
     (OpenGLConfiguration__uset_type l_this l_l_type)

@@ -80,59 +80,59 @@ PlatformKeyFactory__m_getString_1__pI: func [l_this l_p_keyCode /local l_l_keyCo
     return 0.0
     0.0
 ]
-PlatformKeyFactory__m_isSubmission_1__pO: func [l_this l_p_input /local l_l_input] [
+PlatformKeyFactory__m_isSubmission_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    return (jm_isSubmission_1__hO (PCKeyFactory__s_getInstance_0) l_l_input)
+    return (jm_isSubmission_1__hO__xInput (PCKeyFactory__s_getInstance_0) l_l_input)
     return 0.0
     0.0
 ]
-PlatformKeyFactory__m_isDelete_1__pO: func [l_this l_p_input /local l_l_input] [
+PlatformKeyFactory__m_isDelete_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    return (jm_isDelete_1__hO (PCKeyFactory__s_getInstance_0) l_l_input)
+    return (jm_isDelete_1__hO__xInput (PCKeyFactory__s_getInstance_0) l_l_input)
     return 0.0
     0.0
 ]
-PlatformKeyFactory__m_isBackSpace_1__pO: func [l_this l_p_input /local l_l_input] [
+PlatformKeyFactory__m_isBackSpace_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    return (jm_isBackSpace_1__hO (PCKeyFactory__s_getInstance_0) l_l_input)
+    return (jm_isBackSpace_1__hO__xInput (PCKeyFactory__s_getInstance_0) l_l_input)
     return 0.0
     0.0
 ]
-PlatformKeyFactory__m_isUp_1__pO: func [l_this l_p_input /local l_l_input] [
+PlatformKeyFactory__m_isUp_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    return (jm_isUp_1__hO (PCKeyFactory__s_getInstance_0) l_l_input)
+    return (jm_isUp_1__hO__xInput (PCKeyFactory__s_getInstance_0) l_l_input)
     return 0.0
     0.0
 ]
-PlatformKeyFactory__m_isDown_1__pO: func [l_this l_p_input /local l_l_input] [
+PlatformKeyFactory__m_isDown_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    return (jm_isDown_1__hO (PCKeyFactory__s_getInstance_0) l_l_input)
+    return (jm_isDown_1__hO__xInput (PCKeyFactory__s_getInstance_0) l_l_input)
     return 0.0
     0.0
 ]
-PlatformKeyFactory__m_isEnter_1__pO: func [l_this l_p_input /local l_l_input] [
+PlatformKeyFactory__m_isEnter_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    return (jm_isEnter_1__hO (PCKeyFactory__s_getInstance_0) l_l_input)
+    return (jm_isEnter_1__hO__xInput (PCKeyFactory__s_getInstance_0) l_l_input)
     return 0.0
     0.0
 ]
-PlatformKeyFactory__m_isLeft_1__pO: func [l_this l_p_input /local l_l_input] [
+PlatformKeyFactory__m_isLeft_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    return (jm_isLeft_1__hO (PCKeyFactory__s_getInstance_0) l_l_input)
+    return (jm_isLeft_1__hO__xInput (PCKeyFactory__s_getInstance_0) l_l_input)
     return 0.0
     0.0
 ]
-PlatformKeyFactory__m_isRight_1__pO: func [l_this l_p_input /local l_l_input] [
+PlatformKeyFactory__m_isRight_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    return (jm_isRight_1__hO (PCKeyFactory__s_getInstance_0) l_l_input)
+    return (jm_isRight_1__hO__xInput (PCKeyFactory__s_getInstance_0) l_l_input)
     return 0.0
     0.0
 ]

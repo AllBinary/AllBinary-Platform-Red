@@ -61,7 +61,7 @@ EmulatorCustomRenderer__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO: func [l_this l_p_gl l_p_eglConfig /local l_l_gl l_l_eglConfig l_l_initEmulatorFactory l_l_WAIT_FOR_EMULATOR l_l_e] [
+EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig: func [l_this l_p_gl l_p_eglConfig /local l_l_gl l_l_eglConfig l_l_initEmulatorFactory l_l_WAIT_FOR_EMULATOR l_l_e] [
     l_l_gl: 0.0 l_l_eglConfig: 0.0 l_l_initEmulatorFactory: 0.0 l_l_WAIT_FOR_EMULATOR: 0.0 l_l_e: 0.0
     l_l_gl: l_p_gl
     l_l_eglConfig: l_p_eglConfig

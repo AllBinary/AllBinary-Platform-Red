@@ -28,8 +28,8 @@ CapitalEventHandlerFactory__sset_capitalEventHandlerArray: func [l_v] [
     return l_v
     0.0
 ]
-CapitalEventHandlerFactory__clinit: func [/local l_l_index l_jfirst_N67645] [
-    l_l_index: 0.0 l_jfirst_N67645: 0.0
+CapitalEventHandlerFactory__clinit: func [/local l_l_index l_jfirst_N68855] [
+    l_l_index: 0.0 l_jfirst_N68855: 0.0
     if (not (CapitalEventHandlerFactory__sinit == 0.0)) [
         return 0.0
     ]
@@ -37,12 +37,12 @@ CapitalEventHandlerFactory__clinit: func [/local l_l_index l_jfirst_N67645] [
     (Object__clinit)
     CapitalEventHandlerFactory__sv_capitalEventHandlerArray: (jr_newArray 10.0)
     l_l_index: (ji ((jr_alen (CapitalEventHandlerFactory__sget_capitalEventHandlerArray)) - 1.0))
-    l_jfirst_N67645: 1.0
+    l_jfirst_N68855: 1.0
     forever [
-        if (not (l_jfirst_N67645 <> 0.0)) [
+        if (not (l_jfirst_N68855 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N67645: 0.0
+        l_jfirst_N68855: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -92,16 +92,16 @@ CapitalEventHandlerFactory__s_getInstance_1__pO: func [l_p_groupInterface /local
     return 0.0
     0.0
 ]
-CapitalEventHandlerFactory__s_removeAll_0: func [/local l_l_index l_jfirst_N67944] [
-    l_l_index: 0.0 l_jfirst_N67944: 0.0
+CapitalEventHandlerFactory__s_removeAll_0: func [/local l_l_index l_jfirst_N69154] [
+    l_l_index: 0.0 l_jfirst_N69154: 0.0
     (CapitalEventHandlerFactory__clinit)
     l_l_index: (ji ((jr_alen (CapitalEventHandlerFactory__sget_capitalEventHandlerArray)) - 1.0))
-    l_jfirst_N67944: 1.0
+    l_jfirst_N69154: 1.0
     forever [
-        if (not (l_jfirst_N67944 <> 0.0)) [
+        if (not (l_jfirst_N69154 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N67944: 0.0
+        l_jfirst_N69154: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]

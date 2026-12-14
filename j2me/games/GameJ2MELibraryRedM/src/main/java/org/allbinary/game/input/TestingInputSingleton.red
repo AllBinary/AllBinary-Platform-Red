@@ -85,7 +85,7 @@ TestingInputSingleton__m_initInputProcessors_0: func [l_this] [
     return 0.0
     0.0
 ]
-TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO: func [l_this l_p_aTestInputInterface /local l_l_aTestInputInterface l_l_testInputInterface] [
+TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface: func [l_this l_p_aTestInputInterface /local l_l_aTestInputInterface l_l_testInputInterface] [
     l_l_aTestInputInterface: 0.0 l_l_testInputInterface: 0.0
     l_l_aTestInputInterface: l_p_aTestInputInterface
     l_l_testInputInterface: l_l_aTestInputInterface
@@ -121,8 +121,8 @@ TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO: func [l_this l_p
     return 0.0
     0.0
 ]
-TestingInputSingleton__m_processInputList_2__pOO: func [l_this l_p_allbinaryLayerManager l_p_list /local l_l_allbinaryLayerManager l_l_list l_l_key l_l_gameKeyEvent l_l_size l_l_index l_jfirst_N79115] [
-    l_l_allbinaryLayerManager: 0.0 l_l_list: 0.0 l_l_key: 0.0 l_l_gameKeyEvent: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N79115: 0.0
+TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList: func [l_this l_p_allbinaryLayerManager l_p_list /local l_l_allbinaryLayerManager l_l_list l_l_key l_l_gameKeyEvent l_l_size l_l_index l_jfirst_N79235] [
+    l_l_allbinaryLayerManager: 0.0 l_l_list: 0.0 l_l_key: 0.0 l_l_gameKeyEvent: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N79235: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_list: l_p_list
     l_l_key: 0.0
@@ -132,12 +132,12 @@ TestingInputSingleton__m_processInputList_2__pOO: func [l_this l_p_allbinaryLaye
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N79115: 1.0
+    l_jfirst_N79235: 1.0
     forever [
-        if (not (l_jfirst_N79115 <> 0.0)) [
+        if (not (l_jfirst_N79235 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N79115: 0.0
+        l_jfirst_N79235: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -160,7 +160,7 @@ TestingInputSingleton__m_processInputList_2__pOO: func [l_this l_p_allbinaryLaye
     return 0.0
     0.0
 ]
-TestingInputSingleton__m_processInput_1__pO: func [l_this l_p_allbinaryLayerManager /local l_l_allbinaryLayerManager] [
+TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager: func [l_this l_p_allbinaryLayerManager /local l_l_allbinaryLayerManager] [
     l_l_allbinaryLayerManager: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     (jm_processInputList_2__hOU l_this l_l_allbinaryLayerManager (jm_getGameKeyEventList_0 l_this))
@@ -174,10 +174,10 @@ TestingInputSingleton__m_processInput_1__pO: func [l_this l_p_allbinaryLayerMana
     return 0.0
     0.0
 ]
-TestingInputSingleton__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+TestingInputSingleton__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paint_1__hO (TestingInputSingleton__uget_testInputPaintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (TestingInputSingleton__uget_testInputPaintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -216,7 +216,7 @@ TestingInputSingleton_1__new_2: func [l_p_jouter l_p_c_testInputInterface /local
     return l_this
     0.0
 ]
-TestingInputSingleton_1__m_processEvent_2__pOO: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
+TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
     l_l_allbinaryLayerManager: 0.0 l_l_gameKeyEvent: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
@@ -254,7 +254,7 @@ TestingInputSingleton_2__new_2: func [l_p_jouter l_p_c_testInputInterface /local
     return l_this
     0.0
 ]
-TestingInputSingleton_2__m_processEvent_2__pOO: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
+TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
     l_l_allbinaryLayerManager: 0.0 l_l_gameKeyEvent: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
@@ -292,7 +292,7 @@ TestingInputSingleton_3__new_2: func [l_p_jouter l_p_c_testInputInterface /local
     return l_this
     0.0
 ]
-TestingInputSingleton_3__m_processEvent_2__pOO: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
+TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
     l_l_allbinaryLayerManager: 0.0 l_l_gameKeyEvent: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
@@ -330,7 +330,7 @@ TestingInputSingleton_4__new_2: func [l_p_jouter l_p_c_testInputInterface /local
     return l_this
     0.0
 ]
-TestingInputSingleton_4__m_processEvent_2__pOO: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
+TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
     l_l_allbinaryLayerManager: 0.0 l_l_gameKeyEvent: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
@@ -368,7 +368,7 @@ TestingInputSingleton_5__new_2: func [l_p_jouter l_p_c_testInputInterface /local
     return l_this
     0.0
 ]
-TestingInputSingleton_5__m_processEvent_2__pOO: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
+TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
     l_l_allbinaryLayerManager: 0.0 l_l_gameKeyEvent: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
@@ -406,7 +406,7 @@ TestingInputSingleton_6__new_2: func [l_p_jouter l_p_c_testInputInterface /local
     return l_this
     0.0
 ]
-TestingInputSingleton_6__m_processEvent_2__pOO: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
+TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent /local l_l_allbinaryLayerManager l_l_gameKeyEvent] [
     l_l_allbinaryLayerManager: 0.0 l_l_gameKeyEvent: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent

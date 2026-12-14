@@ -85,14 +85,14 @@ CollidableBaseBehavior__m_setCollidable_1__pZ: func [l_this l_p_collidable /loca
     return 0.0
     0.0
 ]
-CollidableBaseBehavior__m_isCollidable_1__pO: func [l_this l_p_ownerLayer /local l_l_ownerLayer] [
+CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer: func [l_this l_p_ownerLayer /local l_l_ownerLayer] [
     l_l_ownerLayer: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     return (CollidableBaseBehavior__uget_collidable l_this)
     return 0.0
     0.0
 ]
-CollidableBaseBehavior__m_collide_2__pOO: func [l_this l_p_ownerLayer l_p_allbinaryCollidableLayer /local l_l_ownerLayer l_l_allbinaryCollidableLayer] [
+CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: func [l_this l_p_ownerLayer l_p_allbinaryCollidableLayer /local l_l_ownerLayer l_l_allbinaryCollidableLayer] [
     l_l_ownerLayer: 0.0 l_l_allbinaryCollidableLayer: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_allbinaryCollidableLayer: l_p_allbinaryCollidableLayer
@@ -103,23 +103,23 @@ CollidableBaseBehavior__m_collide_2__pOO: func [l_this l_p_ownerLayer l_p_allbin
     return 0.0
     0.0
 ]
-CollidableBaseBehavior__m_isCollision_2__pOO: func [l_this l_p_ownerLayer l_p_collisionLayer /local l_l_ownerLayer l_l_collisionLayer] [
+CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: func [l_this l_p_ownerLayer l_p_collisionLayer /local l_l_ownerLayer l_l_collisionLayer] [
     l_l_ownerLayer: 0.0 l_l_collisionLayer: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collisionLayer: l_p_collisionLayer
-    return (jm_isCollision_2__hOO (CollidableBaseBehavior__uget_layerCollisionUtil l_this) l_l_ownerLayer l_l_collisionLayer)
+    return (jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (CollidableBaseBehavior__uget_layerCollisionUtil l_this) l_l_ownerLayer l_l_collisionLayer)
     return 0.0
     0.0
 ]
-CollidableBaseBehavior__m_isCollisionInterface_2__pOO: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface] [
+CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface] [
     l_l_ownerLayer: 0.0 l_l_collidableInterfaceCompositeInterface: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collidableInterfaceCompositeInterface: l_p_collidableInterfaceCompositeInterface
-    return (jm_isCollision_2__hOO (CollidableBaseBehavior__uget_layerCollisionUtil l_this) l_l_ownerLayer l_l_collidableInterfaceCompositeInterface)
+    return (jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer (CollidableBaseBehavior__uget_layerCollisionUtil l_this) l_l_ownerLayer l_l_collidableInterfaceCompositeInterface)
     return 0.0
     0.0
 ]
-CollidableBaseBehavior__m_collideInterface_2__pOO: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface] [
+CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface] [
     l_l_ownerLayer: 0.0 l_l_collidableInterfaceCompositeInterface: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collidableInterfaceCompositeInterface: l_p_collidableInterfaceCompositeInterface
@@ -130,14 +130,14 @@ CollidableBaseBehavior__m_collideInterface_2__pOO: func [l_this l_p_ownerLayer l
     return 0.0
     0.0
 ]
-CollidableBaseBehavior__m_paint_2__pOO: func [l_this l_p_ownerLayer l_p_graphics /local l_l_ownerLayer l_l_graphics] [
+CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics: func [l_this l_p_ownerLayer l_p_graphics /local l_l_ownerLayer l_l_graphics] [
     l_l_ownerLayer: 0.0 l_l_graphics: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_graphics: l_p_graphics
     return 0.0
     0.0
 ]
-CollidableBaseBehavior__m_getCollisionTypeWith_1__pO: func [l_this l_p_layerInterface /local l_l_layerInterface] [
+CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer: func [l_this l_p_layerInterface /local l_l_layerInterface] [
     l_l_layerInterface: 0.0
     l_l_layerInterface: l_p_layerInterface
     return (jgetf_NONE (CollisionTypeFactory__s_getInstance_0))

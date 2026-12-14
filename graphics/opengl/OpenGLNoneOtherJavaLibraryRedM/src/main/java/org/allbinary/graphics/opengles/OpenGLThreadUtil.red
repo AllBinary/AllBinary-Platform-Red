@@ -53,7 +53,7 @@ OpenGLThreadUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-OpenGLThreadUtil__m_set_1__pO: func [l_this l_p_glSurfaceView /local l_l_glSurfaceView] [
+OpenGLThreadUtil__m_set_1__pO__xAny: func [l_this l_p_glSurfaceView /local l_l_glSurfaceView] [
     l_l_glSurfaceView: 0.0
     l_l_glSurfaceView: l_p_glSurfaceView
     return 0.0

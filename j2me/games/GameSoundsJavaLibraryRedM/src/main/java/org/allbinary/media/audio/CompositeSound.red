@@ -52,7 +52,7 @@ CompositeSound__new_1: func [l_p_resource /local l_this] [
     0.0
 ]
 CompositeSound__m_init_0: func [l_this] [
-    (jm_setPlayerP_1__hO l_this (PlayerComposite__new_2 (AllBinaryMediaManager__s_createPlayer_1__hU (jm_getResource_0 l_this)) 570.0))
+    (jm_setPlayerP_1__hO__xPlayerComposite l_this (PlayerComposite__new_2 (AllBinaryMediaManager__s_createPlayer_1__hU (jm_getResource_0 l_this)) 570.0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

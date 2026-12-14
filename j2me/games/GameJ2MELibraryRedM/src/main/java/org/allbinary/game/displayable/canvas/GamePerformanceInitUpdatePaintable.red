@@ -69,14 +69,14 @@ GamePerformanceInitUpdatePaintable__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (GamePerformanceInitUpdatePaintable__uset_defaultStringWidth l_this (MyFontProcessor__s_defaultStringWidth_2__hOI l_l_font 2.0))
+    (GamePerformanceInitUpdatePaintable__uset_defaultStringWidth l_this (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int l_l_font 2.0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -99,10 +99,10 @@ GamePerformanceInitUpdatePaintable__m_update_0: func [l_this] [
     return 0.0
     0.0
 ]
-GamePerformanceInitUpdatePaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_charArray l_l_charArray2 l_l_size2 l_l_size3 l_l_size l_l_index l_jfirst_N71240] [
+GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_charArray l_l_charArray2 l_l_size2 l_l_size3 l_l_size l_l_index l_jfirst_N71240] [
     l_l_graphics: 0.0 l_l_charArray: 0.0 l_l_charArray2: 0.0 l_l_size2: 0.0 l_l_size3: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71240: 0.0
     l_l_graphics: l_p_graphics
-    (jm_process_1__hO (GamePerformanceInitUpdatePaintable__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (GamePerformanceInitUpdatePaintable__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -135,11 +135,11 @@ GamePerformanceInitUpdatePaintable__m_paint_1__pO: func [l_this l_p_graphics /lo
         ]
         l_l_size2: (jr_alen l_l_charArray)
         l_l_size3: (jr_alen l_l_charArray2)
-        (jm_drawChars_6__hAIIIII l_l_graphics l_l_charArray 0.0 l_l_size2 0.0 (jr_aget (GamePerformanceInitUpdatePaintable__uget_yArray l_this) l_l_index) 0.0)
+        (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int l_l_graphics l_l_charArray 0.0 l_l_size2 0.0 (jr_aget (GamePerformanceInitUpdatePaintable__uget_yArray l_this) l_l_index) 0.0)
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_drawChars_6__hAIIIII l_l_graphics l_l_charArray2 0.0 l_l_size3 (ji (jr_imul l_l_size2 (GamePerformanceInitUpdatePaintable__uget_defaultStringWidth l_this))) (jr_aget (GamePerformanceInitUpdatePaintable__uget_yArray l_this) (ji (l_l_index + 1.0))) 0.0)
+        (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int l_l_graphics l_l_charArray2 0.0 l_l_size3 (ji (jr_imul l_l_size2 (GamePerformanceInitUpdatePaintable__uget_defaultStringWidth l_this))) (jr_aget (GamePerformanceInitUpdatePaintable__uget_yArray l_this) (ji (l_l_index + 1.0))) 0.0)
         if (not (jexc == 0.0)) [
             break
         ]

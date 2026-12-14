@@ -83,7 +83,7 @@ AllBinaryGameLayer__new_3: func [l_p_name l_p_layerInfo l_p_viewPosition /local 
     return l_this
     0.0
 ]
-AllBinaryGameLayer__m_set_1__pO: func [l_this l_p_gl /local l_l_gl] [
+AllBinaryGameLayer__m_set_1__pO__xGL: func [l_this l_p_gl /local l_l_gl] [
     l_l_gl: 0.0
     l_l_gl: l_p_gl
     (jthrow (Exception__new_1 (jgetf_NOT_IMPLEMENTED (AllBinaryGameLayer__uget_commonStrings l_this))))
@@ -102,7 +102,7 @@ AllBinaryGameLayer__m_getGameKeyEventList_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameLayer__m_processInput_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
+AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
     l_l_allBinaryLayerManager: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     (jthrow (Exception__new_1 (jgetf_NOT_IMPLEMENTED (AllBinaryGameLayer__uget_commonStrings l_this))))
@@ -112,7 +112,7 @@ AllBinaryGameLayer__m_processInput_1__pO: func [l_this l_p_allBinaryLayerManager
     return 0.0
     0.0
 ]
-AllBinaryGameLayer__m_processTick_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
+AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
     l_l_allBinaryLayerManager: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     (jthrow (Exception__new_1 (jgetf_NOT_IMPLEMENTED (AllBinaryGameLayer__uget_commonStrings l_this))))
@@ -122,7 +122,7 @@ AllBinaryGameLayer__m_processTick_1__pO: func [l_this l_p_allBinaryLayerManager 
     return 0.0
     0.0
 ]
-AllBinaryGameLayer__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
@@ -140,7 +140,7 @@ AllBinaryGameLayer__m_onViewPositionChangeEvent_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameLayer__m_onChangeEvent_1__pO: func [l_this l_p_layerManagerEvent /local l_l_layerManagerEvent] [
+AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent: func [l_this l_p_layerManagerEvent /local l_l_layerManagerEvent] [
     l_l_layerManagerEvent: 0.0
     l_l_layerManagerEvent: l_p_layerManagerEvent
     either ((GameLayerUtil__s_isOnScreen_1__hO l_this) <> 0.0) [
@@ -157,17 +157,17 @@ AllBinaryGameLayer__m_onChangeEvent_1__pO: func [l_this l_p_layerManagerEvent /l
     return 0.0
     0.0
 ]
-AllBinaryGameLayer__m_paintFirst_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paint_1__hO (AllBinaryGameLayer__uget_paintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (AllBinaryGameLayer__uget_paintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-AllBinaryGameLayer__m_paintDebug_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition l_l_viewX l_l_viewY] [
+AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition l_l_viewX l_l_viewY] [
     l_l_graphics: 0.0 l_l_viewPosition: 0.0 l_l_viewX: 0.0 l_l_viewY: 0.0
     l_l_graphics: l_p_graphics
     l_l_viewPosition: (jm_getViewPosition_0 l_this)

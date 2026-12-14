@@ -72,7 +72,7 @@ BasicGeographicMapUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-BasicGeographicMapUtil__m_getBorderingRow_2__pIO: func [l_this l_p_direction l_p_oldGeographicMapCellPosition /local l_l_direction l_l_oldGeographicMapCellPosition l_l_LOCATION_CHANGE l_jcont_N69721 l_jswitch_N69721] [
+BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition: func [l_this l_p_direction l_p_oldGeographicMapCellPosition /local l_l_direction l_l_oldGeographicMapCellPosition l_l_LOCATION_CHANGE l_jcont_N69721 l_jswitch_N69721] [
     l_l_direction: 0.0 l_l_oldGeographicMapCellPosition: 0.0 l_l_LOCATION_CHANGE: 0.0 l_jcont_N69721: 0.0 l_jswitch_N69721: 0.0
     l_l_direction: l_p_direction
     l_l_oldGeographicMapCellPosition: l_p_oldGeographicMapCellPosition
@@ -108,7 +108,7 @@ BasicGeographicMapUtil__m_getBorderingRow_2__pIO: func [l_this l_p_direction l_p
     return 0.0
     0.0
 ]
-BasicGeographicMapUtil__m_getBorderingColumn_2__pIO: func [l_this l_p_direction l_p_oldGeographicMapCellPosition /local l_l_direction l_l_oldGeographicMapCellPosition l_l_LOCATION_CHANGE l_jcont_N70056 l_jswitch_N70056] [
+BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition: func [l_this l_p_direction l_p_oldGeographicMapCellPosition /local l_l_direction l_l_oldGeographicMapCellPosition l_l_LOCATION_CHANGE l_jcont_N70056 l_jswitch_N70056] [
     l_l_direction: 0.0 l_l_oldGeographicMapCellPosition: 0.0 l_l_LOCATION_CHANGE: 0.0 l_jcont_N70056: 0.0 l_jswitch_N70056: 0.0
     l_l_direction: l_p_direction
     l_l_oldGeographicMapCellPosition: l_p_oldGeographicMapCellPosition
@@ -144,7 +144,7 @@ BasicGeographicMapUtil__m_getBorderingColumn_2__pIO: func [l_this l_p_direction 
     return 0.0
     0.0
 ]
-BasicGeographicMapUtil__m_isSameCellPosition_2__pOO: func [l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition /local l_l_fromGeographicMapCellPosition l_l_toGeographicMapCellPosition l_l_fromColumn l_l_fromRow l_l_goColumn l_l_goRow] [
+BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition: func [l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition /local l_l_fromGeographicMapCellPosition l_l_toGeographicMapCellPosition l_l_fromColumn l_l_fromRow l_l_goColumn l_l_goRow] [
     l_l_fromGeographicMapCellPosition: 0.0 l_l_toGeographicMapCellPosition: 0.0 l_l_fromColumn: 0.0 l_l_fromRow: 0.0 l_l_goColumn: 0.0 l_l_goRow: 0.0
     l_l_fromGeographicMapCellPosition: l_p_fromGeographicMapCellPosition
     l_l_toGeographicMapCellPosition: l_p_toGeographicMapCellPosition
@@ -172,18 +172,18 @@ BasicGeographicMapUtil__m_isSameCellPosition_2__pOO: func [l_this l_p_fromGeogra
     return 0.0
     0.0
 ]
-BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA: func [l_this l_p_geographicMapInterfaceArray /local l_l_geographicMapInterfaceArray l_l_tiledLayerArray] [
+BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA: func [l_this l_p_geographicMapInterfaceArray /local l_l_geographicMapInterfaceArray l_l_tiledLayerArray] [
     l_l_geographicMapInterfaceArray: 0.0 l_l_tiledLayerArray: 0.0
     l_l_geographicMapInterfaceArray: l_p_geographicMapInterfaceArray
     l_l_tiledLayerArray: (jr_newArray (jr_alen l_l_geographicMapInterfaceArray))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    return (jm_getAllBinaryTiledLayerArray_3__hAAI l_this l_l_geographicMapInterfaceArray l_l_tiledLayerArray 0.0)
+    return (jm_getAllBinaryTiledLayerArray_3__hAAI__xBasicGeographicMapA_LayerA_int l_this l_l_geographicMapInterfaceArray l_l_tiledLayerArray 0.0)
     return 0.0
     0.0
 ]
-BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI: func [l_this l_p_geographicMapInterfaceArray l_p_tiledLayerArray l_p_startIndex /local l_l_geographicMapInterfaceArray l_l_tiledLayerArray l_l_startIndex l_l_geographicMapInterface l_l_size l_l_count l_l_index l_jfirst_N70989] [
+BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int: func [l_this l_p_geographicMapInterfaceArray l_p_tiledLayerArray l_p_startIndex /local l_l_geographicMapInterfaceArray l_l_tiledLayerArray l_l_startIndex l_l_geographicMapInterface l_l_size l_l_count l_l_index l_jfirst_N70989] [
     l_l_geographicMapInterfaceArray: 0.0 l_l_tiledLayerArray: 0.0 l_l_startIndex: 0.0 l_l_geographicMapInterface: 0.0 l_l_size: 0.0 l_l_count: 0.0 l_l_index: 0.0 l_jfirst_N70989: 0.0
     l_l_geographicMapInterfaceArray: l_p_geographicMapInterfaceArray
     l_l_tiledLayerArray: l_p_tiledLayerArray
@@ -214,7 +214,7 @@ BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI: func [l_this l_p_
     return 0.0
     0.0
 ]
-BasicGeographicMapUtil__m_move_3__pAII: func [l_this l_p_geographicMapInterfaceArray l_p_dx l_p_dy /local l_l_geographicMapInterfaceArray l_l_dx l_l_dy l_l_geographicMapInterface l_l_size l_l_index l_jfirst_N71357] [
+BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int: func [l_this l_p_geographicMapInterfaceArray l_p_dx l_p_dy /local l_l_geographicMapInterfaceArray l_l_dx l_l_dy l_l_geographicMapInterface l_l_size l_l_index l_jfirst_N71357] [
     l_l_geographicMapInterfaceArray: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_geographicMapInterface: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71357: 0.0
     l_l_geographicMapInterfaceArray: l_p_geographicMapInterfaceArray
     l_l_dx: l_p_dx
@@ -243,7 +243,7 @@ BasicGeographicMapUtil__m_move_3__pAII: func [l_this l_p_geographicMapInterfaceA
     return 0.0
     0.0
 ]
-BasicGeographicMapUtil__m_setPosition_3__pAII: func [l_this l_p_geographicMapInterfaceArray l_p_x l_p_y /local l_l_geographicMapInterfaceArray l_l_x l_l_y l_l_geographicMapInterface l_l_size l_l_index l_jfirst_N71678] [
+BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int: func [l_this l_p_geographicMapInterfaceArray l_p_x l_p_y /local l_l_geographicMapInterfaceArray l_l_x l_l_y l_l_geographicMapInterface l_l_size l_l_index l_jfirst_N71678] [
     l_l_geographicMapInterfaceArray: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_geographicMapInterface: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N71678: 0.0
     l_l_geographicMapInterfaceArray: l_p_geographicMapInterfaceArray
     l_l_x: l_p_x

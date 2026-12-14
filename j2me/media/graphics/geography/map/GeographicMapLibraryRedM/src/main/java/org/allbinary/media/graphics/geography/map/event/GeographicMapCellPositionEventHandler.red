@@ -73,11 +73,11 @@ GeographicMapCellPositionEventHandler__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-GeographicMapCellPositionEventHandler__m_addListener_1__pO: func [l_this l_p_miniMapLayer /local l_l_miniMapLayer] [
+GeographicMapCellPositionEventHandler__m_addListener_1__pO__xMiniMapLayer: func [l_this l_p_miniMapLayer /local l_l_miniMapLayer] [
     l_l_miniMapLayer: 0.0
     l_l_miniMapLayer: l_p_miniMapLayer
-    if ((jnot (jm_contains_1__hO (GeographicMapCellPositionEventHandler__uget_list l_this) l_l_miniMapLayer)) <> 0.0) [
-        (jm_add_1__hO (GeographicMapCellPositionEventHandler__uget_list l_this) l_l_miniMapLayer)
+    if ((jnot (jm_contains_1__hO__xMiniMapLayer (GeographicMapCellPositionEventHandler__uget_list l_this) l_l_miniMapLayer)) <> 0.0) [
+        (jm_add_1__hO__xMiniMapLayer (GeographicMapCellPositionEventHandler__uget_list l_this) l_l_miniMapLayer)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -97,27 +97,27 @@ GeographicMapCellPositionEventHandler__m_removeAllListeners_0: func [l_this] [
     return 0.0
     0.0
 ]
-GeographicMapCellPositionEventHandler__m_removeListener_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
+GeographicMapCellPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
     l_l_eventListenerInterface: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    (jm_remove_1__hO (GeographicMapCellPositionEventHandler__uget_list l_this) l_l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (GeographicMapCellPositionEventHandler__uget_list l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BasicEventHandler__m_removeListener_1__hO l_this l_l_eventListenerInterface)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface l_this l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GeographicMapCellPositionEventHandler__m_fireEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject l_l_index l_jfirst_N70512 l_l_miniMapLayer l_l_e] [
-    l_l_eventObject: 0.0 l_l_index: 0.0 l_jfirst_N70512: 0.0 l_l_miniMapLayer: 0.0 l_l_e: 0.0
+GeographicMapCellPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject l_l_index l_jfirst_N70527 l_l_miniMapLayer l_l_e] [
+    l_l_eventObject: 0.0 l_l_index: 0.0 l_jfirst_N70527: 0.0 l_l_miniMapLayer: 0.0 l_l_e: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_index: (jm_size_0 (GeographicMapCellPositionEventHandler__uget_list l_this))
-    l_jfirst_N70512: 1.0
+    l_jfirst_N70527: 1.0
     forever [
-        l_jfirst_N70512: 0.0
+        l_jfirst_N70527: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -126,7 +126,7 @@ GeographicMapCellPositionEventHandler__m_fireEvent_1__pO: func [l_this l_p_event
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_onGeographicMapCellPositionEvent_1__hO l_l_miniMapLayer l_l_eventObject)
+            (jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent l_l_miniMapLayer l_l_eventObject)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -147,21 +147,21 @@ GeographicMapCellPositionEventHandler__m_fireEvent_1__pO: func [l_this l_p_event
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BasicEventHandler__m_fireEvent_1__hO l_this l_l_eventObject)
+    (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject l_this l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject l_l_list l_l_index l_jfirst_N70951 l_l_miniMapLayer l_l_e l_l_eventListenerInterface l_l_geographicMapCellPositionEventListenerInterface l_l_size l_jfirst_N71359] [
-    l_l_eventObject: 0.0 l_l_list: 0.0 l_l_index: 0.0 l_jfirst_N70951: 0.0 l_l_miniMapLayer: 0.0 l_l_e: 0.0 l_l_eventListenerInterface: 0.0 l_l_geographicMapCellPositionEventListenerInterface: 0.0 l_l_size: 0.0 l_jfirst_N71359: 0.0
+GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject l_l_list l_l_index l_jfirst_N70966 l_l_miniMapLayer l_l_e l_l_eventListenerInterface l_l_geographicMapCellPositionEventListenerInterface l_l_size l_jfirst_N71374] [
+    l_l_eventObject: 0.0 l_l_list: 0.0 l_l_index: 0.0 l_jfirst_N70966: 0.0 l_l_miniMapLayer: 0.0 l_l_e: 0.0 l_l_eventListenerInterface: 0.0 l_l_geographicMapCellPositionEventListenerInterface: 0.0 l_l_size: 0.0 l_jfirst_N71374: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_list: (GeographicMapCellPositionEventHandler__uget_eventListenerInterfaceList l_this)
     l_l_index: (jm_size_0 (GeographicMapCellPositionEventHandler__uget_list l_this))
-    l_jfirst_N70951: 1.0
+    l_jfirst_N70966: 1.0
     forever [
-        l_jfirst_N70951: 0.0
+        l_jfirst_N70966: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -170,7 +170,7 @@ GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO: func [l_this l_p
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_onRemoveGeographicMapCellPositionEvent_1__hO l_l_miniMapLayer l_l_eventObject)
+            (jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent l_l_miniMapLayer l_l_eventObject)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -198,12 +198,12 @@ GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO: func [l_this l_p
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N71359: 1.0
+    l_jfirst_N71374: 1.0
     forever [
-        if (not (l_jfirst_N71359 <> 0.0)) [
+        if (not (l_jfirst_N71374 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N71359: 0.0
+        l_jfirst_N71374: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -213,7 +213,7 @@ GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO: func [l_this l_p
                 break
             ]
             l_l_geographicMapCellPositionEventListenerInterface: l_l_eventListenerInterface
-            (jm_onRemoveGeographicMapCellPositionEvent_1__hO l_l_geographicMapCellPositionEventListenerInterface l_l_eventObject)
+            (jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent l_l_geographicMapCellPositionEventListenerInterface l_l_eventObject)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -237,12 +237,12 @@ GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO: func [l_this l_p
     return 0.0
     0.0
 ]
-GeographicMapCellPositionEventHandler__m_process_2__pOO: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_geographicMapCellPositionEventListenerInterface] [
+GeographicMapCellPositionEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_geographicMapCellPositionEventListenerInterface] [
     l_l_eventObject: 0.0 l_l_eventListenerInterface: 0.0 l_l_geographicMapCellPositionEventListenerInterface: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_eventListenerInterface: l_p_eventListenerInterface
     l_l_geographicMapCellPositionEventListenerInterface: l_l_eventListenerInterface
-    (jm_onGeographicMapCellPositionEvent_1__hO l_l_geographicMapCellPositionEventListenerInterface l_l_eventObject)
+    (jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent l_l_geographicMapCellPositionEventListenerInterface l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

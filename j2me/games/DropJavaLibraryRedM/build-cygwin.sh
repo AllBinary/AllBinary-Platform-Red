@@ -16,6 +16,13 @@
 # and every static initializer (a Java exception left by one is reported "Red static initializer X left exception E" and
 # reset), then the count line "Red static initializers run: N (K left an exception)" and "Red program initialized". A
 # Red error (a "*** " line: a wrong type, a missing value), a missing count line or a missing end line fails the module.
+# Red integration s1 (2026-12-14, Teal/C3/ASM/Wave/Io standard): the generator's output goes to a file and its exit status is
+# checked, CR stripped; it must print "Red static initializers to run: N" and "Red check key: R" (R random per generation).
+# The run (timeout -k 10, stdin closed, output to a file, CR stripped) must exit 0, have no "*** " line, and its last three
+# non-empty lines must be exactly "Red program initialized", "Red check key: R" and "Red static initializers run: N (K left
+# an exception)" with N = the generator's N and K = the "Red static initializer X left exception E" report lines printed:
+# a quit/halt/exit inside an initializer, a fake count or report line, a Red error (a "*** " line) or a crash fails the
+# module; only Java throwables are report-and-continue. Every report line is shown. No retries.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # compiler: red-toolchain-066.exe; flags: the run's timeout in seconds
@@ -113,10 +120,28 @@ short_tree="$(mktemp -d /tmp/redXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java "$generator" . jprogram.red)" || { echo "$generated"; exit 1; }
-echo "$generated"
+java "$generator" . jprogram.red < /dev/null > generator.raw 2>&1
+generator_status=$?
+tr -d '\r' < generator.raw > generator.out
+cat generator.out
+if [ "$generator_status" != "0" ]; then
+    echo "Red check: generator failed (exit $generator_status)"
+    echo "Red build failed: $artifact" >&2
+    exit 1
+fi
+generated="$(cat generator.out)"
+to_run_lines="$(grep -c -E '^Red static initializers to run: [0-9]+$' generator.out)"
+key_lines="$(grep -c -E '^Red check key: [0-9a-f]{32}$' generator.out)"
+if [ "$to_run_lines" != "1" ] || [ "$key_lines" != "1" ]; then
+    echo "Red check: the generator did not print exactly one to-run line and one key line ($to_run_lines, $key_lines)"
+    echo "Red build failed: $artifact" >&2
+    exit 1
+fi
+to_run="$(grep -E '^Red static initializers to run: [0-9]+$' generator.out)"
+to_run="${to_run##* }"
+key_line="$(grep -E '^Red check key: [0-9a-f]{32}$' generator.out)"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
-grep -h -o -E "^; j(class|interface) [A-Za-z0-9_]+" -r --include='*.red' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+grep -h -o -E "^; j(class|interface) [A-Za-z0-9_]+" -r --include='*.red' . | while IFS= read -r defined_line; do echo "${defined_line##* }"; done | sort -u > "$object_dir/defined.txt"
 cp jprogram.red "$object_dir/"
 
 errors=0
@@ -129,30 +154,89 @@ errors=$((errors + findings))
 # The compile to Red/System (no executable): an undefined word or a syntax error is a "*** Compilation Error" or
 # "*** Syntax Error" and a non zero exit
 mkdir -p "$rt_cache"
-"$compiler" -c --red-only -o "$(cygpath -w "$rt_cache")\x_check_red.exe" "$(cygpath -w "$short_tree/jprogram.red")" < /dev/null > toolchain.out 2>&1
+timeout -k 10 "${RED_COMPILE_TIMEOUT:-1200}" "$compiler" -c --red-only -o "$(cygpath -w "$rt_cache")\x_check_red.exe" "$(cygpath -w "$short_tree/jprogram.red")" < /dev/null > toolchain.out 2>&1
 compile_status=$?
 # The toolchain runs on Rebol 2, whose word table is full for the programs of bigger modules ("No more global variable
 # space": a capacity limit, not an error of the program). Then the module subset is compiled instead (RedToolchainSubset:
 # the runtime core, this module's files and stubs of the other names they use), so an undefined word of the module still
 # fails the compile; the dependencies' files were compiled by their own modules.
-if grep -q 'No more global variable space' toolchain.out; then
+# Red integration s1: the module subset is written in chunks of at most RED_SUBSET_LINES (default 10000) lines and 3000
+# distinct words of module code (a file over half a chunk is split at top-level definitions; most modules are one chunk;
+# the SWT integration module's 787 files did not fit the word table as one subset), and
+# every chunk is compiled; a failing chunk (also a chunk that still does not fit) fails the module.
+compile_failed=0
+# Red integration s1: the toolchain's parse limit ("Internal limit reached: parse", j2me-json) is a capacity limit too;
+# every toolchain run has a timeout (RED_COMPILE_TIMEOUT, default 1200 s: exit 124 fails the module)
+if grep -q -E 'No more global variable space|Internal limit reached: parse' toolchain.out; then
     (cd "$source_dir" && find . -type f -name '*.red') > module_files.txt
-    java "$(dirname "$generator")/RedToolchainSubset.java" jprogram.red jsubset.red module_files.txt || { echo "Red toolchain subset failed"; errors=$((errors + 1)); }
-    echo "Red compile: the whole program is too big for the toolchain's word table, compiling the module subset"
-    "$compiler" -c --red-only -o "$(cygpath -w "$rt_cache")\x_check_red.exe" "$(cygpath -w "$short_tree/jsubset.red")" < /dev/null > toolchain.out 2>&1
-    compile_status=$?
-fi
-if [ "$compile_status" != "0" ] || grep -q '^\*\*\* ' toolchain.out; then
+    java -Xmx2g "$(dirname "$generator")/RedToolchainSubset.java" jprogram.red jsubset.red module_files.txt "${RED_SUBSET_LINES:-10000}" > subset.out 2>&1
+    subset_status=$?
+    tail -1 subset.out
+    chunk_count="$(ls jsubset_*.red 2>/dev/null | wc -l)"
+    if [ "$subset_status" != "0" ] || [ "$chunk_count" = "0" ]; then
+        cat subset.out
+        echo "Red toolchain subset failed (exit $subset_status, $chunk_count chunks)"
+        compile_failed=1
+    fi
+    echo "Red compile: the whole program is too big for the toolchain's word table, compiling the module subset in $chunk_count chunks"
+    chunk=1
+    while [ "$chunk" -le "$chunk_count" ]; do
+        timeout -k 10 "${RED_COMPILE_TIMEOUT:-1200}" "$compiler" -c --red-only -o "$(cygpath -w "$rt_cache")\x_check_red.exe" "$(cygpath -w "$short_tree/jsubset_$chunk.red")" < /dev/null > toolchain.out 2>&1
+        chunk_status=$?
+        if [ "$chunk_status" != "0" ] || grep -q '^\*\*\* ' toolchain.out; then
+            grep -A3 '^\*\*\* ' toolchain.out | head -20
+            echo "Red compile: chunk $chunk of $chunk_count failed (exit $chunk_status)"
+            compile_failed=1
+            compile_status=$chunk_status
+        fi
+        chunk=$((chunk + 1))
+    done
+elif [ "$compile_status" != "0" ] || grep -q '^\*\*\* ' toolchain.out; then
     grep -A3 '^\*\*\* ' toolchain.out | head -20
+    compile_failed=1
+fi
+if [ "$compile_failed" != "0" ]; then
     echo "Red compile failed (exit $compile_status)"
     errors=$((errors + 1))
 fi
 # The run (stdin closed): the runtime setup, the String literals and every static initializer. red-cli exits 0 after
-# most errors, so a "*** " line fails the run too (a timeout exits 124).
-output="$(timeout "$run_seconds" "$interpreter" "$(cygpath -w "$short_tree/jprogram.red")" < /dev/null 2>&1)"
+# most errors, so a "*** " line fails the run too (a timeout exits 124). Red integration s1: the last three non-empty lines
+# must be exactly the end lines of this generation (see the top).
+timeout -k 10 "$run_seconds" "$interpreter" "$(cygpath -w "$short_tree/jprogram.red")" < /dev/null > run.raw 2>&1
 status=$?
-echo "$output" | head -60
-if [ "$status" != "0" ] || echo "$output" | grep -q '^\*\*\* ' || ! echo "$output" | grep -q "^Red static initializers run: " || ! echo "$output" | grep -q "^Red program initialized"; then
+tr -d '\r' < run.raw > run.out
+head -40 run.out
+echo "Red run output: $(wc -l < run.out) lines, exit $status; reports:"
+grep -E '^Red static initializer [^ ]+ left exception ' run.out
+echo "Red run last lines:"
+grep -v -E '^[[:space:]]*$' run.out | tail -3
+run_ok=1
+if [ "$status" != "0" ]; then
+    echo "Red check: the run exited $status (124 = timeout)"
+    run_ok=0
+fi
+if grep -q '^\*\*\* ' run.out; then
+    echo "Red check: the run printed a Red error line:"
+    grep -A3 '^\*\*\* ' run.out | head -12
+    run_ok=0
+fi
+reports="$(grep -c -E '^Red static initializer [^ ]+ left exception ' run.out)"
+mapfile -t last_lines < <(grep -v -E '^[[:space:]]*$' run.out | tail -3)
+if [ "${#last_lines[@]}" != "3" ] || [ "${last_lines[0]}" != "Red program initialized" ]; then
+    echo "Red check: the third last run line is not \"Red program initialized\""
+    run_ok=0
+fi
+if [ "${last_lines[1]:-}" != "$key_line" ]; then
+    echo "Red check: the second last run line is not this build's key line"
+    run_ok=0
+fi
+if [ "${last_lines[2]:-}" != "Red static initializers run: $to_run ($reports left an exception)" ]; then
+    echo "Red check: the last run line is not \"Red static initializers run: $to_run ($reports left an exception)\""
+    run_ok=0
+fi
+if [ "$run_ok" = "1" ]; then
+    echo "Red run checked: $artifact $to_run static initializers, $reports left an exception"
+else
     errors=$((errors + 1))
 fi
 if [ "$errors" = "0" ]; then

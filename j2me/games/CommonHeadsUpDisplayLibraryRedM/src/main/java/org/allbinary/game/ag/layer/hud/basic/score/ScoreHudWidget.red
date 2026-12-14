@@ -66,7 +66,7 @@ ScoreHudWidget__new_5: func [l_p_maxscore l_p_location l_p_direction l_p_bufferZ
     return l_this
     0.0
 ]
-ScoreHudWidget__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -77,7 +77,7 @@ ScoreHudWidget__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (NumberStringHud__m_updateMeasurement_1__hO l_this l_l_graphics)
+    (NumberStringHud__m_updateMeasurement_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

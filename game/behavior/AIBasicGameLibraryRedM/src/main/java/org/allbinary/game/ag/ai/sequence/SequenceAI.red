@@ -67,10 +67,10 @@ SequenceAI__new_3: func [l_p_artificialIntelligenceInterfaceArray l_p_ownerLayer
     return l_this
     0.0
 ]
-SequenceAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
+SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
     l_l_allBinaryLayerManager: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
-    (jm_processAI_1__hO (jr_aget (jm_getArtificialIntelligenceInterface_0 l_this) (SequenceAI__uget_index l_this)) l_l_allBinaryLayerManager)
+    (jm_processAI_1__hO__xAllBinaryLayerManager (jr_aget (jm_getArtificialIntelligenceInterface_0 l_this) (SequenceAI__uget_index l_this)) l_l_allBinaryLayerManager)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

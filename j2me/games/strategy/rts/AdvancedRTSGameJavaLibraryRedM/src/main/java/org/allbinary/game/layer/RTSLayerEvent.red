@@ -82,7 +82,7 @@ RTSLayerEvent__m_getRtsLayer_0: func [l_this] [
     return 0.0
     0.0
 ]
-RTSLayerEvent__m_setRtsLayer_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer] [
+RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface: func [l_this l_p_rtsLayer /local l_l_rtsLayer] [
     l_l_rtsLayer: 0.0
     l_l_rtsLayer: l_p_rtsLayer
     (RTSLayerEvent__uset_rtsLayer l_this l_l_rtsLayer)

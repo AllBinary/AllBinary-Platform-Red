@@ -51,7 +51,7 @@ CollidableNeverCollideBehavior__new_1: func [l_p_isCollidable /local l_this] [
     return l_this
     0.0
 ]
-CollidableNeverCollideBehavior__m_isCollision_2__pOO: func [l_this l_p_ownerLayer l_p_allbinaryCollidableLayer /local l_l_ownerLayer l_l_allbinaryCollidableLayer] [
+CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: func [l_this l_p_ownerLayer l_p_allbinaryCollidableLayer /local l_l_ownerLayer l_l_allbinaryCollidableLayer] [
     l_l_ownerLayer: 0.0 l_l_allbinaryCollidableLayer: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_allbinaryCollidableLayer: l_p_allbinaryCollidableLayer
@@ -59,21 +59,21 @@ CollidableNeverCollideBehavior__m_isCollision_2__pOO: func [l_this l_p_ownerLaye
     return 0.0
     0.0
 ]
-CollidableNeverCollideBehavior__m_collide_2__pOO: func [l_this l_p_ownerLayer l_p_allbinaryCollidableLayer /local l_l_ownerLayer l_l_allbinaryCollidableLayer] [
+CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: func [l_this l_p_ownerLayer l_p_allbinaryCollidableLayer /local l_l_ownerLayer l_l_allbinaryCollidableLayer] [
     l_l_ownerLayer: 0.0 l_l_allbinaryCollidableLayer: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_allbinaryCollidableLayer: l_p_allbinaryCollidableLayer
     return 0.0
     0.0
 ]
-CollidableNeverCollideBehavior__m_collideInterface_2__pOO: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface] [
+CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface] [
     l_l_ownerLayer: 0.0 l_l_collidableInterfaceCompositeInterface: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collidableInterfaceCompositeInterface: l_p_collidableInterfaceCompositeInterface
     return 0.0
     0.0
 ]
-CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface] [
+CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface] [
     l_l_ownerLayer: 0.0 l_l_collidableInterfaceCompositeInterface: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collidableInterfaceCompositeInterface: l_p_collidableInterfaceCompositeInterface

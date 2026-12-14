@@ -73,11 +73,11 @@ AllBinaryMediaManagerShutdown__s_shutdown_1__pO: func [l_p_soundsFactoryInterfac
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_putF_3__hSOS l_l_logUtil (jgetf_START l_l_commonStrings) (AllBinaryMediaManagerShutdown__uget_instance 0.0) (jr_str (jr_lit "jls_aa08f4c243a0cad2")))
+    (jm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String l_l_logUtil (jgetf_START l_l_commonStrings) (AllBinaryMediaManagerShutdown__uget_instance 0.0) (jr_str (jr_lit "jls_aa08f4c243a0cad2")))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (AllBinaryMediaManager__s_shutdown_1__hO l_l_soundsFactoryInterface)
+    (AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface l_l_soundsFactoryInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

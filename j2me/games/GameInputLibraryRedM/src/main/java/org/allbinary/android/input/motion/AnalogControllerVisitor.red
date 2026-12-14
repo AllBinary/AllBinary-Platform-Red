@@ -48,7 +48,7 @@ AnalogControllerVisitor__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-AnalogControllerVisitor__m_process_2__pOO: func [l_this l_p_allbinaryLayerManager l_p_analogLocationInputProcessor /local l_l_allbinaryLayerManager l_l_analogLocationInputProcessor] [
+AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor: func [l_this l_p_allbinaryLayerManager l_p_analogLocationInputProcessor /local l_l_allbinaryLayerManager l_l_analogLocationInputProcessor] [
     l_l_allbinaryLayerManager: 0.0 l_l_analogLocationInputProcessor: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_analogLocationInputProcessor: l_p_analogLocationInputProcessor

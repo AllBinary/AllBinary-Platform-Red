@@ -73,7 +73,7 @@ Animation__m_nextFrame_0: func [l_this] [
     return 0.0
     0.0
 ]
-Animation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
+Animation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
@@ -85,7 +85,7 @@ Animation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_g
     return 0.0
     0.0
 ]
-Animation__m_paintThreedXYZ_4__pOIII: func [l_this l_p_graphics l_p_x l_p_y l_p_z /local l_l_graphics l_l_x l_l_y l_l_z] [
+Animation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int: func [l_this l_p_graphics l_p_x l_p_y l_p_z /local l_l_graphics l_l_x l_l_y l_l_z] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
@@ -104,7 +104,7 @@ Animation__m_getBasicColorP_0: func [l_this] [
     return 0.0
     0.0
 ]
-Animation__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+Animation__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
     (Animation__uset_basicColor l_this l_l_basicColor)
@@ -115,7 +115,7 @@ Animation__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicC
     return 0.0
     0.0
 ]
-Animation__m_setBackgroundBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+Animation__m_setBackgroundBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
     return 0.0
@@ -126,7 +126,7 @@ Animation__m_getChangeBasicColor_0: func [l_this] [
     return 0.0
     0.0
 ]
-Animation__m_changeBasicColor_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+Animation__m_changeBasicColor_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
     (Animation__uset_changeBasicColorP l_this l_l_basicColor)
@@ -161,7 +161,7 @@ Animation__m_setMaxScale_2__pDD: func [l_this l_p_maxScaleX l_p_maxScaleY /local
     return 0.0
     0.0
 ]
-Animation__m_set_1__pO: func [l_this l_p_gl /local l_l_gl] [
+Animation__m_set_1__pO__xGL: func [l_this l_p_gl /local l_l_gl] [
     l_l_gl: 0.0
     l_l_gl: l_p_gl
     return 0.0

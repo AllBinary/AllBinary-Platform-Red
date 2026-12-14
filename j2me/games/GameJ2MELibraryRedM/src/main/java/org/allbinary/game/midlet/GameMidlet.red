@@ -150,7 +150,7 @@ GameMidlet__init_1: func [l_this l_p_clientInformationFactory /local l_l_clientI
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addListenerInterface_1__hU (GameFeatureEventHandler__s_getInstance_0) (ChangedGameFeatureListener__s_getInstance_0))
+    (jm_addListenerInterface_1__hU__xChangedGameFeatureListener (GameFeatureEventHandler__s_getInstance_0) (ChangedGameFeatureListener__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -459,7 +459,7 @@ GameMidlet__m_startApp_0: func [l_this /local l_l_gameAdState l_l_START_APP l_l_
     return 0.0
     0.0
 ]
-GameMidlet__m_commandAction_2__pOO: func [l_this l_p_command l_p_displayable /local l_l_command l_l_displayable l_l_displayableAsString l_l_label l_l_gameCommandsFactory l_l_allbinaryGameCanvasRunnableInterface l_l_gameCanvasRunnableInterface l_l_menuListener l_l_inApplicationPurchaseFactory l_l_list l_l_lockableFeature l_l_gameCanvas l_l_tempDisplayable l_l_gameInputMappingCanvas l_l_highScoresCanvas l_l_progressCanvas l_l_layerManager l_l_inGameOptionsFormFactory l_l_inGameOptionsForm l_l_mainFeatureFactory l_l_stringBuffer l_l_keyValuePersistance l_l_loadGameForm l_l_index l_l_highScoreTextBox l_l_virtualKeyboardEventHandler l_l_isFullScreen l_l_e] [
+GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_command l_p_displayable /local l_l_command l_l_displayable l_l_displayableAsString l_l_label l_l_gameCommandsFactory l_l_allbinaryGameCanvasRunnableInterface l_l_gameCanvasRunnableInterface l_l_menuListener l_l_inApplicationPurchaseFactory l_l_list l_l_lockableFeature l_l_gameCanvas l_l_tempDisplayable l_l_gameInputMappingCanvas l_l_highScoresCanvas l_l_progressCanvas l_l_layerManager l_l_inGameOptionsFormFactory l_l_inGameOptionsForm l_l_mainFeatureFactory l_l_stringBuffer l_l_keyValuePersistance l_l_loadGameForm l_l_index l_l_highScoreTextBox l_l_virtualKeyboardEventHandler l_l_isFullScreen l_l_e] [
     l_l_command: 0.0 l_l_displayable: 0.0 l_l_displayableAsString: 0.0 l_l_label: 0.0 l_l_gameCommandsFactory: 0.0 l_l_allbinaryGameCanvasRunnableInterface: 0.0 l_l_gameCanvasRunnableInterface: 0.0 l_l_menuListener: 0.0 l_l_inApplicationPurchaseFactory: 0.0 l_l_list: 0.0 l_l_lockableFeature: 0.0 l_l_gameCanvas: 0.0 l_l_tempDisplayable: 0.0 l_l_gameInputMappingCanvas: 0.0 l_l_highScoresCanvas: 0.0 l_l_progressCanvas: 0.0 l_l_layerManager: 0.0 l_l_inGameOptionsFormFactory: 0.0 l_l_inGameOptionsForm: 0.0 l_l_mainFeatureFactory: 0.0 l_l_stringBuffer: 0.0 l_l_keyValuePersistance: 0.0 l_l_loadGameForm: 0.0 l_l_index: 0.0 l_l_highScoreTextBox: 0.0 l_l_virtualKeyboardEventHandler: 0.0 l_l_isFullScreen: 0.0 l_l_e: 0.0
     l_l_command: l_p_command
     l_l_displayable: l_p_displayable
@@ -490,7 +490,7 @@ GameMidlet__m_commandAction_2__pOO: func [l_this l_p_command l_p_displayable /lo
         l_l_gameCanvasRunnableInterface: l_l_allbinaryGameCanvasRunnableInterface
         either ((either (l_l_command == (jgetf_SHOW_GAME_CANVAS l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
             if ((either (all [((either (not ((jm_getCurrent_0 (jm_getDisplay_0 l_this)) == l_l_gameCanvasRunnableInterface)) [1.0] [0.0]) <> 0.0) ((either (not ((jm_getType_0 l_l_allbinaryGameCanvasRunnableInterface) == (jm_getType_0 (NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE)))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-                (jm_setDisplay_1__hO l_this l_l_gameCanvasRunnableInterface)
+                (jm_setDisplay_1__hO__xDisplayable l_this l_l_gameCanvasRunnableInterface)
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -506,7 +506,7 @@ GameMidlet__m_commandAction_2__pOO: func [l_this l_p_command l_p_displayable /lo
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                (jm_setDisplay_1__hO l_this l_l_gameCanvasRunnableInterface)
+                (jm_setDisplay_1__hO__xDisplayable l_this l_l_gameCanvasRunnableInterface)
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -522,7 +522,7 @@ GameMidlet__m_commandAction_2__pOO: func [l_this l_p_command l_p_displayable /lo
                             break
                         ]
                     ]
-                    (jm_fireEvent_1__hO (GameMidletEventHandler__s_getInstance_0) (DemoGameMidletEvent__new_2 l_this (jgetf_NONE (DemoGameMidletStateFactory__s_getInstance_0))))
+                    (jm_fireEvent_1__hO__xDemoGameMidletEvent (GameMidletEventHandler__s_getInstance_0) (DemoGameMidletEvent__new_2 l_this (jgetf_NONE (DemoGameMidletStateFactory__s_getInstance_0))))
                     if (not (jexc == 0.0)) [
                         break
                     ]
@@ -578,8 +578,8 @@ GameMidlet__m_commandAction_2__pOO: func [l_this l_p_command l_p_displayable /lo
                                 if (not (jexc == 0.0)) [
                                     break
                                 ]
-                                either ((either (all [((either ((jm_size_0 l_l_list) > 0.0) [1.0] [0.0]) <> 0.0) ((jnot (jm_isPurchased_1__hO l_l_inApplicationPurchaseFactory l_l_lockableFeature)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-                                    (jm_purchase_1__hO l_l_inApplicationPurchaseFactory l_l_lockableFeature)
+                                either ((either (all [((either ((jm_size_0 l_l_list) > 0.0) [1.0] [0.0]) <> 0.0) ((jnot (jm_isPurchased_1__hO__xLockableFeature l_l_inApplicationPurchaseFactory l_l_lockableFeature)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                                    (jm_purchase_1__hO__xLockableFeature l_l_inApplicationPurchaseFactory l_l_lockableFeature)
                                     if (not (jexc == 0.0)) [
                                         break
                                     ]
@@ -630,7 +630,7 @@ GameMidlet__m_commandAction_2__pOO: func [l_this l_p_command l_p_displayable /lo
                                                 if (not (jexc == 0.0)) [
                                                     break
                                                 ]
-                                                (jm_setDisplay_1__hO l_this l_l_displayable)
+                                                (jm_setDisplay_1__hO__xDisplayable l_this l_l_displayable)
                                                 if (not (jexc == 0.0)) [
                                                     break
                                                 ]
@@ -645,7 +645,7 @@ GameMidlet__m_commandAction_2__pOO: func [l_this l_p_command l_p_displayable /lo
                                                     if (not (jexc == 0.0)) [
                                                         break
                                                     ]
-                                                    (jm_setDisplay_1__hO l_this l_l_displayable)
+                                                    (jm_setDisplay_1__hO__xDisplayable l_this l_l_displayable)
                                                     if (not (jexc == 0.0)) [
                                                         break
                                                     ]
@@ -691,7 +691,7 @@ GameMidlet__m_commandAction_2__pOO: func [l_this l_p_command l_p_displayable /lo
                                                             either ((either (l_l_command == (jgetf_DEFAULT_OPTIONS l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
                                                                 l_l_tempDisplayable: l_l_displayable
                                                                 if ((jisa (jclass l_l_tempDisplayable) jcid_GameOptionsForm) <> 0.0) [
-                                                                    (jm_setDefault_1__hO (GameFeatureFormUtil__s_getInstance_0) l_l_tempDisplayable)
+                                                                    (jm_setDefault_1__hO__xCommandForm (GameFeatureFormUtil__s_getInstance_0) l_l_tempDisplayable)
                                                                     if (not (jexc == 0.0)) [
                                                                         break
                                                                     ]
@@ -711,11 +711,11 @@ GameMidlet__m_commandAction_2__pOO: func [l_this l_p_command l_p_displayable /lo
                                                                         break
                                                                     ]
                                                                 ] [
-                                                                    either ((jm_isHighScoreCommand_1__hO (HighScoreCommandsFactory__s_getInstance_0) l_l_command) <> 0.0) [
+                                                                    either ((jm_isHighScoreCommand_1__hO__xCommand (HighScoreCommandsFactory__s_getInstance_0) l_l_command) <> 0.0) [
                                                                         l_l_tempDisplayable: l_l_displayable
                                                                         if ((jisa (jclass l_l_tempDisplayable) jcid_HighScoresCanvas) <> 0.0) [
                                                                             l_l_highScoresCanvas: l_l_tempDisplayable
-                                                                            (jm_updateCommand_1__hO l_l_highScoresCanvas l_l_command)
+                                                                            (jm_updateCommand_1__hO__xCommand l_l_highScoresCanvas l_l_command)
                                                                             if (not (jexc == 0.0)) [
                                                                                 break
                                                                             ]
@@ -789,7 +789,7 @@ GameMidlet__m_commandAction_2__pOO: func [l_this l_p_command l_p_displayable /lo
                                                                                             if (not (jexc == 0.0)) [
                                                                                                 break
                                                                                             ]
-                                                                                            (jm_setItemStateListener_1__hO l_l_inGameOptionsForm l_l_allbinaryGameCanvasRunnableInterface)
+                                                                                            (jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface l_l_inGameOptionsForm l_l_allbinaryGameCanvasRunnableInterface)
                                                                                             if (not (jexc == 0.0)) [
                                                                                                 break
                                                                                             ]
@@ -803,7 +803,7 @@ GameMidlet__m_commandAction_2__pOO: func [l_this l_p_command l_p_displayable /lo
                                                                                                 if (not (jexc == 0.0)) [
                                                                                                     break
                                                                                                 ]
-                                                                                                (jm_setDefault_1__hO (GameFeatureFormUtil__s_getInstance_0) l_l_inGameOptionsForm)
+                                                                                                (jm_setDefault_1__hO__xInGameOptionsForm (GameFeatureFormUtil__s_getInstance_0) l_l_inGameOptionsForm)
                                                                                                 if (not (jexc == 0.0)) [
                                                                                                     break
                                                                                                 ]
@@ -908,7 +908,7 @@ GameMidlet__m_commandAction_2__pOO: func [l_this l_p_command l_p_displayable /lo
                                                                                                                 if (not (jexc == 0.0)) [
                                                                                                                     break
                                                                                                                 ]
-                                                                                                                (jm_setLoadGameForm_1__hO l_this (LoadGameForm__new_4 l_this (jr_str (jr_lit "jls_9581069e571f2eb1")) (jm_getBackgroundBasicColor_0 l_l_layerManager) (jm_getForegroundBasicColor_0 l_l_layerManager)))
+                                                                                                                (jm_setLoadGameForm_1__hO__xLoadGameForm l_this (LoadGameForm__new_4 l_this (jr_str (jr_lit "jls_9581069e571f2eb1")) (jm_getBackgroundBasicColor_0 l_l_layerManager) (jm_getForegroundBasicColor_0 l_l_layerManager)))
                                                                                                                 if (not (jexc == 0.0)) [
                                                                                                                     break
                                                                                                                 ]
@@ -937,7 +937,7 @@ GameMidlet__m_commandAction_2__pOO: func [l_this l_p_command l_p_displayable /lo
                                                                                                                     if (not (jexc == 0.0)) [
                                                                                                                         break
                                                                                                                     ]
-                                                                                                                    (jm_setStartStateHashtable_1__hU l_this (jm_get_1__hI l_l_keyValuePersistance l_l_index))
+                                                                                                                    (jm_setStartStateHashtable_1__hU__xABHashtable l_this (jm_get_1__hI l_l_keyValuePersistance l_l_index))
                                                                                                                     if (not (jexc == 0.0)) [
                                                                                                                         break
                                                                                                                     ]
@@ -1156,7 +1156,7 @@ GameMidlet__m_updateFullScreen_0: func [l_this /local l_l_mainFeatureFactory l_l
     return 0.0
     0.0
 ]
-GameMidlet__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
@@ -1287,7 +1287,7 @@ GameMidlet__m_getGameCanvasRunnableInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-GameMidlet__m_setGameCanvasRunnableInterface_1__pO: func [l_this l_p_gameCanvasRunnableInterface /local l_l_gameCanvasRunnableInterface] [
+GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface: func [l_this l_p_gameCanvasRunnableInterface /local l_l_gameCanvasRunnableInterface] [
     l_l_gameCanvasRunnableInterface: 0.0
     l_l_gameCanvasRunnableInterface: l_p_gameCanvasRunnableInterface
     (GameMidlet__uset_allbinaryGameCanvasRunnableInterface l_this l_l_gameCanvasRunnableInterface)
@@ -1351,12 +1351,12 @@ GameMidlet__m_getCurrentStateHashtable_0: func [l_this /local l_l_hashtable l_l_
             return 0.0
         ]
         l_l_key: 0.0
-        while [((jm_hasMoreElements_1__hO (GameMidlet__uget_enumerationUtil l_this) l_l_enumeration) <> 0.0)] [
-            l_l_key: (jm_nextElement_1__hO (GameMidlet__uget_enumerationUtil l_this) l_l_enumeration)
+        while [((jm_hasMoreElements_1__hO__xEnumeration (GameMidlet__uget_enumerationUtil l_this) l_l_enumeration) <> 0.0)] [
+            l_l_key: (jm_nextElement_1__hO__xEnumeration (GameMidlet__uget_enumerationUtil l_this) l_l_enumeration)
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_put_2__hOU l_l_hashtable l_l_key (jm_get_1__hO l_l_currentHashtable l_l_key))
+            (jm_put_2__hOU__xAny_V l_l_hashtable l_l_key (jm_get_1__hO__xAny l_l_currentHashtable l_l_key))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -1369,7 +1369,7 @@ GameMidlet__m_getCurrentStateHashtable_0: func [l_this /local l_l_hashtable l_l_
     return 0.0
     0.0
 ]
-GameMidlet__m_setLoadGameForm_1__pO: func [l_this l_p_loadGameForm /local l_l_loadGameForm] [
+GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm: func [l_this l_p_loadGameForm /local l_l_loadGameForm] [
     l_l_loadGameForm: 0.0
     l_l_loadGameForm: l_p_loadGameForm
     (GameMidlet__uset_loadGameForm l_this l_l_loadGameForm)

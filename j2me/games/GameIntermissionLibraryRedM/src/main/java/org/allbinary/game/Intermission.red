@@ -58,7 +58,7 @@ Intermission__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-Intermission__m_setListener_1__pO: func [l_this l_p_enableListener /local l_l_enableListener] [
+Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface: func [l_this l_p_enableListener /local l_l_enableListener] [
     l_l_enableListener: 0.0
     l_l_enableListener: l_p_enableListener
     (Intermission__uset_intermissionEnableListener l_this l_l_enableListener)

@@ -48,7 +48,7 @@ OpenGLESStrings__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-OpenGLESStrings__m_set_1__pO: func [l_this l_p_gl /local l_l_gl] [
+OpenGLESStrings__m_set_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl] [
     l_l_gl: 0.0
     l_l_gl: l_p_gl
     (jthrow (RuntimeException__new_0))
@@ -58,7 +58,7 @@ OpenGLESStrings__m_set_1__pO: func [l_this l_p_gl /local l_l_gl] [
     return 0.0
     0.0
 ]
-OpenGLESStrings__m_initFont_3__pOII: func [l_this l_p_gl l_p_width l_p_height /local l_l_gl l_l_width l_l_height] [
+OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int: func [l_this l_p_gl l_p_width l_p_height /local l_l_gl l_l_width l_l_height] [
     l_l_gl: 0.0 l_l_width: 0.0 l_l_height: 0.0
     l_l_gl: l_p_gl
     l_l_width: l_p_width
@@ -70,7 +70,7 @@ OpenGLESStrings__m_initFont_3__pOII: func [l_this l_p_gl l_p_width l_p_height /l
     return 0.0
     0.0
 ]
-OpenGLESStrings__m_update_3__pOII: func [l_this l_p_gl l_p_width l_p_height /local l_l_gl l_l_width l_l_height] [
+OpenGLESStrings__m_update_3__pOII__xGL10_int_int: func [l_this l_p_gl l_p_width l_p_height /local l_l_gl l_l_width l_l_height] [
     l_l_gl: 0.0 l_l_width: 0.0 l_l_height: 0.0
     l_l_gl: l_p_gl
     l_l_width: l_p_width
@@ -82,7 +82,7 @@ OpenGLESStrings__m_update_3__pOII: func [l_this l_p_gl l_p_width l_p_height /loc
     return 0.0
     0.0
 ]
-OpenGLESStrings__m_drawChar_6__pOOCIII: func [l_this l_p_gl l_p_graphics l_p_character l_p_x l_p_y l_p_anchor /local l_l_gl l_l_graphics l_l_character l_l_x l_l_y l_l_anchor] [
+OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int: func [l_this l_p_gl l_p_graphics l_p_character l_p_x l_p_y l_p_anchor /local l_l_gl l_l_graphics l_l_character l_l_x l_l_y l_l_anchor] [
     l_l_gl: 0.0 l_l_graphics: 0.0 l_l_character: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_anchor: 0.0
     l_l_gl: l_p_gl
     l_l_graphics: l_p_graphics
@@ -97,7 +97,7 @@ OpenGLESStrings__m_drawChar_6__pOOCIII: func [l_this l_p_gl l_p_graphics l_p_cha
     return 0.0
     0.0
 ]
-OpenGLESStrings__m_drawChars_8__pOOAIIIII: func [l_this l_p_gl l_p_graphics l_p_data l_p_offset l_p_length l_p_x l_p_y l_p_anchor /local l_l_gl l_l_graphics l_l_data l_l_offset l_l_length l_l_x l_l_y l_l_anchor] [
+OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int: func [l_this l_p_gl l_p_graphics l_p_data l_p_offset l_p_length l_p_x l_p_y l_p_anchor /local l_l_gl l_l_graphics l_l_data l_l_offset l_l_length l_l_x l_l_y l_l_anchor] [
     l_l_gl: 0.0 l_l_graphics: 0.0 l_l_data: 0.0 l_l_offset: 0.0 l_l_length: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_anchor: 0.0
     l_l_gl: l_p_gl
     l_l_graphics: l_p_graphics
@@ -114,7 +114,7 @@ OpenGLESStrings__m_drawChars_8__pOOAIIIII: func [l_this l_p_gl l_p_graphics l_p_
     return 0.0
     0.0
 ]
-OpenGLESStrings__m_drawString_6__pOOSIII: func [l_this l_p_gl l_p_graphics l_p_string l_p_x l_p_y l_p_anchor /local l_l_gl l_l_graphics l_l_string l_l_x l_l_y l_l_anchor] [
+OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int: func [l_this l_p_gl l_p_graphics l_p_string l_p_x l_p_y l_p_anchor /local l_l_gl l_l_graphics l_l_string l_l_x l_l_y l_l_anchor] [
     l_l_gl: 0.0 l_l_graphics: 0.0 l_l_string: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_anchor: 0.0
     l_l_gl: l_p_gl
     l_l_graphics: l_p_graphics
@@ -129,7 +129,7 @@ OpenGLESStrings__m_drawString_6__pOOSIII: func [l_this l_p_gl l_p_graphics l_p_s
     return 0.0
     0.0
 ]
-OpenGLESStrings__m_drawSubstring_8__pOOSIIIII: func [l_this l_p_gl l_p_graphics l_p_string l_p_offset l_p_len l_p_x l_p_y l_p_anchor /local l_l_gl l_l_graphics l_l_string l_l_offset l_l_len l_l_x l_l_y l_l_anchor] [
+OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int: func [l_this l_p_gl l_p_graphics l_p_string l_p_offset l_p_len l_p_x l_p_y l_p_anchor /local l_l_gl l_l_graphics l_l_string l_l_offset l_l_len l_l_x l_l_y l_l_anchor] [
     l_l_gl: 0.0 l_l_graphics: 0.0 l_l_string: 0.0 l_l_offset: 0.0 l_l_len: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_anchor: 0.0
     l_l_gl: l_p_gl
     l_l_graphics: l_p_graphics
@@ -156,7 +156,7 @@ OpenGLESStrings__m_charWidth_1__pC: func [l_this l_p_ch /local l_l_ch] [
     return 0.0
     0.0
 ]
-OpenGLESStrings__m_charsWidth_3__pAII: func [l_this l_p_ch l_p_offset l_p_length /local l_l_ch l_l_offset l_l_length] [
+OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int: func [l_this l_p_ch l_p_offset l_p_length /local l_l_ch l_l_offset l_l_length] [
     l_l_ch: 0.0 l_l_offset: 0.0 l_l_length: 0.0
     l_l_ch: l_p_ch
     l_l_offset: l_p_offset

@@ -83,11 +83,11 @@ BasicWeaponPart__init_5: func [l_this l_p_animationInterface l_p_sourceLayerInte
         return 0.0
     ]
     (BasicWeaponPart__initFields l_this)
-    (jm_init_4__hOOOO l_this l_l_sourceLayerInterface l_l_weaponProperties l_l_scoreableInterface l_l_relativeRelationship)
+    (jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship l_this l_l_sourceLayerInterface l_l_weaponProperties l_l_scoreableInterface l_l_relativeRelationship)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setAnimationInterface_1__hO l_this l_l_animationInterface)
+    (jm_setAnimationInterface_1__hO__xAnimation l_this l_l_animationInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -105,17 +105,17 @@ BasicWeaponPart__new_5: func [l_p_animationInterface l_p_sourceLayerInterface l_
     return l_this
     0.0
 ]
-BasicWeaponPart__m_init_4__pOOOO: func [l_this l_p_sourceLayerInterface l_p_weaponProperties l_p_scoreableInterface l_p_relativeRelationship /local l_l_sourceLayerInterface l_l_weaponProperties l_l_scoreableInterface l_l_relativeRelationship] [
+BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship: func [l_this l_p_sourceLayerInterface l_p_weaponProperties l_p_scoreableInterface l_p_relativeRelationship /local l_l_sourceLayerInterface l_l_weaponProperties l_l_scoreableInterface l_l_relativeRelationship] [
     l_l_sourceLayerInterface: 0.0 l_l_weaponProperties: 0.0 l_l_scoreableInterface: 0.0 l_l_relativeRelationship: 0.0
     l_l_sourceLayerInterface: l_p_sourceLayerInterface
     l_l_weaponProperties: l_p_weaponProperties
     l_l_scoreableInterface: l_p_scoreableInterface
     l_l_relativeRelationship: l_p_relativeRelationship
-    (jm_setOwnerLayerInterface_1__hO l_this l_l_sourceLayerInterface)
+    (jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer l_this l_l_sourceLayerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setWeaponProperties_1__hO l_this l_l_weaponProperties)
+    (jm_setWeaponProperties_1__hO__xWeaponProperties l_this l_l_weaponProperties)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -124,7 +124,7 @@ BasicWeaponPart__m_init_4__pOOOO: func [l_this l_p_sourceLayerInterface l_p_weap
     return 0.0
     0.0
 ]
-BasicWeaponPart__m_process_3__pOII: func [l_this l_p_allbinaryLayerManager l_p_angle l_p_otherAngle /local l_l_allbinaryLayerManager l_l_angle l_l_otherAngle] [
+BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short: func [l_this l_p_allbinaryLayerManager l_p_angle l_p_otherAngle /local l_l_allbinaryLayerManager l_l_angle l_l_otherAngle] [
     l_l_allbinaryLayerManager: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_angle: l_p_angle
@@ -136,7 +136,7 @@ BasicWeaponPart__m_process_3__pOII: func [l_this l_p_allbinaryLayerManager l_p_a
     return 0.0
     0.0
 ]
-BasicWeaponPart__m_processScore_5__pOIIOO: func [l_this l_p_allbinaryLayerManager l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreableInterface /local l_l_allbinaryLayerManager l_l_angle l_l_otherAngle l_l_weaponProperties l_l_scoreableInterface] [
+BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface: func [l_this l_p_allbinaryLayerManager l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreableInterface /local l_l_allbinaryLayerManager l_l_angle l_l_otherAngle l_l_weaponProperties l_l_scoreableInterface] [
     l_l_allbinaryLayerManager: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0 l_l_weaponProperties: 0.0 l_l_scoreableInterface: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_angle: l_p_angle
@@ -155,7 +155,7 @@ BasicWeaponPart__m_getOwnerLayerInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-BasicWeaponPart__m_setOwnerLayerInterface_1__pO: func [l_this l_p_ownerLayerInterface /local l_l_ownerLayerInterface] [
+BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer: func [l_this l_p_ownerLayerInterface /local l_l_ownerLayerInterface] [
     l_l_ownerLayerInterface: 0.0
     l_l_ownerLayerInterface: l_p_ownerLayerInterface
     (BasicWeaponPart__uset_ownerLayerInterface l_this l_l_ownerLayerInterface)
@@ -167,14 +167,14 @@ BasicWeaponPart__m_getAnimationInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-BasicWeaponPart__m_setAnimationInterface_1__pO: func [l_this l_p_animationInterface /local l_l_animationInterface] [
+BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation: func [l_this l_p_animationInterface /local l_l_animationInterface] [
     l_l_animationInterface: 0.0
     l_l_animationInterface: l_p_animationInterface
     (BasicWeaponPart__uset_animationInterface l_this l_l_animationInterface)
     return 0.0
     0.0
 ]
-BasicWeaponPart__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition l_l_viewX l_l_viewY] [
+BasicWeaponPart__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition l_l_viewX l_l_viewY] [
     l_l_graphics: 0.0 l_l_viewPosition: 0.0 l_l_viewX: 0.0 l_l_viewY: 0.0
     l_l_graphics: l_p_graphics
     l_l_viewPosition: (jm_getViewPosition_0 (jm_getOwnerLayerInterface_0 l_this))
@@ -189,14 +189,14 @@ BasicWeaponPart__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paintXY_3__hOII (BasicWeaponPart__uget_animationInterface l_this) l_l_graphics l_l_viewX l_l_viewY)
+    (jm_paintXY_3__hOII__xGraphics_int_int (BasicWeaponPart__uget_animationInterface l_this) l_l_graphics l_l_viewX l_l_viewY)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BasicWeaponPart__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+BasicWeaponPart__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0
@@ -207,7 +207,7 @@ BasicWeaponPart__m_getWeaponProperties_0: func [l_this] [
     return 0.0
     0.0
 ]
-BasicWeaponPart__m_setWeaponProperties_1__pO: func [l_this l_p_weaponProperties /local l_l_weaponProperties] [
+BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties: func [l_this l_p_weaponProperties /local l_l_weaponProperties] [
     l_l_weaponProperties: 0.0
     l_l_weaponProperties: l_p_weaponProperties
     (BasicWeaponPart__uset_weaponProperties l_this l_l_weaponProperties)

@@ -68,19 +68,19 @@ NoMenuInputProcessor__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
+NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
     l_l_gameKeyEvent: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
     return 0.0
     0.0
 ]
-NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
+NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
     l_l_gameKeyEvent: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
     return 0.0
     0.0
 ]
-NoMenuInputProcessor__m_onMotionGestureEvent_1__pO: func [l_this l_p_motionGestureEvent /local l_l_motionGestureEvent] [
+NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent: func [l_this l_p_motionGestureEvent /local l_l_motionGestureEvent] [
     l_l_motionGestureEvent: 0.0
     l_l_motionGestureEvent: l_p_motionGestureEvent
     return 0.0

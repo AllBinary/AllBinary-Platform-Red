@@ -60,10 +60,10 @@ GeographicMapCellPositionEventUtil__new_1: func [l_p_anyType /local l_this] [
     return l_this
     0.0
 ]
-GeographicMapCellPositionEventUtil__m_update_1__pO: func [l_this l_p_geographicMapCellPositionTracking /local l_l_geographicMapCellPositionTracking] [
+GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking: func [l_this l_p_geographicMapCellPositionTracking /local l_l_geographicMapCellPositionTracking] [
     l_l_geographicMapCellPositionTracking: 0.0
     l_l_geographicMapCellPositionTracking: l_p_geographicMapCellPositionTracking
-    (jm_setGeographicMapCellPosition_1__hU (GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent l_this) (jm_getCurrentGeographicMapCellPosition_0 l_l_geographicMapCellPositionTracking))
+    (jm_setGeographicMapCellPosition_1__hU__xGeographicMapCellPosition (GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent l_this) (jm_getCurrentGeographicMapCellPosition_0 l_l_geographicMapCellPositionTracking))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -74,10 +74,10 @@ GeographicMapCellPositionEventUtil__m_update_1__pO: func [l_this l_p_geographicM
     return 0.0
     0.0
 ]
-GeographicMapCellPositionEventUtil__m_remove_1__pO: func [l_this l_p_geographicMapCellPositionTracking /local l_l_geographicMapCellPositionTracking] [
+GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking: func [l_this l_p_geographicMapCellPositionTracking /local l_l_geographicMapCellPositionTracking] [
     l_l_geographicMapCellPositionTracking: 0.0
     l_l_geographicMapCellPositionTracking: l_p_geographicMapCellPositionTracking
-    (jm_setGeographicMapCellPosition_1__hU (GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent l_this) (jm_getCurrentGeographicMapCellPosition_0 l_l_geographicMapCellPositionTracking))
+    (jm_setGeographicMapCellPosition_1__hU__xGeographicMapCellPosition (GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent l_this) (jm_getCurrentGeographicMapCellPosition_0 l_l_geographicMapCellPositionTracking))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

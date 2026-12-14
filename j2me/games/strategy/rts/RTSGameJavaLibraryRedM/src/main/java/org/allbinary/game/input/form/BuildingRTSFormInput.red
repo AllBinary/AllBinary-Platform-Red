@@ -102,10 +102,10 @@ BuildingRTSFormInput__new_2: func [l_p_groupInterface l_p_isUnitProducer /local 
     return l_this
     0.0
 ]
-BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager l_l_geographicMapCompositeInterface l_l_geographicMapInterface] [
+BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager l_l_geographicMapCompositeInterface l_l_geographicMapInterface] [
     l_l_allBinaryGameLayerManager: 0.0 l_l_geographicMapCompositeInterface: 0.0 l_l_geographicMapInterface: 0.0
     l_l_allBinaryGameLayerManager: l_p_allBinaryGameLayerManager
-    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO l_this l_l_allBinaryGameLayerManager)
+    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager l_this l_l_allBinaryGameLayerManager)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -114,57 +114,57 @@ BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: func [l_this l_p_all
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hU (BuildingRTSFormInput__uget_buildOnPathGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
+    (jm_setBasicColorP_1__hU__xBasicColor (BuildingRTSFormInput__uget_buildOnPathGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hU (BuildingRTSFormInput__uget_spotTakenGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
+    (jm_setBasicColorP_1__hU__xBasicColor (BuildingRTSFormInput__uget_spotTakenGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hU (BuildingRTSFormInput__uget_selectBuildSpotGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
+    (jm_setBasicColorP_1__hU__xBasicColor (BuildingRTSFormInput__uget_selectBuildSpotGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hU (BuildingRTSFormInput__uget_roadCollisionGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
+    (jm_setBasicColorP_1__hU__xBasicColor (BuildingRTSFormInput__uget_roadCollisionGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hU (BuildingRTSFormInput__uget_noMoneyGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
+    (jm_setBasicColorP_1__hU__xBasicColor (BuildingRTSFormInput__uget_noMoneyGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hU (BuildingRTSFormInput__uget_buildingCollisionGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
+    (jm_setBasicColorP_1__hU__xBasicColor (BuildingRTSFormInput__uget_buildingCollisionGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hU (BuildingRTSFormInput__uget_structureToCloseCollisionGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
+    (jm_setBasicColorP_1__hU__xBasicColor (BuildingRTSFormInput__uget_structureToCloseCollisionGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hU (BuildingRTSFormInput__uget_buildingGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
+    (jm_setBasicColorP_1__hU__xBasicColor (BuildingRTSFormInput__uget_buildingGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hU (BuildingRTSFormInput__uget_mapEdgeGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
+    (jm_setBasicColorP_1__hU__xBasicColor (BuildingRTSFormInput__uget_mapEdgeGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI: func [l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_itemIndex /local l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_itemIndex] [
+BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int: func [l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_itemIndex /local l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_itemIndex] [
     l_l_associatedRtsLayer: 0.0 l_l_rtsPlayerLayerInterface: 0.0 l_l_layerManager: 0.0 l_l_item: 0.0 l_l_itemIndex: 0.0
     l_l_associatedRtsLayer: l_p_associatedRtsLayer
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
     l_l_layerManager: l_p_layerManager
     l_l_item: l_p_item
     l_l_itemIndex: l_p_itemIndex
-    (RTSFormInput__m_process_1__hO l_this l_l_layerManager)
+    (RTSFormInput__m_process_1__hO__xAllBinaryLayerManager l_this l_l_layerManager)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_buildFromMotionInput_4__hOOOI l_this l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_itemIndex)
+    (jm_buildFromMotionInput_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int l_this l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_itemIndex)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -176,7 +176,7 @@ BuildingRTSFormInput__m_isPositionBlocked_0: func [l_this] [
     return 0.0
     0.0
 ]
-BuildingRTSFormInput__m_isDemoLocked_1__pO: func [l_this l_p_item /local l_l_item l_l_factoryItem l_l_layerInterfaceFactoryInterface] [
+BuildingRTSFormInput__m_isDemoLocked_1__pO__xABCustomItem: func [l_this l_p_item /local l_l_item l_l_factoryItem l_l_layerInterfaceFactoryInterface] [
     l_l_item: 0.0 l_l_factoryItem: 0.0 l_l_layerInterfaceFactoryInterface: 0.0
     l_l_item: l_p_item
     l_l_factoryItem: l_l_item
@@ -192,7 +192,7 @@ BuildingRTSFormInput__m_isDemoLocked_1__pO: func [l_this l_p_item /local l_l_ite
     return 0.0
     0.0
 ]
-BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: func [l_this l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_itemIndex /local l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_itemIndex l_l_commonStrings l_l_geographicMapCompositeInterface l_l_geographicMapInterface l_l_geographicMapCellPosition l_l_geographicMapCellType l_l_raceTrackGeographicMapCellTypeFactory l_l_positionedLayer l_l_cellPoint l_l_rtsLayer] [
+BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int: func [l_this l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_itemIndex /local l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_itemIndex l_l_commonStrings l_l_geographicMapCompositeInterface l_l_geographicMapInterface l_l_geographicMapCellPosition l_l_geographicMapCellType l_l_raceTrackGeographicMapCellTypeFactory l_l_positionedLayer l_l_cellPoint l_l_rtsLayer] [
     l_l_rtsPlayerLayerInterface: 0.0 l_l_layerManager: 0.0 l_l_item: 0.0 l_l_itemIndex: 0.0 l_l_commonStrings: 0.0 l_l_geographicMapCompositeInterface: 0.0 l_l_geographicMapInterface: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_geographicMapCellType: 0.0 l_l_raceTrackGeographicMapCellTypeFactory: 0.0 l_l_positionedLayer: 0.0 l_l_cellPoint: 0.0 l_l_rtsLayer: 0.0
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
     l_l_layerManager: l_p_layerManager
@@ -217,12 +217,12 @@ BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: func [l_this l_p_rtsPlaye
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((jm_isDemoLocked_1__hO l_this l_l_item) <> 0.0) [
-        (jm_add_1__hU l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
+    if ((jm_isDemoLocked_1__hO__xABCustomItem l_this l_l_item) <> 0.0) [
+        (jm_add_1__hU__xSound l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_fireWithColor_1__hU (LockedFeatureNotificationUtil__s_getInstance_0) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
+        (jm_fireWithColor_1__hU__xBasicColor (LockedFeatureNotificationUtil__s_getInstance_0) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -234,7 +234,7 @@ BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: func [l_this l_p_rtsPlaye
     ]
     either ((either (not (l_l_geographicMapCellPosition == (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION))) [1.0] [0.0]) <> 0.0) [
         either ((jnot (jm_isPositionBlocked_0 l_this)) <> 0.0) [
-            l_l_geographicMapCellType: (jm_getCellTypeAt_1__hO l_l_geographicMapInterface l_l_geographicMapCellPosition)
+            l_l_geographicMapCellType: (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition l_l_geographicMapInterface l_l_geographicMapCellPosition)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -242,9 +242,9 @@ BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: func [l_this l_p_rtsPlaye
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            either ((jnot (jm_isPath_1__hO l_l_raceTrackGeographicMapCellTypeFactory l_l_geographicMapCellType)) <> 0.0) [
+            either ((jnot (jm_isPath_1__hO__xGeographicMapCellType l_l_raceTrackGeographicMapCellTypeFactory l_l_geographicMapCellType)) <> 0.0) [
                 either ((either ((jr_aget (BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_this) l_l_itemIndex) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0)) [1.0] [0.0]) <> 0.0) [
-                    (jr_aset (BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_this) l_l_itemIndex (jm_getInstance_3__hOOO l_this l_l_layerManager l_l_item l_l_geographicMapCellPosition))
+                    (jr_aset (BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_this) l_l_itemIndex (jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition l_this l_l_layerManager l_l_item l_l_geographicMapCellPosition))
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
@@ -261,7 +261,7 @@ BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: func [l_this l_p_rtsPlaye
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
-                    (jm_update_1__hO (jgetf_geographicMapCellPositionAreaBase l_l_positionedLayer) l_l_geographicMapInterface)
+                    (jm_update_1__hO__xBasicGeographicMap (jgetf_geographicMapCellPositionAreaBase l_l_positionedLayer) l_l_geographicMapInterface)
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
@@ -270,12 +270,12 @@ BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: func [l_this l_p_rtsPlaye
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
-                (jm_attemptBuild_4__hOOOI l_this l_l_rtsPlayerLayerInterface l_l_layerManager l_l_rtsLayer l_l_itemIndex)
+                (jm_attemptBuild_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int l_this l_l_rtsPlayerLayerInterface l_l_layerManager l_l_rtsLayer l_l_itemIndex)
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
             ] [
-                (jm_add_1__hU l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
+                (jm_add_1__hU__xSound l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
@@ -287,7 +287,7 @@ BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: func [l_this l_p_rtsPlaye
                 ]
             ]
         ] [
-            (jm_add_1__hU l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
+            (jm_add_1__hU__xSound l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -299,7 +299,7 @@ BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: func [l_this l_p_rtsPlaye
             ]
         ]
     ] [
-        (jm_add_1__hU l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
+        (jm_add_1__hU__xSound l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -313,13 +313,13 @@ BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: func [l_this l_p_rtsPlaye
     return 0.0
     0.0
 ]
-BuildingRTSFormInput__m_attemptBuild_4__pOOOI: func [l_this l_p_rtsPlayerLayerInterface l_p_layerManager l_p_layerInterface l_p_itemIndex /local l_l_rtsPlayerLayerInterface l_l_layerManager l_l_layerInterface l_l_itemIndex l_l_geographicMapCellPositionArea l_l_occupyList l_l_geographicMapCellType l_l_index l_jfirst_N92558 l_l_geographicMapCompositeInterface l_l_geographicMapInterface l_l_raceTrackGeographicMapCellTypeFactory l_l_cost l_l_capital l_l_stringBuffer] [
-    l_l_rtsPlayerLayerInterface: 0.0 l_l_layerManager: 0.0 l_l_layerInterface: 0.0 l_l_itemIndex: 0.0 l_l_geographicMapCellPositionArea: 0.0 l_l_occupyList: 0.0 l_l_geographicMapCellType: 0.0 l_l_index: 0.0 l_jfirst_N92558: 0.0 l_l_geographicMapCompositeInterface: 0.0 l_l_geographicMapInterface: 0.0 l_l_raceTrackGeographicMapCellTypeFactory: 0.0 l_l_cost: 0.0 l_l_capital: 0.0 l_l_stringBuffer: 0.0
+BuildingRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int: func [l_this l_p_rtsPlayerLayerInterface l_p_layerManager l_p_layerInterface l_p_itemIndex /local l_l_rtsPlayerLayerInterface l_l_layerManager l_l_layerInterface l_l_itemIndex l_l_geographicMapCellPositionArea l_l_occupyList l_l_geographicMapCellType l_l_index l_jfirst_N93322 l_l_geographicMapCompositeInterface l_l_geographicMapInterface l_l_raceTrackGeographicMapCellTypeFactory l_l_cost l_l_capital l_l_stringBuffer] [
+    l_l_rtsPlayerLayerInterface: 0.0 l_l_layerManager: 0.0 l_l_layerInterface: 0.0 l_l_itemIndex: 0.0 l_l_geographicMapCellPositionArea: 0.0 l_l_occupyList: 0.0 l_l_geographicMapCellType: 0.0 l_l_index: 0.0 l_jfirst_N93322: 0.0 l_l_geographicMapCompositeInterface: 0.0 l_l_geographicMapInterface: 0.0 l_l_raceTrackGeographicMapCellTypeFactory: 0.0 l_l_cost: 0.0 l_l_capital: 0.0 l_l_stringBuffer: 0.0
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
     l_l_layerManager: l_p_layerManager
     l_l_layerInterface: l_p_layerInterface
     l_l_itemIndex: l_p_itemIndex
-    (jm_putF_3__hSOS (BuildingRTSFormInput__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_7a13b39e71b416a1"))) (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_layerInterface))) l_this (jr_str (jr_lit "jls_57b3670aff2d22f1")))
+    (jm_putF_3__hSOS (BuildingRTSFormInput__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_7a13b39e71b416a1"))) (jm_toString_1__hO__xRTSLayer (StringUtil__s_getInstance_0) l_l_layerInterface))) l_this (jr_str (jr_lit "jls_57b3670aff2d22f1")))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -328,17 +328,17 @@ BuildingRTSFormInput__m_attemptBuild_4__pOOOI: func [l_this l_p_rtsPlayerLayerIn
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((jnot (jm_isBuildAttemptValid_2__hOO l_this l_l_rtsPlayerLayerInterface l_l_layerInterface)) <> 0.0) [
+    if ((jnot (jm_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer l_this l_l_rtsPlayerLayerInterface l_l_layerInterface)) <> 0.0) [
         return 0.0
     ]
     l_l_geographicMapCellType: 0.0
     l_l_index: (ji ((jm_size_0 l_l_occupyList) - 1.0))
-    l_jfirst_N92558: 1.0
+    l_jfirst_N93322: 1.0
     forever [
-        if (not (l_jfirst_N92558 <> 0.0)) [
+        if (not (l_jfirst_N93322 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N92558: 0.0
+        l_jfirst_N93322: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -347,7 +347,7 @@ BuildingRTSFormInput__m_attemptBuild_4__pOOOI: func [l_this l_p_rtsPlayerLayerIn
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_geographicMapCellType: (jm_getCellTypeAt_1__hO l_l_geographicMapInterface (jm_get_1__hI l_l_occupyList l_l_index))
+        l_l_geographicMapCellType: (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition l_l_geographicMapInterface (jm_get_1__hI l_l_occupyList l_l_index))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -355,8 +355,8 @@ BuildingRTSFormInput__m_attemptBuild_4__pOOOI: func [l_this l_p_rtsPlayerLayerIn
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((jm_isPath_1__hO l_l_raceTrackGeographicMapCellTypeFactory l_l_geographicMapCellType) <> 0.0) [
-            (jm_add_1__hU l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
+        if ((jm_isPath_1__hO__xGeographicMapCellType l_l_raceTrackGeographicMapCellTypeFactory l_l_geographicMapCellType) <> 0.0) [
+            (jm_add_1__hU__xSound l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -413,7 +413,7 @@ BuildingRTSFormInput__m_attemptBuild_4__pOOOI: func [l_this l_p_rtsPlayerLayerIn
         return 0.0
     ]
     either ((either (l_l_cost <= (jm_getTotalMoney_0 l_l_capital)) [1.0] [0.0]) <> 0.0) [
-        (jm_construct_1__hO l_l_layerInterface l_l_rtsPlayerLayerInterface)
+        (jm_construct_1__hO__xRTSPlayerLayerInterface l_l_layerInterface l_l_rtsPlayerLayerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -425,13 +425,13 @@ BuildingRTSFormInput__m_attemptBuild_4__pOOOI: func [l_this l_p_rtsPlayerLayerIn
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_add_3__hOOO l_this l_l_rtsPlayerLayerInterface l_l_layerManager l_l_layerInterface)
+        (jm_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer l_this l_l_rtsPlayerLayerInterface l_l_layerManager l_l_layerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
         return 1.0
     ] [
-        (jm_add_1__hU l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
+        (jm_add_1__hU__xSound l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -446,7 +446,7 @@ BuildingRTSFormInput__m_attemptBuild_4__pOOOI: func [l_this l_p_rtsPlayerLayerIn
     return 0.0
     0.0
 ]
-BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO: func [l_this l_p_rtsPlayerLayerInterface l_p_layerInterface /local l_l_rtsPlayerLayerInterface l_l_layerInterface l_l_geographicMapCellPositionArea l_l_occupyList] [
+BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer: func [l_this l_p_rtsPlayerLayerInterface l_p_layerInterface /local l_l_rtsPlayerLayerInterface l_l_layerInterface l_l_geographicMapCellPositionArea l_l_occupyList] [
     l_l_rtsPlayerLayerInterface: 0.0 l_l_layerInterface: 0.0 l_l_geographicMapCellPositionArea: 0.0 l_l_occupyList: 0.0
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
     l_l_layerInterface: l_p_layerInterface
@@ -455,8 +455,8 @@ BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO: func [l_this l_p_rtsPlayerLa
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((jm_anyCellPositionWithDrop_1__hO (BuildingRTSFormInput__uget_dropCellPositionHistory l_this) l_l_occupyList) <> 0.0) [
-        (jm_add_1__hU l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
+    if ((jm_anyCellPositionWithDrop_1__hO__xBasicArrayList (BuildingRTSFormInput__uget_dropCellPositionHistory l_this) l_l_occupyList) <> 0.0) [
+        (jm_add_1__hU__xSound l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -468,8 +468,8 @@ BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO: func [l_this l_p_rtsPlayerLa
         ]
         return 0.0
     ]
-    either ((either (all [((BuildingRTSFormInput__uget_isUnitProducer l_this) <> 0.0) ((jm_anyCellPositionWithDrop_1__hU (BuildingRTSFormInput__uget_dropCellPositionHistory l_this) (jm_getSurroundingGeographicMapCellPositionList_0 l_l_geographicMapCellPositionArea)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-        (jm_add_1__hU l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
+    either ((either (all [((BuildingRTSFormInput__uget_isUnitProducer l_this) <> 0.0) ((jm_anyCellPositionWithDrop_1__hU__xBasicArrayList (BuildingRTSFormInput__uget_dropCellPositionHistory l_this) (jm_getSurroundingGeographicMapCellPositionList_0 l_l_geographicMapCellPositionArea)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        (jm_add_1__hU__xSound l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -481,8 +481,8 @@ BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO: func [l_this l_p_rtsPlayerLa
         ]
         return 0.0
     ] [
-        if ((jm_isSurroundingCellsOffMap_1__hO l_this l_l_layerInterface) <> 0.0) [
-            (jm_add_1__hU l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
+        if ((jm_isSurroundingCellsOffMap_1__hO__xRTSLayer l_this l_l_layerInterface) <> 0.0) [
+            (jm_add_1__hU__xSound l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -499,7 +499,7 @@ BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO: func [l_this l_p_rtsPlayerLa
     return 0.0
     0.0
 ]
-BuildingRTSFormInput__m_add_3__pOOO: func [l_this l_p_rtsPlayerLayerInterface l_p_layerManager l_p_layerInterface /local l_l_rtsPlayerLayerInterface l_l_layerManager l_l_layerInterface l_l_geographicMapCellPositionArea l_l_occupyList l_l_rtsPlayerGameInput] [
+BuildingRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer: func [l_this l_p_rtsPlayerLayerInterface l_p_layerManager l_p_layerInterface /local l_l_rtsPlayerLayerInterface l_l_layerManager l_l_layerInterface l_l_geographicMapCellPositionArea l_l_occupyList l_l_rtsPlayerGameInput] [
     l_l_rtsPlayerLayerInterface: 0.0 l_l_layerManager: 0.0 l_l_layerInterface: 0.0 l_l_geographicMapCellPositionArea: 0.0 l_l_occupyList: 0.0 l_l_rtsPlayerGameInput: 0.0
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
     l_l_layerManager: l_p_layerManager
@@ -509,7 +509,7 @@ BuildingRTSFormInput__m_add_3__pOOO: func [l_this l_p_rtsPlayerLayerInterface l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addAll_2__hOO (BuildingRTSFormInput__uget_dropCellPositionHistory l_this) l_l_occupyList l_l_layerInterface)
+    (jm_addAll_2__hOO__xBasicArrayList_RTSLayer (BuildingRTSFormInput__uget_dropCellPositionHistory l_this) l_l_occupyList l_l_layerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -525,7 +525,7 @@ BuildingRTSFormInput__m_add_3__pOOO: func [l_this l_p_rtsPlayerLayerInterface l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_add_1__hU l_l_rtsPlayerLayerInterface (BuildingSound__s_getInstance_0))
+    (jm_add_1__hU__xSound l_l_rtsPlayerLayerInterface (BuildingSound__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -538,7 +538,7 @@ BuildingRTSFormInput__m_add_3__pOOO: func [l_this l_p_rtsPlayerLayerInterface l_
     return 0.0
     0.0
 ]
-BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO: func [l_this l_p_layerInterface /local l_l_layerInterface l_l_geographicMapCellPositionArea l_l_occupyList l_l_surroundList l_l_occupySize l_l_surroundSize l_l_stringBuffer l_l_isSurroundOffMap] [
+BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO__xRTSLayer: func [l_this l_p_layerInterface /local l_l_layerInterface l_l_geographicMapCellPositionArea l_l_occupyList l_l_surroundList l_l_occupySize l_l_surroundSize l_l_stringBuffer l_l_isSurroundOffMap] [
     l_l_layerInterface: 0.0 l_l_geographicMapCellPositionArea: 0.0 l_l_occupyList: 0.0 l_l_surroundList: 0.0 l_l_occupySize: 0.0 l_l_surroundSize: 0.0 l_l_stringBuffer: 0.0 l_l_isSurroundOffMap: 0.0
     l_l_layerInterface: l_p_layerInterface
     l_l_geographicMapCellPositionArea: (jgetf_geographicMapCellPositionAreaBase l_l_layerInterface)
@@ -582,7 +582,7 @@ BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO: func [l_this l_p_layerIn
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_surroundList))
+    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO__xBasicArrayList (StringUtil__s_getInstance_0) l_l_surroundList))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

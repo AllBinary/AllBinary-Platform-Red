@@ -60,14 +60,14 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__new_1: func [l_p_n
 TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI: func [l_this l_p_level /local l_l_level] [
     l_l_level: 0.0
     l_l_level: l_p_level
-    (jm_initImageCache_2__hUI l_this (ImageCacheFactory__s_getInstance_0) l_l_level)
+    (jm_initImageCache_2__hUI__xImageCache_int l_this (ImageCacheFactory__s_getInstance_0) l_l_level)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI: func [l_this l_p_imageCache l_p_level /local l_l_imageCache l_l_level] [
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int: func [l_this l_p_imageCache l_p_level /local l_l_imageCache l_l_level] [
     l_l_imageCache: 0.0 l_l_level: 0.0
     l_l_imageCache: l_p_imageCache
     l_l_level: l_p_level

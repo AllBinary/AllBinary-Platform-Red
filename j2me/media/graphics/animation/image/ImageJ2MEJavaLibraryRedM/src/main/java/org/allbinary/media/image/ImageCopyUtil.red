@@ -97,14 +97,14 @@ ImageCopyUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-ImageCopyUtil__m_createImageForRotation_1__pO: func [l_this l_p_originalImage /local l_l_originalImage] [
+ImageCopyUtil__m_createImageForRotation_1__pO__xImage: func [l_this l_p_originalImage /local l_l_originalImage] [
     l_l_originalImage: 0.0
     l_l_originalImage: l_p_originalImage
-    return (jm_createImage_1__hO l_this l_l_originalImage)
+    return (jm_createImage_1__hO__xImage l_this l_l_originalImage)
     return 0.0
     0.0
 ]
-ImageCopyUtil__m_createImage_1__pO: func [l_this l_p_originalImage /local l_l_originalImage l_l_image] [
+ImageCopyUtil__m_createImage_1__pO__xImage: func [l_this l_p_originalImage /local l_l_originalImage l_l_image] [
     l_l_originalImage: 0.0 l_l_image: 0.0
     l_l_originalImage: l_p_originalImage
     if ((jnot (jm_isFeature_1__hU (ImageCopyUtil__uget_features l_this) (jgetf_POST_IMAGE_LOADING_MODIFICATION (ImageCopyUtil__uget_gameFeatureFactory l_this)))) <> 0.0) [
@@ -119,7 +119,7 @@ ImageCopyUtil__m_createImage_1__pO: func [l_this l_p_originalImage /local l_l_or
         return 0.0
     ]
     either ((jm_isMutable_0 l_l_image) <> 0.0) [
-        (jm_drawImage_4__hOIII (jm_getGraphics_0 l_l_image) l_l_originalImage 0.0 0.0 (ImageCopyUtil__uget_anchor l_this))
+        (jm_drawImage_4__hOIII__xImage_int_int_int (jm_getGraphics_0 l_l_image) l_l_originalImage 0.0 0.0 (ImageCopyUtil__uget_anchor l_this))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -133,7 +133,7 @@ ImageCopyUtil__m_createImage_1__pO: func [l_this l_p_originalImage /local l_l_or
     return 0.0
     0.0
 ]
-ImageCopyUtil__m_createImageScale_3__pODZ: func [l_this l_p_originalImage l_p_canvasScale l_p_resize /local l_l_originalImage l_l_canvasScale l_l_resize l_l_newWidth l_l_newHeight l_l_image l_l_halfWidthDelta l_l_halfHeightDelta l_l_graphics] [
+ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean: func [l_this l_p_originalImage l_p_canvasScale l_p_resize /local l_l_originalImage l_l_canvasScale l_l_resize l_l_newWidth l_l_newHeight l_l_image l_l_halfWidthDelta l_l_halfHeightDelta l_l_graphics] [
     l_l_originalImage: 0.0 l_l_canvasScale: 0.0 l_l_resize: 0.0 l_l_newWidth: 0.0 l_l_newHeight: 0.0 l_l_image: 0.0 l_l_halfWidthDelta: 0.0 l_l_halfHeightDelta: 0.0 l_l_graphics: 0.0
     l_l_originalImage: l_p_originalImage
     l_l_canvasScale: l_p_canvasScale
@@ -178,7 +178,7 @@ ImageCopyUtil__m_createImageScale_3__pODZ: func [l_this l_p_originalImage l_p_ca
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_drawImage_4__hOIII l_l_graphics l_l_originalImage l_l_halfWidthDelta l_l_halfHeightDelta (ImageCopyUtil__uget_anchor l_this))
+        (jm_drawImage_4__hOIII__xImage_int_int_int l_l_graphics l_l_originalImage l_l_halfWidthDelta l_l_halfHeightDelta (ImageCopyUtil__uget_anchor l_this))
         if (not (jexc == 0.0)) [
             return 0.0
         ]

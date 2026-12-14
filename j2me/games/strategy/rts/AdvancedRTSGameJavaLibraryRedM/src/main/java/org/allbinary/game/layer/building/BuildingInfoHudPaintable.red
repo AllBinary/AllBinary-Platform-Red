@@ -142,7 +142,7 @@ BuildingInfoHudPaintable__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-BuildingInfoHudPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_totalLength] [
+BuildingInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_totalLength] [
     l_l_graphics: 0.0 l_l_font: 0.0 l_l_totalLength: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -153,7 +153,7 @@ BuildingInfoHudPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setX_1__hU (BuildingInfoHudPaintable__uget_maxHealthHud l_this) (ji ((BuildingInfoHudPaintable__uget_textX l_this) + (MyFontProcessor__s_defaultStringWidth_2__hOI l_l_font l_l_totalLength))))
+    (jm_setX_1__hU (BuildingInfoHudPaintable__uget_maxHealthHud l_this) (ji ((BuildingInfoHudPaintable__uget_textX l_this) + (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int l_l_font l_l_totalLength))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -164,56 +164,56 @@ BuildingInfoHudPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /
     return 0.0
     0.0
 ]
-BuildingInfoHudPaintable__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+BuildingInfoHudPaintable__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
-    (SelectionHudPaintable__m_setBasicColorP_1__hO l_this l_l_basicColor)
+    (SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor l_this l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hO (BuildingInfoHudPaintable__uget_productivityHud l_this) l_l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor (BuildingInfoHudPaintable__uget_productivityHud l_this) l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hO (BuildingInfoHudPaintable__uget_efficiencyHud l_this) l_l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor (BuildingInfoHudPaintable__uget_efficiencyHud l_this) l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hO (BuildingInfoHudPaintable__uget_healthHud l_this) l_l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor (BuildingInfoHudPaintable__uget_healthHud l_this) l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hO (BuildingInfoHudPaintable__uget_maxHealthHud l_this) l_l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor (BuildingInfoHudPaintable__uget_maxHealthHud l_this) l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BuildingInfoHudPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+BuildingInfoHudPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (SelectionHudPaintable__m_paint_1__hO l_this l_l_graphics)
+    (SelectionHudPaintable__m_paint_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_process_1__hO (BuildingInfoHudPaintable__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (BuildingInfoHudPaintable__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (BuildingInfoHudPaintable__uget_productivityHud l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (BuildingInfoHudPaintable__uget_productivityHud l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (BuildingInfoHudPaintable__uget_efficiencyHud l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (BuildingInfoHudPaintable__uget_efficiencyHud l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (BuildingInfoHudPaintable__uget_healthHud l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (BuildingInfoHudPaintable__uget_healthHud l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (BuildingInfoHudPaintable__uget_maxHealthHud l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (BuildingInfoHudPaintable__uget_maxHealthHud l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -259,14 +259,14 @@ BuildingInfoHudPaintable__m_updateSelectionInfo_0: func [l_this /local l_l_build
     return 0.0
     0.0
 ]
-BuildingInfoHudPaintable__m_setRtsLayer_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer] [
+BuildingInfoHudPaintable__m_setRtsLayer_1__pO__xPathFindingLayerInterface: func [l_this l_p_rtsLayer /local l_l_rtsLayer] [
     l_l_rtsLayer: 0.0
     l_l_rtsLayer: l_p_rtsLayer
     (BuildingInfoHudPaintable__uset_rtsLayer l_this l_l_rtsLayer)
     return 0.0
     0.0
 ]
-; jclass BuildingNumberHud extends SelectionHudPaintable
+; jclass BuildingNumberHud extends NumberStringHud
 ; jfield BuildingNumberHud baseTextX baseY row prefixLength positionBeforeMeasurement
 ; jouter BuildingNumberHud BuildingInfoHudPaintable
 BuildingNumberHud__sinit: 0.0
@@ -275,7 +275,7 @@ BuildingNumberHud__clinit: func [] [
         return 0.0
     ]
     BuildingNumberHud__sinit: 1.0
-    (SelectionHudPaintable__clinit)
+    (NumberStringHud__clinit)
     return 0.0
     0.0
 ]
@@ -283,7 +283,7 @@ BuildingNumberHud__initFields: func [l_this] [
     return 0.0
     0.0
 ]
-BuildingInfoHudPaintable__init_9: func [l_this l_p_label l_p_maximum l_p_basicHudFactory l_p_basicColor l_p_baseTextX l_p_baseY l_p_row l_p_prefixLength l_p_positionBeforeMeasurement /local l_l_label l_l_maximum l_l_basicHudFactory l_l_basicColor l_l_baseTextX l_l_baseY l_l_row l_l_prefixLength l_l_positionBeforeMeasurement] [
+BuildingNumberHud__init_9: func [l_this l_p_label l_p_maximum l_p_basicHudFactory l_p_basicColor l_p_baseTextX l_p_baseY l_p_row l_p_prefixLength l_p_positionBeforeMeasurement /local l_l_label l_l_maximum l_l_basicHudFactory l_l_basicColor l_l_baseTextX l_l_baseY l_l_row l_l_prefixLength l_l_positionBeforeMeasurement] [
     l_l_label: 0.0 l_l_maximum: 0.0 l_l_basicHudFactory: 0.0 l_l_basicColor: 0.0 l_l_baseTextX: 0.0 l_l_baseY: 0.0 l_l_row: 0.0 l_l_prefixLength: 0.0 l_l_positionBeforeMeasurement: 0.0
     l_l_label: l_p_label
     l_l_maximum: l_p_maximum
@@ -294,35 +294,35 @@ BuildingInfoHudPaintable__init_9: func [l_this l_p_label l_p_maximum l_p_basicHu
     l_l_row: l_p_row
     l_l_prefixLength: l_p_prefixLength
     l_l_positionBeforeMeasurement: l_p_positionBeforeMeasurement
-    (SelectionHudPaintable__init_6 l_this l_l_label l_l_maximum (jgetf_ABSOLUTE l_l_basicHudFactory) (jgetf_HORIZONTAL l_l_basicHudFactory) 0.0 l_l_basicColor)
+    (NumberStringHud__init_6 l_this l_l_label l_l_maximum (jgetf_ABSOLUTE l_l_basicHudFactory) (jgetf_HORIZONTAL l_l_basicHudFactory) 0.0 l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BuildingInfoHudPaintable__initFields l_this)
-    (BuildingInfoHudPaintable__uset_baseTextX l_this l_l_baseTextX)
-    (BuildingInfoHudPaintable__uset_baseY l_this l_l_baseY)
-    (BuildingInfoHudPaintable__uset_row l_this l_l_row)
-    (BuildingInfoHudPaintable__uset_prefixLength l_this l_l_prefixLength)
-    (BuildingInfoHudPaintable__uset_positionBeforeMeasurement l_this l_l_positionBeforeMeasurement)
+    (BuildingNumberHud__initFields l_this)
+    (BuildingNumberHud__uset_baseTextX l_this l_l_baseTextX)
+    (BuildingNumberHud__uset_baseY l_this l_l_baseY)
+    (BuildingNumberHud__uset_row l_this l_l_row)
+    (BuildingNumberHud__uset_prefixLength l_this l_l_prefixLength)
+    (BuildingNumberHud__uset_positionBeforeMeasurement l_this l_l_positionBeforeMeasurement)
     return 0.0
     0.0
 ]
-BuildingInfoHudPaintable__new_9: func [l_p_label l_p_maximum l_p_basicHudFactory l_p_basicColor l_p_baseTextX l_p_baseY l_p_row l_p_prefixLength l_p_positionBeforeMeasurement /local l_this] [
+BuildingNumberHud__new_9: func [l_p_label l_p_maximum l_p_basicHudFactory l_p_basicColor l_p_baseTextX l_p_baseY l_p_row l_p_prefixLength l_p_positionBeforeMeasurement /local l_this] [
     l_this: 0.0
-    (BuildingInfoHudPaintable__clinit)
-    l_this: (jnew jcid_BuildingInfoHudPaintable jsize_BuildingInfoHudPaintable)
-    (BuildingInfoHudPaintable__init_9 l_this l_p_label l_p_maximum l_p_basicHudFactory l_p_basicColor l_p_baseTextX l_p_baseY l_p_row l_p_prefixLength l_p_positionBeforeMeasurement)
+    (BuildingNumberHud__clinit)
+    l_this: (jnew jcid_BuildingNumberHud jsize_BuildingNumberHud)
+    (BuildingNumberHud__init_9 l_this l_p_label l_p_maximum l_p_basicHudFactory l_p_basicColor l_p_baseTextX l_p_baseY l_p_row l_p_prefixLength l_p_positionBeforeMeasurement)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return l_this
     0.0
 ]
-BuildingInfoHudPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+BuildingNumberHud__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
-    if ((jnot (BuildingInfoHudPaintable__uget_positionBeforeMeasurement l_this)) <> 0.0) [
-        (SelectionHudPaintable__m_updateMeasurement_1__hO l_this l_l_graphics)
+    if ((jnot (BuildingNumberHud__uget_positionBeforeMeasurement l_this)) <> 0.0) [
+        (NumberStringHud__m_updateMeasurement_1__hO__xGraphics l_this l_l_graphics)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -331,16 +331,16 @@ BuildingInfoHudPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BuildingInfoHudPaintable__uset_updateMaxWidth l_this (ji ((BuildingInfoHudPaintable__uget_baseTextX l_this) + (ji (jr_imul (BuildingInfoHudPaintable__uget_prefixLength l_this) (jm_getHeight_0 l_l_font))))))
+    (BuildingNumberHud__uset_updateMaxWidth l_this (ji ((BuildingNumberHud__uget_baseTextX l_this) + (ji (jr_imul (BuildingNumberHud__uget_prefixLength l_this) (jm_getHeight_0 l_l_font))))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BuildingInfoHudPaintable__uset_updateMaxHeight l_this (ji ((BuildingInfoHudPaintable__uget_baseY l_this) + (ji (jr_imul (BuildingInfoHudPaintable__uget_row l_this) (jm_getHeight_0 l_l_font))))))
+    (BuildingNumberHud__uset_updateMaxHeight l_this (ji ((BuildingNumberHud__uget_baseY l_this) + (ji (jr_imul (BuildingNumberHud__uget_row l_this) (jm_getHeight_0 l_l_font))))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((BuildingInfoHudPaintable__uget_positionBeforeMeasurement l_this) <> 0.0) [
-        (SelectionHudPaintable__m_updateMeasurement_1__hO l_this l_l_graphics)
+    if ((BuildingNumberHud__uget_positionBeforeMeasurement l_this) <> 0.0) [
+        (NumberStringHud__m_updateMeasurement_1__hO__xGraphics l_this l_l_graphics)
         if (not (jexc == 0.0)) [
             return 0.0
         ]

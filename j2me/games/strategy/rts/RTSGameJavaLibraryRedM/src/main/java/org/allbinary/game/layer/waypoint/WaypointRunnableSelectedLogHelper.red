@@ -76,7 +76,7 @@ WaypointRunnableSelectedLogHelper__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-WaypointRunnableSelectedLogHelper__m_start_1__pO: func [l_this l_p_pathFindingLayerInterface /local l_l_pathFindingLayerInterface] [
+WaypointRunnableSelectedLogHelper__m_start_1__pO__xPathFindingLayerInterface: func [l_this l_p_pathFindingLayerInterface /local l_l_pathFindingLayerInterface] [
     l_l_pathFindingLayerInterface: 0.0
     l_l_pathFindingLayerInterface: l_p_pathFindingLayerInterface
     (jm_putF_3__hSOS (WaypointRunnableSelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_pathFindingLayerInterface)) (jgetf_START_RUNNABLE (WaypointRunnableSelectedLogHelper__uget_commonStrings l_this)))) l_this (jgetf_RUN (WaypointRunnableSelectedLogHelper__uget_commonStrings l_this)))
@@ -86,7 +86,7 @@ WaypointRunnableSelectedLogHelper__m_start_1__pO: func [l_this l_p_pathFindingLa
     return 0.0
     0.0
 ]
-WaypointRunnableSelectedLogHelper__m_end_1__pO: func [l_this l_p_pathFindingLayerInterface /local l_l_pathFindingLayerInterface] [
+WaypointRunnableSelectedLogHelper__m_end_1__pO__xPathFindingLayerInterface: func [l_this l_p_pathFindingLayerInterface /local l_l_pathFindingLayerInterface] [
     l_l_pathFindingLayerInterface: 0.0
     l_l_pathFindingLayerInterface: l_p_pathFindingLayerInterface
     (jm_putF_3__hSOS (WaypointRunnableSelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_pathFindingLayerInterface)) (jgetf_END_RUNNABLE (WaypointRunnableSelectedLogHelper__uget_commonStrings l_this)))) l_this (jgetf_RUN (WaypointRunnableSelectedLogHelper__uget_commonStrings l_this)))

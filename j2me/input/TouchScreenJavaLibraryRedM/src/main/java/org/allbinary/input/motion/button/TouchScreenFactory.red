@@ -140,7 +140,7 @@ TouchScreenFactory__m_isMultiTouchDistinct_0: func [l_this] [
     return 0.0
     0.0
 ]
-TouchScreenFactory__m_setTouchScreenType_1__pO: func [l_this l_p_touchScreenType /local l_l_touchScreenType] [
+TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType: func [l_this l_p_touchScreenType /local l_l_touchScreenType] [
     l_l_touchScreenType: 0.0
     l_l_touchScreenType: l_p_touchScreenType
     (TouchScreenFactory__uset_touchScreenType l_this l_l_touchScreenType)

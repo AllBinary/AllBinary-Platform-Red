@@ -67,7 +67,7 @@ ImageModifierUtil__s_getInstanceOrCreate_0: func [] [
     return 0.0
     0.0
 ]
-ImageModifierUtil__m_setColor_4__pOOIO: func [l_this l_p_unusedOriginalImage l_p_image l_p_imageIndex l_p_basicColor /local l_l_unusedOriginalImage l_l_image l_l_imageIndex l_l_basicColor] [
+ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor: func [l_this l_p_unusedOriginalImage l_p_image l_p_imageIndex l_p_basicColor /local l_l_unusedOriginalImage l_l_image l_l_imageIndex l_l_basicColor] [
     l_l_unusedOriginalImage: 0.0 l_l_image: 0.0 l_l_imageIndex: 0.0 l_l_basicColor: 0.0
     l_l_unusedOriginalImage: l_p_unusedOriginalImage
     l_l_image: l_p_image
@@ -76,7 +76,7 @@ ImageModifierUtil__m_setColor_4__pOOIO: func [l_this l_p_unusedOriginalImage l_p
     return 0.0
     0.0
 ]
-ImageModifierUtil__m_changeColor_4__pOOIO: func [l_this l_p_unusedOriginalImage l_p_image l_p_imageIndex l_p_basicColor /local l_l_unusedOriginalImage l_l_image l_l_imageIndex l_l_basicColor] [
+ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor: func [l_this l_p_unusedOriginalImage l_p_image l_p_imageIndex l_p_basicColor /local l_l_unusedOriginalImage l_l_image l_l_imageIndex l_l_basicColor] [
     l_l_unusedOriginalImage: 0.0 l_l_image: 0.0 l_l_imageIndex: 0.0 l_l_basicColor: 0.0
     l_l_unusedOriginalImage: l_p_unusedOriginalImage
     l_l_image: l_p_image
@@ -85,7 +85,7 @@ ImageModifierUtil__m_changeColor_4__pOOIO: func [l_this l_p_unusedOriginalImage 
     return 0.0
     0.0
 ]
-ImageModifierUtil__m_setAlpha_4__pOOII: func [l_this l_p_originalImage l_p_image l_p_imageIndex l_p_alphaInt /local l_l_originalImage l_l_image l_l_imageIndex l_l_alphaInt] [
+ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int: func [l_this l_p_originalImage l_p_image l_p_imageIndex l_p_alphaInt /local l_l_originalImage l_l_image l_l_imageIndex l_l_alphaInt] [
     l_l_originalImage: 0.0 l_l_image: 0.0 l_l_imageIndex: 0.0 l_l_alphaInt: 0.0
     l_l_originalImage: l_p_originalImage
     l_l_image: l_p_image
@@ -94,14 +94,14 @@ ImageModifierUtil__m_setAlpha_4__pOOII: func [l_this l_p_originalImage l_p_image
     return 0.0
     0.0
 ]
-ImageModifierUtil__m_getImageArray_1__pA: func [l_this l_p_originalImageArray /local l_l_originalImageArray] [
+ImageModifierUtil__m_getImageArray_1__pA__xImageA: func [l_this l_p_originalImageArray /local l_l_originalImageArray] [
     l_l_originalImageArray: 0.0
     l_l_originalImageArray: l_p_originalImageArray
     return l_l_originalImageArray
     return 0.0
     0.0
 ]
-ImageModifierUtil__m_handleImage_3__pAIO: func [l_this l_p_imageArray l_p_index l_p_image /local l_l_imageArray l_l_index l_l_image] [
+ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image: func [l_this l_p_imageArray l_p_index l_p_image /local l_l_imageArray l_l_index l_l_image] [
     l_l_imageArray: 0.0 l_l_index: 0.0 l_l_image: 0.0
     l_l_imageArray: l_p_imageArray
     l_l_index: l_p_index

@@ -81,7 +81,7 @@ KeySpecFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-KeySpecFactory__m_getInstance_2__pSA: func [l_this l_p_algorithm l_p_keyData /local l_l_algorithm l_l_keyData l_l_tsUtil l_l_e l_l_commonStrings] [
+KeySpecFactory__m_getInstance_2__pSA__xString_byteA: func [l_this l_p_algorithm l_p_keyData /local l_l_algorithm l_l_keyData l_l_tsUtil l_l_e l_l_commonStrings] [
     l_l_algorithm: 0.0 l_l_keyData: 0.0 l_l_tsUtil: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_algorithm: l_p_algorithm
     l_l_keyData: l_p_keyData

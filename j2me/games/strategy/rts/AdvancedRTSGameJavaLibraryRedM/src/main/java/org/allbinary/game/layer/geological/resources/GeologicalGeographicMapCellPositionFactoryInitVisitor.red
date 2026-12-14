@@ -48,7 +48,7 @@ GeologicalGeographicMapCellPositionFactoryInitVisitor__new_0: func [/local l_thi
     return l_this
     0.0
 ]
-GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO: func [l_this l_p_tiledLayer l_p_cellPosition /local l_l_tiledLayer l_l_cellPosition l_l_geologicalGeographicMapCellPosition] [
+GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition: func [l_this l_p_tiledLayer l_p_cellPosition /local l_l_tiledLayer l_l_cellPosition l_l_geologicalGeographicMapCellPosition] [
     l_l_tiledLayer: 0.0 l_l_cellPosition: 0.0 l_l_geologicalGeographicMapCellPosition: 0.0
     l_l_tiledLayer: l_p_tiledLayer
     l_l_cellPosition: l_p_cellPosition

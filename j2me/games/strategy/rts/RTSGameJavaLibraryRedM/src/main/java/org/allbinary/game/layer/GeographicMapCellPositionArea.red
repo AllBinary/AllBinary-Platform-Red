@@ -85,7 +85,7 @@ GeographicMapCellPositionArea__new_1: func [l_p_layerInterface /local l_this] [
     return l_this
     0.0
 ]
-GeographicMapCellPositionArea__m_update_1__pO: func [l_this l_p_geographicMapInterface /local l_l_geographicMapInterface] [
+GeographicMapCellPositionArea__m_update_1__pO__xBasicGeographicMap: func [l_this l_p_geographicMapInterface /local l_l_geographicMapInterface] [
     l_l_geographicMapInterface: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
     (GeographicMapCellPositionArea__uset_occupyingGeographicMapCellPositionList l_this (jm_getAllXY_5__hOOIIO (GeographicMapCellPositionArea__uget_layerCoveringCellPositionsUtil l_this) l_l_geographicMapInterface (GeographicMapCellPositionArea__uget_layerInterface l_this) (jm_getXP_0 (GeographicMapCellPositionArea__uget_layerInterface l_this)) (jm_getYP_0 (GeographicMapCellPositionArea__uget_layerInterface l_this)) (GeographicMapCellPositionArea__uget_reusableOccupyingGeographicMapCellPositionList l_this)))

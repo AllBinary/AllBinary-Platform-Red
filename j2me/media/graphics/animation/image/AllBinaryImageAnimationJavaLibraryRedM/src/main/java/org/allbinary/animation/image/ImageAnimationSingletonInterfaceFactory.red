@@ -34,7 +34,7 @@ ImageAnimationSingletonInterfaceFactory__init_3: func [l_this l_p_animationInter
     l_l_animationInterface: l_p_animationInterface
     l_l_width: l_p_width
     l_l_height: l_p_height
-    (SingletonAnimationInterfaceFactory__init_1 l_this (ImageAnimation__new_2 (jm_getInstanceWH_3__hIIO (AnimationFrameToImageUtil__s_getInstance_0) l_l_width l_l_height l_l_animationInterface) (AnimationBehavior__s_getInstance_0)))
+    (SingletonAnimationInterfaceFactory__init_1 l_this (ImageAnimation__new_2 (jm_getInstanceWH_3__hIIO__xint_int_Animation (AnimationFrameToImageUtil__s_getInstance_0) l_l_width l_l_height l_l_animationInterface) (AnimationBehavior__s_getInstance_0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

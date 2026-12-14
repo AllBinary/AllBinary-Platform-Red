@@ -169,7 +169,7 @@ UnitLayer__init_25: func [l_this l_p_remoteInfo l_p_parentLayer l_p_advancedRTSP
         return 0.0
     ]
     (UnitLayer__initFields l_this)
-    (jm_setCollidableInferface_1__hO l_this (CollidableUnitBehavior__new_1 1.0))
+    (jm_setCollidableInferface_1__hO__xCollidableUnitBehavior l_this (CollidableUnitBehavior__new_1 1.0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -214,16 +214,16 @@ UnitLayer__init_25: func [l_this l_p_remoteInfo l_p_parentLayer l_p_advancedRTSP
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setFrameByDirection_1__hO (UnitLayer__uget_initResourceAnimation l_this) l_l_direction)
+    (jm_setFrameByDirection_1__hO__xDirection (UnitLayer__uget_initResourceAnimation l_this) l_l_direction)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setFrameByDirection_1__hO (UnitLayer__uget_decalAnimation l_this) l_l_direction)
+    (jm_setFrameByDirection_1__hO__xDirection (UnitLayer__uget_decalAnimation l_this) l_l_direction)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     (UnitLayer__uset_rotationAnimationInterfaceP l_this (UnitLayer__uget_indexedButShouldBeRotationAnimationInterface l_this))
-    (jm_setFrameByDirection_1__hO (UnitLayer__uget_rotationAnimationInterfaceP l_this) l_l_direction)
+    (jm_setFrameByDirection_1__hO__xDirection (UnitLayer__uget_rotationAnimationInterfaceP l_this) l_l_direction)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -254,21 +254,21 @@ UnitLayer__new_25: func [l_p_remoteInfo l_p_parentLayer l_p_advancedRTSPropertie
     return l_this
     0.0
 ]
-UnitLayer__m_setAllBinaryGameLayerManager_1__pO: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager] [
+UnitLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager] [
     l_l_allBinaryGameLayerManager: 0.0
     l_l_allBinaryGameLayerManager: l_p_allBinaryGameLayerManager
-    (AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO l_this l_l_allBinaryGameLayerManager)
+    (AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager l_this l_l_allBinaryGameLayerManager)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setAllBinaryGameLayerManager_1__hO (UnitLayer__uget_initPathAnimation l_this) l_l_allBinaryGameLayerManager)
+    (jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (UnitLayer__uget_initPathAnimation l_this) l_l_allBinaryGameLayerManager)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-UnitLayer__m_updateWaypointBehavior_1__pO: func [l_this l_p_geographicMapInterface /local l_l_geographicMapInterface l_l_hashtable l_l_features l_l_waypoint] [
+UnitLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap: func [l_this l_p_geographicMapInterface /local l_l_geographicMapInterface l_l_hashtable l_l_features l_l_waypoint] [
     l_l_geographicMapInterface: 0.0 l_l_hashtable: 0.0 l_l_features: 0.0 l_l_waypoint: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
     l_l_hashtable: (jm_createHashtable_0 (StdUtil__s_getInstance_0))
@@ -287,7 +287,7 @@ UnitLayer__m_updateWaypointBehavior_1__pO: func [l_this l_p_geographicMapInterfa
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setWaypointBehavior_1__hO l_this (UnitWaypointBehavior2__new_2 l_this (jm_getNextInstance_4__hOUUU (UnitLayer__uget_waypointLayerInterfaceFactoryInterface l_this) l_l_hashtable (UnitLayer__uget_x l_this) (UnitLayer__uget_y l_this) (UnitLayer__uget_z l_this))))
+    (jm_setWaypointBehavior_1__hO__xUnitWaypointBehavior2 l_this (UnitWaypointBehavior2__new_2 l_this (jm_getNextInstance_4__hOUUU (UnitLayer__uget_waypointLayerInterfaceFactoryInterface l_this) l_l_hashtable (UnitLayer__uget_x l_this) (UnitLayer__uget_y l_this) (UnitLayer__uget_z l_this))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -299,11 +299,11 @@ UnitLayer__m_updateWaypointBehavior_1__pO: func [l_this l_p_geographicMapInterfa
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setWaypoint_1__hO (jm_getWaypointBehavior_0 l_this) l_l_waypoint)
+    (jm_setWaypoint_1__hO__xWaypointBase (jm_getWaypointBehavior_0 l_this) l_l_waypoint)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO l_this l_l_geographicMapInterface)
+    (AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap l_this l_l_geographicMapInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -314,10 +314,10 @@ UnitLayer__m_updateWaypointBehavior_1__pO: func [l_this l_p_geographicMapInterfa
     return 0.0
     0.0
 ]
-UnitLayer__m_construct_1__pO: func [l_this l_p_rtsPlayerLayerInterface /local l_l_rtsPlayerLayerInterface] [
+UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface: func [l_this l_p_rtsPlayerLayerInterface /local l_l_rtsPlayerLayerInterface] [
     l_l_rtsPlayerLayerInterface: 0.0
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
-    (AdvancedRTSGameLayer__m_construct_1__hO l_this l_l_rtsPlayerLayerInterface)
+    (AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface l_this l_l_rtsPlayerLayerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -341,15 +341,15 @@ UnitLayer__m_construct_1__pO: func [l_this l_p_rtsPlayerLayerInterface /local l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setLastPathGeographicMapCellPosition_1__hU (jm_getUnitWaypointBehavior_0 l_this) (jm_getCurrentPathGeographicMapCellPosition_0 (jm_getUnitWaypointBehavior_0 l_this)))
+    (jm_setLastPathGeographicMapCellPosition_1__hU__xGeographicMapCellPosition (jm_getUnitWaypointBehavior_0 l_this) (jm_getCurrentPathGeographicMapCellPosition_0 (jm_getUnitWaypointBehavior_0 l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-UnitLayer__m_updateSensorGeographicMapCellPositionList_0: func [l_this /local l_l_currentGeographicMapCellPosition l_l_sensorRange l_l_geographicMapCompositeInterface l_l_geographicMapInterface l_l_tiledLayer l_l_totalCells l_l_geographicMapCellPositionFactory l_l_column l_l_row l_l_lastColumn l_l_lastRow l_l_firstColumn l_l_firstRow l_l_index l_jfirst_N105285 l_l_index2 l_jfirst_N105293 l_l_geographicMapCellPosition] [
-    l_l_currentGeographicMapCellPosition: 0.0 l_l_sensorRange: 0.0 l_l_geographicMapCompositeInterface: 0.0 l_l_geographicMapInterface: 0.0 l_l_tiledLayer: 0.0 l_l_totalCells: 0.0 l_l_geographicMapCellPositionFactory: 0.0 l_l_column: 0.0 l_l_row: 0.0 l_l_lastColumn: 0.0 l_l_lastRow: 0.0 l_l_firstColumn: 0.0 l_l_firstRow: 0.0 l_l_index: 0.0 l_jfirst_N105285: 0.0 l_l_index2: 0.0 l_jfirst_N105293: 0.0 l_l_geographicMapCellPosition: 0.0
+UnitLayer__m_updateSensorGeographicMapCellPositionList_0: func [l_this /local l_l_currentGeographicMapCellPosition l_l_sensorRange l_l_geographicMapCompositeInterface l_l_geographicMapInterface l_l_tiledLayer l_l_totalCells l_l_geographicMapCellPositionFactory l_l_column l_l_row l_l_lastColumn l_l_lastRow l_l_firstColumn l_l_firstRow l_l_index l_jfirst_N106235 l_l_index2 l_jfirst_N106243 l_l_geographicMapCellPosition] [
+    l_l_currentGeographicMapCellPosition: 0.0 l_l_sensorRange: 0.0 l_l_geographicMapCompositeInterface: 0.0 l_l_geographicMapInterface: 0.0 l_l_tiledLayer: 0.0 l_l_totalCells: 0.0 l_l_geographicMapCellPositionFactory: 0.0 l_l_column: 0.0 l_l_row: 0.0 l_l_lastColumn: 0.0 l_l_lastRow: 0.0 l_l_firstColumn: 0.0 l_l_firstRow: 0.0 l_l_index: 0.0 l_jfirst_N106235: 0.0 l_l_index2: 0.0 l_jfirst_N106243: 0.0 l_l_geographicMapCellPosition: 0.0
     if ((jm_shouldProcess_0 (VisibleCellPositionsSingleton__s_getInstance_0)) <> 0.0) [
         l_l_currentGeographicMapCellPosition: (jm_getCurrentGeographicMapCellPosition_0 l_this)
         if (not (jexc == 0.0)) [
@@ -359,7 +359,7 @@ UnitLayer__m_updateSensorGeographicMapCellPositionList_0: func [l_this /local l_
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_add_1__hO (UnitLayer__uget_sensorGeographicMapCellPositionList l_this) l_l_currentGeographicMapCellPosition)
+        (jm_add_1__hO__xGeographicMapCellPosition (UnitLayer__uget_sensorGeographicMapCellPositionList l_this) l_l_currentGeographicMapCellPosition)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -412,22 +412,22 @@ UnitLayer__m_updateSensorGeographicMapCellPositionList_0: func [l_this /local l_
             l_l_firstRow: 0.0
         ]
         l_l_index: (ji (l_l_lastColumn - 1.0))
-        l_jfirst_N105285: 1.0
+        l_jfirst_N106235: 1.0
         forever [
-            if (not (l_jfirst_N105285 <> 0.0)) [
+            if (not (l_jfirst_N106235 <> 0.0)) [
                 l_l_index: (ji (l_l_index - 1.0))
             ]
-            l_jfirst_N105285: 0.0
+            l_jfirst_N106235: 0.0
             if (not ((either (l_l_index >= l_l_firstColumn) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_index2: (ji (l_l_lastRow - 1.0))
-            l_jfirst_N105293: 1.0
+            l_jfirst_N106243: 1.0
             forever [
-                if (not (l_jfirst_N105293 <> 0.0)) [
+                if (not (l_jfirst_N106243 <> 0.0)) [
                     l_l_index2: (ji (l_l_index2 - 1.0))
                 ]
-                l_jfirst_N105293: 0.0
+                l_jfirst_N106243: 0.0
                 if (not ((either (l_l_index2 >= l_l_firstRow) [1.0] [0.0]) <> 0.0)) [
                     break
                 ]
@@ -435,8 +435,8 @@ UnitLayer__m_updateSensorGeographicMapCellPositionList_0: func [l_this /local l_
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                if ((jnot (jm_contains_1__hO (UnitLayer__uget_sensorGeographicMapCellPositionList l_this) l_l_geographicMapCellPosition)) <> 0.0) [
-                    (jm_add_1__hO (UnitLayer__uget_sensorGeographicMapCellPositionList l_this) l_l_geographicMapCellPosition)
+                if ((jnot (jm_contains_1__hO__xGeographicMapCellPosition (UnitLayer__uget_sensorGeographicMapCellPositionList l_this) l_l_geographicMapCellPosition)) <> 0.0) [
+                    (jm_add_1__hO__xGeographicMapCellPosition (UnitLayer__uget_sensorGeographicMapCellPositionList l_this) l_l_geographicMapCellPosition)
                     if (not (jexc == 0.0)) [
                         break
                     ]
@@ -512,8 +512,8 @@ UnitLayer__m_setSelected_1__pZ: func [l_this l_p_selected /local l_l_selected] [
     return 0.0
     0.0
 ]
-UnitLayer__m_setClosestGeographicMapCellHistory_1__pO: func [l_this l_p_pathsList /local l_l_pathsList l_l_closestIndex l_l_shortestDistance l_l_currentDistance l_l_index l_jfirst_N106319 l_l_geographicMapCellPositionBasicArrayList l_l_geographicMapCellPosition] [
-    l_l_pathsList: 0.0 l_l_closestIndex: 0.0 l_l_shortestDistance: 0.0 l_l_currentDistance: 0.0 l_l_index: 0.0 l_jfirst_N106319: 0.0 l_l_geographicMapCellPositionBasicArrayList: 0.0 l_l_geographicMapCellPosition: 0.0
+UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList: func [l_this l_p_pathsList /local l_l_pathsList l_l_closestIndex l_l_shortestDistance l_l_currentDistance l_l_index l_jfirst_N107269 l_l_geographicMapCellPositionBasicArrayList l_l_geographicMapCellPosition] [
+    l_l_pathsList: 0.0 l_l_closestIndex: 0.0 l_l_shortestDistance: 0.0 l_l_currentDistance: 0.0 l_l_index: 0.0 l_jfirst_N107269: 0.0 l_l_geographicMapCellPositionBasicArrayList: 0.0 l_l_geographicMapCellPosition: 0.0
     l_l_pathsList: l_p_pathsList
     (jm_setClosestGeographicMapCellHistory_2__hOO (UnitLayer__uget_rtsLogHelper l_this) l_this l_l_pathsList)
     if (not (jexc == 0.0)) [
@@ -523,12 +523,12 @@ UnitLayer__m_setClosestGeographicMapCellHistory_1__pO: func [l_this l_p_pathsLis
     l_l_shortestDistance: (Integer__sget_MAX_VALUE)
     l_l_currentDistance: (Integer__sget_MAX_VALUE)
     l_l_index: (ji ((jm_size_0 l_l_pathsList) - 1.0))
-    l_jfirst_N106319: 1.0
+    l_jfirst_N107269: 1.0
     forever [
-        if (not (l_jfirst_N106319 <> 0.0)) [
+        if (not (l_jfirst_N107269 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N106319: 0.0
+        l_jfirst_N107269: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -561,7 +561,7 @@ UnitLayer__m_setClosestGeographicMapCellHistory_1__pO: func [l_this l_p_pathsLis
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_teleportTo_1__hO l_this l_l_geographicMapCellPosition)
+        (jm_teleportTo_1__hO__xGeographicMapCellPosition l_this l_l_geographicMapCellPosition)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -569,18 +569,18 @@ UnitLayer__m_setClosestGeographicMapCellHistory_1__pO: func [l_this l_p_pathsLis
     return 0.0
     0.0
 ]
-UnitLayer__m_init_2__pOO: func [l_this l_p_geographicMapCellHistory l_p_geographicMapCellPositionBasicArrayList /local l_l_geographicMapCellHistory l_l_geographicMapCellPositionBasicArrayList] [
+UnitLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList: func [l_this l_p_geographicMapCellHistory l_p_geographicMapCellPositionBasicArrayList /local l_l_geographicMapCellHistory l_l_geographicMapCellPositionBasicArrayList] [
     l_l_geographicMapCellHistory: 0.0 l_l_geographicMapCellPositionBasicArrayList: 0.0
     l_l_geographicMapCellHistory: l_p_geographicMapCellHistory
     l_l_geographicMapCellPositionBasicArrayList: l_p_geographicMapCellPositionBasicArrayList
-    (jm_trackAll_1__hO l_l_geographicMapCellHistory l_l_geographicMapCellPositionBasicArrayList)
+    (jm_trackAll_1__hO__xBasicArrayList l_l_geographicMapCellHistory l_l_geographicMapCellPositionBasicArrayList)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-UnitLayer__m_onMovement_1__pO: func [l_this l_p_trackingEvent /local l_l_trackingEvent l_l_layerInterface l_l_e] [
+UnitLayer__m_onMovement_1__pO__xTrackingEvent: func [l_this l_p_trackingEvent /local l_l_trackingEvent l_l_layerInterface l_l_e] [
     l_l_trackingEvent: 0.0 l_l_layerInterface: 0.0 l_l_e: 0.0
     l_l_trackingEvent: l_p_trackingEvent
     forever [
@@ -589,7 +589,7 @@ UnitLayer__m_onMovement_1__pO: func [l_this l_p_trackingEvent /local l_l_trackin
             break
         ]
         if ((either (not ((jr_aget (jm_getGroupInterface_0 l_l_layerInterface) 0.0) == (jr_aget (jm_getGroupInterface_0 l_this) 0.0))) [1.0] [0.0]) <> 0.0) [
-            (jm_add_1__hO (jm_getPossibleTargetList_0 (jm_getUnitWaypointBehavior_0 l_this)) l_l_layerInterface)
+            (jm_add_1__hO__xAdvancedRTSGameLayer (jm_getPossibleTargetList_0 (jm_getUnitWaypointBehavior_0 l_this)) l_l_layerInterface)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -614,7 +614,7 @@ UnitLayer__m_onMovement_1__pO: func [l_this l_p_trackingEvent /local l_l_trackin
     return 0.0
     0.0
 ]
-UnitLayer__m_onMovementFound_1__pO: func [l_this l_p_trackingEvent /local l_l_trackingEvent l_l_layerInterface] [
+UnitLayer__m_onMovementFound_1__pO__xTrackingEvent: func [l_this l_p_trackingEvent /local l_l_trackingEvent l_l_layerInterface] [
     l_l_trackingEvent: 0.0 l_l_layerInterface: 0.0
     l_l_trackingEvent: l_p_trackingEvent
     l_l_layerInterface: (jm_getLayerInterface_0 l_l_trackingEvent)
@@ -622,7 +622,7 @@ UnitLayer__m_onMovementFound_1__pO: func [l_this l_p_trackingEvent /local l_l_tr
         return 0.0
     ]
     if ((either (not ((jr_aget (jm_getGroupInterface_0 l_l_layerInterface) 0.0) == (jr_aget (jm_getGroupInterface_0 l_this) 0.0))) [1.0] [0.0]) <> 0.0) [
-        (jm_add_1__hO (jm_getPossibleTargetList_0 (jm_getUnitWaypointBehavior_0 l_this)) l_l_layerInterface)
+        (jm_add_1__hO__xAdvancedRTSGameLayer (jm_getPossibleTargetList_0 (jm_getUnitWaypointBehavior_0 l_this)) l_l_layerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -664,7 +664,7 @@ UnitLayer__m_initRangeHack_0: func [l_this /local l_l_basicWeaponPart l_l_weapon
     return 0.0
     0.0
 ]
-UnitLayer__m_processBuiltTick_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_currentFrame l_l_size] [
+UnitLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_currentFrame l_l_size] [
     l_l_allBinaryLayerManager: 0.0 l_l_currentFrame: 0.0 l_l_size: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     either ((jnot (jm_isAlive_0 (jm_getHealthInterface_0 l_this))) <> 0.0) [
@@ -695,7 +695,7 @@ UnitLayer__m_processBuiltTick_1__pO: func [l_this l_p_allBinaryLayerManager /loc
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            (jm_add_1__hU (SecondaryPlayerQueueFactory__s_getInstance_0) (ExplosionBasicSound__s_getInstance_0))
+            (jm_add_1__hU__xSound (SecondaryPlayerQueueFactory__s_getInstance_0) (ExplosionBasicSound__s_getInstance_0))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -713,7 +713,7 @@ UnitLayer__m_processBuiltTick_1__pO: func [l_this l_p_allBinaryLayerManager /loc
             ]
         ]
     ] [
-        (AdvancedRTSGameLayer__m_processBuiltTick_1__hO l_this l_l_allBinaryLayerManager)
+        (AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager l_this l_l_allBinaryLayerManager)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -722,14 +722,14 @@ UnitLayer__m_processBuiltTick_1__pO: func [l_this l_p_allBinaryLayerManager /loc
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_processTick_1__hO (jm_getUnitWaypointBehavior_0 l_this) l_l_allBinaryLayerManager)
+    (jm_processTick_1__hO__xAllBinaryLayerManager (jm_getUnitWaypointBehavior_0 l_this) l_l_allBinaryLayerManager)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-UnitLayer__m_teleportTo_1__pO: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition l_l_point] [
+UnitLayer__m_teleportTo_1__pO__xGeographicMapCellPosition: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition l_l_point] [
     l_l_geographicMapCellPosition: 0.0 l_l_point: 0.0
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
     l_l_point: (jm_getMidPoint_0 l_l_geographicMapCellPosition)
@@ -755,7 +755,7 @@ UnitLayer__m_getCurrentGeographicMapCellPosition_0: func [l_this /local l_l_geog
         return 0.0
     ]
     l_l_raceTrackGeographicMap: l_l_geographicMapInterface
-    if ((jnot (jm_isValid_1__hO l_l_raceTrackGeographicMap l_l_geographicMapCellPosition)) <> 0.0) [
+    if ((jnot (jm_isValid_1__hO__xGeographicMapCellPosition l_l_raceTrackGeographicMap l_l_geographicMapCellPosition)) <> 0.0) [
         (jthrow (Exception__new_1 (jr_concat (jr_str (jr_lit "jls_56019387bdde6d57")) (jr_strOf l_l_geographicMapCellPosition))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -765,12 +765,12 @@ UnitLayer__m_getCurrentGeographicMapCellPosition_0: func [l_this /local l_l_geog
     return 0.0
     0.0
 ]
-UnitLayer__m_fire_2__pOO: func [l_this l_p_layerManager l_p_gameKeyEvent /local l_l_layerManager l_l_gameKeyEvent] [
+UnitLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent: func [l_this l_p_layerManager l_p_gameKeyEvent /local l_l_layerManager l_l_gameKeyEvent] [
     l_l_layerManager: 0.0 l_l_gameKeyEvent: 0.0
     l_l_layerManager: l_p_layerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
     either ((jm_isTimeTNT_0 (UnitLayer__uget_fireTimeHelper l_this)) <> 0.0) [
-        (jm_fireAll_1__hO l_this l_l_layerManager)
+        (jm_fireAll_1__hO__xAllBinaryLayerManager l_this l_l_layerManager)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -877,8 +877,8 @@ UnitLayer__m_initInputProcessors_0: func [l_this] [
     return 0.0
     0.0
 ]
-UnitLayer__m_processInput_1__pO: func [l_this l_p_layerManager /local l_l_layerManager l_l_list l_l_size l_l_index l_jfirst_N110784 l_l_anyType l_l_key] [
-    l_l_layerManager: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N110784: 0.0 l_l_anyType: 0.0 l_l_key: 0.0
+UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager: func [l_this l_p_layerManager /local l_l_layerManager l_l_list l_l_size l_l_index l_jfirst_N111734 l_l_anyType l_l_key] [
+    l_l_layerManager: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N111734: 0.0 l_l_anyType: 0.0 l_l_key: 0.0
     l_l_layerManager: l_p_layerManager
     l_l_list: (jm_getGameKeyEventList_0 l_this)
     if (not (jexc == 0.0)) [
@@ -889,12 +889,12 @@ UnitLayer__m_processInput_1__pO: func [l_this l_p_layerManager /local l_l_layerM
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N110784: 1.0
+    l_jfirst_N111734: 1.0
     forever [
-        if (not (l_jfirst_N110784 <> 0.0)) [
+        if (not (l_jfirst_N111734 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N110784: 0.0
+        l_jfirst_N111734: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -902,7 +902,7 @@ UnitLayer__m_processInput_1__pO: func [l_this l_p_layerManager /local l_l_layerM
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_key: (GameKeyEventUtil__s_getKey_1__hO l_l_anyType)
+        l_l_key: (GameKeyEventUtil__s_getKey_1__hO__xAny l_l_anyType)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -929,7 +929,7 @@ UnitLayer__m_processInput_1__pO: func [l_this l_p_layerManager /local l_l_layerM
     return 0.0
     0.0
 ]
-UnitLayer__m_accelerate_1__pO: func [l_this l_p_accelerate /local l_l_accelerate] [
+UnitLayer__m_accelerate_1__pO__xBasicDecimal: func [l_this l_p_accelerate /local l_l_accelerate] [
     l_l_accelerate: 0.0
     l_l_accelerate: l_p_accelerate
     (jm_addVelocityi_3__hLII (jm_getVelocityProperties_0 (jm_getVehicleProperties_0 l_this)) (jm_getUnscaled_0 l_l_accelerate) (jm_getAngle_0 (jm_getAngleInfoP_0 (UnitLayer__uget_rotationAnimationInterfaceP l_this))) 90.0)
@@ -939,7 +939,7 @@ UnitLayer__m_accelerate_1__pO: func [l_this l_p_accelerate /local l_l_accelerate
     return 0.0
     0.0
 ]
-UnitLayer__m_fireAll_1__pO: func [l_this l_p_layerManager /local l_l_layerManager l_l_angleInfo l_l_angle l_l_salvoInterface] [
+UnitLayer__m_fireAll_1__pO__xAllBinaryLayerManager: func [l_this l_p_layerManager /local l_l_layerManager l_l_angleInfo l_l_angle l_l_salvoInterface] [
     l_l_layerManager: 0.0 l_l_angleInfo: 0.0 l_l_angle: 0.0 l_l_salvoInterface: 0.0
     l_l_layerManager: l_p_layerManager
     l_l_angleInfo: (jm_getAngleInfoP_0 (UnitLayer__uget_rotationAnimationInterfaceP l_this))
@@ -950,7 +950,7 @@ UnitLayer__m_fireAll_1__pO: func [l_this l_p_layerManager /local l_l_layerManage
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_put_2__hUU (UnitLayer__uget_hashtable l_this) (jm_getAt_1__hI (SmallIntegerSingletonFactory__s_getInstance_0) 1.0) (jm_getAt_1__hI (SmallIntegerSingletonFactory__s_getInstance_0) (ji (jm_getValue_0 (jm_getAt_1__hI (AngleFactory__s_getInstance_0) l_l_angle)))))
+    (jm_put_2__hUU__xInteger_Integer (UnitLayer__uget_hashtable l_this) (jm_getAt_1__hI (SmallIntegerSingletonFactory__s_getInstance_0) 1.0) (jm_getAt_1__hI (SmallIntegerSingletonFactory__s_getInstance_0) (ji (jm_getValue_0 (jm_getAt_1__hI (AngleFactory__s_getInstance_0) l_l_angle)))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -958,7 +958,7 @@ UnitLayer__m_fireAll_1__pO: func [l_this l_p_layerManager /local l_l_layerManage
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_process_3__hOII l_l_salvoInterface l_l_layerManager (jr_i16 l_l_angle) (jr_i16 90.0))
+    (jm_process_3__hOII__xAllBinaryLayerManager_short_short l_l_salvoInterface l_l_layerManager (jr_i16 l_l_angle) (jr_i16 90.0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -993,7 +993,7 @@ UnitLayer__m_groundFriction_0: func [l_this /local l_l_vehicleFrictionProperties
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_friction_2__hUI (jm_getVehicleFrictionProperties_0 (jm_getVehicleProperties_0 l_this)) (jm_getVelocityProperties_0 (jm_getVehicleProperties_0 l_this)) (jm_getTireFrictionNominator_0 l_l_vehicleFrictionProperties))
+    (jm_friction_2__hUI__xVelocityProperties_int (jm_getVehicleFrictionProperties_0 (jm_getVehicleProperties_0 l_this)) (jm_getVelocityProperties_0 (jm_getVehicleProperties_0 l_this)) (jm_getTireFrictionNominator_0 l_l_vehicleFrictionProperties))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -1163,7 +1163,7 @@ UnitLayer__m_turnTo_3__pIII: func [l_this l_p_dx l_p_dy l_p_targetAngle /local l
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
-                    (jm_add_1__hU (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_RIGHT)))
+                    (jm_add_1__hU__xGameKeyEvent (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_RIGHT)))
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
@@ -1172,7 +1172,7 @@ UnitLayer__m_turnTo_3__pIII: func [l_this l_p_dx l_p_dy l_p_targetAngle /local l
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
-                    (jm_add_1__hU (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_LEFT)))
+                    (jm_add_1__hU__xGameKeyEvent (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_LEFT)))
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
@@ -1236,8 +1236,8 @@ UnitLayer__m_handleDeltalY_2__pII: func [l_this l_p_dx l_p_dy /local l_l_dx l_l_
     return 0.0
     0.0
 ]
-UnitLayer__m_trackToDXYTargetAngle_3__pIII: func [l_this l_p_dx l_p_dy l_p_targetAngle /local l_l_dx l_l_dy l_l_targetAngle l_l_list l_l_index l_jfirst_N115749 l_l_steeringVisitor l_l_anyType] [
-    l_l_dx: 0.0 l_l_dy: 0.0 l_l_targetAngle: 0.0 l_l_list: 0.0 l_l_index: 0.0 l_jfirst_N115749: 0.0 l_l_steeringVisitor: 0.0 l_l_anyType: 0.0
+UnitLayer__m_trackToDXYTargetAngle_3__pIII: func [l_this l_p_dx l_p_dy l_p_targetAngle /local l_l_dx l_l_dy l_l_targetAngle l_l_list l_l_index l_jfirst_N116699 l_l_steeringVisitor l_l_anyType] [
+    l_l_dx: 0.0 l_l_dy: 0.0 l_l_targetAngle: 0.0 l_l_list: 0.0 l_l_index: 0.0 l_jfirst_N116699: 0.0 l_l_steeringVisitor: 0.0 l_l_anyType: 0.0
     l_l_dx: l_p_dx
     l_l_dy: l_p_dy
     l_l_targetAngle: l_p_targetAngle
@@ -1247,12 +1247,12 @@ UnitLayer__m_trackToDXYTargetAngle_3__pIII: func [l_this l_p_dx l_p_dy l_p_targe
     ]
     either ((either ((jm_size_0 l_l_list) > 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_index: (ji ((jm_size_0 l_l_list) - 1.0))
-        l_jfirst_N115749: 1.0
+        l_jfirst_N116699: 1.0
         forever [
-            if (not (l_jfirst_N115749 <> 0.0)) [
+            if (not (l_jfirst_N116699 <> 0.0)) [
                 l_l_index: (ji (l_l_index - 1.0))
             ]
-            l_jfirst_N115749: 0.0
+            l_jfirst_N116699: 0.0
             if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -1306,7 +1306,7 @@ UnitLayer__m_fireOrMove_0: func [l_this /local l_l_gameKeyEventFactory] [
                 return 0.0
             ]
         ]
-        (jm_add_1__hU (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_UP)))
+        (jm_add_1__hU__xGameKeyEvent (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOU l_l_gameKeyEventFactory l_this (Canvas__sget_UP)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -1323,7 +1323,7 @@ UnitLayer__m_fireOrMove_0: func [l_this /local l_l_gameKeyEventFactory] [
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_add_1__hU (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOI l_l_gameKeyEventFactory l_this (Canvas__sget_KEY_NUM0)))
+        (jm_add_1__hU__xGameKeyEvent (jm_getGameKeyEventList_0 l_this) (jm_getInstanceForKey_2__hOI l_l_gameKeyEventFactory l_this (Canvas__sget_KEY_NUM0)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -1368,7 +1368,7 @@ UnitLayer__m_move_0: func [l_this /local l_l_velocityProperties l_l_velocityXSca
             if (not (jexc == 0.0)) [
                 break
             ]
-            l_l_cellPosition: (jm_getCellPositionWithDrop_1__hU (DropCellPositionHistory__s_getInstance_0) (UnitLayer__s_getPartialpositionlist_0))
+            l_l_cellPosition: (jm_getCellPositionWithDrop_1__hU__xBasicArrayList (DropCellPositionHistory__s_getInstance_0) (UnitLayer__s_getPartialpositionlist_0))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -1383,11 +1383,11 @@ UnitLayer__m_move_0: func [l_this /local l_l_velocityProperties l_l_velocityXSca
                 ]
                 l_l_x: (ji ((UnitLayer__uget_x l_this) + (ji l_l_velocityXScaled)))
                 l_l_y: (ji ((UnitLayer__uget_y l_this) + (ji l_l_velocityYScaled)))
-                l_l_x: (jm_keepOnMapX_3__hOII l_l_tiledLayerUtil l_l_tiledLayer l_l_x (jm_getWidth_0 l_this))
+                l_l_x: (jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int l_l_tiledLayerUtil l_l_tiledLayer l_l_x (jm_getWidth_0 l_this))
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                l_l_y: (jm_keepOnMapY_3__hOII l_l_tiledLayerUtil l_l_tiledLayer l_l_y (jm_getHeight_0 l_this))
+                l_l_y: (jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int l_l_tiledLayerUtil l_l_tiledLayer l_l_y (jm_getHeight_0 l_this))
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -1396,7 +1396,7 @@ UnitLayer__m_move_0: func [l_this /local l_l_velocityProperties l_l_velocityXSca
                     break
                 ]
             ] [
-                l_l_allbinaryLayer: (jm_getLayerInterface_1__hO (DropCellPositionHistory__s_getInstance_0) l_l_cellPosition)
+                l_l_allbinaryLayer: (jm_getLayerInterface_1__hO__xGeographicMapCellPosition (DropCellPositionHistory__s_getInstance_0) l_l_cellPosition)
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -1404,7 +1404,7 @@ UnitLayer__m_move_0: func [l_this /local l_l_velocityProperties l_l_velocityXSca
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                (jm_addBuildingChase_2__hOO (jm_getUnitWaypointBehavior_0 l_this) l_l_allbinaryLayer l_l_cellPosition)
+                (jm_addBuildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition (jm_getUnitWaypointBehavior_0 l_this) l_l_allbinaryLayer l_l_cellPosition)
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -1460,11 +1460,11 @@ UnitLayer__m_allStop_0: func [l_this /local l_l_velocityProperties] [
     return 0.0
     0.0
 ]
-UnitLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition l_l_viewX l_l_viewY] [
+UnitLayer__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition l_l_viewX l_l_viewY] [
     l_l_graphics: 0.0 l_l_viewPosition: 0.0 l_l_viewX: 0.0 l_l_viewY: 0.0
     l_l_graphics: l_p_graphics
     if ((jm_isVisible_0 l_this) <> 0.0) [
-        (AdvancedRTSGameLayer__m_paint_1__hO l_this l_l_graphics)
+        (AdvancedRTSGameLayer__m_paint_1__hO__xGraphics l_this l_l_graphics)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -1480,35 +1480,35 @@ UnitLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_view
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_paintXY_3__hOII (UnitLayer__uget_decalAnimation l_this) l_l_graphics l_l_viewX l_l_viewY)
+        (jm_paintXY_3__hOII__xGraphics_int_int (UnitLayer__uget_decalAnimation l_this) l_l_graphics l_l_viewX l_l_viewY)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_paintXY_3__hOII (UnitLayer__uget_rangeAnimation l_this) l_l_graphics l_l_viewX l_l_viewY)
+        (jm_paintXY_3__hOII__xGraphics_int_int (UnitLayer__uget_rangeAnimation l_this) l_l_graphics l_l_viewX l_l_viewY)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_paintXY_3__hOII (UnitLayer__uget_sensorRangeAnimation l_this) l_l_graphics l_l_viewX l_l_viewY)
+        (jm_paintXY_3__hOII__xGraphics_int_int (UnitLayer__uget_sensorRangeAnimation l_this) l_l_graphics l_l_viewX l_l_viewY)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_paint_1__hO (UnitLayer__uget_damageFloatersPaintableInterface l_this) l_l_graphics)
+        (jm_paint_1__hO__xGraphics (UnitLayer__uget_damageFloatersPaintableInterface l_this) l_l_graphics)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_paint_1__hO (UnitLayer__uget_healthBar l_this) l_l_graphics)
+        (jm_paint_1__hO__xGraphics (UnitLayer__uget_healthBar l_this) l_l_graphics)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_paintXY_3__hOII (UnitLayer__uget_captionAnimationHelper l_this) l_l_graphics l_l_viewX l_l_viewY)
+        (jm_paintXY_3__hOII__xGraphics_int_int (UnitLayer__uget_captionAnimationHelper l_this) l_l_graphics l_l_viewX l_l_viewY)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_paintXY_3__hOII (UnitLayer__uget_pathAnimation l_this) l_l_graphics l_l_viewX l_l_viewY)
+        (jm_paintXY_3__hOII__xGraphics_int_int (UnitLayer__uget_pathAnimation l_this) l_l_graphics l_l_viewX l_l_viewY)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_paintXY_3__hOII (UnitLayer__uget_resourceAnimation l_this) l_l_graphics l_l_viewX l_l_viewY)
+        (jm_paintXY_3__hOII__xGraphics_int_int (UnitLayer__uget_resourceAnimation l_this) l_l_graphics l_l_viewX l_l_viewY)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -1516,14 +1516,14 @@ UnitLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_view
     return 0.0
     0.0
 ]
-UnitLayer__m_onBuildingEvent_1__pO: func [l_this l_p_event /local l_l_event l_l_buildingLayer] [
+UnitLayer__m_onBuildingEvent_1__pO__xRTSLayerEvent: func [l_this l_p_event /local l_l_event l_l_buildingLayer] [
     l_l_event: 0.0 l_l_buildingLayer: 0.0
     l_l_event: l_p_event
     l_l_buildingLayer: (jm_getRtsLayer_0 l_l_event)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_moveAwayFromBuilding_1__hO (jm_getUnitWaypointBehavior_0 l_this) l_l_buildingLayer)
+    (jm_moveAwayFromBuilding_1__hO__xBuildingLayer (jm_getUnitWaypointBehavior_0 l_this) l_l_buildingLayer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -1593,7 +1593,7 @@ UnitLayer__m_setDestroyed_1__pZ: func [l_this l_p_destroyed /local l_l_destroyed
                 return 0.0
             ]
             if ((either (l_l_damage > 10.0) [1.0] [0.0]) <> 0.0) [
-                (jm_add_1__hU (SecondaryPlayerQueueFactory__s_getInstance_0) (ExplosionBasicSound__s_getInstance_0))
+                (jm_add_1__hU__xSound (SecondaryPlayerQueueFactory__s_getInstance_0) (ExplosionBasicSound__s_getInstance_0))
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
@@ -1670,7 +1670,7 @@ UnitLayer__m_addLoad_1__pI: func [l_this l_p_resource /local l_l_resource] [
     return 0.0
     0.0
 ]
-UnitLayer__m_handleCost_1__pO: func [l_this l_p_ownerLayer /local l_l_ownerLayer] [
+UnitLayer__m_handleCost_1__pO__xPathFindingLayerInterface: func [l_this l_p_ownerLayer /local l_l_ownerLayer] [
     l_l_ownerLayer: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     if ((either ((jm_getLoad_0 l_this) > 0.0) [1.0] [0.0]) <> 0.0) [

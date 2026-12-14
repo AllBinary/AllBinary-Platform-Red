@@ -69,16 +69,16 @@ SpriteIndexedAnimation__m_getAnimationSize_0: func [l_this] [
     return 0.0
     0.0
 ]
-SpriteIndexedAnimation__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor l_l_index l_jfirst_N73762] [
-    l_l_basicColor: 0.0 l_l_index: 0.0 l_jfirst_N73762: 0.0
+SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor l_l_index l_jfirst_N73789] [
+    l_l_basicColor: 0.0 l_l_index: 0.0 l_jfirst_N73789: 0.0
     l_l_basicColor: l_p_basicColor
     l_l_index: 0.0
-    l_jfirst_N73762: 1.0
+    l_jfirst_N73789: 1.0
     forever [
-        if (not (l_jfirst_N73762 <> 0.0)) [
+        if (not (l_jfirst_N73789 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N73762: 0.0
+        l_jfirst_N73789: 0.0
         if (not ((either (l_l_index < (jr_alen (SpriteIndexedAnimation__uget_basicColorArray l_this))) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -105,7 +105,7 @@ SpriteIndexedAnimation__m_getBasicColorP_0: func [l_this] [
     return 0.0
     0.0
 ]
-SpriteIndexedAnimation__m_paintFrame_4__pOIII: func [l_this l_p_graphics l_p_frame l_p_x l_p_y /local l_l_graphics l_l_frame l_l_x l_l_y] [
+SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int: func [l_this l_p_graphics l_p_frame l_p_x l_p_y /local l_l_graphics l_l_frame l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_frame: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_frame: l_p_frame
@@ -119,14 +119,14 @@ SpriteIndexedAnimation__m_paintFrame_4__pOIII: func [l_this l_p_graphics l_p_fra
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (SpriteIndexedAnimation__uget_sprite l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (SpriteIndexedAnimation__uget_sprite l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-SpriteIndexedAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
+SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y] [
     l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
@@ -135,17 +135,17 @@ SpriteIndexedAnimation__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (SpriteIndexedAnimation__uget_sprite l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (SpriteIndexedAnimation__uget_sprite l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-SpriteIndexedAnimation__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+SpriteIndexedAnimation__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paint_1__hO (SpriteIndexedAnimation__uget_sprite l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (SpriteIndexedAnimation__uget_sprite l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -202,7 +202,7 @@ SpriteIndexedAnimation__m_getLastFrame_0: func [l_this] [
     return 0.0
     0.0
 ]
-SpriteIndexedAnimation__m_setSequence_1__pA: func [l_this l_p_sequence /local l_l_sequence] [
+SpriteIndexedAnimation__m_setSequence_1__pA__xintA: func [l_this l_p_sequence /local l_l_sequence] [
     l_l_sequence: 0.0
     l_l_sequence: l_p_sequence
     return 0.0

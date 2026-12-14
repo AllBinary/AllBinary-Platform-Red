@@ -89,8 +89,8 @@ RaceTrackAdjacentDropCellPositionGenerator__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPosition_2__pII: func [l_this l_p_column l_p_row /local l_l_column l_l_row l_l_nonRoadGeographicMapCellPosition l_l_geographicMapCellPositionFactory l_l_baseRaceTrackGeographicMap l_l_raceTrackGeographicMapCellTypeFactory l_l_geographicMapCellPosition l_l_raceTrackGeographicMapCellType l_l_index l_jfirst_N75470] [
-    l_l_column: 0.0 l_l_row: 0.0 l_l_nonRoadGeographicMapCellPosition: 0.0 l_l_geographicMapCellPositionFactory: 0.0 l_l_baseRaceTrackGeographicMap: 0.0 l_l_raceTrackGeographicMapCellTypeFactory: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_raceTrackGeographicMapCellType: 0.0 l_l_index: 0.0 l_jfirst_N75470: 0.0
+RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPosition_2__pII: func [l_this l_p_column l_p_row /local l_l_column l_l_row l_l_nonRoadGeographicMapCellPosition l_l_geographicMapCellPositionFactory l_l_baseRaceTrackGeographicMap l_l_raceTrackGeographicMapCellTypeFactory l_l_geographicMapCellPosition l_l_raceTrackGeographicMapCellType l_l_index l_jfirst_N75528] [
+    l_l_column: 0.0 l_l_row: 0.0 l_l_nonRoadGeographicMapCellPosition: 0.0 l_l_geographicMapCellPositionFactory: 0.0 l_l_baseRaceTrackGeographicMap: 0.0 l_l_raceTrackGeographicMapCellTypeFactory: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_raceTrackGeographicMapCellType: 0.0 l_l_index: 0.0 l_jfirst_N75528: 0.0
     l_l_column: l_p_column
     l_l_row: l_p_row
     l_l_nonRoadGeographicMapCellPosition: (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
@@ -122,9 +122,9 @@ RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPositio
     l_l_geographicMapCellPosition: 0.0
     l_l_raceTrackGeographicMapCellType: 0.0
     l_l_index: (jr_alen (RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions l_this))
-    l_jfirst_N75470: 1.0
+    l_jfirst_N75528: 1.0
     forever [
-        l_jfirst_N75470: 0.0
+        l_jfirst_N75528: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -132,11 +132,11 @@ RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPositio
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_raceTrackGeographicMapCellType: (jm_getCellTypeAt_1__hO (RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap l_this) l_l_geographicMapCellPosition)
+        l_l_raceTrackGeographicMapCellType: (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap l_this) l_l_geographicMapCellPosition)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((jnot (jm_isPath_1__hO l_l_raceTrackGeographicMapCellTypeFactory l_l_raceTrackGeographicMapCellType)) <> 0.0) [
+        if ((jnot (jm_isPath_1__hO__xRaceTrackGeographicMapCellType l_l_raceTrackGeographicMapCellTypeFactory l_l_raceTrackGeographicMapCellType)) <> 0.0) [
             l_l_nonRoadGeographicMapCellPosition: l_l_geographicMapCellPosition
             break
         ]
@@ -148,7 +148,7 @@ RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPositio
     return 0.0
     0.0
 ]
-RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO: func [l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface /local l_l_allBinaryGameLayerManager l_l_geographicMapInterface] [
+RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap: func [l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface /local l_l_allBinaryGameLayerManager l_l_geographicMapInterface] [
     l_l_allBinaryGameLayerManager: 0.0 l_l_geographicMapInterface: 0.0
     l_l_allBinaryGameLayerManager: l_p_allBinaryGameLayerManager
     l_l_geographicMapInterface: l_p_geographicMapInterface
@@ -156,15 +156,15 @@ RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO: func [l_this l_p_al
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (RaceTrackDropCellPositionGenerator__m_update_2__hOO l_this l_l_allBinaryGameLayerManager l_l_geographicMapInterface)
+    (RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap l_this l_l_allBinaryGameLayerManager l_l_geographicMapInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI: func [l_this l_p_allBinaryLayerManager l_p_index /local l_l_allBinaryLayerManager l_l_index l_l_geographicMapCellPosition l_l_randomGeographicMapCellPosition l_l_dropCellPositionHistory l_l_direction l_l_objectCanBeNull l_l_point l_l_x l_l_y l_l_z l_l_layerInterface l_l_baseRaceTrackGeographicMap l_l_list l_l_geographicMapCellType l_l_index2 l_jfirst_N77226] [
-    l_l_allBinaryLayerManager: 0.0 l_l_index: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_randomGeographicMapCellPosition: 0.0 l_l_dropCellPositionHistory: 0.0 l_l_direction: 0.0 l_l_objectCanBeNull: 0.0 l_l_point: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0 l_l_layerInterface: 0.0 l_l_baseRaceTrackGeographicMap: 0.0 l_l_list: 0.0 l_l_geographicMapCellType: 0.0 l_l_index2: 0.0 l_jfirst_N77226: 0.0
+RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int: func [l_this l_p_allBinaryLayerManager l_p_index /local l_l_allBinaryLayerManager l_l_index l_l_geographicMapCellPosition l_l_randomGeographicMapCellPosition l_l_dropCellPositionHistory l_l_direction l_l_objectCanBeNull l_l_point l_l_x l_l_y l_l_z l_l_layerInterface l_l_baseRaceTrackGeographicMap l_l_list l_l_geographicMapCellType l_l_index2 l_jfirst_N77284] [
+    l_l_allBinaryLayerManager: 0.0 l_l_index: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_randomGeographicMapCellPosition: 0.0 l_l_dropCellPositionHistory: 0.0 l_l_direction: 0.0 l_l_objectCanBeNull: 0.0 l_l_point: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0 l_l_layerInterface: 0.0 l_l_baseRaceTrackGeographicMap: 0.0 l_l_list: 0.0 l_l_geographicMapCellType: 0.0 l_l_index2: 0.0 l_jfirst_N77284: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     l_l_index: l_p_index
     l_l_geographicMapCellPosition: (jm_get_1__hI (RaceTrackAdjacentDropCellPositionGenerator__uget_list l_this) l_l_index)
@@ -182,8 +182,8 @@ RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI: func [l_this l_p_allB
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((jnot (jm_isCellPositionWithDrop_1__hO l_l_dropCellPositionHistory l_l_geographicMapCellPosition)) <> 0.0) [
-        l_l_direction: (jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO (RaceTrackAdjacentDropCellPositionGenerator__uget_geographicMapDirectionUtil l_this) l_l_randomGeographicMapCellPosition l_l_geographicMapCellPosition)
+    if ((jnot (jm_isCellPositionWithDrop_1__hO__xGeographicMapCellPosition l_l_dropCellPositionHistory l_l_geographicMapCellPosition)) <> 0.0) [
+        l_l_direction: (jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (RaceTrackAdjacentDropCellPositionGenerator__uget_geographicMapDirectionUtil l_this) l_l_randomGeographicMapCellPosition l_l_geographicMapCellPosition)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -198,7 +198,7 @@ RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI: func [l_this l_p_allB
                 return 0.0
             ]
         ]
-        (jm_put_2__hSO (RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable l_this) (jgetf_NAME (DirectionFactory__s_getInstance_0)) l_l_direction)
+        (jm_put_2__hSO__xString_Direction (RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable l_this) (jgetf_NAME (DirectionFactory__s_getInstance_0)) l_l_direction)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -218,38 +218,38 @@ RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI: func [l_this l_p_allB
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        l_l_layerInterface: (jm_getNextInstance_4__hOIII (jm_getRandomInstance_0 (RaceTrackAdjacentDropLayerFactory__s_getInstance_0)) (RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable l_this) l_l_x l_l_y l_l_z)
+        l_l_layerInterface: (jm_getNextInstance_4__hOIII__xABHashtable_int_int_int (jm_getRandomInstance_0 (RaceTrackAdjacentDropLayerFactory__s_getInstance_0)) (RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable l_this) l_l_x l_l_y l_l_z)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
         l_l_baseRaceTrackGeographicMap: (RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap l_this)
-        l_l_list: (jm_getAll_4__hOOOO (RaceTrackAdjacentDropCellPositionGenerator__uget_layerCoveringCellPositionsUtil l_this) l_l_baseRaceTrackGeographicMap l_l_randomGeographicMapCellPosition l_l_layerInterface (BasicArrayListD__new_0))
+        l_l_list: (jm_getAll_4__hOOOO__xBaseRaceTrackGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayListD (RaceTrackAdjacentDropCellPositionGenerator__uget_layerCoveringCellPositionsUtil l_this) l_l_baseRaceTrackGeographicMap l_l_randomGeographicMapCellPosition l_l_layerInterface (BasicArrayListD__new_0))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if ((jm_anyCellPositionWithDrop_1__hO l_l_dropCellPositionHistory l_l_list) <> 0.0) [
+        if ((jm_anyCellPositionWithDrop_1__hO__xBasicArrayList l_l_dropCellPositionHistory l_l_list) <> 0.0) [
             return 0.0
         ]
         l_l_geographicMapCellType: 0.0
         l_l_index2: (jm_size_0 l_l_list)
-        l_jfirst_N77226: 1.0
+        l_jfirst_N77284: 1.0
         forever [
-            l_jfirst_N77226: 0.0
+            l_jfirst_N77284: 0.0
             if (not ((either ((l_l_index2: (ji (l_l_index2 - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
-            l_l_geographicMapCellType: (jm_getCellTypeAt_1__hO (RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap l_this) (jm_get_1__hI l_l_list l_l_index2))
+            l_l_geographicMapCellType: (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap l_this) (jm_get_1__hI l_l_list l_l_index2))
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((jm_isPath_1__hO (RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory l_this) l_l_geographicMapCellType) <> 0.0) [
+            if ((jm_isPath_1__hO__xGeographicMapCellType (RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory l_this) l_l_geographicMapCellType) <> 0.0) [
                 return 0.0
             ]
         ]
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_addAll_2__hOO l_l_dropCellPositionHistory l_l_list l_l_layerInterface)
+        (jm_addAll_2__hOO__xBasicArrayList_AllBinaryLayer l_l_dropCellPositionHistory l_l_list l_l_layerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]

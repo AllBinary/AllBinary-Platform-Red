@@ -54,47 +54,47 @@ PathFinderGraphHackVisitor__new_4: func [l_p_geographicMapInterface l_p_edgeMini
     return l_this
     0.0
 ]
-PathFinderGraphHackVisitor__m_visit_3__pOOO: func [l_this l_p_graph l_p_startPathFindingNodeList l_p_endPathFindingNodeList /local l_l_graph l_l_startPathFindingNodeList l_l_endPathFindingNodeList] [
+PathFinderGraphHackVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList: func [l_this l_p_graph l_p_startPathFindingNodeList l_p_endPathFindingNodeList /local l_l_graph l_l_startPathFindingNodeList l_l_endPathFindingNodeList] [
     l_l_graph: 0.0 l_l_startPathFindingNodeList: 0.0 l_l_endPathFindingNodeList: 0.0
     l_l_graph: l_p_graph
     l_l_startPathFindingNodeList: l_p_startPathFindingNodeList
     l_l_endPathFindingNodeList: l_p_endPathFindingNodeList
-    (jm_fixStart_2__hOO l_this l_l_graph l_l_startPathFindingNodeList)
+    (jm_fixStart_2__hOO__xAny_BasicArrayList l_this l_l_graph l_l_startPathFindingNodeList)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_fixEnd_2__hOO l_this l_l_graph l_l_endPathFindingNodeList)
+    (jm_fixEnd_2__hOO__xAny_BasicArrayList l_this l_l_graph l_l_endPathFindingNodeList)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_fixOverPassEdges_1__hO l_this l_l_graph)
+    (jm_fixOverPassEdges_1__hO__xAny l_this l_l_graph)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-PathFinderGraphHackVisitor__m_fixStart_2__pOO: func [l_this l_p_graph l_p_startPathFindingNodeList /local l_l_graph l_l_startPathFindingNodeList] [
+PathFinderGraphHackVisitor__m_fixStart_2__pOO__xAny_BasicArrayList: func [l_this l_p_graph l_p_startPathFindingNodeList /local l_l_graph l_l_startPathFindingNodeList] [
     l_l_graph: 0.0 l_l_startPathFindingNodeList: 0.0
     l_l_graph: l_p_graph
     l_l_startPathFindingNodeList: l_p_startPathFindingNodeList
     return 0.0
     0.0
 ]
-PathFinderGraphHackVisitor__m_fixEnd_2__pOO: func [l_this l_p_graph l_p_endPathFindingNodeList /local l_l_graph l_l_endPathFindingNodeList] [
+PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xAny_BasicArrayList: func [l_this l_p_graph l_p_endPathFindingNodeList /local l_l_graph l_l_endPathFindingNodeList] [
     l_l_graph: 0.0 l_l_endPathFindingNodeList: 0.0
     l_l_graph: l_p_graph
     l_l_endPathFindingNodeList: l_p_endPathFindingNodeList
     return 0.0
     0.0
 ]
-PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO: func [l_this l_p_graph /local l_l_graph] [
+PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xAny: func [l_this l_p_graph /local l_l_graph] [
     l_l_graph: 0.0
     l_l_graph: l_p_graph
     return 0.0
     0.0
 ]
-PathFinderGraphHackVisitor__m_fixPath_3__pOOO: func [l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_pathList /local l_l_startPathFindingNodeList l_l_endPathFindingNodeList l_l_pathList] [
+PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList: func [l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_pathList /local l_l_startPathFindingNodeList l_l_endPathFindingNodeList l_l_pathList] [
     l_l_startPathFindingNodeList: 0.0 l_l_endPathFindingNodeList: 0.0 l_l_pathList: 0.0
     l_l_startPathFindingNodeList: l_p_startPathFindingNodeList
     l_l_endPathFindingNodeList: l_p_endPathFindingNodeList
@@ -102,13 +102,13 @@ PathFinderGraphHackVisitor__m_fixPath_3__pOOO: func [l_this l_p_startPathFinding
     return 0.0
     0.0
 ]
-PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO: func [l_this l_p_pathList /local l_l_pathList] [
+PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList: func [l_this l_p_pathList /local l_l_pathList] [
     l_l_pathList: 0.0
     l_l_pathList: l_p_pathList
     return 0.0
     0.0
 ]
-PathFinderGraphHackVisitor__m_isValid_1__pO: func [l_this l_p_graphPath /local l_l_graphPath] [
+PathFinderGraphHackVisitor__m_isValid_1__pO__xAny: func [l_this l_p_graphPath /local l_l_graphPath] [
     l_l_graphPath: 0.0
     l_l_graphPath: l_p_graphPath
     return 0.0

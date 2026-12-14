@@ -57,11 +57,11 @@ BufferedIOUtil__s_copy_2__pOO: func [l_p_backupFile l_p_backupFileBak /local l_l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_tmpOut: (BufferedWriter__new_1 (FileWriter__new_1 (AbFileNativeUtil__s_get_1__hO l_l_backupFileBak)))
+    l_l_tmpOut: (BufferedWriter__new_1 (FileWriter__new_1 (AbFileNativeUtil__s_get_1__hO__xAbFile l_l_backupFileBak)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_tmpIn: (BufferedReader__new_1 (FileReader__new_1 (AbFileNativeUtil__s_get_1__hO l_l_backupFile)))
+    l_l_tmpIn: (BufferedReader__new_1 (FileReader__new_1 (AbFileNativeUtil__s_get_1__hO__xAbFile l_l_backupFile)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

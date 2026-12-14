@@ -116,7 +116,7 @@ GameInputMappingCanvas__init_4: func [l_this l_p_abeClientInformation l_p_comman
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (GameInputMappingCanvas__uset_colorFillPaintable l_this (jm_getInstance_2__hUZ (ColorFillPaintableFactory__s_getInstance_0) (jm_getBackgroundBasicColor_0 l_l_allBinaryGameLayerManager) 0.0))
+    (GameInputMappingCanvas__uset_colorFillPaintable l_this (jm_getInstance_2__hUZ__xBasicColor_boolean (ColorFillPaintableFactory__s_getInstance_0) (jm_getBackgroundBasicColor_0 l_l_allBinaryGameLayerManager) 0.0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -152,7 +152,7 @@ GameInputMappingCanvas__m_close_0: func [l_this] [
     return 0.0
     0.0
 ]
-GameInputMappingCanvas__m_initCommands_1__pO: func [l_this l_p_cmdListener /local l_l_cmdListener] [
+GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener: func [l_this l_p_cmdListener /local l_l_cmdListener] [
     l_l_cmdListener: 0.0
     l_l_cmdListener: l_p_cmdListener
     (jm_removeAllCommands_0 l_this)
@@ -171,7 +171,7 @@ GameInputMappingCanvas__m_initCommands_1__pO: func [l_this l_p_cmdListener /loca
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setCommandListener_1__hO l_this l_l_cmdListener)
+    (jm_setCommandListener_1__hO__xCommandListener l_this l_l_cmdListener)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -240,7 +240,7 @@ GameInputMappingCanvas__m_addGameKey_2__pIZ: func [l_this l_p_keyCode l_p_repeat
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_processInputMapping_2__hOO l_this l_l_gameKey l_l_input)
+        (jm_processInputMapping_2__hOO__xGameKey_Input l_this l_l_gameKey l_l_input)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -260,7 +260,7 @@ GameInputMappingCanvas__m_addGameKey_2__pIZ: func [l_this l_p_keyCode l_p_repeat
     return 0.0
     0.0
 ]
-GameInputMappingCanvas__m_processInputMapping_2__pOO: func [l_this l_p_gameKey l_p_input /local l_l_gameKey l_l_input l_l_stringBuffer] [
+GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input: func [l_this l_p_gameKey l_p_input /local l_l_gameKey l_l_input l_l_stringBuffer] [
     l_l_gameKey: 0.0 l_l_input: 0.0 l_l_stringBuffer: 0.0
     l_l_gameKey: l_p_gameKey
     l_l_input: l_p_input
@@ -272,7 +272,7 @@ GameInputMappingCanvas__m_processInputMapping_2__pOO: func [l_this l_p_gameKey l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO (GameInputMappingCanvas__uget_stringUtil l_this) l_l_gameKey))
+    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO__xGameKey (GameInputMappingCanvas__uget_stringUtil l_this) l_l_gameKey))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -280,7 +280,7 @@ GameInputMappingCanvas__m_processInputMapping_2__pOO: func [l_this l_p_gameKey l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO (GameInputMappingCanvas__uget_stringUtil l_this) l_l_input))
+    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO__xInput (GameInputMappingCanvas__uget_stringUtil l_this) l_l_input))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -289,12 +289,12 @@ GameInputMappingCanvas__m_processInputMapping_2__pOO: func [l_this l_p_gameKey l
         return 0.0
     ]
     either ((either (not ((GameInputMappingCanvas__uget_selectedGameKey l_this) == (GameInputMappingCanvas__uget_NONE l_this))) [1.0] [0.0]) <> 0.0) [
-        (jm_gameActionCrud_2__hOO l_this l_l_gameKey l_l_input)
+        (jm_gameActionCrud_2__hOO__xGameKey_Input l_this l_l_gameKey l_l_input)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
-        (jm_setSelectedAction_1__hO l_this l_l_gameKey)
+        (jm_setSelectedAction_1__hO__xGameKey l_this l_l_gameKey)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -302,10 +302,10 @@ GameInputMappingCanvas__m_processInputMapping_2__pOO: func [l_this l_p_gameKey l
     return 0.0
     0.0
 ]
-GameInputMappingCanvas__m_setSelectedAction_1__pO: func [l_this l_p_gameKey /local l_l_gameKey] [
+GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey: func [l_this l_p_gameKey /local l_l_gameKey] [
     l_l_gameKey: 0.0
     l_l_gameKey: l_p_gameKey
-    (jm_putF_3__hSOS (GameInputMappingCanvas__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_a73ca26510fbf00d"))) (jm_toString_1__hO (GameInputMappingCanvas__uget_stringUtil l_this) l_l_gameKey))) l_this (jr_str (jr_lit "jls_6cdf79cbe24dc9a3")))
+    (jm_putF_3__hSOS (GameInputMappingCanvas__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_a73ca26510fbf00d"))) (jm_toString_1__hO__xGameKey (GameInputMappingCanvas__uget_stringUtil l_this) l_l_gameKey))) l_this (jr_str (jr_lit "jls_6cdf79cbe24dc9a3")))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -322,7 +322,7 @@ GameInputMappingCanvas__m_setSelectedAction_1__pO: func [l_this l_p_gameKey /loc
     return 0.0
     0.0
 ]
-GameInputMappingCanvas__m_gameActionCrud_2__pOO: func [l_this l_p_gameKey l_p_input /local l_l_gameKey l_l_input l_l_stringBuffer l_l_list l_l_isInputAlreadyMappedToSelectedAction] [
+GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input: func [l_this l_p_gameKey l_p_input /local l_l_gameKey l_l_input l_l_stringBuffer l_l_list l_l_isInputAlreadyMappedToSelectedAction] [
     l_l_gameKey: 0.0 l_l_input: 0.0 l_l_stringBuffer: 0.0 l_l_list: 0.0 l_l_isInputAlreadyMappedToSelectedAction: 0.0
     l_l_gameKey: l_p_gameKey
     l_l_input: l_p_input
@@ -355,12 +355,12 @@ GameInputMappingCanvas__m_gameActionCrud_2__pOO: func [l_this l_p_gameKey l_p_in
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        l_l_isInputAlreadyMappedToSelectedAction: (jm_contains_1__hO l_l_list l_l_input)
+        l_l_isInputAlreadyMappedToSelectedAction: (jm_contains_1__hO__xInput l_l_list l_l_input)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
         either (l_l_isInputAlreadyMappedToSelectedAction <> 0.0) [
-            (jm_putF_3__hSOS (GameInputMappingCanvas__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_7958fcb7433c9bd1"))) (jm_toString_1__hO (GameInputMappingCanvas__uget_stringUtil l_this) l_l_input))) l_this (jr_str (jr_lit "jls_6eead135b90d8d35")))
+            (jm_putF_3__hSOS (GameInputMappingCanvas__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_7958fcb7433c9bd1"))) (jm_toString_1__hO__xInput (GameInputMappingCanvas__uget_stringUtil l_this) l_l_input))) l_this (jr_str (jr_lit "jls_6eead135b90d8d35")))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -374,19 +374,19 @@ GameInputMappingCanvas__m_gameActionCrud_2__pOO: func [l_this l_p_gameKey l_p_in
                 return 0.0
             ]
         ] [
-            (jm_addNewMapping_2__hOO l_this l_l_gameKey l_l_input)
+            (jm_addNewMapping_2__hOO__xGameKey_Input l_this l_l_gameKey l_l_input)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ]
     ] [
-        either ((jm_isDelete_1__hO (GameInputMappingCanvas__uget_inputMapping l_this) l_l_input) <> 0.0) [
+        either ((jm_isDelete_1__hO__xInput (GameInputMappingCanvas__uget_inputMapping l_this) l_l_input) <> 0.0) [
             (jm_deleteCurrentMapping_0 l_this)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
-            (jm_setSelectedAction_1__hO l_this l_l_gameKey)
+            (jm_setSelectedAction_1__hO__xGameKey l_this l_l_gameKey)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -395,7 +395,7 @@ GameInputMappingCanvas__m_gameActionCrud_2__pOO: func [l_this l_p_gameKey l_p_in
     return 0.0
     0.0
 ]
-GameInputMappingCanvas__m_addNewMapping_2__pOO: func [l_this l_p_gameKey l_p_input /local l_l_gameKey l_l_input l_l_METHOD_NAME l_l_isInputAlreadyMapped l_l_stringBuffer] [
+GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input: func [l_this l_p_gameKey l_p_input /local l_l_gameKey l_l_input l_l_METHOD_NAME l_l_isInputAlreadyMapped l_l_stringBuffer] [
     l_l_gameKey: 0.0 l_l_input: 0.0 l_l_METHOD_NAME: 0.0 l_l_isInputAlreadyMapped: 0.0 l_l_stringBuffer: 0.0
     l_l_gameKey: l_p_gameKey
     l_l_input: l_p_input
@@ -404,11 +404,11 @@ GameInputMappingCanvas__m_addNewMapping_2__pOO: func [l_this l_p_gameKey l_p_inp
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_isInputAlreadyMapped: (jm_isMapped_1__hO (jm_getInputMapping_0 (GameInputMappingCanvas__uget_inputMapping l_this)) l_l_input)
+    l_l_isInputAlreadyMapped: (jm_isMapped_1__hO__xInput (jm_getInputMapping_0 (GameInputMappingCanvas__uget_inputMapping l_this)) l_l_input)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (all [((jnot l_l_isInputAlreadyMapped) <> 0.0) ((jnot (jm_isSystemInput_1__hO (GameInputMappingCanvas__uget_inputMapping l_this) l_l_input)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either ((either (all [((jnot l_l_isInputAlreadyMapped) <> 0.0) ((jnot (jm_isSystemInput_1__hO__xInput (GameInputMappingCanvas__uget_inputMapping l_this) l_l_input)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
         l_l_stringBuffer: (StringMaker__new_0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -447,7 +447,7 @@ GameInputMappingCanvas__m_addNewMapping_2__pOO: func [l_this l_p_gameKey l_p_inp
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_setSelectedAction_1__hO l_this l_l_gameKey)
+        (jm_setSelectedAction_1__hO__xGameKey l_this l_l_gameKey)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -541,22 +541,22 @@ GameInputMappingCanvas__m_update_0: func [l_this] [
     return 0.0
     0.0
 ]
-GameInputMappingCanvas__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+GameInputMappingCanvas__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paint_1__hO (GameInputMappingCanvas__uget_colorFillPaintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (GameInputMappingCanvas__uget_colorFillPaintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (GameInputMappingCanvas__uget_helpPaintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (GameInputMappingCanvas__uget_helpPaintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (GameInputMappingCanvas__uget_paintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (GameInputMappingCanvas__uget_paintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (GameCommandCanvas__m_paint_1__hO l_this l_l_graphics)
+    (GameCommandCanvas__m_paint_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

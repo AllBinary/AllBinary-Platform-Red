@@ -61,7 +61,7 @@ OpenGLImageFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-OpenGLImageFactory__m_getInstance_3__pOOO: func [l_this l_p_image l_p_bitmapFactory l_p_textureFactory /local l_l_image l_l_bitmapFactory l_l_textureFactory] [
+OpenGLImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory: func [l_this l_p_image l_p_bitmapFactory l_p_textureFactory /local l_l_image l_l_bitmapFactory l_l_textureFactory] [
     l_l_image: 0.0 l_l_bitmapFactory: 0.0 l_l_textureFactory: 0.0
     l_l_image: l_p_image
     l_l_bitmapFactory: l_p_bitmapFactory

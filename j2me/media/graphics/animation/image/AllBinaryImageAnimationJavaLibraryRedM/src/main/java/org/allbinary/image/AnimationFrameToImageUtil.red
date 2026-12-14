@@ -67,7 +67,7 @@ AnimationFrameToImageUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO: func [l_this l_p_width l_p_height l_p_animationInterface /local l_l_width l_l_height l_l_animationInterface l_l_image l_l_graphics l_l_tranlateX l_l_tranlateY] [
+AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation: func [l_this l_p_width l_p_height l_p_animationInterface /local l_l_width l_l_height l_l_animationInterface l_l_image l_l_graphics l_l_tranlateX l_l_tranlateY] [
     l_l_width: 0.0 l_l_height: 0.0 l_l_animationInterface: 0.0 l_l_image: 0.0 l_l_graphics: 0.0 l_l_tranlateX: 0.0 l_l_tranlateY: 0.0
     l_l_width: l_p_width
     l_l_height: l_p_height
@@ -86,7 +86,7 @@ AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO: func [l_this l_p_widt
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paintXY_3__hOII l_l_animationInterface l_l_graphics 0.0 0.0)
+    (jm_paintXY_3__hOII__xGraphics_int_int l_l_animationInterface l_l_graphics 0.0 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -98,7 +98,7 @@ AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO: func [l_this l_p_widt
     return 0.0
     0.0
 ]
-AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO: func [l_this l_p_width l_p_height l_p_animationInterface /local l_l_width l_l_height l_l_animationInterface l_l_image l_l_graphics] [
+AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation: func [l_this l_p_width l_p_height l_p_animationInterface /local l_l_width l_l_height l_l_animationInterface l_l_image l_l_graphics] [
     l_l_width: 0.0 l_l_height: 0.0 l_l_animationInterface: 0.0 l_l_image: 0.0 l_l_graphics: 0.0
     l_l_width: l_p_width
     l_l_height: l_p_height
@@ -111,7 +111,7 @@ AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO: func [l_this l_p_width l_p_h
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paintXY_3__hOII l_l_animationInterface l_l_graphics 0.0 0.0)
+    (jm_paintXY_3__hOII__xGraphics_int_int l_l_animationInterface l_l_graphics 0.0 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -89,10 +89,10 @@ GameConfigurationSingleton__m_getOptionsBasicArrayList_0: func [l_this] [
     return 0.0
     0.0
 ]
-GameConfigurationSingleton__m_add_1__pO: func [l_this l_p_gameConfiguration /local l_l_gameConfiguration] [
+GameConfigurationSingleton__m_add_1__pO__xGameConfiguration: func [l_this l_p_gameConfiguration /local l_l_gameConfiguration] [
     l_l_gameConfiguration: 0.0
     l_l_gameConfiguration: l_p_gameConfiguration
-    (jm_add_1__hO (GameConfigurationSingleton__uget_list l_this) l_l_gameConfiguration)
+    (jm_add_1__hO__xGameConfiguration (GameConfigurationSingleton__uget_list l_this) l_l_gameConfiguration)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

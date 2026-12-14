@@ -72,7 +72,7 @@ LayerDistanceUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-LayerDistanceUtil__m_getDistance_2__pOO: func [l_this l_p_layerInterface l_p_layerInterface2 /local l_l_layerInterface l_l_layerInterface2 l_l_dx l_l_dy] [
+LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer: func [l_this l_p_layerInterface l_p_layerInterface2 /local l_l_layerInterface l_l_layerInterface2 l_l_dx l_l_dy] [
     l_l_layerInterface: 0.0 l_l_layerInterface2: 0.0 l_l_dx: 0.0 l_l_dy: 0.0
     l_l_layerInterface: l_p_layerInterface
     l_l_layerInterface2: l_p_layerInterface2
@@ -88,7 +88,7 @@ LayerDistanceUtil__m_getDistance_2__pOO: func [l_this l_p_layerInterface l_p_lay
     return 0.0
     0.0
 ]
-LayerDistanceUtil__m_getDistance3D_2__pOO: func [l_this l_p_layerInterface l_p_layerInterface2 /local l_l_layerInterface l_l_layerInterface2 l_l_dx l_l_dy l_l_dz] [
+LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer: func [l_this l_p_layerInterface l_p_layerInterface2 /local l_l_layerInterface l_l_layerInterface2 l_l_dx l_l_dy l_l_dz] [
     l_l_layerInterface: 0.0 l_l_layerInterface2: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_dz: 0.0
     l_l_layerInterface: l_p_layerInterface
     l_l_layerInterface2: l_p_layerInterface2
@@ -108,7 +108,7 @@ LayerDistanceUtil__m_getDistance3D_2__pOO: func [l_this l_p_layerInterface l_p_l
     return 0.0
     0.0
 ]
-LayerDistanceUtil__m_getDistanceAt_2__pOO: func [l_this l_p_layerInterface l_p_point /local l_l_layerInterface l_l_point l_l_dx l_l_dy] [
+LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint: func [l_this l_p_layerInterface l_p_point /local l_l_layerInterface l_l_point l_l_dx l_l_dy] [
     l_l_layerInterface: 0.0 l_l_point: 0.0 l_l_dx: 0.0 l_l_dy: 0.0
     l_l_layerInterface: l_p_layerInterface
     l_l_point: l_p_point

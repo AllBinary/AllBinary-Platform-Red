@@ -43,7 +43,7 @@ TrackingEvent__init_1: func [l_this l_p_allBinaryLayerInterface /local l_l_allBi
     ]
     (TrackingEvent__initFields l_this)
     if ((either (not (l_l_allBinaryLayerInterface == (TrackingEventHandler__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
-        (jm_setLayerInterface_1__hO l_this l_l_allBinaryLayerInterface)
+        (jm_setLayerInterface_1__hO__xAllBinaryLayer l_this l_l_allBinaryLayerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -62,10 +62,10 @@ TrackingEvent__new_1: func [l_p_allBinaryLayerInterface /local l_this] [
     return l_this
     0.0
 ]
-TrackingEvent__m_init_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+TrackingEvent__m_init_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
-    (jm_setSource_1__hO l_this l_l_anyType)
+    (jm_setSource_1__hO__xAny l_this l_l_anyType)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -77,14 +77,14 @@ TrackingEvent__m_getLayerInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-TrackingEvent__m_setLayerInterface_1__pO: func [l_this l_p_layerInterface /local l_l_layerInterface] [
+TrackingEvent__m_setLayerInterface_1__pO__xAllBinaryLayer: func [l_this l_p_layerInterface /local l_l_layerInterface] [
     l_l_layerInterface: 0.0
     l_l_layerInterface: l_p_layerInterface
     (TrackingEvent__uset_layerInterface l_this l_l_layerInterface)
     return 0.0
     0.0
 ]
-TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO: func [l_this l_p_layerInterface /local l_l_layerInterface] [
+TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer: func [l_this l_p_layerInterface /local l_l_layerInterface] [
     l_l_layerInterface: 0.0
     l_l_layerInterface: l_p_layerInterface
     (TrackingEvent__uset_layerInterface l_this l_l_layerInterface)

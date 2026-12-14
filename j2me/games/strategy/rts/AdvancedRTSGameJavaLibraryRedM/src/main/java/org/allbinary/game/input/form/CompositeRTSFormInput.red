@@ -68,10 +68,10 @@ CompositeRTSFormInput__new_3: func [l_p_groupInterface l_p_isPrimaryWaypointCrea
     return l_this
     0.0
 ]
-CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager l_l_geographicMapCompositeInterface l_l_geographicMapInterface l_l_size l_l_index l_jfirst_N80912] [
-    l_l_allBinaryGameLayerManager: 0.0 l_l_geographicMapCompositeInterface: 0.0 l_l_geographicMapInterface: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N80912: 0.0
+CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager l_l_geographicMapCompositeInterface l_l_geographicMapInterface l_l_size l_l_index l_jfirst_N81676] [
+    l_l_allBinaryGameLayerManager: 0.0 l_l_geographicMapCompositeInterface: 0.0 l_l_geographicMapInterface: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N81676: 0.0
     l_l_allBinaryGameLayerManager: l_p_allBinaryGameLayerManager
-    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO l_this l_l_allBinaryGameLayerManager)
+    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager l_this l_l_allBinaryGameLayerManager)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -82,16 +82,16 @@ CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: func [l_this l_p_al
     ]
     l_l_size: (jr_alen (CompositeRTSFormInput__uget_rtsFormInputArray l_this))
     l_l_index: 0.0
-    l_jfirst_N80912: 1.0
+    l_jfirst_N81676: 1.0
     forever [
-        if (not (l_jfirst_N80912 <> 0.0)) [
+        if (not (l_jfirst_N81676 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N80912: 0.0
+        l_jfirst_N81676: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_setAllBinaryGameLayerManager_1__hO (jr_aget (CompositeRTSFormInput__uget_rtsFormInputArray l_this) l_l_index) l_l_allBinaryGameLayerManager)
+        (jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (jr_aget (CompositeRTSFormInput__uget_rtsFormInputArray l_this) l_l_index) l_l_allBinaryGameLayerManager)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -102,7 +102,7 @@ CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: func [l_this l_p_al
     return 0.0
     0.0
 ]
-CompositeRTSFormInput__m_processAtPoint_4__pOOOO: func [l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_point /local l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_point l_l_scrollSelectionForm l_l_index] [
+CompositeRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint: func [l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_point /local l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_point l_l_scrollSelectionForm l_l_index] [
     l_l_associatedRtsLayer: 0.0 l_l_rtsPlayerLayerInterface: 0.0 l_l_layerManager: 0.0 l_l_point: 0.0 l_l_scrollSelectionForm: 0.0 l_l_index: 0.0
     l_l_associatedRtsLayer: l_p_associatedRtsLayer
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
@@ -112,20 +112,20 @@ CompositeRTSFormInput__m_processAtPoint_4__pOOOO: func [l_this l_p_associatedRts
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_index: (jm_getSelectedIndexForPoint_1__hO l_l_scrollSelectionForm l_l_point)
+    l_l_index: (jm_getSelectedIndexForPoint_1__hO__xGPoint l_l_scrollSelectionForm l_l_point)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     either ((either (all [((jm_isStickyItemSelected_0 l_this) <> 0.0) ((either (l_l_associatedRtsLayer == (CollidableDestroyableDamageableLayer__s_getNullInstance_0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
         if ((either ((jm_getSelectedStickyItemIndex_0 l_this) <= (jr_aget (CompositeRTSFormInput__uget_itemIndex l_this) 0.0)) [1.0] [0.0]) <> 0.0) [
-            (jm_processAtPoint_4__hOOOO (jr_aget (CompositeRTSFormInput__uget_rtsFormInputArray l_this) 0.0) l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_point)
+            (jm_processAtPoint_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint (jr_aget (CompositeRTSFormInput__uget_rtsFormInputArray l_this) 0.0) l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_point)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ]
     ] [
         if ((either (l_l_index > (jr_aget (CompositeRTSFormInput__uget_itemIndex l_this) 0.0)) [1.0] [0.0]) <> 0.0) [
-            (jm_processAtPoint_4__hOOOO (jr_aget (CompositeRTSFormInput__uget_rtsFormInputArray l_this) 1.0) l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_point)
+            (jm_processAtPoint_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint (jr_aget (CompositeRTSFormInput__uget_rtsFormInputArray l_this) 1.0) l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_point)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -134,7 +134,7 @@ CompositeRTSFormInput__m_processAtPoint_4__pOOOO: func [l_this l_p_associatedRts
     return 0.0
     0.0
 ]
-CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI: func [l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_index /local l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index l_l_commonStrings] [
+CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int: func [l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_index /local l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index l_l_commonStrings] [
     l_l_associatedRtsLayer: 0.0 l_l_rtsPlayerLayerInterface: 0.0 l_l_layerManager: 0.0 l_l_item: 0.0 l_l_index: 0.0 l_l_commonStrings: 0.0
     l_l_associatedRtsLayer: l_p_associatedRtsLayer
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
@@ -151,14 +151,14 @@ CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI: func [l_this l_p_associa
     ]
     either ((either (all [((jm_isStickyItemSelected_0 l_this) <> 0.0) ((either (l_l_associatedRtsLayer == (CollidableDestroyableDamageableLayer__s_getNullInstance_0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
         if ((either ((jm_getSelectedStickyItemIndex_0 l_this) <= (jr_aget (CompositeRTSFormInput__uget_itemIndex l_this) 0.0)) [1.0] [0.0]) <> 0.0) [
-            (jm_processGameSpecific_5__hOOOOI (jr_aget (CompositeRTSFormInput__uget_rtsFormInputArray l_this) 0.0) l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index)
+            (jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (jr_aget (CompositeRTSFormInput__uget_rtsFormInputArray l_this) 0.0) l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ]
     ] [
         if ((either (l_l_index > (jr_aget (CompositeRTSFormInput__uget_itemIndex l_this) 0.0)) [1.0] [0.0]) <> 0.0) [
-            (jm_processGameSpecific_5__hOOOOI (jr_aget (CompositeRTSFormInput__uget_rtsFormInputArray l_this) 1.0) l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index)
+            (jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (jr_aget (CompositeRTSFormInput__uget_rtsFormInputArray l_this) 1.0) l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -167,24 +167,24 @@ CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI: func [l_this l_p_associa
     return 0.0
     0.0
 ]
-CompositeRTSFormInput__m_processSticky_4__pOOOO: func [l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_point /local l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_point] [
+CompositeRTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint: func [l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_point /local l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_point] [
     l_l_associatedRtsLayer: 0.0 l_l_rtsPlayerLayerInterface: 0.0 l_l_layerManager: 0.0 l_l_point: 0.0
     l_l_associatedRtsLayer: l_p_associatedRtsLayer
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
     l_l_layerManager: l_p_layerManager
     l_l_point: l_p_point
-    return (jm_processSticky_4__hOOOO (jr_aget (CompositeRTSFormInput__uget_rtsFormInputArray l_this) 0.0) l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_point)
+    return (jm_processSticky_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint (jr_aget (CompositeRTSFormInput__uget_rtsFormInputArray l_this) 0.0) l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_point)
     return 0.0
     0.0
 ]
-CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI: func [l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_index /local l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index] [
+CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int: func [l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_index /local l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index] [
     l_l_associatedRtsLayer: 0.0 l_l_rtsPlayerLayerInterface: 0.0 l_l_layerManager: 0.0 l_l_item: 0.0 l_l_index: 0.0
     l_l_associatedRtsLayer: l_p_associatedRtsLayer
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
     l_l_layerManager: l_p_layerManager
     l_l_item: l_p_item
     l_l_index: l_p_index
-    (jm_processStickyGameSpecific_5__hOOOOI (jr_aget (CompositeRTSFormInput__uget_rtsFormInputArray l_this) 0.0) l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index)
+    (jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (jr_aget (CompositeRTSFormInput__uget_rtsFormInputArray l_this) 0.0) l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -216,10 +216,10 @@ CompositeRTSFormInput__m_getSelectedStickyItem_0: func [l_this] [
     return 0.0
     0.0
 ]
-CompositeRTSFormInput__m_setSelectedStickyItem_1__pO: func [l_this l_p_selectedStickyItem /local l_l_selectedStickyItem] [
+CompositeRTSFormInput__m_setSelectedStickyItem_1__pO__xABCustomItem: func [l_this l_p_selectedStickyItem /local l_l_selectedStickyItem] [
     l_l_selectedStickyItem: 0.0
     l_l_selectedStickyItem: l_p_selectedStickyItem
-    (jm_setSelectedStickyItem_1__hO (jr_aget (CompositeRTSFormInput__uget_rtsFormInputArray l_this) 0.0) l_l_selectedStickyItem)
+    (jm_setSelectedStickyItem_1__hO__xABCustomItem (jr_aget (CompositeRTSFormInput__uget_rtsFormInputArray l_this) 0.0) l_l_selectedStickyItem)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

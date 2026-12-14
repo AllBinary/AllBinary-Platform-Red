@@ -48,7 +48,7 @@ CustomMapGeneratorFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-CustomMapGeneratorFactory__m_create_1__pO: func [l_this l_p_raceTrackGeographicMap /local l_l_raceTrackGeographicMap] [
+CustomMapGeneratorFactory__m_create_1__pO__xRaceTrackGeographicMap: func [l_this l_p_raceTrackGeographicMap /local l_l_raceTrackGeographicMap] [
     l_l_raceTrackGeographicMap: 0.0
     l_l_raceTrackGeographicMap: l_p_raceTrackGeographicMap
     return (CustomMapGenerator__new_1 l_l_raceTrackGeographicMap)

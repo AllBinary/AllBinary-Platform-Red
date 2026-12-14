@@ -73,21 +73,21 @@ TerrainEventCircularStaticPool__s_getInstance_0: func [] [
     0.0
 ]
 TerrainEventCircularStaticPool__m_init_0: func [l_this] [
-    (jm_initAllBinaryEventCircularPool_1__hO (TerrainEventCircularStaticPool__uget_EVENT_POOL l_this) (TerrainEventFactory__new_0))
+    (jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory (TerrainEventCircularStaticPool__uget_EVENT_POOL l_this) (TerrainEventFactory__new_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-TerrainEventCircularStaticPool__m_getNext_1__pO: func [l_this l_p_basicTerrainInfo /local l_l_basicTerrainInfo l_l_trackingEvent] [
+TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo: func [l_this l_p_basicTerrainInfo /local l_l_basicTerrainInfo l_l_trackingEvent] [
     l_l_basicTerrainInfo: 0.0 l_l_trackingEvent: 0.0
     l_l_basicTerrainInfo: l_p_basicTerrainInfo
     l_l_trackingEvent: (jm_getNextInstance_0 (TerrainEventCircularStaticPool__uget_EVENT_POOL l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicTerrainInfoForCircularStaticPool_1__hO l_l_trackingEvent l_l_basicTerrainInfo)
+    (jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo l_l_trackingEvent l_l_basicTerrainInfo)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

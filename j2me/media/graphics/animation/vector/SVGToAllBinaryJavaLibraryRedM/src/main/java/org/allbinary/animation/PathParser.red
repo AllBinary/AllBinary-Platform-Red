@@ -108,7 +108,7 @@ PathParser__s_tokenize_1__pS: func [l_p_d /local l_l_d l_l_tokens l_l_sb l_l_i l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_toArrayType_1__hA l_l_tokens l_l_res)
+    (jm_toArrayType_1__hA__xStringA l_l_tokens l_l_res)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -262,7 +262,7 @@ PathParser__s_parsePath_4__pSAAI: func [l_p_d l_p_outX l_p_outY l_p_maxPoints /l
                             l_l_x3: (ji (l_l_x3 + l_l_curX))
                             l_l_y3: (ji (l_l_y3 + l_l_curY))
                         ]
-                        (jm_flattenCubicBezier_12__hIIIIIIIIAAAI (PGUtil__s_getInstance_0) l_l_curX l_l_curY l_l_x1 l_l_y1 l_l_x2 l_l_y2 l_l_x3 l_l_y3 l_l_outX l_l_outY l_l_count l_l_maxPoints)
+                        (jm_flattenCubicBezier_12__hIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int (PGUtil__s_getInstance_0) l_l_curX l_l_curY l_l_x1 l_l_y1 l_l_x2 l_l_y2 l_l_x3 l_l_y3 l_l_outX l_l_outY l_l_count l_l_maxPoints)
                         if (not (jexc == 0.0)) [
                             break
                         ]

@@ -57,10 +57,10 @@ HighScoresHelper__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-HighScoresHelper__m_setHighScoresArray_1__pA: func [l_this l_p_highScoresArrayP /local l_l_highScoresArrayP] [
+HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA: func [l_this l_p_highScoresArrayP /local l_l_highScoresArrayP] [
     l_l_highScoresArrayP: 0.0
     l_l_highScoresArrayP: l_p_highScoresArrayP
-    (HighScoresHelperBase__m_setHighScoresArray_1__hA l_this l_l_highScoresArrayP)
+    (HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA l_this l_l_highScoresArrayP)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

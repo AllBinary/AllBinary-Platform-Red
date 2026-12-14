@@ -40,7 +40,7 @@ SwtOpenGLESImageBridge__s_addImage_2__pOO: func [l_p_util l_p_image /local l_l_u
     (SwtOpenGLESImageBridge__clinit)
     l_l_util: l_p_util
     l_l_image: l_p_image
-    return (jm_addImage_1__hO l_l_util l_l_image)
+    return (jm_addImage_1__hO__xImage l_l_util l_l_image)
     return 0.0
     0.0
 ]
@@ -49,7 +49,7 @@ SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO: func [l_p_util l_p_image /loca
     (SwtOpenGLESImageBridge__clinit)
     l_l_util: l_p_util
     l_l_image: l_p_image
-    return (jm_isCustomScaling_1__hO l_l_util l_l_image)
+    return (jm_isCustomScaling_1__hO__xImage l_l_util l_l_image)
     return 0.0
     0.0
 ]

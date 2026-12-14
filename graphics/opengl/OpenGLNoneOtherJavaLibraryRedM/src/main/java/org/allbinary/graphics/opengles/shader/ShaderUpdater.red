@@ -76,7 +76,7 @@ ShaderUpdater__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-ShaderUpdater__m_onSurfaceCreated_2__pOO: func [l_this l_p_gl l_p_eglConfig /local l_l_gl l_l_eglConfig] [
+ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig: func [l_this l_p_gl l_p_eglConfig /local l_l_gl l_l_eglConfig] [
     l_l_gl: 0.0 l_l_eglConfig: 0.0
     l_l_gl: l_p_gl
     l_l_eglConfig: l_p_eglConfig

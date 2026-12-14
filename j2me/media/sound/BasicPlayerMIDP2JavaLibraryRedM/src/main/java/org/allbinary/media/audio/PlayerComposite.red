@@ -71,20 +71,20 @@ PlayerComposite__new_2: func [l_p_player l_p_repeatTime /local l_this] [
     return l_this
     0.0
 ]
-PlayerComposite__m_addPlayerListener_1__pO: func [l_this l_p_playerListener /local l_l_playerListener] [
+PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener: func [l_this l_p_playerListener /local l_l_playerListener] [
     l_l_playerListener: 0.0
     l_l_playerListener: l_p_playerListener
-    (jm_addPlayerListener_1__hO (PlayerComposite__uget_player l_this) l_l_playerListener)
+    (jm_addPlayerListener_1__hO__xPlayerListener (PlayerComposite__uget_player l_this) l_l_playerListener)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-PlayerComposite__m_removePlayerListener_1__pO: func [l_this l_p_playerListener /local l_l_playerListener] [
+PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener: func [l_this l_p_playerListener /local l_l_playerListener] [
     l_l_playerListener: 0.0
     l_l_playerListener: l_p_playerListener
-    (jm_removePlayerListener_1__hO (PlayerComposite__uget_player l_this) l_l_playerListener)
+    (jm_removePlayerListener_1__hO__xPlayerListener (PlayerComposite__uget_player l_this) l_l_playerListener)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -127,10 +127,10 @@ PlayerComposite__m_getTimeBase_0: func [l_this] [
     return 0.0
     0.0
 ]
-PlayerComposite__m_setTimeBase_1__pO: func [l_this l_p_timeBase /local l_l_timeBase] [
+PlayerComposite__m_setTimeBase_1__pO__xTimeBase: func [l_this l_p_timeBase /local l_l_timeBase] [
     l_l_timeBase: 0.0
     l_l_timeBase: l_p_timeBase
-    (jm_setTimeBase_1__hO (PlayerComposite__uget_player l_this) l_l_timeBase)
+    (jm_setTimeBase_1__hO__xTimeBase (PlayerComposite__uget_player l_this) l_l_timeBase)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

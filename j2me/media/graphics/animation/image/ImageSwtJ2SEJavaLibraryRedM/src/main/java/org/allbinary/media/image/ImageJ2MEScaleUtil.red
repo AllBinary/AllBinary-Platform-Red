@@ -68,8 +68,8 @@ ImageJ2MEScaleUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-ImageJ2MEScaleUtil__m_scaleArray_3__pAII: func [l_this l_p_images l_p_width l_p_height /local l_l_images l_l_width l_l_height l_l_scaledImages l_l_index l_jfirst_N71406] [
-    l_l_images: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_scaledImages: 0.0 l_l_index: 0.0 l_jfirst_N71406: 0.0
+ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int: func [l_this l_p_images l_p_width l_p_height /local l_l_images l_l_width l_l_height l_l_scaledImages l_l_index l_jfirst_N71433] [
+    l_l_images: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_scaledImages: 0.0 l_l_index: 0.0 l_jfirst_N71433: 0.0
     l_l_images: l_p_images
     l_l_width: l_p_width
     l_l_height: l_p_height
@@ -78,9 +78,9 @@ ImageJ2MEScaleUtil__m_scaleArray_3__pAII: func [l_this l_p_images l_p_width l_p_
         return 0.0
     ]
     l_l_index: (jr_alen l_l_images)
-    l_jfirst_N71406: 1.0
+    l_jfirst_N71433: 1.0
     forever [
-        l_jfirst_N71406: 0.0
+        l_jfirst_N71433: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -96,12 +96,12 @@ ImageJ2MEScaleUtil__m_scaleArray_3__pAII: func [l_this l_p_images l_p_width l_p_
     return 0.0
     0.0
 ]
-ImageJ2MEScaleUtil__m_scale_3__pOII: func [l_this l_p_image l_p_width l_p_height /local l_l_image l_l_width l_l_height l_l_scaledImage] [
+ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int: func [l_this l_p_image l_p_width l_p_height /local l_l_image l_l_width l_l_height l_l_scaledImage] [
     l_l_image: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_scaledImage: 0.0
     l_l_image: l_p_image
     l_l_width: l_p_width
     l_l_height: l_p_height
-    l_l_scaledImage: (jm_createImageWH_4__hOIIZ (ImageCopyUtil__s_getInstance_0) l_l_image l_l_width l_l_height 1.0)
+    l_l_scaledImage: (jm_createImageWH_4__hOIIZ__xImage_int_int_boolean (ImageCopyUtil__s_getInstance_0) l_l_image l_l_width l_l_height 1.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

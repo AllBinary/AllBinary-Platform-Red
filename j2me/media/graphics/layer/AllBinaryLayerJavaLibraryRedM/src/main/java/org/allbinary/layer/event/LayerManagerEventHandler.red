@@ -81,11 +81,11 @@ LayerManagerEventHandler__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-LayerManagerEventHandler__m_addListener_1__pO: func [l_this l_p_layerManagerEventListener /local l_l_layerManagerEventListener] [
+LayerManagerEventHandler__m_addListener_1__pO__xLayerManagerEventListener: func [l_this l_p_layerManagerEventListener /local l_l_layerManagerEventListener] [
     l_l_layerManagerEventListener: 0.0
     l_l_layerManagerEventListener: l_p_layerManagerEventListener
-    if ((jnot (jm_contains_1__hO (LayerManagerEventHandler__uget_list l_this) l_l_layerManagerEventListener)) <> 0.0) [
-        (jm_add_1__hO (LayerManagerEventHandler__uget_list l_this) l_l_layerManagerEventListener)
+    if ((jnot (jm_contains_1__hO__xLayerManagerEventListener (LayerManagerEventHandler__uget_list l_this) l_l_layerManagerEventListener)) <> 0.0) [
+        (jm_add_1__hO__xLayerManagerEventListener (LayerManagerEventHandler__uget_list l_this) l_l_layerManagerEventListener)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -105,21 +105,21 @@ LayerManagerEventHandler__m_removeAllListeners_0: func [l_this] [
     return 0.0
     0.0
 ]
-LayerManagerEventHandler__m_removeListener_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
+LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
     l_l_eventListenerInterface: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    (jm_remove_1__hO (LayerManagerEventHandler__uget_list l_this) l_l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (LayerManagerEventHandler__uget_list l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BasicEventHandler__m_removeListener_1__hO l_this l_l_eventListenerInterface)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface l_this l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-LayerManagerEventHandler__m_fireEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject l_l_index l_jfirst_N68378 l_l_layerManagerEventListener l_l_e] [
+LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject l_l_index l_jfirst_N68378 l_l_layerManagerEventListener l_l_e] [
     l_l_eventObject: 0.0 l_l_index: 0.0 l_jfirst_N68378: 0.0 l_l_layerManagerEventListener: 0.0 l_l_e: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_index: (jm_size_0 (LayerManagerEventHandler__uget_list l_this))
@@ -134,7 +134,7 @@ LayerManagerEventHandler__m_fireEvent_1__pO: func [l_this l_p_eventObject /local
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_onCreateLayerManagerEvent_1__hO l_l_layerManagerEventListener l_l_eventObject)
+            (jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent l_l_layerManagerEventListener l_l_eventObject)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -155,14 +155,14 @@ LayerManagerEventHandler__m_fireEvent_1__pO: func [l_this l_p_eventObject /local
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BasicEventHandler__m_fireEvent_1__hO l_this l_l_eventObject)
+    (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject l_this l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-LayerManagerEventHandler__m_fireDeleteEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject l_l_index l_jfirst_N68870 l_l_layerManagerEventListener l_l_e l_l_eventListenerInterfaceList l_l_eventListenerInterface l_l_layerManagerEventListenerInterface l_l_listenerIndex] [
+LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject l_l_index l_jfirst_N68870 l_l_layerManagerEventListener l_l_e l_l_eventListenerInterfaceList l_l_eventListenerInterface l_l_layerManagerEventListenerInterface l_l_listenerIndex] [
     l_l_eventObject: 0.0 l_l_index: 0.0 l_jfirst_N68870: 0.0 l_l_layerManagerEventListener: 0.0 l_l_e: 0.0 l_l_eventListenerInterfaceList: 0.0 l_l_eventListenerInterface: 0.0 l_l_layerManagerEventListenerInterface: 0.0 l_l_listenerIndex: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_index: (jm_size_0 (LayerManagerEventHandler__uget_list l_this))
@@ -177,7 +177,7 @@ LayerManagerEventHandler__m_fireDeleteEvent_1__pO: func [l_this l_p_eventObject 
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_onDeleteLayerManagerEvent_1__hO l_l_layerManagerEventListener l_l_eventObject)
+            (jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent l_l_layerManagerEventListener l_l_eventObject)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -209,7 +209,7 @@ LayerManagerEventHandler__m_fireDeleteEvent_1__pO: func [l_this l_p_eventObject 
                 break
             ]
             l_l_layerManagerEventListenerInterface: l_l_eventListenerInterface
-            (jm_onDeleteLayerManagerEvent_1__hO l_l_layerManagerEventListenerInterface l_l_eventObject)
+            (jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent l_l_layerManagerEventListenerInterface l_l_eventObject)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -234,12 +234,12 @@ LayerManagerEventHandler__m_fireDeleteEvent_1__pO: func [l_this l_p_eventObject 
     return 0.0
     0.0
 ]
-LayerManagerEventHandler__m_process_2__pOO: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_layerManagerEventListenerInterface] [
+LayerManagerEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_layerManagerEventListenerInterface] [
     l_l_eventObject: 0.0 l_l_eventListenerInterface: 0.0 l_l_layerManagerEventListenerInterface: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_eventListenerInterface: l_p_eventListenerInterface
     l_l_layerManagerEventListenerInterface: l_l_eventListenerInterface
-    (jm_onCreateLayerManagerEvent_1__hO l_l_layerManagerEventListenerInterface l_l_eventObject)
+    (jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent l_l_layerManagerEventListenerInterface l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

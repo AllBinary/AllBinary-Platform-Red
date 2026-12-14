@@ -53,7 +53,7 @@ CollisionHelper__new_1: func [l_p_sourceLayerInterface /local l_this] [
     return l_this
     0.0
 ]
-CollisionHelper__m_isCollidable_1__pO: func [l_this l_p_layerInterface /local l_l_layerInterface] [
+CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer: func [l_this l_p_layerInterface /local l_l_layerInterface] [
     l_l_layerInterface: 0.0
     l_l_layerInterface: l_p_layerInterface
     return 1.0
@@ -65,7 +65,7 @@ CollisionHelper__m_getOwnerLayerInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-CollisionHelper__m_setOwnerLayerInterface_1__pO: func [l_this l_p_sourceLayerInterface /local l_l_sourceLayerInterface] [
+CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer: func [l_this l_p_sourceLayerInterface /local l_l_sourceLayerInterface] [
     l_l_sourceLayerInterface: 0.0
     l_l_sourceLayerInterface: l_p_sourceLayerInterface
     (CollisionHelper__uset_sourceLayerInterface l_this l_l_sourceLayerInterface)

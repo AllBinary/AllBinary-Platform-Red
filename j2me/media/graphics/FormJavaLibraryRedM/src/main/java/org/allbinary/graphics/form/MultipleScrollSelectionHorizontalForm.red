@@ -54,7 +54,7 @@ MultipleScrollSelectionHorizontalForm__s_createForm_7__pSAOOIOO: func [l_p_title
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_init_2__hOO l_l_scrollSelectionForm l_l_rectangle l_l_formType)
+    (jm_init_2__hOO__xRectangle_FormType l_l_scrollSelectionForm l_l_rectangle l_l_formType)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -96,7 +96,7 @@ MultipleScrollSelectionHorizontalForm__new_6: func [l_p_title l_p_items l_p_form
     return l_this
     0.0
 ]
-MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     (jm_setColor_1__hI l_l_graphics (MultipleScrollSelectionHorizontalForm__uget_backgroundColor l_this))
@@ -110,11 +110,11 @@ MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO: func [l_this l_p_graphi
     return 0.0
     0.0
 ]
-MultipleScrollSelectionHorizontalForm__m_init_2__pOO: func [l_this l_p_rectangle l_p_formType /local l_l_rectangle l_l_formType l_l_formTypeFactory] [
+MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType: func [l_this l_p_rectangle l_p_formType /local l_l_rectangle l_l_formType l_l_formTypeFactory] [
     l_l_rectangle: 0.0 l_l_formType: 0.0 l_l_formTypeFactory: 0.0
     l_l_rectangle: l_p_rectangle
     l_l_formType: l_p_formType
-    (ScrollSelectionForm__m_init_2__hOO l_this l_l_rectangle l_l_formType)
+    (ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType l_this l_l_rectangle l_l_formType)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -146,7 +146,7 @@ MultipleScrollSelectionHorizontalForm__m_init_2__pOO: func [l_this l_p_rectangle
     return 0.0
     0.0
 ]
-MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -164,18 +164,18 @@ MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO: func [l_this l
     return 0.0
     0.0
 ]
-MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII: func [l_this l_p_graphics l_p_index l_p_item l_p_dx l_p_dy /local l_l_graphics l_l_index l_l_item l_l_dx l_l_dy l_l_dx2] [
+MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int: func [l_this l_p_graphics l_p_index l_p_item l_p_dx l_p_dy /local l_l_graphics l_l_index l_l_item l_l_dx l_l_dy l_l_dx2] [
     l_l_graphics: 0.0 l_l_index: 0.0 l_l_item: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_dx2: 0.0
     l_l_graphics: l_p_graphics
     l_l_index: l_p_index
     l_l_item: l_p_item
     l_l_dx: l_p_dx
     l_l_dy: l_p_dy
-    l_l_dx2: (ji ((jm_paintItem_5__hOIOII l_this l_l_graphics l_l_index l_l_item l_l_dx l_l_dy) + (MultipleScrollSelectionHorizontalForm__uget_border l_this)))
+    l_l_dx2: (ji ((jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int l_this l_l_graphics l_l_index l_l_item l_l_dx l_l_dy) + (MultipleScrollSelectionHorizontalForm__uget_border l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_4__hOIII (MultipleScrollSelectionHorizontalForm__uget_paintable l_this) l_l_graphics l_l_index l_l_dx l_l_dy)
+    (jm_paint_4__hOIII__xGraphics_int_int_int (MultipleScrollSelectionHorizontalForm__uget_paintable l_this) l_l_graphics l_l_index l_l_dx l_l_dy)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -184,18 +184,18 @@ MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII: func [l_this
     return 0.0
     0.0
 ]
-MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII: func [l_this l_p_graphics l_p_index l_p_item l_p_dx l_p_dy /local l_l_graphics l_l_index l_l_item l_l_dx l_l_dy] [
+MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int: func [l_this l_p_graphics l_p_index l_p_item l_p_dx l_p_dy /local l_l_graphics l_l_index l_l_item l_l_dx l_l_dy] [
     l_l_graphics: 0.0 l_l_index: 0.0 l_l_item: 0.0 l_l_dx: 0.0 l_l_dy: 0.0
     l_l_graphics: l_p_graphics
     l_l_index: l_p_index
     l_l_item: l_p_item
     l_l_dx: l_p_dx
     l_l_dy: l_p_dy
-    (jm_paintItem_5__hOIOII l_this l_l_graphics l_l_index l_l_item l_l_dx l_l_dy)
+    (jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int l_this l_l_graphics l_l_index l_l_item l_l_dx l_l_dy)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_4__hOIII (MultipleScrollSelectionHorizontalForm__uget_paintable l_this) l_l_graphics l_l_index l_l_dx l_l_dy)
+    (jm_paint_4__hOIII__xGraphics_int_int_int (MultipleScrollSelectionHorizontalForm__uget_paintable l_this) l_l_graphics l_l_index l_l_dx l_l_dy)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -208,11 +208,11 @@ MultipleScrollSelectionHorizontalForm__m_getStartIndex_0: func [l_this] [
     return 0.0
     0.0
 ]
-MultipleScrollSelectionHorizontalForm__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_start l_l_size l_l_dx l_l_dy l_l_item l_l_index l_jfirst_N77537 l_l_e] [
-    l_l_graphics: 0.0 l_l_start: 0.0 l_l_size: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_item: 0.0 l_l_index: 0.0 l_jfirst_N77537: 0.0 l_l_e: 0.0
+MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_start l_l_size l_l_dx l_l_dy l_l_item l_l_index l_jfirst_N77557 l_l_e] [
+    l_l_graphics: 0.0 l_l_start: 0.0 l_l_size: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_item: 0.0 l_l_index: 0.0 l_jfirst_N77557: 0.0 l_l_e: 0.0
     l_l_graphics: l_p_graphics
     forever [
-        (jm_process_1__hO (MultipleScrollSelectionHorizontalForm__uget_myFontProcessor l_this) l_l_graphics)
+        (jm_process_1__hO__xGraphics (MultipleScrollSelectionHorizontalForm__uget_myFontProcessor l_this) l_l_graphics)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -226,7 +226,7 @@ MultipleScrollSelectionHorizontalForm__m_paint_1__pO: func [l_this l_p_graphics 
         ]
         l_l_dx: (MultipleScrollSelectionHorizontalForm__uget_x l_this)
         l_l_dy: (MultipleScrollSelectionHorizontalForm__uget_y l_this)
-        (jm_paint_1__hO (MultipleScrollSelectionHorizontalForm__uget_rectPaintable l_this) l_l_graphics)
+        (jm_paint_1__hO__xGraphics (MultipleScrollSelectionHorizontalForm__uget_rectPaintable l_this) l_l_graphics)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -236,12 +236,12 @@ MultipleScrollSelectionHorizontalForm__m_paint_1__pO: func [l_this l_p_graphics 
         ]
         l_l_item: 0.0
         l_l_index: l_l_start
-        l_jfirst_N77537: 1.0
+        l_jfirst_N77557: 1.0
         forever [
-            if (not (l_jfirst_N77537 <> 0.0)) [
+            if (not (l_jfirst_N77557 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N77537: 0.0
+            l_jfirst_N77557: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -259,7 +259,7 @@ MultipleScrollSelectionHorizontalForm__m_paint_1__pO: func [l_this l_p_graphics 
                     ]
                 ]
             ]
-            l_l_dx: (jm_paint_5__hOIOII (MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable l_this) l_l_graphics l_l_index l_l_item l_l_dx l_l_dy)
+            l_l_dx: (jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int (MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable l_this) l_l_graphics l_l_index l_l_item l_l_dx l_l_dy)
             if (not (jexc == 0.0)) [
                 break
             ]

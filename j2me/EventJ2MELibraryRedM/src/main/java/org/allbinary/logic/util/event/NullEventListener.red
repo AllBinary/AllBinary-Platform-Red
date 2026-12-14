@@ -61,7 +61,7 @@ NullEventListener__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-NullEventListener__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     return 0.0

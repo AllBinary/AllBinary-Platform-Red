@@ -120,27 +120,27 @@ IndexedBasicArrayListCache__m_addDefault_0: func [l_this] [
     return 0.0
     0.0
 ]
-IndexedBasicArrayListCache__m_addObject_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+IndexedBasicArrayListCache__m_addObject_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
-    (jm_add_1__hO (IndexedBasicArrayListCache__uget_list l_this) l_l_anyType)
+    (jm_add_1__hO__xAny (IndexedBasicArrayListCache__uget_list l_this) l_l_anyType)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-IndexedBasicArrayListCache__m_add_1__pO: func [l_this l_p_cacheableInterface /local l_l_cacheableInterface] [
+IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface: func [l_this l_p_cacheableInterface /local l_l_cacheableInterface] [
     l_l_cacheableInterface: 0.0
     l_l_cacheableInterface: l_p_cacheableInterface
-    (jm_add_1__hO (IndexedBasicArrayListCache__uget_list l_this) l_l_cacheableInterface)
+    (jm_add_1__hO__xCacheableInterface (IndexedBasicArrayListCache__uget_list l_this) l_l_cacheableInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-IndexedBasicArrayListCache__m_addArray_1__pA: func [l_this l_p_cacheableInterfaces /local l_l_cacheableInterfaces] [
+IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA: func [l_this l_p_cacheableInterfaces /local l_l_cacheableInterfaces] [
     l_l_cacheableInterfaces: 0.0
     l_l_cacheableInterfaces: l_p_cacheableInterfaces
     (jthrow (Exception__new_1 (jr_str (jr_lit "jls_59649f3bb15f1af2"))))

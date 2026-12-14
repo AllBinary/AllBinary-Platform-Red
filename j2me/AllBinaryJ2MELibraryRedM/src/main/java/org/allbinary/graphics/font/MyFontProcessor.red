@@ -74,7 +74,7 @@ MyFontProcessor__s_defaultStringWidth_2__pOI: func [l_p_font l_p_size /local l_l
     (MyFontProcessor__clinit)
     l_l_font: l_p_font
     l_l_size: l_p_size
-    return (ji (jr_imul (MyFontProcessor__s_defaultCharWidth_1__hO l_l_font) l_l_size))
+    return (ji (jr_imul (MyFontProcessor__s_defaultCharWidth_1__hO__xFont l_l_font) l_l_size))
     return 0.0
     0.0
 ]
@@ -84,7 +84,7 @@ MyFontProcessor__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-MyFontProcessor__m_process_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+MyFontProcessor__m_process_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0

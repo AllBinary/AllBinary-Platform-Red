@@ -51,11 +51,11 @@ PCClipWavPlayer__init_1: func [l_this l_p_inputStream /local l_l_inputStream l_l
         return 0.0
     ]
     forever [
-        l_l_audioInputStream: (AudioSystem__s_getAudioInputStream_1__hO l_l_inputStream)
+        l_l_audioInputStream: (AudioSystem__s_getAudioInputStream_1__hO__xInputStream l_l_inputStream)
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_clip: (jm_create_1__hO l_this l_l_audioInputStream)
+        l_l_clip: (jm_create_1__hO__xAudioInputStream l_this l_l_audioInputStream)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -99,7 +99,7 @@ PCClipWavPlayer__new_1: func [l_p_inputStream /local l_this] [
     0.0
 ]
 PCClipWavPlayer__m_close_0: func [l_this] [
-    (jm_runTask_1__hO (MusicThreadPool__s_getInstance_0) (PCClipWavPlayer_1__new_1 l_this))
+    (jm_runTask_1__hO__xARunnable (MusicThreadPool__s_getInstance_0) (PCClipWavPlayer_1__new_1 l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -128,7 +128,7 @@ PCClipWavPlayer__m_getContentType_0: func [l_this] [
     0.0
 ]
 PCClipWavPlayer__m_start_0: func [l_this] [
-    (jm_runTask_1__hO (MusicThreadPool__s_getInstance_0) (PCClipWavPlayer_2__new_1 l_this))
+    (jm_runTask_1__hO__xARunnable (MusicThreadPool__s_getInstance_0) (PCClipWavPlayer_2__new_1 l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -155,7 +155,7 @@ PCClipWavPlayer__m_start2_0: func [l_this] [
     return 0.0
     0.0
 ]
-PCClipWavPlayer__m_create_1__pO: func [l_this l_p_audioInputStream /local l_l_audioInputStream l_l_clip] [
+PCClipWavPlayer__m_create_1__pO__xAudioInputStream: func [l_this l_p_audioInputStream /local l_l_audioInputStream l_l_clip] [
     l_l_audioInputStream: 0.0 l_l_clip: 0.0
     l_l_audioInputStream: l_p_audioInputStream
     l_l_clip: (AudioSystem__s_getClip_0)
@@ -166,7 +166,7 @@ PCClipWavPlayer__m_create_1__pO: func [l_this l_p_audioInputStream /local l_l_au
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_open_1__hO l_l_clip l_l_audioInputStream)
+    (jm_open_1__hO__xAudioInputStream l_l_clip l_l_audioInputStream)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -175,7 +175,7 @@ PCClipWavPlayer__m_create_1__pO: func [l_this l_p_audioInputStream /local l_l_au
     0.0
 ]
 PCClipWavPlayer__m_stop_0: func [l_this] [
-    (jm_runTask_1__hO (MusicThreadPool__s_getInstance_0) (PCClipWavPlayer_3__new_1 l_this))
+    (jm_runTask_1__hO__xARunnable (MusicThreadPool__s_getInstance_0) (PCClipWavPlayer_3__new_1 l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -252,8 +252,8 @@ PCClipWavPlayer__m_getDuration_0: func [l_this] [
     return 0.0
     0.0
 ]
-PCClipWavPlayer__m_update_1__pO: func [l_this l_p_event /local l_l_event l_l_size l_l_index l_jfirst_N85687 l_l_listener] [
-    l_l_event: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N85687: 0.0 l_l_listener: 0.0
+PCClipWavPlayer__m_update_1__pO__xLineEvent: func [l_this l_p_event /local l_l_event l_l_size l_l_index l_jfirst_N85747 l_l_listener] [
+    l_l_event: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N85747: 0.0 l_l_listener: 0.0
     l_l_event: l_p_event
     if ((jm_equals_1__hU (jm_getType_0 l_l_event) (jgetf_STOP (LineEvent__sget_Type))) <> 0.0) [
         l_l_size: (jm_size_0 (PCClipWavPlayer__uget_listenersList l_this))
@@ -261,12 +261,12 @@ PCClipWavPlayer__m_update_1__pO: func [l_this l_p_event /local l_l_event l_l_siz
             return 0.0
         ]
         l_l_index: 0.0
-        l_jfirst_N85687: 1.0
+        l_jfirst_N85747: 1.0
         forever [
-            if (not (l_jfirst_N85687 <> 0.0)) [
+            if (not (l_jfirst_N85747 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N85687: 0.0
+            l_jfirst_N85747: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]

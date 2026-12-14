@@ -87,10 +87,10 @@ HealPickedUpLayerInterfaceFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-HealPickedUpLayerInterfaceFactory__m_process_1__pO: func [l_this l_p_sourceLayerInterface /local l_l_sourceLayerInterface] [
+HealPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer: func [l_this l_p_sourceLayerInterface /local l_l_sourceLayerInterface] [
     l_l_sourceLayerInterface: 0.0
     l_l_sourceLayerInterface: l_p_sourceLayerInterface
-    (jm_visit_1__hO (HealPickedUpLayerInterfaceFactory__uget_pool l_this) l_l_sourceLayerInterface)
+    (jm_visit_1__hO__xAllBinaryLayer (HealPickedUpLayerInterfaceFactory__uget_pool l_this) l_l_sourceLayerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

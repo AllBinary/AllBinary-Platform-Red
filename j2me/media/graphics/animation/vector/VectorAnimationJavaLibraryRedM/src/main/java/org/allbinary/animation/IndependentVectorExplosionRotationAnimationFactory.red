@@ -77,7 +77,7 @@ IndependentVectorExplosionRotationAnimationFactory__m_init_0: func [l_this] [
     return 0.0
     0.0
 ]
-IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO: func [l_this l_p_animationInterface /local l_l_animationInterface l_l_frame l_l_rotationAnimationInterface l_l_points] [
+IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation: func [l_this l_p_animationInterface /local l_l_animationInterface l_l_frame l_l_rotationAnimationInterface l_l_points] [
     l_l_animationInterface: 0.0 l_l_frame: 0.0 l_l_rotationAnimationInterface: 0.0 l_l_points: 0.0
     l_l_animationInterface: l_p_animationInterface
     l_l_frame: 0.0

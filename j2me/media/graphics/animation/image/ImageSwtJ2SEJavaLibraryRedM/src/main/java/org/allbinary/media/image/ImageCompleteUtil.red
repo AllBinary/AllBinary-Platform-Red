@@ -67,7 +67,7 @@ ImageCompleteUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-ImageCompleteUtil__m_waitForImage_2__pOS: func [l_this l_p_image l_p_name /local l_l_image l_l_name] [
+ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String: func [l_this l_p_image l_p_name /local l_l_image l_l_name] [
     l_l_image: 0.0 l_l_name: 0.0
     l_l_image: l_p_image
     l_l_name: l_p_name

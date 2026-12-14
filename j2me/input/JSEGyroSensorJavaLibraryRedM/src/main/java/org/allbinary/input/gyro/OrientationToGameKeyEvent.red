@@ -65,7 +65,7 @@ OrientationToGameKeyEvent__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO: func [l_this l_p_allBinaryGyroSensor /local l_l_allBinaryGyroSensor] [
+OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor: func [l_this l_p_allBinaryGyroSensor /local l_l_allBinaryGyroSensor] [
     l_l_allBinaryGyroSensor: 0.0
     l_l_allBinaryGyroSensor: l_p_allBinaryGyroSensor
     (OrientationToGameKeyEvent__uset_allBinaryGyroSensor l_this l_l_allBinaryGyroSensor)
@@ -81,7 +81,7 @@ OrientationToGameKeyEvent__m_process_0: func [l_this] [
     return 0.0
     0.0
 ]
-OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII: func [l_this l_p_orientation l_p_yaw l_p_pitch l_p_roll /local l_l_orientation l_l_yaw l_l_pitch l_l_roll] [
+OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int: func [l_this l_p_orientation l_p_yaw l_p_pitch l_p_roll /local l_l_orientation l_l_yaw l_l_pitch l_l_roll] [
     l_l_orientation: 0.0 l_l_yaw: 0.0 l_l_pitch: 0.0 l_l_roll: 0.0
     l_l_orientation: l_p_orientation
     l_l_yaw: l_p_yaw

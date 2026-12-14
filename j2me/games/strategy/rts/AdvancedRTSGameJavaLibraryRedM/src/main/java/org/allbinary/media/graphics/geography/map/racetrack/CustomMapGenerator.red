@@ -79,8 +79,8 @@ CustomMapGenerator__new_1: func [l_p_raceTrackGeographicMap /local l_this] [
     return l_this
     0.0
 ]
-CustomMapGenerator__m_copyMapIntoCustomMap_0: func [l_this /local l_l_mapArray l_l_startIndex2 l_l_index l_jfirst_N77438 l_l_index2 l_jfirst_N77446] [
-    l_l_mapArray: 0.0 l_l_startIndex2: 0.0 l_l_index: 0.0 l_jfirst_N77438: 0.0 l_l_index2: 0.0 l_jfirst_N77446: 0.0
+CustomMapGenerator__m_copyMapIntoCustomMap_0: func [l_this /local l_l_mapArray l_l_startIndex2 l_l_index l_jfirst_N77453 l_l_index2 l_jfirst_N77461] [
+    l_l_mapArray: 0.0 l_l_startIndex2: 0.0 l_l_index: 0.0 l_jfirst_N77453: 0.0 l_l_index2: 0.0 l_jfirst_N77461: 0.0
     l_l_mapArray: (jm_getMapArray_0 (jm_getRaceTrackData_0 (CustomMapGenerator__uget_raceTrackGeographicMap l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
@@ -90,22 +90,22 @@ CustomMapGenerator__m_copyMapIntoCustomMap_0: func [l_this /local l_l_mapArray l
         return 0.0
     ]
     l_l_index: (ji ((jr_alen l_l_mapArray) - 1.0))
-    l_jfirst_N77438: 1.0
+    l_jfirst_N77453: 1.0
     forever [
-        if (not (l_jfirst_N77438 <> 0.0)) [
+        if (not (l_jfirst_N77453 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N77438: 0.0
+        l_jfirst_N77453: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_index2: l_l_startIndex2
-        l_jfirst_N77446: 1.0
+        l_jfirst_N77461: 1.0
         forever [
-            if (not (l_jfirst_N77446 <> 0.0)) [
+            if (not (l_jfirst_N77461 <> 0.0)) [
                 l_l_index2: (ji (l_l_index2 - 1.0))
             ]
-            l_jfirst_N77446: 0.0
+            l_jfirst_N77461: 0.0
             if (not ((either (l_l_index2 >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -141,8 +141,8 @@ CustomMapGenerator__m_getCustomType_3__pIII: func [l_this l_p_column l_p_row l_p
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((jm_isCellPositionWithDrop_1__hO (CustomMapGenerator__uget_dropCellPositionHistory l_this) l_l_cellPosition) <> 0.0) [
-        l_l_layer: (jm_getLayerInterface_1__hO (CustomMapGenerator__uget_dropCellPositionHistory l_this) l_l_cellPosition)
+    if ((jm_isCellPositionWithDrop_1__hO__xCellPosition (CustomMapGenerator__uget_dropCellPositionHistory l_this) l_l_cellPosition) <> 0.0) [
+        l_l_layer: (jm_getLayerInterface_1__hO__xCellPosition (CustomMapGenerator__uget_dropCellPositionHistory l_this) l_l_cellPosition)
         if (not (jexc == 0.0)) [
             return 0.0
         ]

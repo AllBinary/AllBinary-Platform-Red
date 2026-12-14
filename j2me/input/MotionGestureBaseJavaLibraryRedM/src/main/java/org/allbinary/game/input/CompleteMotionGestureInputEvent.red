@@ -56,7 +56,7 @@ CompleteMotionGestureInputEvent__init_2: func [l_this l_p_name l_p_motionGesture
         return 0.0
     ]
     forever [
-        (jm_setMotionGestureInput_1__hO l_this l_l_motionGestureInput)
+        (jm_setMotionGestureInput_1__hO__xMotionGestureInput l_this l_l_motionGestureInput)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -103,7 +103,7 @@ CompleteMotionGestureInputEvent__m_getName_0: func [l_this] [
     return 0.0
     0.0
 ]
-CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO: func [l_this l_p_motionGestureInput /local l_l_motionGestureInput] [
+CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput: func [l_this l_p_motionGestureInput /local l_l_motionGestureInput] [
     l_l_motionGestureInput: 0.0
     l_l_motionGestureInput: l_p_motionGestureInput
     (CompleteMotionGestureInputEvent__uset_motionGestureInput l_this l_l_motionGestureInput)

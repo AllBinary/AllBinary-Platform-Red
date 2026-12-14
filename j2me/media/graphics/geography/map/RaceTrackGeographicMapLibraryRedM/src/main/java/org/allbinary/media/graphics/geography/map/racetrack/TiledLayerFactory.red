@@ -48,7 +48,7 @@ TiledLayerFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-TiledLayerFactory__m_getInstance_1__pO: func [l_this l_p_raceTrackData /local l_l_raceTrackData l_l_mapArray] [
+TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData: func [l_this l_p_raceTrackData /local l_l_raceTrackData l_l_mapArray] [
     l_l_raceTrackData: 0.0 l_l_mapArray: 0.0
     l_l_raceTrackData: l_p_raceTrackData
     l_l_mapArray: (jm_getMapArray_0 l_l_raceTrackData)
@@ -59,7 +59,7 @@ TiledLayerFactory__m_getInstance_1__pO: func [l_this l_p_raceTrackData /local l_
     return 0.0
     0.0
 ]
-TiledLayerFactory__m_getMiniInstance_1__pO: func [l_this l_p_raceTrackData /local l_l_raceTrackData l_l_mapArray] [
+TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData: func [l_this l_p_raceTrackData /local l_l_raceTrackData l_l_mapArray] [
     l_l_raceTrackData: 0.0 l_l_mapArray: 0.0
     l_l_raceTrackData: l_p_raceTrackData
     l_l_mapArray: (jm_getMapArray_0 l_l_raceTrackData)

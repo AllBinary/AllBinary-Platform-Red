@@ -74,7 +74,7 @@ GeographicMapCellPathHistoryInfo__m_getPreviousGeographicMapCellPosition_0: func
     return 0.0
     0.0
 ]
-GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO: func [l_this l_p_previousGeographicMapCellPosition /local l_l_previousGeographicMapCellPosition] [
+GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition: func [l_this l_p_previousGeographicMapCellPosition /local l_l_previousGeographicMapCellPosition] [
     l_l_previousGeographicMapCellPosition: 0.0
     l_l_previousGeographicMapCellPosition: l_p_previousGeographicMapCellPosition
     (GeographicMapCellPathHistoryInfo__uset_previousGeographicMapCellPosition l_this l_l_previousGeographicMapCellPosition)
@@ -86,7 +86,7 @@ GeographicMapCellPathHistoryInfo__m_getPreviousOnPathGeographicMapCellPosition_0
     return 0.0
     0.0
 ]
-GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO: func [l_this l_p_previousOnPathGeographicMapCellPosition /local l_l_previousOnPathGeographicMapCellPosition] [
+GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition: func [l_this l_p_previousOnPathGeographicMapCellPosition /local l_l_previousOnPathGeographicMapCellPosition] [
     l_l_previousOnPathGeographicMapCellPosition: 0.0
     l_l_previousOnPathGeographicMapCellPosition: l_p_previousOnPathGeographicMapCellPosition
     (GeographicMapCellPathHistoryInfo__uset_previousOnPathGeographicMapCellPosition l_this l_l_previousOnPathGeographicMapCellPosition)
@@ -98,7 +98,7 @@ GeographicMapCellPathHistoryInfo__m_getNextUnvisitedOnPathGeographicMapCellPosit
     return 0.0
     0.0
 ]
-GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO: func [l_this l_p_nextUnvisitedOnPathGeographicMapCellPosition /local l_l_nextUnvisitedOnPathGeographicMapCellPosition] [
+GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition: func [l_this l_p_nextUnvisitedOnPathGeographicMapCellPosition /local l_l_nextUnvisitedOnPathGeographicMapCellPosition] [
     l_l_nextUnvisitedOnPathGeographicMapCellPosition: 0.0
     l_l_nextUnvisitedOnPathGeographicMapCellPosition: l_p_nextUnvisitedOnPathGeographicMapCellPosition
     (GeographicMapCellPathHistoryInfo__uset_nextUnvisitedOnPathGeographicMapCellPosition l_this l_l_nextUnvisitedOnPathGeographicMapCellPosition)
@@ -110,7 +110,7 @@ GeographicMapCellPathHistoryInfo__m_getNextOnPathGeographicMapCellPosition_0: fu
     return 0.0
     0.0
 ]
-GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO: func [l_this l_p_nextOnPathGeographicMapCellPosition /local l_l_nextOnPathGeographicMapCellPosition] [
+GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition: func [l_this l_p_nextOnPathGeographicMapCellPosition /local l_l_nextOnPathGeographicMapCellPosition] [
     l_l_nextOnPathGeographicMapCellPosition: 0.0
     l_l_nextOnPathGeographicMapCellPosition: l_p_nextOnPathGeographicMapCellPosition
     (GeographicMapCellPathHistoryInfo__uset_nextOnPathGeographicMapCellPosition l_this l_l_nextOnPathGeographicMapCellPosition)
@@ -122,7 +122,7 @@ GeographicMapCellPathHistoryInfo__m_getNextChosenOnPathGeographicMapCellPosition
     return 0.0
     0.0
 ]
-GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO: func [l_this l_p_nextChosenOnPathGeographicMapCellPosition /local l_l_nextChosenOnPathGeographicMapCellPosition] [
+GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition: func [l_this l_p_nextChosenOnPathGeographicMapCellPosition /local l_l_nextChosenOnPathGeographicMapCellPosition] [
     l_l_nextChosenOnPathGeographicMapCellPosition: 0.0
     l_l_nextChosenOnPathGeographicMapCellPosition: l_p_nextChosenOnPathGeographicMapCellPosition
     (GeographicMapCellPathHistoryInfo__uset_nextChosenOnPathGeographicMapCellPosition l_this l_l_nextChosenOnPathGeographicMapCellPosition)

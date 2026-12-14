@@ -65,7 +65,7 @@ CompoundRotationAnimationInterfaceFactory__m_createArray_1__pI: func [l_this l_p
     return 0.0
     0.0
 ]
-CompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA: func [l_this l_p_animationInterfaceArray /local l_l_animationInterfaceArray] [
+CompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA: func [l_this l_p_animationInterfaceArray /local l_l_animationInterfaceArray] [
     l_l_animationInterfaceArray: 0.0
     l_l_animationInterfaceArray: l_p_animationInterfaceArray
     return (CompoundRotationAnimation__new_2 l_l_animationInterfaceArray (jm_getOrCreateInstance_0 (CompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory l_this)))

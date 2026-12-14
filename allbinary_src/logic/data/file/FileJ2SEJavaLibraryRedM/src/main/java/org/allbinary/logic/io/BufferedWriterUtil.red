@@ -134,14 +134,14 @@ BufferedWriterUtil__m_overwrite_2__pSS: func [l_this l_p_path l_p_data /local l_
             ]
         ]
     ]
-    (jm_write_2__hOS l_this l_l_abFile l_l_data)
+    (jm_write_2__hOS__xAbFile_String l_this l_l_abFile l_l_data)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BufferedWriterUtil__m_overwrite_2__pOS: func [l_this l_p_abFile l_p_data /local l_l_abFile l_l_data l_l_name l_l_abFileDirectory l_l_stringBuilder l_l_result] [
+BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String: func [l_this l_p_abFile l_p_data /local l_l_abFile l_l_data l_l_name l_l_abFileDirectory l_l_stringBuilder l_l_result] [
     l_l_abFile: 0.0 l_l_data: 0.0 l_l_name: 0.0 l_l_abFileDirectory: 0.0 l_l_stringBuilder: 0.0 l_l_result: 0.0
     l_l_abFile: l_p_abFile
     l_l_data: l_p_data
@@ -187,18 +187,18 @@ BufferedWriterUtil__m_overwrite_2__pOS: func [l_this l_p_abFile l_p_data /local 
             ]
         ]
     ]
-    (jm_write_2__hOS l_this l_l_abFile l_l_data)
+    (jm_write_2__hOS__xAbFile_String l_this l_l_abFile l_l_data)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BufferedWriterUtil__m_write_2__pOS: func [l_this l_p_abFile l_p_data /local l_l_abFile l_l_data l_l_fileOut] [
+BufferedWriterUtil__m_write_2__pOS__xAbFile_String: func [l_this l_p_abFile l_p_data /local l_l_abFile l_l_data l_l_fileOut] [
     l_l_abFile: 0.0 l_l_data: 0.0 l_l_fileOut: 0.0
     l_l_abFile: l_p_abFile
     l_l_data: l_p_data
-    l_l_fileOut: (BufferedWriter__new_1 (FileWriter__new_1 (AbFileNativeUtil__s_get_1__hO l_l_abFile)))
+    l_l_fileOut: (BufferedWriter__new_1 (FileWriter__new_1 (AbFileNativeUtil__s_get_1__hO__xAbFile l_l_abFile)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

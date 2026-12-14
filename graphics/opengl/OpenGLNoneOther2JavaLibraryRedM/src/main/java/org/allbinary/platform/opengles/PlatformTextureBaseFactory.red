@@ -66,7 +66,7 @@ PlatformTextureBaseFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-PlatformTextureBaseFactory__m_load_6__pOIIOIZ: func [l_this l_p_gl l_p_target l_p_level l_p_image l_p_border l_p_flip /local l_l_gl l_l_target l_l_level l_l_image l_l_border l_l_flip] [
+PlatformTextureBaseFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean: func [l_this l_p_gl l_p_target l_p_level l_p_image l_p_border l_p_flip /local l_l_gl l_l_target l_l_level l_l_image l_l_border l_l_flip] [
     l_l_gl: 0.0 l_l_target: 0.0 l_l_level: 0.0 l_l_image: 0.0 l_l_border: 0.0 l_l_flip: 0.0
     l_l_gl: l_p_gl
     l_l_target: l_p_target

@@ -53,7 +53,7 @@ SensorGameUpdateProcessor__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-SensorGameUpdateProcessor__m_setInputSensor_1__pO: func [l_this l_p_inputSensor /local l_l_inputSensor] [
+SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor: func [l_this l_p_inputSensor /local l_l_inputSensor] [
     l_l_inputSensor: 0.0
     l_l_inputSensor: l_p_inputSensor
     (SensorGameUpdateProcessor__uset_inputSensor l_this l_l_inputSensor)
@@ -65,13 +65,13 @@ SensorGameUpdateProcessor__m_getInputSensor_0: func [l_this] [
     return 0.0
     0.0
 ]
-SensorGameUpdateProcessor__m_process_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+SensorGameUpdateProcessor__m_process_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
     return 0.0
     0.0
 ]
-SensorGameUpdateProcessor__m_sendNotifications_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
     return 0.0
@@ -87,7 +87,7 @@ SensorGameUpdateProcessor__m_isAnySensor_0: func [l_this] [
     0.0
 ]
 SensorGameUpdateProcessor__m_setNoSensors_0: func [l_this] [
-    (jm_setInputSensor_1__hU l_this (NoAllBinarySensor__s_getInstance_0))
+    (jm_setInputSensor_1__hU__xNoAllBinarySensor l_this (NoAllBinarySensor__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

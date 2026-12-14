@@ -56,10 +56,10 @@ BasicGravityConstantVelocityMovement__new_1: func [l_p_speedBasicDecimal /local 
     return l_this
     0.0
 ]
-BasicGravityConstantVelocityMovement__m_process_1__pO: func [l_this l_p_layer /local l_l_layer] [
+BasicGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer: func [l_this l_p_layer /local l_l_layer] [
     l_l_layer: 0.0
     l_l_layer: l_p_layer
-    (BasicConstantVelocityMovement__m_process_1__hO l_this l_l_layer)
+    (BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer l_this l_l_layer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -123,7 +123,7 @@ ShaderComposite__new_8: func [l_p_requiresOpenGLVersion l_p_shaderArray l_p_comp
     return l_this
     0.0
 ]
-ShaderComposite__m_init_1__pO: func [l_this l_p_gl /local l_l_gl] [
+ShaderComposite__m_init_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl] [
     l_l_gl: 0.0
     l_l_gl: l_p_gl
     (ShaderComposite__uset_programHandle l_this (jm_init_3__hOAU (ShaderComposite__uget_shaderInitializer l_this) l_l_gl (ShaderComposite__uget_shaderArray l_this) (jm_getArrayInstance_0 (StringUtil__s_getInstance_0))))

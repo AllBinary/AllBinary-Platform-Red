@@ -62,7 +62,7 @@ ScoreComparator__m_getBestScore_0: func [l_this] [
     return 0.0
     0.0
 ]
-ScoreComparator__m_compare_2__pAA: func [l_this l_p_recordOne l_p_recordTwo /local l_l_recordOne l_l_recordTwo l_l_byteArrayInputStreamOne l_l_inputStreamOne l_l_byteArrayInputStreamTwo l_l_inputStreamTwo l_l_scoreOne l_l_scoreTwo l_l_e l_l_commonStrings] [
+ScoreComparator__m_compare_2__pAA__xbyteA_byteA: func [l_this l_p_recordOne l_p_recordTwo /local l_l_recordOne l_l_recordTwo l_l_byteArrayInputStreamOne l_l_inputStreamOne l_l_byteArrayInputStreamTwo l_l_inputStreamTwo l_l_scoreOne l_l_scoreTwo l_l_e l_l_commonStrings] [
     l_l_recordOne: 0.0 l_l_recordTwo: 0.0 l_l_byteArrayInputStreamOne: 0.0 l_l_inputStreamOne: 0.0 l_l_byteArrayInputStreamTwo: 0.0 l_l_inputStreamTwo: 0.0 l_l_scoreOne: 0.0 l_l_scoreTwo: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_recordOne: l_p_recordOne
     l_l_recordTwo: l_p_recordTwo

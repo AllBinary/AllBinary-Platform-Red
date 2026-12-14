@@ -77,12 +77,12 @@ VirtualKeyboardEventHandler__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-VirtualKeyboardEventHandler__m_process_2__pOO: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_virtualKeyboardEventListenerInterface] [
+VirtualKeyboardEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_virtualKeyboardEventListenerInterface] [
     l_l_eventObject: 0.0 l_l_eventListenerInterface: 0.0 l_l_virtualKeyboardEventListenerInterface: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_eventListenerInterface: l_p_eventListenerInterface
     l_l_virtualKeyboardEventListenerInterface: l_l_eventListenerInterface
-    (jm_onVirtualKeyboardEvent_1__hO l_l_virtualKeyboardEventListenerInterface l_l_eventObject)
+    (jm_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent l_l_virtualKeyboardEventListenerInterface l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

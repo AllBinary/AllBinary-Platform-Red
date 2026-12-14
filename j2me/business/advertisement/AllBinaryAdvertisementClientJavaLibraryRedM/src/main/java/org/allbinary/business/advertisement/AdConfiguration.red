@@ -69,7 +69,7 @@ AdConfiguration__m_getValidAdSpots_0: func [l_this] [
     return 0.0
     0.0
 ]
-AdConfiguration__m_process_1__pO: func [l_this l_p_gameState /local l_l_gameState] [
+AdConfiguration__m_process_1__pO__xGameState: func [l_this l_p_gameState /local l_l_gameState] [
     l_l_gameState: 0.0
     l_l_gameState: l_p_gameState
     return 0.0

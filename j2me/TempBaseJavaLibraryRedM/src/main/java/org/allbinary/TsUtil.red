@@ -81,14 +81,14 @@ TsUtil__m_intBitsToFloat_1__pI: func [l_this l_p_bits /local l_l_bits] [
     return 0.0
     0.0
 ]
-TsUtil__m_hashCode_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+TsUtil__m_hashCode_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
     return (jm_hashCode_0 l_l_anyType)
     return 0.0
     0.0
 ]
-TsUtil__m_waitFor_2__pOL: func [l_this l_p_any l_p_timeoutMillis /local l_l_any l_l_timeoutMillis l_l_anyType] [
+TsUtil__m_waitFor_2__pOL__xAny_long: func [l_this l_p_any l_p_timeoutMillis /local l_l_any l_l_timeoutMillis l_l_anyType] [
     l_l_any: 0.0 l_l_timeoutMillis: 0.0 l_l_anyType: 0.0
     l_l_any: l_p_any
     l_l_timeoutMillis: l_p_timeoutMillis

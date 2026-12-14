@@ -51,7 +51,7 @@ ImageArrayRotationAnimation__init_4: func [l_this l_p_imageArray l_p_angleInfo l
         return 0.0
     ]
     (ImageArrayRotationAnimation__initFields l_this)
-    (jm_initImageArray_3__hAOI l_this l_l_imageArray l_l_angleInfo l_l_totalAngle)
+    (jm_initImageArray_3__hAOI__xImageA_AngleInfo_int l_this l_l_imageArray l_l_angleInfo l_l_totalAngle)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -69,7 +69,7 @@ ImageArrayRotationAnimation__new_4: func [l_p_imageArray l_p_angleInfo l_p_total
     return l_this
     0.0
 ]
-ImageArrayRotationAnimation__m_initImageArray_3__pAOI: func [l_this l_p_imageArray l_p_angleInfo l_p_totalAngle /local l_l_imageArray l_l_angleInfo l_l_totalAngle] [
+ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int: func [l_this l_p_imageArray l_p_angleInfo l_p_totalAngle /local l_l_imageArray l_l_angleInfo l_l_totalAngle] [
     l_l_imageArray: 0.0 l_l_angleInfo: 0.0 l_l_totalAngle: 0.0
     l_l_imageArray: l_p_imageArray
     l_l_angleInfo: l_p_angleInfo
@@ -91,10 +91,10 @@ ImageArrayRotationAnimation__m_initImageArray_3__pAOI: func [l_this l_p_imageArr
     return 0.0
     0.0
 ]
-ImageArrayRotationAnimation__m_setImageArray_1__pA: func [l_this l_p_imageArray /local l_l_imageArray] [
+ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA: func [l_this l_p_imageArray /local l_l_imageArray] [
     l_l_imageArray: 0.0
     l_l_imageArray: l_p_imageArray
-    (ImageArrayBaseRotationAnimation__m_setImageArray_1__hA l_this l_l_imageArray)
+    (ImageArrayBaseRotationAnimation__m_setImageArray_1__hA__xImageA l_this l_l_imageArray)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

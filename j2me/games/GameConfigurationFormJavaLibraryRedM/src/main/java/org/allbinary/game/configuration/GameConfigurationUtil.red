@@ -92,11 +92,11 @@ GameConfigurationUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-GameConfigurationUtil__m_change_2__pOO: func [l_this l_p_gameOptionsForm l_p_gauge /local l_l_gameOptionsForm l_l_gauge l_l_gameConfigurationSingleton l_l_gameConfiguration] [
+GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge: func [l_this l_p_gameOptionsForm l_p_gauge /local l_l_gameOptionsForm l_l_gauge l_l_gameConfigurationSingleton l_l_gameConfiguration] [
     l_l_gameOptionsForm: 0.0 l_l_gauge: 0.0 l_l_gameConfigurationSingleton: 0.0 l_l_gameConfiguration: 0.0
     l_l_gameOptionsForm: l_p_gameOptionsForm
     l_l_gauge: l_p_gauge
-    (jm_update_1__hO l_this l_l_gauge)
+    (jm_update_1__hO__xGameConfigurationGauge l_this l_l_gauge)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -108,14 +108,14 @@ GameConfigurationUtil__m_change_2__pOO: func [l_this l_p_gameOptionsForm l_p_gau
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_updateChallange_2__hOO l_this l_l_gameOptionsForm l_l_gameConfiguration)
+    (jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration l_this l_l_gameOptionsForm l_l_gameConfiguration)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GameConfigurationUtil__m_update_1__pO: func [l_this l_p_gauge /local l_l_gauge l_l_gameConfigurationSingleton l_l_gameConfiguration l_l_smallIntegerSingletonFactory l_l_value l_l_stringBuffer] [
+GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge: func [l_this l_p_gauge /local l_l_gauge l_l_gameConfigurationSingleton l_l_gameConfiguration l_l_smallIntegerSingletonFactory l_l_value l_l_stringBuffer] [
     l_l_gauge: 0.0 l_l_gameConfigurationSingleton: 0.0 l_l_gameConfiguration: 0.0 l_l_smallIntegerSingletonFactory: 0.0 l_l_value: 0.0 l_l_stringBuffer: 0.0
     l_l_gauge: l_p_gauge
     l_l_gameConfigurationSingleton: (GameConfigurationSingleton__s_getInstance_0)
@@ -166,14 +166,14 @@ GameConfigurationUtil__m_update_1__pO: func [l_this l_p_gauge /local l_l_gauge l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setValue_1__hO l_l_gameConfiguration l_l_value)
+    (jm_setValue_1__hO__xInteger l_l_gameConfiguration l_l_value)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GameConfigurationUtil__m_setDefault_1__pO: func [l_this l_p_gauge /local l_l_gauge l_l_gameConfigurationSingleton l_l_gameConfiguration l_l_stringBuffer] [
+GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge: func [l_this l_p_gauge /local l_l_gauge l_l_gameConfigurationSingleton l_l_gameConfiguration l_l_stringBuffer] [
     l_l_gauge: 0.0 l_l_gameConfigurationSingleton: 0.0 l_l_gameConfiguration: 0.0 l_l_stringBuffer: 0.0
     l_l_gauge: l_p_gauge
     l_l_gameConfigurationSingleton: (GameConfigurationSingleton__s_getInstance_0)
@@ -212,15 +212,15 @@ GameConfigurationUtil__m_setDefault_1__pO: func [l_this l_p_gauge /local l_l_gau
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setValue_1__hU l_l_gameConfiguration (jm_getDefaultValue_0 l_l_gameConfiguration))
+    (jm_setValue_1__hU__xInteger l_l_gameConfiguration (jm_getDefaultValue_0 l_l_gameConfiguration))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GameConfigurationUtil__m_updateChallange_2__pOO: func [l_this l_p_gameOptionsForm l_p_gameConfiguration /local l_l_gameOptionsForm l_l_gameConfiguration l_l_gameConfigurationSingleton l_l_gameConfigurationCentral l_l_size l_l_index l_jfirst_N79827 l_l_item l_l_gauge l_l_name l_l_nextGameConfiguration] [
-    l_l_gameOptionsForm: 0.0 l_l_gameConfiguration: 0.0 l_l_gameConfigurationSingleton: 0.0 l_l_gameConfigurationCentral: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N79827: 0.0 l_l_item: 0.0 l_l_gauge: 0.0 l_l_name: 0.0 l_l_nextGameConfiguration: 0.0
+GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration: func [l_this l_p_gameOptionsForm l_p_gameConfiguration /local l_l_gameOptionsForm l_l_gameConfiguration l_l_gameConfigurationSingleton l_l_gameConfigurationCentral l_l_size l_l_index l_jfirst_N81035 l_l_item l_l_gauge l_l_name l_l_nextGameConfiguration] [
+    l_l_gameOptionsForm: 0.0 l_l_gameConfiguration: 0.0 l_l_gameConfigurationSingleton: 0.0 l_l_gameConfigurationCentral: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N81035: 0.0 l_l_item: 0.0 l_l_gauge: 0.0 l_l_name: 0.0 l_l_nextGameConfiguration: 0.0
     l_l_gameOptionsForm: l_p_gameOptionsForm
     l_l_gameConfiguration: l_p_gameConfiguration
     l_l_gameConfigurationSingleton: (GameConfigurationSingleton__s_getInstance_0)
@@ -236,19 +236,19 @@ GameConfigurationUtil__m_updateChallange_2__pOO: func [l_this l_p_gameOptionsFor
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_setValue_1__hU (jgetf_COLLIDE_DAMAGE l_l_gameConfigurationCentral) (jm_getValue_0 l_l_gameConfiguration))
+        (jm_setValue_1__hU__xInteger (jgetf_COLLIDE_DAMAGE l_l_gameConfigurationCentral) (jm_getValue_0 l_l_gameConfiguration))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_setValue_1__hU (jgetf_ATTACK_CHALLENGE_LEVEL l_l_gameConfigurationCentral) (jm_getValue_0 l_l_gameConfiguration))
+        (jm_setValue_1__hU__xInteger (jgetf_ATTACK_CHALLENGE_LEVEL l_l_gameConfigurationCentral) (jm_getValue_0 l_l_gameConfiguration))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_setValue_1__hU (jgetf_DURABILITY_CHALLENGE_LEVEL l_l_gameConfigurationCentral) (jm_getValue_0 l_l_gameConfiguration))
+        (jm_setValue_1__hU__xInteger (jgetf_DURABILITY_CHALLENGE_LEVEL l_l_gameConfigurationCentral) (jm_getValue_0 l_l_gameConfiguration))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_setValue_1__hU (jgetf_SPEED_CHALLENGE_LEVEL l_l_gameConfigurationCentral) (jm_getValue_0 l_l_gameConfiguration))
+        (jm_setValue_1__hU__xInteger (jgetf_SPEED_CHALLENGE_LEVEL l_l_gameConfigurationCentral) (jm_getValue_0 l_l_gameConfiguration))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -257,12 +257,12 @@ GameConfigurationUtil__m_updateChallange_2__pOO: func [l_this l_p_gameOptionsFor
             return 0.0
         ]
         l_l_index: 0.0
-        l_jfirst_N79827: 1.0
+        l_jfirst_N81035: 1.0
         forever [
-            if (not (l_jfirst_N79827 <> 0.0)) [
+            if (not (l_jfirst_N81035 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N79827: 0.0
+            l_jfirst_N81035: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]

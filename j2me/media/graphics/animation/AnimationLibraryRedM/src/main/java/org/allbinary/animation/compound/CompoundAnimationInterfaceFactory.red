@@ -81,7 +81,7 @@ CompoundAnimationInterfaceFactory__m_getInstance_1__pI: func [l_this l_p_instanc
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    return (jm_createAnimation_1__hA l_this l_l_animationInterfaceArray)
+    return (jm_createAnimation_1__hA__xAnimationA l_this l_l_animationInterfaceArray)
     return 0.0
     0.0
 ]
@@ -92,7 +92,7 @@ CompoundAnimationInterfaceFactory__m_createArray_1__pI: func [l_this l_p_size /l
     return 0.0
     0.0
 ]
-CompoundAnimationInterfaceFactory__m_createAnimation_1__pA: func [l_this l_p_animationInterfaceArray /local l_l_animationInterfaceArray] [
+CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA: func [l_this l_p_animationInterfaceArray /local l_l_animationInterfaceArray] [
     l_l_animationInterfaceArray: 0.0
     l_l_animationInterfaceArray: l_p_animationInterfaceArray
     return (jm_getInstance_1__hI (NullAnimationFactory__s_getFactoryInstance_0) 0.0)
@@ -104,7 +104,7 @@ CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterfaceA
     return 0.0
     0.0
 ]
-CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO: func [l_this l_p_scaleProperties /local l_l_scaleProperties l_l_size l_l_index l_jfirst_N67688] [
+CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties: func [l_this l_p_scaleProperties /local l_l_scaleProperties l_l_size l_l_index l_jfirst_N67688] [
     l_l_scaleProperties: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N67688: 0.0
     l_l_scaleProperties: l_p_scaleProperties
     l_l_size: (jr_alen (CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP l_this))
@@ -118,7 +118,7 @@ CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO: func [l_this l_p_sca
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_setInitialScale_1__hO (jr_aget (CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP l_this) l_l_index) l_l_scaleProperties)
+        (jm_setInitialScale_1__hO__xScaleProperties (jr_aget (CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP l_this) l_l_index) l_l_scaleProperties)
         if (not (jexc == 0.0)) [
             break
         ]

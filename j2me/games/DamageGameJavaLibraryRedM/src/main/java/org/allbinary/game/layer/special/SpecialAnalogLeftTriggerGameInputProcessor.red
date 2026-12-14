@@ -51,12 +51,12 @@ SpecialAnalogLeftTriggerGameInputProcessor__new_1: func [l_p_collidableDestroyab
     return l_this
     0.0
 ]
-SpecialAnalogLeftTriggerGameInputProcessor__m_processAnalog_3__pOOI: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent l_p_yAnalogValue /local l_l_allbinaryLayerManager l_l_gameKeyEvent l_l_yAnalogValue] [
+SpecialAnalogLeftTriggerGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int: func [l_this l_p_allbinaryLayerManager l_p_gameKeyEvent l_p_yAnalogValue /local l_l_allbinaryLayerManager l_l_gameKeyEvent l_l_yAnalogValue] [
     l_l_allbinaryLayerManager: 0.0 l_l_gameKeyEvent: 0.0 l_l_yAnalogValue: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_gameKeyEvent: l_p_gameKeyEvent
     l_l_yAnalogValue: l_p_yAnalogValue
-    (jm_leftTrigger_3__hOOI (SpecialAnalogLeftTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer l_this) l_l_allbinaryLayerManager l_l_gameKeyEvent l_l_yAnalogValue)
+    (jm_leftTrigger_3__hOOI__xAllBinaryLayerManager_GameKeyEvent_int (SpecialAnalogLeftTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer l_this) l_l_allbinaryLayerManager l_l_gameKeyEvent l_l_yAnalogValue)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

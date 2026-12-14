@@ -73,11 +73,11 @@ CompleteMotionGestureInputEventHandler__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-CompleteMotionGestureInputEventHandler__m_addListener_1__pO: func [l_this l_p_completeMotionGestureInputEventListener /local l_l_completeMotionGestureInputEventListener] [
+CompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGestureInputEventListener: func [l_this l_p_completeMotionGestureInputEventListener /local l_l_completeMotionGestureInputEventListener] [
     l_l_completeMotionGestureInputEventListener: 0.0
     l_l_completeMotionGestureInputEventListener: l_p_completeMotionGestureInputEventListener
-    if ((jnot (jm_contains_1__hO (CompleteMotionGestureInputEventHandler__uget_list l_this) l_l_completeMotionGestureInputEventListener)) <> 0.0) [
-        (jm_add_1__hO (CompleteMotionGestureInputEventHandler__uget_list l_this) l_l_completeMotionGestureInputEventListener)
+    if ((jnot (jm_contains_1__hO__xCompleteMotionGestureInputEventListener (CompleteMotionGestureInputEventHandler__uget_list l_this) l_l_completeMotionGestureInputEventListener)) <> 0.0) [
+        (jm_add_1__hO__xCompleteMotionGestureInputEventListener (CompleteMotionGestureInputEventHandler__uget_list l_this) l_l_completeMotionGestureInputEventListener)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -97,21 +97,21 @@ CompleteMotionGestureInputEventHandler__m_removeAllListeners_0: func [l_this] [
     return 0.0
     0.0
 ]
-CompleteMotionGestureInputEventHandler__m_removeListener_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
+CompleteMotionGestureInputEventHandler__m_removeListener_1__pO__xEventListenerInterface: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
     l_l_eventListenerInterface: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    (jm_remove_1__hO (CompleteMotionGestureInputEventHandler__uget_list l_this) l_l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (CompleteMotionGestureInputEventHandler__uget_list l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BasicEventHandler__m_removeListener_1__hO l_this l_l_eventListenerInterface)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface l_this l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject l_l_index l_jfirst_N67801 l_l_completeMotionGestureInputEventListener l_l_e] [
+CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject l_l_index l_jfirst_N67801 l_l_completeMotionGestureInputEventListener l_l_e] [
     l_l_eventObject: 0.0 l_l_index: 0.0 l_jfirst_N67801: 0.0 l_l_completeMotionGestureInputEventListener: 0.0 l_l_e: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_index: (jm_size_0 (CompleteMotionGestureInputEventHandler__uget_list l_this))
@@ -126,7 +126,7 @@ CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO: func [l_this l_p_even
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_onCompleteMotionGestureInputEvent_1__hO l_l_completeMotionGestureInputEventListener l_l_eventObject)
+            (jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent l_l_completeMotionGestureInputEventListener l_l_eventObject)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -147,19 +147,19 @@ CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO: func [l_this l_p_even
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BasicEventHandler__m_fireEvent_1__hO l_this l_l_eventObject)
+    (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject l_this l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CompleteMotionGestureInputEventHandler__m_process_2__pOO: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_completeMotionGestureInputEventListenerInterface] [
+CompleteMotionGestureInputEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_completeMotionGestureInputEventListenerInterface] [
     l_l_eventObject: 0.0 l_l_eventListenerInterface: 0.0 l_l_completeMotionGestureInputEventListenerInterface: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_eventListenerInterface: l_p_eventListenerInterface
     l_l_completeMotionGestureInputEventListenerInterface: l_l_eventListenerInterface
-    (jm_onCompleteMotionGestureInputEvent_1__hO l_l_completeMotionGestureInputEventListenerInterface l_l_eventObject)
+    (jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent l_l_completeMotionGestureInputEventListenerInterface l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

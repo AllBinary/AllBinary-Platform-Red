@@ -56,18 +56,18 @@ CollidableDestroyableDamageableBehavior__new_1: func [l_p_collidable /local l_th
     return l_this
     0.0
 ]
-CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO: func [l_this l_p_ownerLayer l_p_collisionLayer /local l_l_ownerLayer l_l_collisionLayer] [
+CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: func [l_this l_p_ownerLayer l_p_collisionLayer /local l_l_ownerLayer l_l_collisionLayer] [
     l_l_ownerLayer: 0.0 l_l_collisionLayer: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collisionLayer: l_p_collisionLayer
     if ((either (not ((jr_aget (jm_getGroupInterface_0 l_l_ownerLayer) 0.0) == (jr_aget (jm_getGroupInterface_0 l_l_collisionLayer) 0.0))) [1.0] [0.0]) <> 0.0) [
-        return (CollidableBaseBehavior__m_isCollision_2__hOO l_this l_l_ownerLayer l_l_collisionLayer)
+        return (CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer l_this l_l_ownerLayer l_l_collisionLayer)
     ]
     return 0.0
     return 0.0
     0.0
 ]
-CollidableDestroyableDamageableBehavior__m_collide_2__pOO: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface l_l_ownerCollidableDestroyableDamageableLayer l_l_collidableDestroyableDamageableLayer] [
+CollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface l_l_ownerCollidableDestroyableDamageableLayer l_l_collidableDestroyableDamageableLayer] [
     l_l_ownerLayer: 0.0 l_l_collidableInterfaceCompositeInterface: 0.0 l_l_ownerCollidableDestroyableDamageableLayer: 0.0 l_l_collidableDestroyableDamageableLayer: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collidableInterfaceCompositeInterface: l_p_collidableInterfaceCompositeInterface
@@ -80,7 +80,7 @@ CollidableDestroyableDamageableBehavior__m_collide_2__pOO: func [l_this l_p_owne
     return 0.0
     0.0
 ]
-CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface] [
+CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface] [
     l_l_ownerLayer: 0.0 l_l_collidableInterfaceCompositeInterface: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collidableInterfaceCompositeInterface: l_p_collidableInterfaceCompositeInterface
@@ -92,7 +92,7 @@ CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO: func [l_
     return 0.0
     0.0
 ]
-CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface] [
+CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface] [
     l_l_ownerLayer: 0.0 l_l_collidableInterfaceCompositeInterface: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collidableInterfaceCompositeInterface: l_p_collidableInterfaceCompositeInterface

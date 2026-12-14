@@ -123,11 +123,11 @@ PlayerGameNotificationHud__new_4: func [l_p_location l_p_direction l_p_bufferZon
     return l_this
     0.0
 ]
-PlayerGameNotificationHud__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_e l_l_logUtil l_l_commonStrings] [
+PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_e l_l_logUtil l_l_commonStrings] [
     l_l_graphics: 0.0 l_l_font: 0.0 l_l_e: 0.0 l_l_logUtil: 0.0 l_l_commonStrings: 0.0
     l_l_graphics: l_p_graphics
     forever [
-        (GameNotificationHud__m_updateMeasurement_1__hO l_this l_l_graphics)
+        (GameNotificationHud__m_updateMeasurement_1__hO__xGraphics l_this l_l_graphics)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -191,7 +191,7 @@ PlayerGameNotificationHud__m_getPoint_2__pII: func [l_this l_p_x l_p_y /local l_
     return 0.0
     0.0
 ]
-PlayerGameNotificationHud__m_add_4__pSOOO: func [l_this l_p_string l_p_seconds l_p_basicColor l_p_permanent /local l_l_string l_l_seconds l_l_basicColor l_l_permanent] [
+PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean: func [l_this l_p_string l_p_seconds l_p_basicColor l_p_permanent /local l_l_string l_l_seconds l_l_basicColor l_l_permanent] [
     l_l_string: 0.0 l_l_seconds: 0.0 l_l_basicColor: 0.0 l_l_permanent: 0.0
     l_l_string: l_p_string
     l_l_seconds: l_p_seconds
@@ -205,7 +205,7 @@ PlayerGameNotificationHud__m_add_4__pSOOO: func [l_this l_p_string l_p_seconds l
                 return 0.0
             ]
         ]
-        (jm_add_3__hSOO (PlayerGameNotificationHud__uget_permanentGameNotification l_this) l_l_string l_l_seconds l_l_basicColor)
+        (jm_add_3__hSOO__xString_Integer_BasicColor (PlayerGameNotificationHud__uget_permanentGameNotification l_this) l_l_string l_l_seconds l_l_basicColor)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -214,7 +214,7 @@ PlayerGameNotificationHud__m_add_4__pSOOO: func [l_this l_p_string l_p_seconds l
             return 0.0
         ]
     ] [
-        (jm_add_3__hSOO (PlayerGameNotificationHud__uget_gameNotification l_this) l_l_string l_l_seconds l_l_basicColor)
+        (jm_add_3__hSOO__xString_Integer_BasicColor (PlayerGameNotificationHud__uget_gameNotification l_this) l_l_string l_l_seconds l_l_basicColor)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -288,7 +288,7 @@ PlayerGameNotificationHud__m_setAndRemoveProcess_0: func [l_this /local l_l_time
         l_l_iTime: 500.0
     ]
     (jsetf_delay (PlayerGameNotificationHud__uget_timeDelayHelper l_this) l_l_iTime)
-    (jm_setBasicColorP_1__hO l_this (jm_removeAt_1__hI (jgetf_colorList (PlayerGameNotificationHud__uget_gameNotification l_this)) 0.0))
+    (jm_setBasicColorP_1__hO__xBasicColor l_this (jm_removeAt_1__hI (jgetf_colorList (PlayerGameNotificationHud__uget_gameNotification l_this)) 0.0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -335,7 +335,7 @@ PlayerGameNotificationHud__m_setNextUnremoveableProcess_0: func [l_this /local l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hO l_this (jr_aget (jgetf_objectArray (jgetf_colorList (PlayerGameNotificationHud__uget_permanentGameNotification l_this))) l_l_index))
+    (jm_setBasicColorP_1__hO__xBasicColor l_this (jr_aget (jgetf_objectArray (jgetf_colorList (PlayerGameNotificationHud__uget_permanentGameNotification l_this))) l_l_index))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -358,14 +358,14 @@ PlayerGameNotificationHud__m_clear_0: func [l_this] [
     return 0.0
     0.0
 ]
-PlayerGameNotificationHud__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+PlayerGameNotificationHud__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_process_1__hO (PlayerGameNotificationHud__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (PlayerGameNotificationHud__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (GameNotificationHud__m_paintString_2__hOS l_this l_l_graphics (PlayerGameNotificationHud__uget_string l_this))
+    (GameNotificationHud__m_paintString_2__hOS__xGraphics_String l_this l_l_graphics (PlayerGameNotificationHud__uget_string l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -187,7 +187,7 @@ GameKeyMappingFactory__m_getGameKey_1__pI: func [l_this l_p_key /local l_l_key] 
     return 0.0
     0.0
 ]
-GameKeyMappingFactory__m_setGameKey_1__pO: func [l_this l_p_gameKey /local l_l_gameKey] [
+GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey: func [l_this l_p_gameKey /local l_l_gameKey] [
     l_l_gameKey: 0.0
     l_l_gameKey: l_p_gameKey
     (jr_aset (GameKeyMappingFactory__uget_intKeyToGameKey l_this) (jm_getId_0 l_l_gameKey) l_l_gameKey)

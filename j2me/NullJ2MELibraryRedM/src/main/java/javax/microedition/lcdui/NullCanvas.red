@@ -69,7 +69,7 @@ NullCanvas__m_getCommandStack_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullCanvas__m_isCommand_1__pO: func [l_this l_p_command /local l_l_command] [
+NullCanvas__m_isCommand_1__pO__xCommand: func [l_this l_p_command /local l_l_command] [
     l_l_command: 0.0
     l_l_command: l_p_command
     (jthrow (RuntimeException__new_0))
@@ -79,13 +79,13 @@ NullCanvas__m_isCommand_1__pO: func [l_this l_p_command /local l_l_command] [
     return 0.0
     0.0
 ]
-NullCanvas__m_addCommand_1__pO: func [l_this l_p_command /local l_l_command] [
+NullCanvas__m_addCommand_1__pO__xCommand: func [l_this l_p_command /local l_l_command] [
     l_l_command: 0.0
     l_l_command: l_p_command
     return 0.0
     0.0
 ]
-NullCanvas__m_removeCommand_1__pO: func [l_this l_p_command /local l_l_command] [
+NullCanvas__m_removeCommand_1__pO__xCommand: func [l_this l_p_command /local l_l_command] [
     l_l_command: 0.0
     l_l_command: l_p_command
     return 0.0
@@ -95,7 +95,7 @@ NullCanvas__m_removeAllCommands_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullCanvas__m_setCommandListener_1__pO: func [l_this l_p_l /local l_l_l] [
+NullCanvas__m_setCommandListener_1__pO__xCommandListener: func [l_this l_p_l /local l_l_l] [
     l_l_l: 0.0
     l_l_l: l_p_l
     return 0.0
@@ -133,7 +133,7 @@ NullCanvas__m_process_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullCanvas__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+NullCanvas__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0

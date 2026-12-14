@@ -39,7 +39,7 @@ RaceTrackGeographicMap__init_7: func [l_this l_p_raceTrackInfo l_p_raceTrackData
     l_l_geographicMapCellPositionBaseFactory: l_p_geographicMapCellPositionBaseFactory
     l_l_geographicMapCellTypeFactory: l_p_geographicMapCellTypeFactory
     l_l_customMapGeneratorBaseFactory: l_p_customMapGeneratorBaseFactory
-    (BaseRaceTrackGeographicMap__init_7 l_this l_l_raceTrackInfo l_l_raceTrackData (jm_getInstance_2__hOO l_l_tiledLayerFactoryInterface l_l_raceTrackInfo l_l_raceTrackData) (jm_getInstance_5__hOOOOO (BasicGeographicMapFactory__new_0) l_l_raceTrackInfo l_l_raceTrackData l_l_tiledLayerFactoryInterface l_l_geographicMapCellPositionFactoryInterface l_l_geographicMapCellTypeFactory) l_l_geographicMapCellPositionFactoryInterface l_l_geographicMapCellPositionBaseFactory l_l_geographicMapCellTypeFactory)
+    (BaseRaceTrackGeographicMap__init_7 l_this l_l_raceTrackInfo l_l_raceTrackData (jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData l_l_tiledLayerFactoryInterface l_l_raceTrackInfo l_l_raceTrackData) (jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory (BasicGeographicMapFactory__new_0) l_l_raceTrackInfo l_l_raceTrackData l_l_tiledLayerFactoryInterface l_l_geographicMapCellPositionFactoryInterface l_l_geographicMapCellTypeFactory) l_l_geographicMapCellPositionFactoryInterface l_l_geographicMapCellPositionBaseFactory l_l_geographicMapCellTypeFactory)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -67,7 +67,7 @@ RaceTrackGeographicMap__m_getCustomMapGenerator_0: func [l_this] [
     return 0.0
     0.0
 ]
-RaceTrackGeographicMap__m_isValid_1__pO: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition l_l_customMapArray l_l_stringBuffer] [
+RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition l_l_customMapArray l_l_stringBuffer] [
     l_l_geographicMapCellPosition: 0.0 l_l_customMapArray: 0.0 l_l_stringBuffer: 0.0
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
     l_l_customMapArray: (jm_getCustomMapArray_0 (RaceTrackGeographicMap__uget_customMapGenerator l_this))

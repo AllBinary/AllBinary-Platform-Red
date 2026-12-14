@@ -70,7 +70,7 @@ AbCrypt__m_init_1__pS: func [l_this l_p_keyAsString /local l_l_keyAsString l_l_c
     ]
     forever [
         forever [
-            (Security__s_addProvider_1__hO (BouncyCastleProvider__new_0))
+            (Security__s_addProvider_1__hO__xBouncyCastleProvider (BouncyCastleProvider__new_0))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -91,7 +91,7 @@ AbCrypt__m_init_1__pS: func [l_this l_p_keyAsString /local l_l_keyAsString l_l_c
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_keySpec: (jm_getInstance_2__hSA (KeySpecFactory__s_getInstance_0) (AbCrypt__uget_algorithm l_this) l_l_key)
+        l_l_keySpec: (jm_getInstance_2__hSA__xString_byteA (KeySpecFactory__s_getInstance_0) (AbCrypt__uget_algorithm l_this) l_l_key)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -99,7 +99,7 @@ AbCrypt__m_init_1__pS: func [l_this l_p_keyAsString /local l_l_keyAsString l_l_c
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_secretKey: (jm_generateSecret_1__hO l_l_keyFactory l_l_keySpec)
+        l_l_secretKey: (jm_generateSecret_1__hO__xKeySpec l_l_keyFactory l_l_keySpec)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -127,11 +127,11 @@ AbCrypt__m_init_1__pS: func [l_this l_p_keyAsString /local l_l_keyAsString l_l_c
     return 0.0
     0.0
 ]
-AbCrypt__m_encrypt_1__pA: func [l_this l_p_array /local l_l_array l_l_e] [
+AbCrypt__m_encrypt_1__pA__xbyteA: func [l_this l_p_array /local l_l_array l_l_e] [
     l_l_array: 0.0 l_l_e: 0.0
     l_l_array: l_p_array
     forever [
-        return (jm_encrypt_1__hA (AbCrypt__uget_secretComposite l_this) l_l_array)
+        return (jm_encrypt_1__hA__xbyteA (AbCrypt__uget_secretComposite l_this) l_l_array)
         break
     ]
     if (all [(not (jexc == 0.0)) ((jr_catch jcid_Exception) <> 0.0)]) [
@@ -149,11 +149,11 @@ AbCrypt__m_encrypt_1__pA: func [l_this l_p_array /local l_l_array l_l_e] [
     return 0.0
     0.0
 ]
-AbCrypt__m_decrypt_1__pA: func [l_this l_p_array /local l_l_array l_l_e] [
+AbCrypt__m_decrypt_1__pA__xbyteA: func [l_this l_p_array /local l_l_array l_l_e] [
     l_l_array: 0.0 l_l_e: 0.0
     l_l_array: l_p_array
     forever [
-        return (jm_decrypt_1__hA (AbCrypt__uget_secretComposite l_this) l_l_array)
+        return (jm_decrypt_1__hA__xbyteA (AbCrypt__uget_secretComposite l_this) l_l_array)
         break
     ]
     if (all [(not (jexc == 0.0)) ((jr_catch jcid_Exception) <> 0.0)]) [

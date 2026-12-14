@@ -95,7 +95,7 @@ OpenGLESImage__init_3: func [l_this l_p_image l_p_bitmapFactory l_p_textureFacto
         return 0.0
     ]
     (OpenGLESImage__initFields l_this)
-    (OpenGLESImage__uset_openGLBitmap l_this (jm_createBitmap_1__hO l_l_bitmapFactory l_l_image))
+    (OpenGLESImage__uset_openGLBitmap l_this (jm_createBitmap_1__hO__xImage l_l_bitmapFactory l_l_image))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -114,7 +114,7 @@ OpenGLESImage__new_3: func [l_p_image l_p_bitmapFactory l_p_textureFactory /loca
     return l_this
     0.0
 ]
-OpenGLESImage__m_set_1__pO: func [l_this l_p_gl /local l_l_gl] [
+OpenGLESImage__m_set_1__pO__xGL: func [l_this l_p_gl /local l_l_gl] [
     l_l_gl: 0.0
     l_l_gl: l_p_gl
     (jthrow (Exception__new_1 (jgetf_NOT_IMPLEMENTED (OpenGLESImage__uget_commonStrings l_this))))
@@ -124,14 +124,14 @@ OpenGLESImage__m_set_1__pO: func [l_this l_p_gl /local l_l_gl] [
     return 0.0
     0.0
 ]
-OpenGLESImage__m_initTexture_1__pO: func [l_this l_p_gl /local l_l_gl] [
+OpenGLESImage__m_initTexture_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl] [
     l_l_gl: 0.0
     l_l_gl: l_p_gl
     return 0.0
     return 0.0
     0.0
 ]
-OpenGLESImage__m_drawRegion_9__pOIDDDDIII: func [l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z /local l_l_gl l_l_viewHeight l_l_x_src l_l_y_src l_l_width l_l_height l_l_x l_l_y l_l_z] [
+OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int: func [l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z /local l_l_gl l_l_viewHeight l_l_x_src l_l_y_src l_l_width l_l_height l_l_x l_l_y l_l_z] [
     l_l_gl: 0.0 l_l_viewHeight: 0.0 l_l_x_src: 0.0 l_l_y_src: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0
     l_l_gl: l_p_gl
     l_l_viewHeight: l_p_viewHeight
@@ -145,7 +145,7 @@ OpenGLESImage__m_drawRegion_9__pOIDDDDIII: func [l_this l_p_gl l_p_viewHeight l_
     return 0.0
     0.0
 ]
-OpenGLESImage__m_draw_4__pOIII: func [l_this l_p_gl l_p_x l_p_y l_p_z /local l_l_gl l_l_x l_l_y l_l_z] [
+OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int: func [l_this l_p_gl l_p_x l_p_y l_p_z /local l_l_gl l_l_x l_l_y l_l_z] [
     l_l_gl: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0
     l_l_gl: l_p_gl
     l_l_x: l_p_x

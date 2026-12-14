@@ -65,7 +65,7 @@ GenericOperatingSystem__init_0: func [l_this /local l_l_systemProperties l_l_str
             return 0.0
         ]
     ]
-    either ((jm_isEmpty_1__hU l_l_stringValidationUtil (jm_getArch_0 l_l_systemProperties)) <> 0.0) [
+    either ((jm_isEmpty_1__hU__xString l_l_stringValidationUtil (jm_getArch_0 l_l_systemProperties)) <> 0.0) [
         (GenericOperatingSystem__uset_osArch l_this l_l_EMPTY_STRING)
     ] [
         (GenericOperatingSystem__uset_osArch l_this (jm_getArch_0 l_l_systemProperties))
@@ -73,7 +73,7 @@ GenericOperatingSystem__init_0: func [l_this /local l_l_systemProperties l_l_str
             return 0.0
         ]
     ]
-    either ((jm_isEmpty_1__hU l_l_stringValidationUtil (jm_getVersion_0 l_l_systemProperties)) <> 0.0) [
+    either ((jm_isEmpty_1__hU__xString l_l_stringValidationUtil (jm_getVersion_0 l_l_systemProperties)) <> 0.0) [
         (GenericOperatingSystem__uset_osVersion l_this l_l_EMPTY_STRING)
     ] [
         (GenericOperatingSystem__uset_osVersion l_this (jm_getVersion_0 l_l_systemProperties))

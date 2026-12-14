@@ -55,14 +55,14 @@ MainGameDemoStatePaintable__new_2: func [l_p_ownershipPaintableInterface l_p_men
     return l_this
     0.0
 ]
-MainGameDemoStatePaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+MainGameDemoStatePaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paint_1__hO (MainGameDemoStatePaintable__uget_menuPaintableInterface l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (MainGameDemoStatePaintable__uget_menuPaintableInterface l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (MainGameDemoStatePaintable__uget_ownershipPaintableInterface l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (MainGameDemoStatePaintable__uget_ownershipPaintableInterface l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

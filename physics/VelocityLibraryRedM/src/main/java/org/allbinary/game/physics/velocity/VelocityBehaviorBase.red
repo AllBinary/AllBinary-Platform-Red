@@ -48,7 +48,7 @@ VelocityBehaviorBase__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-VelocityBehaviorBase__m_reduce_3__pOII: func [l_this l_p_velocityProperties l_p_nominator l_p_denominator /local l_l_velocityProperties l_l_nominator l_l_denominator] [
+VelocityBehaviorBase__m_reduce_3__pOII__xBasicVelocityProperties_int_int: func [l_this l_p_velocityProperties l_p_nominator l_p_denominator /local l_l_velocityProperties l_l_nominator l_l_denominator] [
     l_l_velocityProperties: 0.0 l_l_nominator: 0.0 l_l_denominator: 0.0
     l_l_velocityProperties: l_p_velocityProperties
     l_l_nominator: l_p_nominator
@@ -56,7 +56,7 @@ VelocityBehaviorBase__m_reduce_3__pOII: func [l_this l_p_velocityProperties l_p_
     return 0.0
     0.0
 ]
-VelocityBehaviorBase__m_reduceX_3__pOII: func [l_this l_p_velocityProperties l_p_nominator l_p_denominator /local l_l_velocityProperties l_l_nominator l_l_denominator] [
+VelocityBehaviorBase__m_reduceX_3__pOII__xBasicVelocityProperties_int_int: func [l_this l_p_velocityProperties l_p_nominator l_p_denominator /local l_l_velocityProperties l_l_nominator l_l_denominator] [
     l_l_velocityProperties: 0.0 l_l_nominator: 0.0 l_l_denominator: 0.0
     l_l_velocityProperties: l_p_velocityProperties
     l_l_nominator: l_p_nominator
@@ -64,7 +64,7 @@ VelocityBehaviorBase__m_reduceX_3__pOII: func [l_this l_p_velocityProperties l_p
     return 0.0
     0.0
 ]
-VelocityBehaviorBase__m_reduceY_3__pOII: func [l_this l_p_velocityProperties l_p_nominator l_p_denominator /local l_l_velocityProperties l_l_nominator l_l_denominator] [
+VelocityBehaviorBase__m_reduceY_3__pOII__xBasicVelocityProperties_int_int: func [l_this l_p_velocityProperties l_p_nominator l_p_denominator /local l_l_velocityProperties l_l_nominator l_l_denominator] [
     l_l_velocityProperties: 0.0 l_l_nominator: 0.0 l_l_denominator: 0.0
     l_l_velocityProperties: l_p_velocityProperties
     l_l_nominator: l_p_nominator

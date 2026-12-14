@@ -68,7 +68,7 @@ ByteUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-ByteUtil__m_xor_2__pAI: func [l_this l_p_array l_p_mask /local l_l_array l_l_mask l_l_bytes l_l_size l_l_index l_l_currentByte] [
+ByteUtil__m_xor_2__pAI__xbyteA_byte: func [l_this l_p_array l_p_mask /local l_l_array l_l_mask l_l_bytes l_l_size l_l_index l_l_currentByte] [
     l_l_array: 0.0 l_l_mask: 0.0 l_l_bytes: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_l_currentByte: 0.0
     l_l_array: l_p_array
     l_l_mask: l_p_mask
@@ -97,7 +97,7 @@ ByteUtil__m_xor_2__pAI: func [l_this l_p_array l_p_mask /local l_l_array l_l_mas
     return 0.0
     0.0
 ]
-ByteUtil__m_not_1__pA: func [l_this l_p_array /local l_l_array l_l_bytes l_l_size l_l_index] [
+ByteUtil__m_not_1__pA__xbyteA: func [l_this l_p_array /local l_l_array l_l_bytes l_l_size l_l_index] [
     l_l_array: 0.0 l_l_bytes: 0.0 l_l_size: 0.0 l_l_index: 0.0
     l_l_array: l_p_array
     l_l_bytes: (jr_newArray (jr_alen l_l_array))
@@ -120,7 +120,7 @@ ByteUtil__m_not_1__pA: func [l_this l_p_array /local l_l_array l_l_bytes l_l_siz
     return 0.0
     0.0
 ]
-ByteUtil__m_xorByte_2__pAI: func [l_this l_p_array l_p_index /local l_l_array l_l_index l_l_mask] [
+ByteUtil__m_xorByte_2__pAI__xbyteA_int: func [l_this l_p_array l_p_index /local l_l_array l_l_index l_l_mask] [
     l_l_array: 0.0 l_l_index: 0.0 l_l_mask: 0.0
     l_l_array: l_p_array
     l_l_index: l_p_index
@@ -149,11 +149,11 @@ ByteUtil__m_xorByte_2__pAI: func [l_this l_p_array l_p_index /local l_l_array l_
     if ((either (l_l_index == 7.0) [1.0] [0.0]) <> 0.0) [
         l_l_mask: (jr_i8 (0.0 - 127.0))
     ]
-    return (jm_xor_2__hAI l_this l_l_array l_l_mask)
+    return (jm_xor_2__hAI__xbyteA_byte l_this l_l_array l_l_mask)
     return 0.0
     0.0
 ]
-ByteUtil__m_compare_2__pAA: func [l_this l_p_newByteArray l_p_oldByteArray /local l_l_newByteArray l_l_oldByteArray l_l_size l_l_index l_jfirst_N67088] [
+ByteUtil__m_compare_2__pAA__xbyteA_byteA: func [l_this l_p_newByteArray l_p_oldByteArray /local l_l_newByteArray l_l_oldByteArray l_l_size l_l_index l_jfirst_N67088] [
     l_l_newByteArray: 0.0 l_l_oldByteArray: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N67088: 0.0
     l_l_newByteArray: l_p_newByteArray
     l_l_oldByteArray: l_p_oldByteArray
@@ -183,7 +183,7 @@ ByteUtil__m_compare_2__pAA: func [l_this l_p_newByteArray l_p_oldByteArray /loca
     return 0.0
     0.0
 ]
-ByteUtil__m_compareWithStats_4__pAIAA: func [l_this l_p_newByteArray l_p_newSize l_p_oldByteArray l_p_stats /local l_l_newByteArray l_l_newSize l_l_oldByteArray l_l_stats l_l_size l_l_index l_jfirst_N67576] [
+ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA: func [l_this l_p_newByteArray l_p_newSize l_p_oldByteArray l_p_stats /local l_l_newByteArray l_l_newSize l_l_oldByteArray l_l_stats l_l_size l_l_index l_jfirst_N67576] [
     l_l_newByteArray: 0.0 l_l_newSize: 0.0 l_l_oldByteArray: 0.0 l_l_stats: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N67576: 0.0
     l_l_newByteArray: l_p_newByteArray
     l_l_newSize: l_p_newSize

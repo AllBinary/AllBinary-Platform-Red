@@ -89,7 +89,7 @@ PooledImageArrayRotationAnimationFactory__init_7: func [l_this l_p_image l_p_wid
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_imageArray: (jm_generate_3__hOII (ImageToRotationImageArrayUtil__s_getInstance_0) l_l_image l_l_angleIncrement l_l_totalAngle)
+    l_l_imageArray: (jm_generate_3__hOII__xImage_int_int (ImageToRotationImageArrayUtil__s_getInstance_0) l_l_image l_l_angleIncrement l_l_totalAngle)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -118,7 +118,7 @@ PooledImageArrayRotationAnimationFactory__m_getInstance_1__pI: func [l_this l_p_
     return 0.0
     0.0
 ]
-PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO: func [l_this l_p_scaleProperties /local l_l_scaleProperties] [
+PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties: func [l_this l_p_scaleProperties /local l_l_scaleProperties] [
     l_l_scaleProperties: 0.0
     l_l_scaleProperties: l_p_scaleProperties
     return 0.0

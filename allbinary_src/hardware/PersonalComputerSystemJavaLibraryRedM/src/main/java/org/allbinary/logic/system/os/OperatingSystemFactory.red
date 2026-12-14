@@ -165,7 +165,7 @@ OperatingSystemFactory__m_getOperatingSystemInstance_0: func [l_this /local l_l_
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_putL_1__hO (OperatingSystemFactory__uget_logUtil l_this) l_l_log)
+            (jm_putL_1__hO__xLog (OperatingSystemFactory__uget_logUtil l_this) l_l_log)
             if (not (jexc == 0.0)) [
                 break
             ]

@@ -159,7 +159,7 @@ Layer__m_isVisible_0: func [l_this] [
     return 0.0
     0.0
 ]
-Layer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_commonStrings l_l_canvasStrings] [
+Layer__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_commonStrings l_l_canvasStrings] [
     l_l_graphics: 0.0 l_l_commonStrings: 0.0 l_l_canvasStrings: 0.0
     l_l_graphics: l_p_graphics
     l_l_commonStrings: (CommonStrings__s_getInstance_0)
@@ -203,7 +203,7 @@ Layer__m_setLayerHeight_1__pI: func [l_this l_p_height /local l_l_height] [
     return 0.0
     0.0
 ]
-Layer__m_toStringAppend_1__pO: func [l_this l_p_stringBuffer /local l_l_stringBuffer] [
+Layer__m_toStringAppend_1__pO__xStringMaker: func [l_this l_p_stringBuffer /local l_l_stringBuffer] [
     l_l_stringBuffer: 0.0
     l_l_stringBuffer: l_p_stringBuffer
     return 0.0

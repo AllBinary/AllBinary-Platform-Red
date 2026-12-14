@@ -56,7 +56,7 @@ ColorChangeEvent__new_1: func [l_p_anyType /local l_this] [
     return l_this
     0.0
 ]
-ColorChangeEvent__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
     (ColorChangeEvent__uset_basicColor l_this l_l_basicColor)

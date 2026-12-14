@@ -38,7 +38,7 @@ BasicPlatormGeographicMapCellType__s_createType_1__pI: func [l_p_type /local l_l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_add_1__hU l_l_types (jm_getAt_1__hI (SmallIntegerSingletonFactory__s_getInstance_0) l_l_type))
+    (jm_add_1__hU__xInteger l_l_types (jm_getAt_1__hI (SmallIntegerSingletonFactory__s_getInstance_0) l_l_type))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -113,7 +113,7 @@ BasicPlatormGeographicMapCellType__new_1: func [l_p_types /local l_this] [
     return l_this
     0.0
 ]
-BasicPlatormGeographicMapCellType__m_isType_1__pO: func [l_this l_p_type /local l_l_type] [
+BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType: func [l_this l_p_type /local l_l_type] [
     l_l_type: 0.0
     l_l_type: l_p_type
     return (jm_hasType_1__hI l_this (jm_getType_0 l_l_type))

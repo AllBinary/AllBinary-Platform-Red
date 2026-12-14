@@ -61,14 +61,14 @@ BaseSecretComposite__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-BaseSecretComposite__m_encrypt_1__pA: func [l_this l_p_array /local l_l_array] [
+BaseSecretComposite__m_encrypt_1__pA__xbyteA: func [l_this l_p_array /local l_l_array] [
     l_l_array: 0.0
     l_l_array: l_p_array
     return (jgetf_NULL_BYTE_ARRAY (NullUtil__s_getInstance_0))
     return 0.0
     0.0
 ]
-BaseSecretComposite__m_decrypt_1__pA: func [l_this l_p_array /local l_l_array] [
+BaseSecretComposite__m_decrypt_1__pA__xbyteA: func [l_this l_p_array /local l_l_array] [
     l_l_array: 0.0
     l_l_array: l_p_array
     return (jgetf_NULL_BYTE_ARRAY (NullUtil__s_getInstance_0))

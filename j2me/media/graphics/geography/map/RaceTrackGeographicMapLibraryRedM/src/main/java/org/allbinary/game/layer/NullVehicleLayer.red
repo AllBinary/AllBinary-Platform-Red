@@ -279,7 +279,7 @@ NullVehicleLayer__m_getRotationAnimationInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullVehicleLayer__m_setRotationAnimationInterface_1__pO: func [l_this l_p_animationInterface /local l_l_animationInterface] [
+NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation: func [l_this l_p_animationInterface /local l_l_animationInterface] [
     l_l_animationInterface: 0.0
     l_l_animationInterface: l_p_animationInterface
     (jthrow (RuntimeException__new_0))
@@ -337,7 +337,7 @@ NullVehicleLayer__m_getGeographicMapCellHistoryArray_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA: func [l_this l_p_geographicMapCellHistory /local l_l_geographicMapCellHistory] [
+NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA: func [l_this l_p_geographicMapCellHistory /local l_l_geographicMapCellHistory] [
     l_l_geographicMapCellHistory: 0.0
     l_l_geographicMapCellHistory: l_p_geographicMapCellHistory
     (jthrow (RuntimeException__new_0))
@@ -347,13 +347,13 @@ NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA: func [l_this l_p_geo
     return 0.0
     0.0
 ]
-NullVehicleLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+NullVehicleLayer__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0
     0.0
 ]
-NullVehicleLayer__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+NullVehicleLayer__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0

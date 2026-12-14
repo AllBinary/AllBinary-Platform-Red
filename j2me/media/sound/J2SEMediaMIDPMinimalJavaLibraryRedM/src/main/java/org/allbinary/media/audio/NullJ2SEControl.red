@@ -14,14 +14,14 @@
 ; 
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.media.audio
-; jclass NullJ2SEControl extends Control
+; jclass NullJ2SEControl extends SoundControl
 NullJ2SEControl__sinit: 0.0
 NullJ2SEControl__clinit: func [] [
     if (not (NullJ2SEControl__sinit == 0.0)) [
         return 0.0
     ]
     NullJ2SEControl__sinit: 1.0
-    (Control__clinit)
+    (SoundControl__clinit)
     return 0.0
     0.0
 ]
@@ -32,7 +32,7 @@ NullJ2SEControl__initFields: func [l_this] [
 NullJ2SEControl__init_1: func [l_this l_p_type /local l_l_type] [
     l_l_type: 0.0
     l_l_type: l_p_type
-    (Control__init_1 l_this l_l_type)
+    (SoundControl__init_1 l_this l_l_type)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

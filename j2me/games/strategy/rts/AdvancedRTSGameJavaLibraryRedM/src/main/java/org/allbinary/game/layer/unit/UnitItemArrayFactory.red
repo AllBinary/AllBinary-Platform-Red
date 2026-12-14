@@ -74,7 +74,7 @@ UnitItemArrayFactory__new_1: func [l_p_resources /local l_this] [
     return l_this
     0.0
 ]
-UnitItemArrayFactory__m_createFlagItem_2__pOO: func [l_this l_p_flagResources l_p_layerInterfaceFactoryInterface /local l_l_flagResources l_l_layerInterfaceFactoryInterface l_l_name l_l_index] [
+UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface: func [l_this l_p_flagResources l_p_layerInterfaceFactoryInterface /local l_l_flagResources l_l_layerInterfaceFactoryInterface l_l_name l_l_index] [
     l_l_flagResources: 0.0 l_l_layerInterfaceFactoryInterface: 0.0 l_l_name: 0.0 l_l_index: 0.0
     l_l_flagResources: l_p_flagResources
     l_l_layerInterfaceFactoryInterface: l_p_layerInterfaceFactoryInterface
@@ -89,11 +89,11 @@ UnitItemArrayFactory__m_createFlagItem_2__pOO: func [l_this l_p_flagResources l_
             return 0.0
         ]
     ]
-    return (jm_createNamedFlagItem_3__hOSO l_this l_l_flagResources l_l_name l_l_layerInterfaceFactoryInterface)
+    return (jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface l_this l_l_flagResources l_l_name l_l_layerInterfaceFactoryInterface)
     return 0.0
     0.0
 ]
-UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO: func [l_this l_p_flagResources l_p_name l_p_layerInterfaceFactoryInterface /local l_l_flagResources l_l_name l_l_layerInterfaceFactoryInterface l_l_IMAGE_CACHE l_l_image l_l_item] [
+UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface: func [l_this l_p_flagResources l_p_name l_p_layerInterfaceFactoryInterface /local l_l_flagResources l_l_name l_l_layerInterfaceFactoryInterface l_l_IMAGE_CACHE l_l_image l_l_item] [
     l_l_flagResources: 0.0 l_l_name: 0.0 l_l_layerInterfaceFactoryInterface: 0.0 l_l_IMAGE_CACHE: 0.0 l_l_image: 0.0 l_l_item: 0.0
     l_l_flagResources: l_p_flagResources
     l_l_name: l_p_name
@@ -124,16 +124,16 @@ UnitItemArrayFactory__m_getResources_0: func [l_this] [
     return 0.0
     0.0
 ]
-UnitItemArrayFactory__m_indexOf_1__pO: func [l_this l_p_basicGameResources /local l_l_basicGameResources l_l_index l_jfirst_N78789] [
-    l_l_basicGameResources: 0.0 l_l_index: 0.0 l_jfirst_N78789: 0.0
+UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources: func [l_this l_p_basicGameResources /local l_l_basicGameResources l_l_index l_jfirst_N79033] [
+    l_l_basicGameResources: 0.0 l_l_index: 0.0 l_jfirst_N79033: 0.0
     l_l_basicGameResources: l_p_basicGameResources
     l_l_index: (ji ((jr_alen (UnitItemArrayFactory__uget_resources l_this)) - 1.0))
-    l_jfirst_N78789: 1.0
+    l_jfirst_N79033: 1.0
     forever [
-        if (not (l_jfirst_N78789 <> 0.0)) [
+        if (not (l_jfirst_N79033 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N78789: 0.0
+        l_jfirst_N79033: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]

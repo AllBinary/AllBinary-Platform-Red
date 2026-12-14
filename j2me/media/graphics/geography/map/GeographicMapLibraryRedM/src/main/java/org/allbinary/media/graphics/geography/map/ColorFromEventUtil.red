@@ -76,7 +76,7 @@ ColorFromEventUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-ColorFromEventUtil__m_getForegroundColor_1__pO: func [l_this l_p_gameCanvasInterface /local l_l_gameCanvasInterface l_l_color l_l_geographicMapCompositeInterface l_l_geographicMapInterface l_l_foregroundBasicColor] [
+ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas: func [l_this l_p_gameCanvasInterface /local l_l_gameCanvasInterface l_l_color l_l_geographicMapCompositeInterface l_l_geographicMapInterface l_l_foregroundBasicColor] [
     l_l_gameCanvasInterface: 0.0 l_l_color: 0.0 l_l_geographicMapCompositeInterface: 0.0 l_l_geographicMapInterface: 0.0 l_l_foregroundBasicColor: 0.0
     l_l_gameCanvasInterface: l_p_gameCanvasInterface
     l_l_color: (ColorFromEventUtil__uget_YELLOW l_this)

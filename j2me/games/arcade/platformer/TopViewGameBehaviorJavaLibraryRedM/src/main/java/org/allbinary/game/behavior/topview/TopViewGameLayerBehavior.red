@@ -77,7 +77,7 @@ TopViewGameLayerBehavior__m_gravity_0: func [l_this] [
     return 0.0
     0.0
 ]
-TopViewGameLayerBehavior__m_land_1__pO: func [l_this l_p_velocityProperties /local l_l_velocityProperties] [
+TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties: func [l_this l_p_velocityProperties /local l_l_velocityProperties] [
     l_l_velocityProperties: 0.0
     l_l_velocityProperties: l_p_velocityProperties
     (jm_setint_1__hI (jm_getVelocityYBasicDecimalP_0 l_l_velocityProperties) 0.0)
@@ -99,7 +99,7 @@ TopViewGameLayerBehavior__m_landReset_0: func [l_this] [
     return 0.0
     0.0
 ]
-TopViewGameLayerBehavior__m_up_4__pOOOI: func [l_this l_p_velocityProperties l_p_acceleration l_p_jumpBehavior l_p_accelerationMultiplier /local l_l_velocityProperties l_l_acceleration l_l_jumpBehavior l_l_accelerationMultiplier l_l_acceleration2] [
+TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int: func [l_this l_p_velocityProperties l_p_acceleration l_p_jumpBehavior l_p_accelerationMultiplier /local l_l_velocityProperties l_l_acceleration l_l_jumpBehavior l_l_accelerationMultiplier l_l_acceleration2] [
     l_l_velocityProperties: 0.0 l_l_acceleration: 0.0 l_l_jumpBehavior: 0.0 l_l_accelerationMultiplier: 0.0 l_l_acceleration2: 0.0
     l_l_velocityProperties: l_p_velocityProperties
     l_l_acceleration: l_p_acceleration
@@ -134,7 +134,7 @@ TopViewGameLayerBehavior__m_up_4__pOOOI: func [l_this l_p_velocityProperties l_p
     return 0.0
     0.0
 ]
-TopViewGameLayerBehavior__m_inputFrames_1__pO: func [l_this l_p_velocityProperties /local l_l_velocityProperties] [
+TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties: func [l_this l_p_velocityProperties /local l_l_velocityProperties] [
     l_l_velocityProperties: 0.0
     l_l_velocityProperties: l_p_velocityProperties
     if ((either (all [((either ((TopViewGameLayerBehavior__uget_gravityActionIndex l_this) > 0.0) [1.0] [0.0]) <> 0.0) ((either ((jm_getUnscaled_0 (jm_getVelocityYBasicDecimalP_0 l_l_velocityProperties)) > 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [

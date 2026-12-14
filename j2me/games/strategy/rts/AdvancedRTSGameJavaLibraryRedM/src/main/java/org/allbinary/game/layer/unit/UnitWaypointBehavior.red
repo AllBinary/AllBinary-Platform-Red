@@ -100,7 +100,7 @@ UnitWaypointBehavior__init_2: func [l_this l_p_associatedAdvancedRTSGameLayer l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setWaypointPathsList_1__hU l_this (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0)))
+    (jm_setWaypointPathsList_1__hU__xBasicArrayList l_this (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -130,7 +130,7 @@ UnitWaypointBehavior__m_initRange_1__pI: func [l_this l_p_weaponRange /local l_l
     return 0.0
     0.0
 ]
-UnitWaypointBehavior__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+UnitWaypointBehavior__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
@@ -140,7 +140,7 @@ UnitWaypointBehavior__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_e
     return 0.0
     0.0
 ]
-UnitWaypointBehavior__m_onWaypointEvent_1__pO: func [l_this l_p_event /local l_l_event l_l_advancedRTSGameLayer] [
+UnitWaypointBehavior__m_onWaypointEvent_1__pO__xRTSLayerEvent: func [l_this l_p_event /local l_l_event l_l_advancedRTSGameLayer] [
     l_l_event: 0.0 l_l_advancedRTSGameLayer: 0.0
     l_l_event: l_p_event
     l_l_advancedRTSGameLayer: (jm_getRtsLayer_0 l_l_event)
@@ -152,13 +152,13 @@ UnitWaypointBehavior__m_onWaypointEvent_1__pO: func [l_this l_p_event /local l_l
         return 0.0
     ]
     either ((jm_isSelected_0 (UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer l_this)) <> 0.0) [
-        (jm_addWaypointFromUser_1__hO l_this l_l_advancedRTSGameLayer)
+        (jm_addWaypointFromUser_1__hO__xAdvancedRTSGameLayer l_this l_l_advancedRTSGameLayer)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
         if ((jm_shouldAddWaypointFromBuilding_0 l_l_advancedRTSGameLayer) <> 0.0) [
-            (jm_addWaypointFromBuilding_1__hO l_this l_l_advancedRTSGameLayer)
+            (jm_addWaypointFromBuilding_1__hO__xAdvancedRTSGameLayer l_this l_l_advancedRTSGameLayer)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -167,17 +167,17 @@ UnitWaypointBehavior__m_onWaypointEvent_1__pO: func [l_this l_p_event /local l_l
     return 0.0
     0.0
 ]
-UnitWaypointBehavior__m_addWaypointFromUser_1__pO: func [l_this l_p_advancedRTSGameLayer /local l_l_advancedRTSGameLayer] [
+UnitWaypointBehavior__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer: func [l_this l_p_advancedRTSGameLayer /local l_l_advancedRTSGameLayer] [
     l_l_advancedRTSGameLayer: 0.0
     l_l_advancedRTSGameLayer: l_p_advancedRTSGameLayer
     return 0.0
     0.0
 ]
-UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO: func [l_this l_p_advancedRTSGameLayer /local l_l_advancedRTSGameLayer] [
+UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO__xAdvancedRTSGameLayer: func [l_this l_p_advancedRTSGameLayer /local l_l_advancedRTSGameLayer] [
     l_l_advancedRTSGameLayer: 0.0
     l_l_advancedRTSGameLayer: l_p_advancedRTSGameLayer
     if ((either (any [((either (l_l_advancedRTSGameLayer == (jm_getWaypointLayer_0 (PrimaryWaypointHelper__s_getInstance_0))) [1.0] [0.0]) <> 0.0) ((either ((jm_getParentLayer_0 l_l_advancedRTSGameLayer) == (jm_getParentLayer_0 (UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer l_this))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-        if ((jnot (jm_contains_1__hO (UnitWaypointBehavior__uget_targetList l_this) l_l_advancedRTSGameLayer)) <> 0.0) [
+        if ((jnot (jm_contains_1__hO__xAdvancedRTSGameLayer (UnitWaypointBehavior__uget_targetList l_this) l_l_advancedRTSGameLayer)) <> 0.0) [
             (jm_addWaypointFromBuilding_2__hOO (jgetf_waypointLogHelperP (UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer l_this)) (UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer l_this) l_l_advancedRTSGameLayer)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -188,7 +188,7 @@ UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO: func [l_this l_p_advanced
                     return 0.0
                 ]
             ]
-            (jm_add_1__hO (UnitWaypointBehavior__uget_targetList l_this) l_l_advancedRTSGameLayer)
+            (jm_add_1__hO__xAdvancedRTSGameLayer (UnitWaypointBehavior__uget_targetList l_this) l_l_advancedRTSGameLayer)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -206,11 +206,11 @@ UnitWaypointBehavior__m_isWaypointListEmptyOrOnlyTargets_0: func [l_this] [
     return 0.0
     0.0
 ]
-UnitWaypointBehavior__m_insertWaypoint_2__pIO: func [l_this l_p_index l_p_rtsLayer /local l_l_index l_l_rtsLayer] [
+UnitWaypointBehavior__m_insertWaypoint_2__pIO__xint_CollidableDestroyableDamageableLayer: func [l_this l_p_index l_p_rtsLayer /local l_l_index l_l_rtsLayer] [
     l_l_index: 0.0 l_l_rtsLayer: 0.0
     l_l_index: l_p_index
     l_l_rtsLayer: l_p_rtsLayer
-    if ((jm_canInsertWaypoint_2__hIO l_this l_l_index l_l_rtsLayer) <> 0.0) [
+    if ((jm_canInsertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer l_this l_l_index l_l_rtsLayer) <> 0.0) [
         (jm_insertWaypoint_4__hOIOS (jgetf_waypointLogHelperP (UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer l_this)) (UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer l_this) l_l_index l_l_rtsLayer (jm_getName_0 l_this))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -221,7 +221,7 @@ UnitWaypointBehavior__m_insertWaypoint_2__pIO: func [l_this l_p_index l_p_rtsLay
                 return 0.0
             ]
         ]
-        (jm_addAt_2__hIO (UnitWaypointBehavior__uget_targetList l_this) l_l_index l_l_rtsLayer)
+        (jm_addAt_2__hIO__xint_CollidableDestroyableDamageableLayer (UnitWaypointBehavior__uget_targetList l_this) l_l_index l_l_rtsLayer)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -254,7 +254,7 @@ UnitWaypointBehavior__m_move_0: func [l_this] [
     return 0.0
     0.0
 ]
-UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO: func [l_this l_p_pathsList /local l_l_pathsList l_l_size l_l_geographicMapCellPositionBasicArrayList] [
+UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO__xBasicArrayList: func [l_this l_p_pathsList /local l_l_pathsList l_l_size l_l_geographicMapCellPositionBasicArrayList] [
     l_l_pathsList: 0.0 l_l_size: 0.0 l_l_geographicMapCellPositionBasicArrayList: 0.0
     l_l_pathsList: l_p_pathsList
     l_l_size: (jm_size_0 l_l_pathsList)
@@ -266,11 +266,11 @@ UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO: func [l_this l_
         return 0.0
     ]
     if ((either (l_l_size > 0.0) [1.0] [0.0]) <> 0.0) [
-        l_l_geographicMapCellPositionBasicArrayList: (jm_getRandom_1__hO (BasicArrayListUtil__s_getInstance_0) l_l_pathsList)
+        l_l_geographicMapCellPositionBasicArrayList: (jm_getRandom_1__hO__xBasicArrayList (BasicArrayListUtil__s_getInstance_0) l_l_pathsList)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_setGeographicMapCellHistoryPath_1__hO l_this l_l_geographicMapCellPositionBasicArrayList)
+        (jm_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList l_this l_l_geographicMapCellPositionBasicArrayList)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -278,7 +278,7 @@ UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO: func [l_this l_
     return 0.0
     0.0
 ]
-UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO: func [l_this l_p_geographicMapCellPositionBasicArrayList /local l_l_geographicMapCellPositionBasicArrayList] [
+UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO__xBasicArrayList: func [l_this l_p_geographicMapCellPositionBasicArrayList /local l_l_geographicMapCellPositionBasicArrayList] [
     l_l_geographicMapCellPositionBasicArrayList: 0.0
     l_l_geographicMapCellPositionBasicArrayList: l_p_geographicMapCellPositionBasicArrayList
     (UnitWaypointBehavior__uset_lastPathGeographicMapCellPosition l_this (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION))
@@ -307,13 +307,13 @@ UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO: func [l_this l_p_
     return 0.0
     0.0
 ]
-UnitWaypointBehavior__m_canInsertWaypoint_2__pIO: func [l_this l_p_index l_p_rtsLayer /local l_l_index l_l_rtsLayer] [
+UnitWaypointBehavior__m_canInsertWaypoint_2__pIO__xint_CollidableDestroyableDamageableLayer: func [l_this l_p_index l_p_rtsLayer /local l_l_index l_l_rtsLayer] [
     l_l_index: 0.0 l_l_rtsLayer: 0.0
     l_l_index: l_p_index
     l_l_rtsLayer: l_p_rtsLayer
     either ((either ((jm_size_0 (UnitWaypointBehavior__uget_targetList l_this)) > 4.0) [1.0] [0.0]) <> 0.0) [
     ] [
-        either ((jm_contains_1__hO (UnitWaypointBehavior__uget_targetList l_this) l_l_rtsLayer) <> 0.0) [
+        either ((jm_contains_1__hO__xCollidableDestroyableDamageableLayer (UnitWaypointBehavior__uget_targetList l_this) l_l_rtsLayer) <> 0.0) [
         ] [
             return 1.0
         ]
@@ -322,14 +322,14 @@ UnitWaypointBehavior__m_canInsertWaypoint_2__pIO: func [l_this l_p_index l_p_rts
     return 0.0
     0.0
 ]
-UnitWaypointBehavior__m_addBuildingChase_2__pOO: func [l_this l_p_allbinaryLayer l_p_cellPosition /local l_l_allbinaryLayer l_l_cellPosition] [
+UnitWaypointBehavior__m_addBuildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition: func [l_this l_p_allbinaryLayer l_p_cellPosition /local l_l_allbinaryLayer l_l_cellPosition] [
     l_l_allbinaryLayer: 0.0 l_l_cellPosition: 0.0
     l_l_allbinaryLayer: l_p_allbinaryLayer
     l_l_cellPosition: l_p_cellPosition
     return 0.0
     0.0
 ]
-UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO: func [l_this l_p_buildingLayer /local l_l_buildingLayer l_l_geographicMapCellPosition l_l_list l_l_pathsList] [
+UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO__xBuildingLayer: func [l_this l_p_buildingLayer /local l_l_buildingLayer l_l_geographicMapCellPosition l_l_list l_l_pathsList] [
     l_l_buildingLayer: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_list: 0.0 l_l_pathsList: 0.0
     l_l_buildingLayer: l_p_buildingLayer
     l_l_geographicMapCellPosition: (jm_getCurrentGeographicMapCellPosition_0 (UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer l_this))
@@ -340,21 +340,21 @@ UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO: func [l_this l_p_buildingLay
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((jm_contains_1__hO l_l_list l_l_geographicMapCellPosition) <> 0.0) [
+    if ((jm_contains_1__hO__xGeographicMapCellPosition l_l_list l_l_geographicMapCellPosition) <> 0.0) [
         if ((jm_insertWaypoint_2__hIO l_this 0.0 (UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER l_this)) <> 0.0) [
             (jm_moveAwayFromBuilding_1__hO (jgetf_waypointLogHelperP (UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer l_this)) (UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer l_this))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            (jm_setCurrentTargetLayerInterface_1__hO l_this (UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER l_this))
+            (jm_setCurrentTargetLayerInterface_1__hO__xCollidableDestroyableDamageableLayer l_this (UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER l_this))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            l_l_pathsList: (jm_getMoveOutOfBuildAreaPath_1__hO l_l_buildingLayer l_l_geographicMapCellPosition)
+            l_l_pathsList: (jm_getMoveOutOfBuildAreaPath_1__hO__xGeographicMapCellPosition l_l_buildingLayer l_l_geographicMapCellPosition)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            (jm_setClosestGeographicMapCellHistory_1__hO (UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer l_this) l_l_pathsList)
+            (jm_setClosestGeographicMapCellHistory_1__hO__xBasicArrayList (UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer l_this) l_l_pathsList)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -454,7 +454,7 @@ UnitWaypointBehavior__m_setMovingFromStopped_1__pZ: func [l_this l_p_movingFromS
     return 0.0
     0.0
 ]
-UnitWaypointBehavior__m_setWaypointPathsList_1__pO: func [l_this l_p_waypointPathsList /local l_l_waypointPathsList] [
+UnitWaypointBehavior__m_setWaypointPathsList_1__pO__xBasicArrayList: func [l_this l_p_waypointPathsList /local l_l_waypointPathsList] [
     l_l_waypointPathsList: 0.0
     l_l_waypointPathsList: l_p_waypointPathsList
     (UnitWaypointBehavior__uset_waypointPathsListP l_this l_l_waypointPathsList)
@@ -488,7 +488,7 @@ UnitWaypointBehavior__m_getPossibleTargetList_0: func [l_this] [
     return 0.0
     0.0
 ]
-UnitWaypointBehavior__m_setLastPathGeographicMapCellPosition_1__pO: func [l_this l_p_lastPathGeographicMapCellPosition /local l_l_lastPathGeographicMapCellPosition] [
+UnitWaypointBehavior__m_setLastPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition: func [l_this l_p_lastPathGeographicMapCellPosition /local l_l_lastPathGeographicMapCellPosition] [
     l_l_lastPathGeographicMapCellPosition: 0.0
     l_l_lastPathGeographicMapCellPosition: l_p_lastPathGeographicMapCellPosition
     (UnitWaypointBehavior__uset_lastPathGeographicMapCellPosition l_this l_l_lastPathGeographicMapCellPosition)
@@ -500,7 +500,7 @@ UnitWaypointBehavior__m_getLastPathGeographicMapCellPosition_0: func [l_this] [
     return 0.0
     0.0
 ]
-UnitWaypointBehavior__m_setCurrentPathGeographicMapCellPosition_1__pO: func [l_this l_p_currentPathGeographicMapCellPosition /local l_l_currentPathGeographicMapCellPosition] [
+UnitWaypointBehavior__m_setCurrentPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition: func [l_this l_p_currentPathGeographicMapCellPosition /local l_l_currentPathGeographicMapCellPosition] [
     l_l_currentPathGeographicMapCellPosition: 0.0
     l_l_currentPathGeographicMapCellPosition: l_p_currentPathGeographicMapCellPosition
     (UnitWaypointBehavior__uset_currentPathGeographicMapCellPosition l_this l_l_currentPathGeographicMapCellPosition)
@@ -512,7 +512,7 @@ UnitWaypointBehavior__m_getCurrentPathGeographicMapCellPosition_0: func [l_this]
     return 0.0
     0.0
 ]
-UnitWaypointBehavior__m_setSensorAction_1__pO: func [l_this l_p_sensorAction /local l_l_sensorAction] [
+UnitWaypointBehavior__m_setSensorAction_1__pO__xSensorAction: func [l_this l_p_sensorAction /local l_l_sensorAction] [
     l_l_sensorAction: 0.0
     l_l_sensorAction: l_p_sensorAction
     (UnitWaypointBehavior__uset_sensorAction l_this l_l_sensorAction)
@@ -524,7 +524,7 @@ UnitWaypointBehavior__m_getSensorAction_0: func [l_this] [
     return 0.0
     0.0
 ]
-UnitWaypointBehavior__m_setCurrentTargetLayerInterface_1__pO: func [l_this l_p_currentTargetLayerInterface /local l_l_currentTargetLayerInterface] [
+UnitWaypointBehavior__m_setCurrentTargetLayerInterface_1__pO__xCollidableDestroyableDamageableLayer: func [l_this l_p_currentTargetLayerInterface /local l_l_currentTargetLayerInterface] [
     l_l_currentTargetLayerInterface: 0.0
     l_l_currentTargetLayerInterface: l_p_currentTargetLayerInterface
     (UnitWaypointBehavior__uset_currentTargetLayerInterfaceP l_this l_l_currentTargetLayerInterface)

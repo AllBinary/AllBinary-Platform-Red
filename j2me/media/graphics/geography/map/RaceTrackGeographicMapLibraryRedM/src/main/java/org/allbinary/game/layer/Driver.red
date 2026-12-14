@@ -61,11 +61,11 @@ Driver__init_3: func [l_this l_p_turnSpeed l_p_trackPathSelectionSkill l_p_aggre
         return 0.0
     ]
     (Driver__initFields l_this)
-    (jm_setTurnSpeed_1__hO l_this l_l_turnSpeed)
+    (jm_setTurnSpeed_1__hO__xInteger l_this l_l_turnSpeed)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setTrackPathSelectionSkill_1__hO l_this l_l_trackPathSelectionSkill)
+    (jm_setTrackPathSelectionSkill_1__hO__xInteger l_this l_l_trackPathSelectionSkill)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -89,7 +89,7 @@ Driver__m_getTurnSpeed_0: func [l_this] [
     return 0.0
     0.0
 ]
-Driver__m_setTurnSpeed_1__pO: func [l_this l_p_turnSpeed /local l_l_turnSpeed] [
+Driver__m_setTurnSpeed_1__pO__xInteger: func [l_this l_p_turnSpeed /local l_l_turnSpeed] [
     l_l_turnSpeed: 0.0
     l_l_turnSpeed: l_p_turnSpeed
     (Driver__uset_turnSpeed l_this l_l_turnSpeed)
@@ -101,7 +101,7 @@ Driver__m_getTrackPathSelectionSkill_0: func [l_this] [
     return 0.0
     0.0
 ]
-Driver__m_setTrackPathSelectionSkill_1__pO: func [l_this l_p_trackPathSelectionSkill /local l_l_trackPathSelectionSkill] [
+Driver__m_setTrackPathSelectionSkill_1__pO__xInteger: func [l_this l_p_trackPathSelectionSkill /local l_l_trackPathSelectionSkill] [
     l_l_trackPathSelectionSkill: 0.0
     l_l_trackPathSelectionSkill: l_p_trackPathSelectionSkill
     (Driver__uset_trackPathSelectionSkill l_this l_l_trackPathSelectionSkill)
@@ -113,7 +113,7 @@ Driver__m_getAggression_0: func [l_this] [
     return 0.0
     0.0
 ]
-Driver__m_setAggression_1__pO: func [l_this l_p_aggression /local l_l_aggression] [
+Driver__m_setAggression_1__pO__xAggression: func [l_this l_p_aggression /local l_l_aggression] [
     l_l_aggression: 0.0
     l_l_aggression: l_p_aggression
     (Driver__uset_aggression l_this l_l_aggression)

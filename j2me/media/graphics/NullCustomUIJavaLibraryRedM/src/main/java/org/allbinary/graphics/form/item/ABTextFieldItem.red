@@ -81,13 +81,13 @@ ABTextFieldItem__m_getFontHeight_0: func [l_this] [
     return 0.0
     0.0
 ]
-ABTextFieldItem__m_setBackgroundBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
     return 0.0
     0.0
 ]
-ABTextFieldItem__m_setForegroundBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
     return 0.0

@@ -61,7 +61,7 @@ NullClip__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-NullClip__m_open_4__pOAII: func [l_this l_p_format l_p_data l_p_offset l_p_bufferSize /local l_l_format l_l_data l_l_offset l_l_bufferSize] [
+NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int: func [l_this l_p_format l_p_data l_p_offset l_p_bufferSize /local l_l_format l_l_data l_l_offset l_l_bufferSize] [
     l_l_format: 0.0 l_l_data: 0.0 l_l_offset: 0.0 l_l_bufferSize: 0.0
     l_l_format: l_p_format
     l_l_data: l_p_data
@@ -70,7 +70,7 @@ NullClip__m_open_4__pOAII: func [l_this l_p_format l_p_data l_p_offset l_p_buffe
     return 0.0
     0.0
 ]
-NullClip__m_open_1__pO: func [l_this l_p_stream /local l_l_stream] [
+NullClip__m_open_1__pO__xAudioInputStream: func [l_this l_p_stream /local l_l_stream] [
     l_l_stream: 0.0
     l_l_stream: l_p_stream
     return 0.0
@@ -195,27 +195,27 @@ NullClip__m_getControls_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullClip__m_isControlSupported_1__pO: func [l_this l_p_control /local l_l_control] [
+NullClip__m_isControlSupported_1__pO__xType: func [l_this l_p_control /local l_l_control] [
     l_l_control: 0.0
     l_l_control: l_p_control
     return 0.0
     return 0.0
     0.0
 ]
-NullClip__m_getControl_1__pO: func [l_this l_p_control /local l_l_control] [
+NullClip__m_getControl_1__pO__xType: func [l_this l_p_control /local l_l_control] [
     l_l_control: 0.0
     l_l_control: l_p_control
     return (NullClip__sget_NULL_CONTROL)
     return 0.0
     0.0
 ]
-NullClip__m_addLineListener_1__pO: func [l_this l_p_listener /local l_l_listener] [
+NullClip__m_addLineListener_1__pO__xLineListener: func [l_this l_p_listener /local l_l_listener] [
     l_l_listener: 0.0
     l_l_listener: l_p_listener
     return 0.0
     0.0
 ]
-NullClip__m_removeLineListener_1__pO: func [l_this l_p_listener /local l_l_listener] [
+NullClip__m_removeLineListener_1__pO__xLineListener: func [l_this l_p_listener /local l_l_listener] [
     l_l_listener: 0.0
     l_l_listener: l_p_listener
     return 0.0

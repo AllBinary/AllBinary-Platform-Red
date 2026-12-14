@@ -72,7 +72,7 @@ HashtableUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-HashtableUtil__m_putAll_2__pOO: func [l_this l_p_fromHashtable l_p_hashtable /local l_l_fromHashtable l_l_hashtable l_l_enumeration l_l_keyCanBeNull l_l_valueCanBeNull] [
+HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable: func [l_this l_p_fromHashtable l_p_hashtable /local l_l_fromHashtable l_l_hashtable l_l_enumeration l_l_keyCanBeNull l_l_valueCanBeNull] [
     l_l_fromHashtable: 0.0 l_l_hashtable: 0.0 l_l_enumeration: 0.0 l_l_keyCanBeNull: 0.0 l_l_valueCanBeNull: 0.0
     l_l_fromHashtable: l_p_fromHashtable
     l_l_hashtable: l_p_hashtable
@@ -82,18 +82,18 @@ HashtableUtil__m_putAll_2__pOO: func [l_this l_p_fromHashtable l_p_hashtable /lo
     ]
     l_l_keyCanBeNull: 0.0
     l_l_valueCanBeNull: 0.0
-    while [((jm_hasMoreElements_1__hO (HashtableUtil__uget_enumerationUtil l_this) l_l_enumeration) <> 0.0)] [
-        l_l_keyCanBeNull: (jm_nextElement_1__hO (HashtableUtil__uget_enumerationUtil l_this) l_l_enumeration)
+    while [((jm_hasMoreElements_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil l_this) l_l_enumeration) <> 0.0)] [
+        l_l_keyCanBeNull: (jm_nextElement_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil l_this) l_l_enumeration)
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_valueCanBeNull: (jm_get_1__hO l_l_hashtable l_l_keyCanBeNull)
+        l_l_valueCanBeNull: (jm_get_1__hO__xAny l_l_hashtable l_l_keyCanBeNull)
         if (not (jexc == 0.0)) [
             break
         ]
         either ((either (l_l_valueCanBeNull == 0.0) [1.0] [0.0]) <> 0.0) [
         ] [
-            (jm_put_2__hOO l_l_hashtable l_l_keyCanBeNull l_l_valueCanBeNull)
+            (jm_put_2__hOO__xAny_Any l_l_hashtable l_l_keyCanBeNull l_l_valueCanBeNull)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -105,7 +105,7 @@ HashtableUtil__m_putAll_2__pOO: func [l_this l_p_fromHashtable l_p_hashtable /lo
     return 0.0
     0.0
 ]
-HashtableUtil__m_getKeysAsArray_1__pO: func [l_this l_p_hashtable /local l_l_hashtable l_l_objectArray l_l_index l_l_enumeration] [
+HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable: func [l_this l_p_hashtable /local l_l_hashtable l_l_objectArray l_l_index l_l_enumeration] [
     l_l_hashtable: 0.0 l_l_objectArray: 0.0 l_l_index: 0.0 l_l_enumeration: 0.0
     l_l_hashtable: l_p_hashtable
     l_l_objectArray: (jr_newArray (jm_size_0 l_l_hashtable))
@@ -117,8 +117,8 @@ HashtableUtil__m_getKeysAsArray_1__pO: func [l_this l_p_hashtable /local l_l_has
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    while [((jm_hasMoreElements_1__hO (HashtableUtil__uget_enumerationUtil l_this) l_l_enumeration) <> 0.0)] [
-        (jr_aset l_l_objectArray (ji ((l_l_index: (ji (l_l_index + 1.0))) - 1.0)) (jm_nextElement_1__hO (HashtableUtil__uget_enumerationUtil l_this) l_l_enumeration))
+    while [((jm_hasMoreElements_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil l_this) l_l_enumeration) <> 0.0)] [
+        (jr_aset l_l_objectArray (ji ((l_l_index: (ji (l_l_index + 1.0))) - 1.0)) (jm_nextElement_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil l_this) l_l_enumeration))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -130,7 +130,7 @@ HashtableUtil__m_getKeysAsArray_1__pO: func [l_this l_p_hashtable /local l_l_has
     return 0.0
     0.0
 ]
-HashtableUtil__m_getKeysAsList_1__pO: func [l_this l_p_hashtable /local l_l_hashtable l_l_list l_l_enumeration] [
+HashtableUtil__m_getKeysAsList_1__pO__xABHashtable: func [l_this l_p_hashtable /local l_l_hashtable l_l_list l_l_enumeration] [
     l_l_hashtable: 0.0 l_l_list: 0.0 l_l_enumeration: 0.0
     l_l_hashtable: l_p_hashtable
     l_l_list: (BasicArrayListS__new_1 (jm_size_0 l_l_hashtable))
@@ -141,8 +141,8 @@ HashtableUtil__m_getKeysAsList_1__pO: func [l_this l_p_hashtable /local l_l_hash
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    while [((jm_hasMoreElements_1__hO (HashtableUtil__uget_enumerationUtil l_this) l_l_enumeration) <> 0.0)] [
-        (jm_add_1__hU l_l_list (jm_nextElement_1__hO (HashtableUtil__uget_enumerationUtil l_this) l_l_enumeration))
+    while [((jm_hasMoreElements_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil l_this) l_l_enumeration) <> 0.0)] [
+        (jm_add_1__hU__xAny l_l_list (jm_nextElement_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil l_this) l_l_enumeration))
         if (not (jexc == 0.0)) [
             break
         ]

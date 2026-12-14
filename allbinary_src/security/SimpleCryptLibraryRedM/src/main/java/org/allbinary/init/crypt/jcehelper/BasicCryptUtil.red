@@ -80,7 +80,7 @@ BasicCryptUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-BasicCryptUtil__m_getDecryptedInputStream_2__pOO: func [l_this l_p_inputStream l_p_cryptInterface /local l_l_inputStream l_l_cryptInterface l_l_buffer l_l_ch l_l_decrypted l_l_decryptedString l_l_index] [
+BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface: func [l_this l_p_inputStream l_p_cryptInterface /local l_l_inputStream l_l_cryptInterface l_l_buffer l_l_ch l_l_decrypted l_l_decryptedString l_l_index] [
     l_l_inputStream: 0.0 l_l_cryptInterface: 0.0 l_l_buffer: 0.0 l_l_ch: 0.0 l_l_decrypted: 0.0 l_l_decryptedString: 0.0 l_l_index: 0.0
     l_l_inputStream: l_p_inputStream
     l_l_cryptInterface: l_p_cryptInterface
@@ -105,7 +105,7 @@ BasicCryptUtil__m_getDecryptedInputStream_2__pOO: func [l_this l_p_inputStream l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_decrypted: (jm_decrypt_1__hU l_l_cryptInterface (jm_toByteArray_0 l_l_buffer))
+    l_l_decrypted: (jm_decrypt_1__hU__xbyteA l_l_cryptInterface (jm_toByteArray_0 l_l_buffer))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

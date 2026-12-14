@@ -93,7 +93,7 @@ InputMapping__m_removeAll_0: func [l_this] [
     return 0.0
     0.0
 ]
-InputMapping__m_remove_2__pOO: func [l_this l_p_input l_p_mappedToInput /local l_l_input l_l_mappedToInput l_l_stringBuffer l_l_stringUtil l_l_list] [
+InputMapping__m_remove_2__pOO__xInput_Input: func [l_this l_p_input l_p_mappedToInput /local l_l_input l_l_mappedToInput l_l_stringBuffer l_l_stringUtil l_l_list] [
     l_l_input: 0.0 l_l_mappedToInput: 0.0 l_l_stringBuffer: 0.0 l_l_stringUtil: 0.0 l_l_list: 0.0
     l_l_input: l_p_input
     l_l_mappedToInput: l_p_mappedToInput
@@ -109,7 +109,7 @@ InputMapping__m_remove_2__pOO: func [l_this l_p_input l_p_mappedToInput /local l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO l_l_stringUtil l_l_input))
+    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO__xInput l_l_stringUtil l_l_input))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -117,7 +117,7 @@ InputMapping__m_remove_2__pOO: func [l_this l_p_input l_p_mappedToInput /local l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO l_l_stringUtil l_l_mappedToInput))
+    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO__xInput l_l_stringUtil l_l_mappedToInput))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -125,16 +125,16 @@ InputMapping__m_remove_2__pOO: func [l_this l_p_input l_p_mappedToInput /local l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_list: (jm_getMappedInput_1__hO l_this l_l_input)
+    l_l_list: (jm_getMappedInput_1__hO__xInput l_this l_l_input)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((jm_contains_1__hO l_l_list l_l_mappedToInput) <> 0.0) [
-        (jm_remove_1__hO l_l_list l_l_mappedToInput)
+    either ((jm_contains_1__hO__xInput l_l_list l_l_mappedToInput) <> 0.0) [
+        (jm_remove_1__hO__xInput l_l_list l_l_mappedToInput)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_remove_1__hO (InputMapping__uget_mappedList l_this) l_l_mappedToInput)
+        (jm_remove_1__hO__xInput (InputMapping__uget_mappedList l_this) l_l_mappedToInput)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -146,7 +146,7 @@ InputMapping__m_remove_2__pOO: func [l_this l_p_input l_p_mappedToInput /local l
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO l_l_stringUtil l_l_input))
+        (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO__xInput l_l_stringUtil l_l_input))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -154,7 +154,7 @@ InputMapping__m_remove_2__pOO: func [l_this l_p_input l_p_mappedToInput /local l
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO l_l_stringUtil l_l_mappedToInput))
+        (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO__xInput l_l_stringUtil l_l_mappedToInput))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -171,7 +171,7 @@ InputMapping__m_remove_2__pOO: func [l_this l_p_input l_p_mappedToInput /local l
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO l_l_stringUtil l_l_input))
+        (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO__xInput l_l_stringUtil l_l_input))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -179,7 +179,7 @@ InputMapping__m_remove_2__pOO: func [l_this l_p_input l_p_mappedToInput /local l
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO l_l_stringUtil l_l_mappedToInput))
+        (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO__xInput l_l_stringUtil l_l_mappedToInput))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -191,7 +191,7 @@ InputMapping__m_remove_2__pOO: func [l_this l_p_input l_p_mappedToInput /local l
     return 0.0
     0.0
 ]
-InputMapping__m_addMapping_1__pO: func [l_this l_p_inputToGameKeyMapping /local l_l_inputToGameKeyMapping] [
+InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping: func [l_this l_p_inputToGameKeyMapping /local l_l_inputToGameKeyMapping] [
     l_l_inputToGameKeyMapping: 0.0
     l_l_inputToGameKeyMapping: l_p_inputToGameKeyMapping
     (jthrow (Exception__new_1 (jgetf_NOT_IMPLEMENTED (InputMapping__uget_commonStrings l_this))))
@@ -201,20 +201,20 @@ InputMapping__m_addMapping_1__pO: func [l_this l_p_inputToGameKeyMapping /local 
     return 0.0
     0.0
 ]
-InputMapping__m_add_2__pOO: func [l_this l_p_input l_p_mappedToInput /local l_l_input l_l_mappedToInput l_l_list] [
+InputMapping__m_add_2__pOO__xInput_Input: func [l_this l_p_input l_p_mappedToInput /local l_l_input l_l_mappedToInput l_l_list] [
     l_l_input: 0.0 l_l_mappedToInput: 0.0 l_l_list: 0.0
     l_l_input: l_p_input
     l_l_mappedToInput: l_p_mappedToInput
-    l_l_list: (jm_getMappedInput_1__hO l_this l_l_input)
+    l_l_list: (jm_getMappedInput_1__hO__xInput l_this l_l_input)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((jnot (jm_contains_1__hO l_l_list l_l_mappedToInput)) <> 0.0) [
-        (jm_add_1__hO l_l_list l_l_mappedToInput)
+    if ((jnot (jm_contains_1__hO__xInput l_l_list l_l_mappedToInput)) <> 0.0) [
+        (jm_add_1__hO__xInput l_l_list l_l_mappedToInput)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_add_1__hO (InputMapping__uget_mappedList l_this) l_l_mappedToInput)
+        (jm_add_1__hO__xInput (InputMapping__uget_mappedList l_this) l_l_mappedToInput)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -222,17 +222,17 @@ InputMapping__m_add_2__pOO: func [l_this l_p_input l_p_mappedToInput /local l_l_
     return 0.0
     0.0
 ]
-InputMapping__m_isMapped_1__pO: func [l_this l_p_input /local l_l_input] [
+InputMapping__m_isMapped_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    return (jm_contains_1__hO (InputMapping__uget_mappedList l_this) l_l_input)
+    return (jm_contains_1__hO__xInput (InputMapping__uget_mappedList l_this) l_l_input)
     return 0.0
     0.0
 ]
-InputMapping__m_getMappedInput_1__pO: func [l_this l_p_id /local l_l_id l_l_mappingInputCanBeNullList l_l_list] [
+InputMapping__m_getMappedInput_1__pO__xInput: func [l_this l_p_id /local l_l_id l_l_mappingInputCanBeNullList l_l_list] [
     l_l_id: 0.0 l_l_mappingInputCanBeNullList: 0.0 l_l_list: 0.0
     l_l_id: l_p_id
-    l_l_mappingInputCanBeNullList: (jm_get_1__hO (InputMapping__uget_hashtable l_this) l_l_id)
+    l_l_mappingInputCanBeNullList: (jm_get_1__hO__xInput (InputMapping__uget_hashtable l_this) l_l_id)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -241,7 +241,7 @@ InputMapping__m_getMappedInput_1__pO: func [l_this l_p_id /local l_l_id l_l_mapp
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_put_2__hOO (InputMapping__uget_hashtable l_this) l_l_id l_l_list)
+        (jm_put_2__hOO__xInput_BasicArrayList (InputMapping__uget_hashtable l_this) l_l_id l_l_list)
         if (not (jexc == 0.0)) [
             return 0.0
         ]

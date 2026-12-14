@@ -70,10 +70,10 @@ LivesHudWidget__new_4: func [l_p_animationInterface l_p_lifeInterface l_p_locati
     return l_this
     0.0
 ]
-LivesHudWidget__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_maxLives l_l_index l_jfirst_N69809] [
+LivesHudWidget__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_maxLives l_l_index l_jfirst_N69809] [
     l_l_graphics: 0.0 l_l_maxLives: 0.0 l_l_index: 0.0 l_jfirst_N69809: 0.0
     l_l_graphics: l_p_graphics
-    (BasicHud__m_updateMeasurement_1__hO l_this l_l_graphics)
+    (BasicHud__m_updateMeasurement_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -102,10 +102,10 @@ LivesHudWidget__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_
     return 0.0
     0.0
 ]
-LivesHudWidget__m_onDisplayChangeEvent_1__pO: func [l_this l_p_displayChangeEvent /local l_l_displayChangeEvent] [
+LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent: func [l_this l_p_displayChangeEvent /local l_l_displayChangeEvent] [
     l_l_displayChangeEvent: 0.0
     l_l_displayChangeEvent: l_p_displayChangeEvent
-    (BasicHud__m_onDisplayChangeEvent_1__hO l_this l_l_displayChangeEvent)
+    (BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent l_this l_l_displayChangeEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -124,10 +124,10 @@ LivesHudWidget__m_setX_1__pI: func [l_this l_p_x /local l_l_x] [
     return 0.0
     0.0
 ]
-LivesHudWidget__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_index l_jfirst_N70275] [
+LivesHudWidget__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_index l_jfirst_N70275] [
     l_l_graphics: 0.0 l_l_index: 0.0 l_jfirst_N70275: 0.0
     l_l_graphics: l_p_graphics
-    (jm_process_1__hO (LivesHudWidget__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (LivesHudWidget__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -138,7 +138,7 @@ LivesHudWidget__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_paintXY_3__hOII (LivesHudWidget__uget_animationInterface l_this) l_l_graphics (jr_aget (LivesHudWidget__uget_xArray l_this) l_l_index) (jm_getY_0 l_this))
+        (jm_paintXY_3__hOII__xGraphics_int_int (LivesHudWidget__uget_animationInterface l_this) l_l_graphics (jr_aget (LivesHudWidget__uget_xArray l_this) l_l_index) (jm_getY_0 l_this))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -149,7 +149,7 @@ LivesHudWidget__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l
     return 0.0
     0.0
 ]
-LivesHudWidget__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+LivesHudWidget__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0

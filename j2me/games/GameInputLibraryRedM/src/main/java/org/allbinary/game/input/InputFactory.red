@@ -123,7 +123,7 @@ InputFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-InputFactory__m_add_2__pIO: func [l_this l_p_id l_p_input /local l_l_id l_l_input] [
+InputFactory__m_add_2__pIO__xint_Input: func [l_this l_p_id l_p_input /local l_l_id l_l_input] [
     l_l_id: 0.0 l_l_input: 0.0
     l_l_id: l_p_id
     l_l_input: l_p_input

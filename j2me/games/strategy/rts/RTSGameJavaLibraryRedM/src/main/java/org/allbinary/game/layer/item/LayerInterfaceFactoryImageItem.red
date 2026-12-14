@@ -65,23 +65,23 @@ LayerInterfaceFactoryImageItem__m_getLayerInterfaceFactoryInterface_0: func [l_t
     return 0.0
     0.0
 ]
-LayerInterfaceFactoryImageItem__m_paintXY_3__pOII: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_index l_jfirst_N75991] [
-    l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_index: 0.0 l_jfirst_N75991: 0.0
+LayerInterfaceFactoryImageItem__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l_p_x l_p_y /local l_l_graphics l_l_x l_l_y l_l_index l_jfirst_N76026] [
+    l_l_graphics: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_index: 0.0 l_jfirst_N76026: 0.0
     l_l_graphics: l_p_graphics
     l_l_x: l_p_x
     l_l_y: l_p_y
-    (ABCustomImageItem__m_paintXY_3__hOII l_this l_l_graphics l_l_x l_l_y)
+    (ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int l_this l_l_graphics l_l_x l_l_y)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_index: (jr_alen (LayerInterfaceFactoryImageItem__uget_animationArray l_this))
-    l_jfirst_N75991: 1.0
+    l_jfirst_N76026: 1.0
     forever [
-        l_jfirst_N75991: 0.0
+        l_jfirst_N76026: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_paintXY_3__hOII (jr_aget (LayerInterfaceFactoryImageItem__uget_animationArray l_this) l_l_index) l_l_graphics l_l_x l_l_y)
+        (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (LayerInterfaceFactoryImageItem__uget_animationArray l_this) l_l_index) l_l_graphics l_l_x l_l_y)
         if (not (jexc == 0.0)) [
             break
         ]

@@ -61,7 +61,7 @@ NullRecordComparator__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-NullRecordComparator__m_compare_2__pAA: func [l_this l_p_rec1 l_p_rec2 /local l_l_rec1 l_l_rec2] [
+NullRecordComparator__m_compare_2__pAA__xbyteA_byteA: func [l_this l_p_rec1 l_p_rec2 /local l_l_rec1 l_l_rec2] [
     l_l_rec1: 0.0 l_l_rec2: 0.0
     l_l_rec1: l_p_rec1
     l_l_rec2: l_p_rec2

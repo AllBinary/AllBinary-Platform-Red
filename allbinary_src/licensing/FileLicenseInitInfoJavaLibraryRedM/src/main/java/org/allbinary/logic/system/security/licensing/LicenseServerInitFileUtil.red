@@ -99,8 +99,8 @@ LicenseServerInitFileUtil__m_init_0: func [l_this /local l_l_filePath l_l_e] [
     return 0.0
     0.0
 ]
-LicenseServerInitFileUtil__m_write_0: func [l_this /local l_l_fileOutputStream l_l_resourceUtil l_l_filePath l_l_inputStream l_l_fileStreamFactory l_l_b l_l_index l_l_e l_jsave_N71670] [
-    l_l_fileOutputStream: 0.0 l_l_resourceUtil: 0.0 l_l_filePath: 0.0 l_l_inputStream: 0.0 l_l_fileStreamFactory: 0.0 l_l_b: 0.0 l_l_index: 0.0 l_l_e: 0.0 l_jsave_N71670: 0.0
+LicenseServerInitFileUtil__m_write_0: func [l_this /local l_l_fileOutputStream l_l_resourceUtil l_l_filePath l_l_inputStream l_l_fileStreamFactory l_l_b l_l_index l_l_e l_jsave_N72461] [
+    l_l_fileOutputStream: 0.0 l_l_resourceUtil: 0.0 l_l_filePath: 0.0 l_l_inputStream: 0.0 l_l_fileStreamFactory: 0.0 l_l_b: 0.0 l_l_index: 0.0 l_l_e: 0.0 l_jsave_N72461: 0.0
     l_l_fileOutputStream: (LicenseServerInitFileUtil__uget_NULL_OUTPUT_STREAM l_this)
     forever [
         l_l_resourceUtil: (ResourceUtil__s_getInstance_0)
@@ -164,14 +164,14 @@ LicenseServerInitFileUtil__m_write_0: func [l_this /local l_l_fileOutputStream l
             return 0.0
         ]
     ]
-    l_jsave_N71670: jexc
+    l_jsave_N72461: jexc
     jexc: 0.0
-    (jm_close_1__hO (StreamUtil__s_getInstance_0) l_l_fileOutputStream)
+    (jm_close_1__hO__xOutputStream (StreamUtil__s_getInstance_0) l_l_fileOutputStream)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     if (jexc == 0.0) [
-        jexc: l_jsave_N71670
+        jexc: l_jsave_N72461
     ]
     if (not (jexc == 0.0)) [
         return 0.0

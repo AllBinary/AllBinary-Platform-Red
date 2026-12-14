@@ -59,7 +59,7 @@ CompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI: func [l_this l_p_
     return 0.0
     0.0
 ]
-CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA: func [l_this l_p_animationArray /local l_l_animationArray] [
+CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA: func [l_this l_p_animationArray /local l_l_animationArray] [
     l_l_animationArray: 0.0
     l_l_animationArray: l_p_animationArray
     return (CompoundIndexedAnimation__new_2 l_l_animationArray (jm_getOrCreateInstance_0 (CompoundIndexedAnimationInterfaceFactory__uget_animationBehaviorFactory l_this)))

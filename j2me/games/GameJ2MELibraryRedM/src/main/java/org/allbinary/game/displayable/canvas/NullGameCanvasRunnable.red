@@ -109,7 +109,7 @@ NullGameCanvasRunnable__m_isGameOver_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullGameCanvasRunnable__m_initCommands_1__pO: func [l_this l_p_cmdListener /local l_l_cmdListener] [
+NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener: func [l_this l_p_cmdListener /local l_l_cmdListener] [
     l_l_cmdListener: 0.0
     l_l_cmdListener: l_p_cmdListener
     return 0.0
@@ -125,7 +125,7 @@ NullGameCanvasRunnable__m_getLoadStateHashtable_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO: func [l_this l_p_hashtable /local l_l_hashtable] [
+NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable: func [l_this l_p_hashtable /local l_l_hashtable] [
     l_l_hashtable: 0.0
     l_l_hashtable: l_p_hashtable
     return 0.0
@@ -136,7 +136,7 @@ NullGameCanvasRunnable__m_getType_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullGameCanvasRunnable__m_setGameState_1__pO: func [l_this l_p_gameState /local l_l_gameState] [
+NullGameCanvasRunnable__m_setGameState_1__pO__xGameState: func [l_this l_p_gameState /local l_l_gameState] [
     l_l_gameState: 0.0
     l_l_gameState: l_p_gameState
     return 0.0
@@ -147,19 +147,19 @@ NullGameCanvasRunnable__m_getGameState_0: func [l_this] [
     return 0.0
     0.0
 ]
-NullGameCanvasRunnable__m_itemStateChanged_1__pO: func [l_this l_p_item /local l_l_item] [
+NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem: func [l_this l_p_item /local l_l_item] [
     l_l_item: 0.0
     l_l_item: l_p_item
     return 0.0
     0.0
 ]
-NullGameCanvasRunnable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+NullGameCanvasRunnable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0
     0.0
 ]
-NullGameCanvasRunnable__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0
@@ -176,7 +176,7 @@ NullGameCanvasRunnable__m_setRunning_1__pZ: func [l_this l_p_isRunning /local l_
     return 0.0
     0.0
 ]
-NullGameCanvasRunnable__m_setThread_1__pO: func [l_this l_p_thread /local l_l_thread] [
+NullGameCanvasRunnable__m_setThread_1__pO__xThread: func [l_this l_p_thread /local l_l_thread] [
     l_l_thread: 0.0
     l_l_thread: l_p_thread
     return 0.0

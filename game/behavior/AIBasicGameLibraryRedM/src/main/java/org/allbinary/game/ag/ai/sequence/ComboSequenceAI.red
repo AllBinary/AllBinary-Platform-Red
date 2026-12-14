@@ -53,8 +53,8 @@ ComboSequenceAI__new_3: func [l_p_artificialIntelligenceInterface l_p_ownerLayer
     return l_this
     0.0
 ]
-ComboSequenceAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_artificialIntelligenceInterfaceArray l_l_size l_l_index l_jfirst_N70244] [
-    l_l_allBinaryLayerManager: 0.0 l_l_artificialIntelligenceInterfaceArray: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N70244: 0.0
+ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_artificialIntelligenceInterfaceArray l_l_size l_l_index l_jfirst_N70259] [
+    l_l_allBinaryLayerManager: 0.0 l_l_artificialIntelligenceInterfaceArray: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N70259: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     l_l_artificialIntelligenceInterfaceArray: (jm_getArtificialIntelligenceInterface_0 l_this)
     if (not (jexc == 0.0)) [
@@ -62,12 +62,12 @@ ComboSequenceAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /loca
     ]
     l_l_size: (jr_alen l_l_artificialIntelligenceInterfaceArray)
     l_l_index: 0.0
-    l_jfirst_N70244: 1.0
+    l_jfirst_N70259: 1.0
     forever [
-        if (not (l_jfirst_N70244 <> 0.0)) [
+        if (not (l_jfirst_N70259 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N70244: 0.0
+        l_jfirst_N70259: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -75,7 +75,7 @@ ComboSequenceAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /loca
         if (not (jexc == 0.0)) [
             break
         ]
-        (SequenceAI__m_processAI_1__hO l_this l_l_allBinaryLayerManager)
+        (SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager l_this l_l_allBinaryLayerManager)
         if (not (jexc == 0.0)) [
             break
         ]

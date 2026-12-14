@@ -67,7 +67,7 @@ OpenGLESImageProcessor__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-OpenGLESImageProcessor__m_translate_3__pODD: func [l_this l_p_gl l_p_translateX l_p_translateY /local l_l_gl l_l_translateX l_l_translateY] [
+OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float: func [l_this l_p_gl l_p_translateX l_p_translateY /local l_l_gl l_l_translateX l_l_translateY] [
     l_l_gl: 0.0 l_l_translateX: 0.0 l_l_translateY: 0.0
     l_l_gl: l_p_gl
     l_l_translateX: l_p_translateX
@@ -75,14 +75,14 @@ OpenGLESImageProcessor__m_translate_3__pODD: func [l_this l_p_gl l_p_translateX 
     return 0.0
     0.0
 ]
-OpenGLESImageProcessor__m_rotate_2__pOD: func [l_this l_p_gl l_p_angle /local l_l_gl l_l_angle] [
+OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float: func [l_this l_p_gl l_p_angle /local l_l_gl l_l_angle] [
     l_l_gl: 0.0 l_l_angle: 0.0
     l_l_gl: l_p_gl
     l_l_angle: l_p_angle
     return 0.0
     0.0
 ]
-OpenGLESImageProcessor__m_scale_3__pODD: func [l_this l_p_gl l_p_scaleX l_p_scaleY /local l_l_gl l_l_scaleX l_l_scaleY] [
+OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float: func [l_this l_p_gl l_p_scaleX l_p_scaleY /local l_l_gl l_l_scaleX l_l_scaleY] [
     l_l_gl: 0.0 l_l_scaleX: 0.0 l_l_scaleY: 0.0
     l_l_gl: l_p_gl
     l_l_scaleX: l_p_scaleX
@@ -90,7 +90,7 @@ OpenGLESImageProcessor__m_scale_3__pODD: func [l_this l_p_gl l_p_scaleX l_p_scal
     return 0.0
     0.0
 ]
-OpenGLESImageProcessor__m_colorMask_5__pODDDD: func [l_this l_p_gl l_p_red l_p_green l_p_blue l_p_alpha /local l_l_gl l_l_red l_l_green l_l_blue l_l_alpha] [
+OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float: func [l_this l_p_gl l_p_red l_p_green l_p_blue l_p_alpha /local l_l_gl l_l_red l_l_green l_l_blue l_l_alpha] [
     l_l_gl: 0.0 l_l_red: 0.0 l_l_green: 0.0 l_l_blue: 0.0 l_l_alpha: 0.0
     l_l_gl: l_p_gl
     l_l_red: l_p_red

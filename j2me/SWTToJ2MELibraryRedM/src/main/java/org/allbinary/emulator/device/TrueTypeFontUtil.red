@@ -89,7 +89,7 @@ TrueTypeFontUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: func [l_this l_p_gl l_p_filename l_p_cellSize l_p_basicColor /local l_l_gl l_l_filename l_l_cellSize l_l_basicColor l_l_canvasStrings l_l_openGLCapabilities l_l_FONT_ATLAS_1024 l_l_image l_l_FONT_ATLAS_512 l_l_e l_l_commonStrings] [
+TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor: func [l_this l_p_gl l_p_filename l_p_cellSize l_p_basicColor /local l_l_gl l_l_filename l_l_cellSize l_l_basicColor l_l_canvasStrings l_l_openGLCapabilities l_l_FONT_ATLAS_1024 l_l_image l_l_FONT_ATLAS_512 l_l_e l_l_commonStrings] [
     l_l_gl: 0.0 l_l_filename: 0.0 l_l_cellSize: 0.0 l_l_basicColor: 0.0 l_l_canvasStrings: 0.0 l_l_openGLCapabilities: 0.0 l_l_FONT_ATLAS_1024: 0.0 l_l_image: 0.0 l_l_FONT_ATLAS_512: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_gl: l_p_gl
     l_l_filename: l_p_filename
@@ -107,7 +107,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: func [l_this l_p_gl l_p_filename l
             ]
             either ((either (all [((jm_isTextureSizeValid_1__hI l_l_openGLCapabilities 1024.0) <> 0.0) ((either ((TrueTypeFontUtil__uget_scale l_this) == 2.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
                 l_l_FONT_ATLAS_1024: (jr_str (jr_lit "jls_59da47a54a9a4479"))
-                l_l_image: (Image__s_createImageFromInputStream_1__hU (jm_getResourceAsStream_1__hS (ResourceUtil__s_getInstance_0) l_l_FONT_ATLAS_1024))
+                l_l_image: (Image__s_createImageFromInputStream_1__hU__xInputStream (jm_getResourceAsStream_1__hS (ResourceUtil__s_getInstance_0) l_l_FONT_ATLAS_1024))
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -115,14 +115,14 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: func [l_this l_p_gl l_p_filename l
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                (TrueTypeFontUtil__uset_fontImage l_this (jm_encapsulate_1__hO (TrueTypeFontUtil__uget_preResourceImageUtil l_this) l_l_image))
+                (TrueTypeFontUtil__uset_fontImage l_this (jm_encapsulate_1__hO__xImage (TrueTypeFontUtil__uget_preResourceImageUtil l_this) l_l_image))
                 if (not (jexc == 0.0)) [
                     break
                 ]
             ] [
                 either ((jm_isTextureSizeValid_1__hI l_l_openGLCapabilities 512.0) <> 0.0) [
                     l_l_FONT_ATLAS_512: (jr_str (jr_lit "jls_d12bda80f506ad82"))
-                    l_l_image: (Image__s_createImageFromInputStream_1__hU (jm_getResourceAsStream_1__hS (ResourceUtil__s_getInstance_0) l_l_FONT_ATLAS_512))
+                    l_l_image: (Image__s_createImageFromInputStream_1__hU__xInputStream (jm_getResourceAsStream_1__hS (ResourceUtil__s_getInstance_0) l_l_FONT_ATLAS_512))
                     if (not (jexc == 0.0)) [
                         break
                     ]
@@ -130,13 +130,13 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: func [l_this l_p_gl l_p_filename l
                     if (not (jexc == 0.0)) [
                         break
                     ]
-                    (TrueTypeFontUtil__uset_fontImage l_this (jm_encapsulate_1__hO (TrueTypeFontUtil__uget_preResourceImageUtil l_this) l_l_image))
+                    (TrueTypeFontUtil__uset_fontImage l_this (jm_encapsulate_1__hO__xImage (TrueTypeFontUtil__uget_preResourceImageUtil l_this) l_l_image))
                     if (not (jexc == 0.0)) [
                         break
                     ]
                 ] [
                     l_l_FONT_ATLAS_512: (jr_str (jr_lit "jls_d12bda80f506ad82"))
-                    l_l_image: (Image__s_createImageFromInputStream_1__hU (jm_getResourceAsStream_1__hS (ResourceUtil__s_getInstance_0) l_l_FONT_ATLAS_512))
+                    l_l_image: (Image__s_createImageFromInputStream_1__hU__xInputStream (jm_getResourceAsStream_1__hS (ResourceUtil__s_getInstance_0) l_l_FONT_ATLAS_512))
                     if (not (jexc == 0.0)) [
                         break
                     ]
@@ -144,7 +144,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: func [l_this l_p_gl l_p_filename l
                     if (not (jexc == 0.0)) [
                         break
                     ]
-                    (TrueTypeFontUtil__uset_fontImage l_this (jm_encapsulate_1__hO (TrueTypeFontUtil__uget_preResourceImageUtil l_this) l_l_image))
+                    (TrueTypeFontUtil__uset_fontImage l_this (jm_encapsulate_1__hO__xImage (TrueTypeFontUtil__uget_preResourceImageUtil l_this) l_l_image))
                     if (not (jexc == 0.0)) [
                         break
                     ]
@@ -178,8 +178,8 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: func [l_this l_p_gl l_p_filename l
     return 0.0
     0.0
 ]
-TrueTypeFontUtil__m_saveFontAtlasAsFile_0: func [l_this /local l_l_image l_l_imageLoader l_l_width l_l_height l_l_pixels l_l_imageData l_l_index l_jfirst_N81788 l_l_row l_jfirst_N81903] [
-    l_l_image: 0.0 l_l_imageLoader: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_pixels: 0.0 l_l_imageData: 0.0 l_l_index: 0.0 l_jfirst_N81788: 0.0 l_l_row: 0.0 l_jfirst_N81903: 0.0
+TrueTypeFontUtil__m_saveFontAtlasAsFile_0: func [l_this /local l_l_image l_l_imageLoader l_l_width l_l_height l_l_pixels l_l_imageData l_l_index l_jfirst_N81920 l_l_row l_jfirst_N82035] [
+    l_l_image: 0.0 l_l_imageLoader: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_pixels: 0.0 l_l_imageData: 0.0 l_l_index: 0.0 l_jfirst_N81920: 0.0 l_l_row: 0.0 l_jfirst_N82035: 0.0
     l_l_image: (jm_getFontBitmap_3__hNUU l_this 0.0 (TrueTypeFontUtil__uget_cellSize l_this) (jgetf_WHITE (BasicColorFactory__s_getInstance_0)))
     if (not (jexc == 0.0)) [
         return 0.0
@@ -200,7 +200,7 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0: func [l_this /local l_l_image l_l_ima
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_getRGB_7__hAIIIIII l_l_image l_l_pixels 0.0 l_l_width 0.0 0.0 l_l_width l_l_height)
+    (jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int l_l_image l_l_pixels 0.0 l_l_width 0.0 0.0 l_l_width l_l_height)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -209,12 +209,12 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0: func [l_this /local l_l_image l_l_ima
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N81788: 1.0
+    l_jfirst_N81920: 1.0
     forever [
-        if (not (l_jfirst_N81788 <> 0.0)) [
+        if (not (l_jfirst_N81920 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N81788: 0.0
+        l_jfirst_N81920: 0.0
         if (not ((either (l_l_index < (jr_alen l_l_pixels)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -227,16 +227,16 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0: func [l_this /local l_l_image l_l_ima
         return 0.0
     ]
     l_l_row: 0.0
-    l_jfirst_N81903: 1.0
+    l_jfirst_N82035: 1.0
     forever [
-        if (not (l_jfirst_N81903 <> 0.0)) [
+        if (not (l_jfirst_N82035 <> 0.0)) [
             l_l_row: (ji (l_l_row + 1.0))
         ]
-        l_jfirst_N81903: 0.0
+        l_jfirst_N82035: 0.0
         if (not ((either (l_l_row < l_l_height) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_setPixels_5__hIIIAI l_l_imageData 0.0 l_l_row l_l_width l_l_pixels (ji (jr_imul l_l_row l_l_width)))
+        (jm_setPixels_5__hIIIAI__xint_int_int_intA_int l_l_imageData 0.0 l_l_row l_l_width l_l_pixels (ji (jr_imul l_l_row l_l_width)))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -259,8 +259,8 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0: func [l_this /local l_l_image l_l_ima
     return 0.0
     0.0
 ]
-TrueTypeFontUtil__m_getFontBitmap_3__pSIO: func [l_this l_p_filename l_p_cellSize l_p_basicColor /local l_l_filename l_l_cellSize l_l_basicColor l_l_cellsPerRow2 l_l_cellsPerRow3 l_l_cellsPerRow4 l_l_cellsPerRow5 l_l_cellsPerRow6 l_l_cellsPerRow7 l_l_image l_l_graphics l_l_biggestHeight l_l_bounds l_l_x l_l_y l_l_index l_jfirst_N82923] [
-    l_l_filename: 0.0 l_l_cellSize: 0.0 l_l_basicColor: 0.0 l_l_cellsPerRow2: 0.0 l_l_cellsPerRow3: 0.0 l_l_cellsPerRow4: 0.0 l_l_cellsPerRow5: 0.0 l_l_cellsPerRow6: 0.0 l_l_cellsPerRow7: 0.0 l_l_image: 0.0 l_l_graphics: 0.0 l_l_biggestHeight: 0.0 l_l_bounds: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_index: 0.0 l_jfirst_N82923: 0.0
+TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor: func [l_this l_p_filename l_p_cellSize l_p_basicColor /local l_l_filename l_l_cellSize l_l_basicColor l_l_cellsPerRow2 l_l_cellsPerRow3 l_l_cellsPerRow4 l_l_cellsPerRow5 l_l_cellsPerRow6 l_l_cellsPerRow7 l_l_image l_l_graphics l_l_biggestHeight l_l_bounds l_l_x l_l_y l_l_index l_jfirst_N83055] [
+    l_l_filename: 0.0 l_l_cellSize: 0.0 l_l_basicColor: 0.0 l_l_cellsPerRow2: 0.0 l_l_cellsPerRow3: 0.0 l_l_cellsPerRow4: 0.0 l_l_cellsPerRow5: 0.0 l_l_cellsPerRow6: 0.0 l_l_cellsPerRow7: 0.0 l_l_image: 0.0 l_l_graphics: 0.0 l_l_biggestHeight: 0.0 l_l_bounds: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_index: 0.0 l_jfirst_N83055: 0.0
     l_l_filename: l_p_filename
     l_l_cellSize: l_p_cellSize
     l_l_basicColor: l_p_basicColor
@@ -290,12 +290,12 @@ TrueTypeFontUtil__m_getFontBitmap_3__pSIO: func [l_this l_p_filename l_p_cellSiz
     l_l_x: 0.0
     l_l_y: 0.0
     l_l_index: 0.0
-    l_jfirst_N82923: 1.0
+    l_jfirst_N83055: 1.0
     forever [
-        if (not (l_jfirst_N82923 <> 0.0)) [
+        if (not (l_jfirst_N83055 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N82923: 0.0
+        l_jfirst_N83055: 0.0
         if (not ((either (l_l_index < (TrueTypeFontUtil__uget_size l_this)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -355,8 +355,8 @@ TrueTypeFontUtil__m_getFontBitmap_3__pSIO: func [l_this l_p_filename l_p_cellSiz
     return 0.0
     0.0
 ]
-TrueTypeFontUtil__m_getFontWidths_2__pSI: func [l_this l_p_filename l_p_fontSize /local l_l_filename l_l_fontSize l_l_commonStrings l_l_index l_jfirst_N84071 l_l_shortPatternIndex l_l_w] [
-    l_l_filename: 0.0 l_l_fontSize: 0.0 l_l_commonStrings: 0.0 l_l_index: 0.0 l_jfirst_N84071: 0.0 l_l_shortPatternIndex: 0.0 l_l_w: 0.0
+TrueTypeFontUtil__m_getFontWidths_2__pSI: func [l_this l_p_filename l_p_fontSize /local l_l_filename l_l_fontSize l_l_commonStrings l_l_index l_jfirst_N84203 l_l_shortPatternIndex l_l_w] [
+    l_l_filename: 0.0 l_l_fontSize: 0.0 l_l_commonStrings: 0.0 l_l_index: 0.0 l_jfirst_N84203: 0.0 l_l_shortPatternIndex: 0.0 l_l_w: 0.0
     l_l_filename: l_p_filename
     l_l_fontSize: l_p_fontSize
     l_l_commonStrings: (CommonStrings__s_getInstance_0)
@@ -364,12 +364,12 @@ TrueTypeFontUtil__m_getFontWidths_2__pSI: func [l_this l_p_filename l_p_fontSize
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N84071: 1.0
+    l_jfirst_N84203: 1.0
     forever [
-        if (not (l_jfirst_N84071 <> 0.0)) [
+        if (not (l_jfirst_N84203 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N84071: 0.0
+        l_jfirst_N84203: 0.0
         if (not ((either (l_l_index < (TrueTypeFontUtil__uget_size l_this)) [1.0] [0.0]) <> 0.0)) [
             break
         ]

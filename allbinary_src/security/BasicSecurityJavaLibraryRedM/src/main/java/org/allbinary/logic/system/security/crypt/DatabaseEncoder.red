@@ -49,8 +49,8 @@ DatabaseEncoder__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-DatabaseEncoder__s_encode_1__pA: func [l_p_value /local l_l_value l_l_array l_l_stringBuffer l_l_index l_jfirst_N67942 l_l_e l_l_commonStrings] [
-    l_l_value: 0.0 l_l_array: 0.0 l_l_stringBuffer: 0.0 l_l_index: 0.0 l_jfirst_N67942: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
+DatabaseEncoder__s_encode_1__pA: func [l_p_value /local l_l_value l_l_array l_l_stringBuffer l_l_index l_jfirst_N69125 l_l_e l_l_commonStrings] [
+    l_l_value: 0.0 l_l_array: 0.0 l_l_stringBuffer: 0.0 l_l_index: 0.0 l_jfirst_N69125: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     (DatabaseEncoder__clinit)
     l_l_value: l_p_value
     forever [
@@ -60,12 +60,12 @@ DatabaseEncoder__s_encode_1__pA: func [l_p_value /local l_l_value l_l_array l_l_
             break
         ]
         l_l_index: 0.0
-        l_jfirst_N67942: 1.0
+        l_jfirst_N69125: 1.0
         forever [
-            if (not (l_jfirst_N67942 <> 0.0)) [
+            if (not (l_jfirst_N69125 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N67942: 0.0
+            l_jfirst_N69125: 0.0
             if (not ((either (l_l_index < (jr_alen l_l_array)) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -105,8 +105,8 @@ DatabaseEncoder__s_encode_1__pA: func [l_p_value /local l_l_value l_l_array l_l_
     return 0.0
     0.0
 ]
-DatabaseEncoder__s_decode_1__pS: func [l_p_value /local l_l_value l_l_tokenizer l_l_vector l_l_size l_l_decode l_l_byteOfData l_l_index l_jfirst_N68725 l_l_e l_l_commonStrings] [
-    l_l_value: 0.0 l_l_tokenizer: 0.0 l_l_vector: 0.0 l_l_size: 0.0 l_l_decode: 0.0 l_l_byteOfData: 0.0 l_l_index: 0.0 l_jfirst_N68725: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
+DatabaseEncoder__s_decode_1__pS: func [l_p_value /local l_l_value l_l_tokenizer l_l_vector l_l_size l_l_decode l_l_byteOfData l_l_index l_jfirst_N69908 l_l_e l_l_commonStrings] [
+    l_l_value: 0.0 l_l_tokenizer: 0.0 l_l_vector: 0.0 l_l_size: 0.0 l_l_decode: 0.0 l_l_byteOfData: 0.0 l_l_index: 0.0 l_jfirst_N69908: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     (DatabaseEncoder__clinit)
     l_l_value: l_p_value
     forever [
@@ -114,7 +114,7 @@ DatabaseEncoder__s_decode_1__pS: func [l_p_value /local l_l_value l_l_tokenizer 
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_vector: (jm_getTokensFromString_2__hSO l_l_tokenizer l_l_value (BasicArrayListD__new_0))
+        l_l_vector: (jm_getTokensFromString_2__hSO__xString_BasicArrayListD l_l_tokenizer l_l_value (BasicArrayListD__new_0))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -128,12 +128,12 @@ DatabaseEncoder__s_decode_1__pS: func [l_p_value /local l_l_value l_l_tokenizer 
         ]
         l_l_byteOfData: 0.0
         l_l_index: 0.0
-        l_jfirst_N68725: 1.0
+        l_jfirst_N69908: 1.0
         forever [
-            if (not (l_jfirst_N68725 <> 0.0)) [
+            if (not (l_jfirst_N69908 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N68725: 0.0
+            l_jfirst_N69908: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]

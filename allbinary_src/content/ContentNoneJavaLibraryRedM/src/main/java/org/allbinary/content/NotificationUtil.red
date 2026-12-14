@@ -67,7 +67,7 @@ NotificationUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-NotificationUtil__m_notify_3__pOSS: func [l_this l_p_command l_p_resource l_p_message /local l_l_command l_l_resource l_l_message] [
+NotificationUtil__m_notify_3__pOSS__xCommand_String_String: func [l_this l_p_command l_p_resource l_p_message /local l_l_command l_l_resource l_l_message] [
     l_l_command: 0.0 l_l_resource: 0.0 l_l_message: 0.0
     l_l_command: l_p_command
     l_l_resource: l_p_resource

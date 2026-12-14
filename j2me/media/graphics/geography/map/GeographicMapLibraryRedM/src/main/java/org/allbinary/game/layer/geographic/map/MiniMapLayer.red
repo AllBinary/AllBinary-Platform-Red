@@ -93,7 +93,7 @@ MiniMapLayer__m_init_0: func [l_this] [
     return 0.0
     0.0
 ]
-MiniMapLayer__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+MiniMapLayer__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
@@ -103,14 +103,14 @@ MiniMapLayer__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObje
     return 0.0
     0.0
 ]
-MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO: func [l_this l_p_geographicMapCellPositionEvent /local l_l_geographicMapCellPositionEvent l_l_colorCompositeInterface l_l_index] [
+MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent: func [l_this l_p_geographicMapCellPositionEvent /local l_l_geographicMapCellPositionEvent l_l_colorCompositeInterface l_l_index] [
     l_l_geographicMapCellPositionEvent: 0.0 l_l_colorCompositeInterface: 0.0 l_l_index: 0.0
     l_l_geographicMapCellPositionEvent: l_p_geographicMapCellPositionEvent
     l_l_colorCompositeInterface: (jm_getSource_0 l_l_geographicMapCellPositionEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_index: (jm_indexOf_1__hO (MiniMapLayer__uget_list l_this) l_l_colorCompositeInterface)
+    l_l_index: (jm_indexOf_1__hO__xColorCompositeInterface (MiniMapLayer__uget_list l_this) l_l_colorCompositeInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -131,8 +131,8 @@ MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO: func [l_this l_p_g
     return 0.0
     0.0
 ]
-MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO: func [l_this l_p_geographicMapCellPositionEvent /local l_l_geographicMapCellPositionEvent l_l_colorCompositeInterface l_l_layerIndex l_l_size l_l_nextColorCompositeInterface l_l_index l_jfirst_N73839 l_l_geographicMapCellPosition l_l_point l_l_basicColor] [
-    l_l_geographicMapCellPositionEvent: 0.0 l_l_colorCompositeInterface: 0.0 l_l_layerIndex: 0.0 l_l_size: 0.0 l_l_nextColorCompositeInterface: 0.0 l_l_index: 0.0 l_jfirst_N73839: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_point: 0.0 l_l_basicColor: 0.0
+MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent: func [l_this l_p_geographicMapCellPositionEvent /local l_l_geographicMapCellPositionEvent l_l_colorCompositeInterface l_l_layerIndex l_l_size l_l_nextColorCompositeInterface l_l_index l_jfirst_N73866 l_l_geographicMapCellPosition l_l_point l_l_basicColor] [
+    l_l_geographicMapCellPositionEvent: 0.0 l_l_colorCompositeInterface: 0.0 l_l_layerIndex: 0.0 l_l_size: 0.0 l_l_nextColorCompositeInterface: 0.0 l_l_index: 0.0 l_jfirst_N73866: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_point: 0.0 l_l_basicColor: 0.0
     l_l_geographicMapCellPositionEvent: l_p_geographicMapCellPositionEvent
     l_l_colorCompositeInterface: (jm_getSource_0 l_l_geographicMapCellPositionEvent)
     if (not (jexc == 0.0)) [
@@ -145,12 +145,12 @@ MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO: func [l_this l_p_geograp
     ]
     l_l_nextColorCompositeInterface: 0.0
     l_l_index: 0.0
-    l_jfirst_N73839: 1.0
+    l_jfirst_N73866: 1.0
     forever [
-        if (not (l_jfirst_N73839 <> 0.0)) [
+        if (not (l_jfirst_N73866 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N73839: 0.0
+        l_jfirst_N73866: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -166,7 +166,7 @@ MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO: func [l_this l_p_geograp
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_geographicMapCellPosition: (jm_getInstance_1__hU (MiniMapLayer__uget_geographicMapCellPositionFactory l_this) (jm_getGeographicMapCellPosition_0 l_l_geographicMapCellPositionEvent))
+    l_l_geographicMapCellPosition: (jm_getInstance_1__hU__xGeographicMapCellPosition (MiniMapLayer__uget_geographicMapCellPositionFactory l_this) (jm_getGeographicMapCellPosition_0 l_l_geographicMapCellPositionEvent))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -175,7 +175,7 @@ MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO: func [l_this l_p_geograp
         return 0.0
     ]
     either ((either (l_l_layerIndex == (0.0 - 1.0)) [1.0] [0.0]) <> 0.0) [
-        (jm_add_1__hO (MiniMapLayer__uget_list l_this) l_l_colorCompositeInterface)
+        (jm_add_1__hO__xColorCompositeInterface (MiniMapLayer__uget_list l_this) l_l_colorCompositeInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -183,11 +183,11 @@ MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO: func [l_this l_p_geograp
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_add_1__hO (MiniMapLayer__uget_basicColorList l_this) l_l_basicColor)
+        (jm_add_1__hO__xBasicColor (MiniMapLayer__uget_basicColorList l_this) l_l_basicColor)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_add_1__hO (MiniMapLayer__uget_positionList l_this) l_l_point)
+        (jm_add_1__hO__xGPoint (MiniMapLayer__uget_positionList l_this) l_l_point)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -196,7 +196,7 @@ MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO: func [l_this l_p_geograp
             return 0.0
         ]
     ] [
-        (jm_set_2__hIO (MiniMapLayer__uget_positionList l_this) l_l_layerIndex l_l_point)
+        (jm_set_2__hIO__xint_GPoint (MiniMapLayer__uget_positionList l_this) l_l_layerIndex l_l_point)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -204,8 +204,8 @@ MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO: func [l_this l_p_geograp
     return 0.0
     0.0
 ]
-MiniMapLayer__m_paintDots_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_localPositionList l_l_localBasicColorList l_l_length l_l_point l_l_basicColor l_l_index l_jfirst_N74695] [
-    l_l_graphics: 0.0 l_l_localPositionList: 0.0 l_l_localBasicColorList: 0.0 l_l_length: 0.0 l_l_point: 0.0 l_l_basicColor: 0.0 l_l_index: 0.0 l_jfirst_N74695: 0.0
+MiniMapLayer__m_paintDots_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_localPositionList l_l_localBasicColorList l_l_length l_l_point l_l_basicColor l_l_index l_jfirst_N74722] [
+    l_l_graphics: 0.0 l_l_localPositionList: 0.0 l_l_localBasicColorList: 0.0 l_l_length: 0.0 l_l_point: 0.0 l_l_basicColor: 0.0 l_l_index: 0.0 l_jfirst_N74722: 0.0
     l_l_graphics: l_p_graphics
     l_l_localPositionList: (MiniMapLayer__uget_positionList l_this)
     l_l_localBasicColorList: (MiniMapLayer__uget_basicColorList l_this)
@@ -216,9 +216,9 @@ MiniMapLayer__m_paintDots_1__pO: func [l_this l_p_graphics /local l_l_graphics l
     l_l_point: 0.0
     l_l_basicColor: 0.0
     l_l_index: l_l_length
-    l_jfirst_N74695: 1.0
+    l_jfirst_N74722: 1.0
     forever [
-        l_jfirst_N74695: 0.0
+        l_jfirst_N74722: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -234,7 +234,7 @@ MiniMapLayer__m_paintDots_1__pO: func [l_this l_p_graphics /local l_l_graphics l
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_setBasicColorP_1__hO (MiniMapLayer__uget_animationInterface l_this) l_l_basicColor)
+        (jm_setBasicColorP_1__hO__xBasicColor (MiniMapLayer__uget_animationInterface l_this) l_l_basicColor)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -249,14 +249,14 @@ MiniMapLayer__m_paintDots_1__pO: func [l_this l_p_graphics /local l_l_graphics l
     return 0.0
     0.0
 ]
-MiniMapLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+MiniMapLayer__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paint_1__hO (MiniMapLayer__uget_allBinaryTiledLayer l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (MiniMapLayer__uget_allBinaryTiledLayer l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paintDots_1__hO l_this l_l_graphics)
+    (jm_paintDots_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

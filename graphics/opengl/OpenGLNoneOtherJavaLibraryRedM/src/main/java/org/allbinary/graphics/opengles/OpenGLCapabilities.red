@@ -122,7 +122,7 @@ OpenGLCapabilities__m_isInitialized_0: func [l_this] [
     return 0.0
     0.0
 ]
-OpenGLCapabilities__m_initCapabilities_1__pO: func [l_this l_p_gl /local l_l_gl] [
+OpenGLCapabilities__m_initCapabilities_1__pO__xAny: func [l_this l_p_gl /local l_l_gl] [
     l_l_gl: 0.0
     l_l_gl: l_p_gl
     return 0.0

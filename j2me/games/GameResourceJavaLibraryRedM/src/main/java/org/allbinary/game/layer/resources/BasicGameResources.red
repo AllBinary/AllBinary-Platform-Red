@@ -75,7 +75,7 @@ BasicGameResources__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-BasicGameResources__m_init_2__pSA: func [l_this l_p_ROOT l_p_SIZE /local l_l_ROOT l_l_SIZE l_l_scale l_l_e l_l_commonStrings] [
+BasicGameResources__m_init_2__pSA__xString_StringA: func [l_this l_p_ROOT l_p_SIZE /local l_l_ROOT l_l_SIZE l_l_scale l_l_e l_l_commonStrings] [
     l_l_ROOT: 0.0 l_l_SIZE: 0.0 l_l_scale: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_ROOT: l_p_ROOT
     l_l_SIZE: l_p_SIZE

@@ -51,7 +51,7 @@ CollidableRTSBehavior__new_1: func [l_p_collidable /local l_this] [
     return l_this
     0.0
 ]
-CollidableRTSBehavior__m_isCollision_2__pOO: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface l_l_collisionTypeFactory l_l_collisionType] [
+CollidableRTSBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface l_l_collisionTypeFactory l_l_collisionType] [
     l_l_ownerLayer: 0.0 l_l_collidableInterfaceCompositeInterface: 0.0 l_l_collisionTypeFactory: 0.0 l_l_collisionType: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collidableInterfaceCompositeInterface: l_p_collidableInterfaceCompositeInterface
@@ -59,14 +59,14 @@ CollidableRTSBehavior__m_isCollision_2__pOO: func [l_this l_p_ownerLayer l_p_col
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_collisionType: (jm_getCollisionTypeWith_1__hO (jm_getCollidableInferface_0 l_l_collidableInterfaceCompositeInterface) l_l_ownerLayer)
+    l_l_collisionType: (jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer (jm_getCollidableInferface_0 l_l_collidableInterfaceCompositeInterface) l_l_ownerLayer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     either ((either (l_l_collisionType == (jgetf_PICKUP l_l_collisionTypeFactory)) [1.0] [0.0]) <> 0.0) [
     ] [
         either ((either (l_l_collisionType == (jgetf_COLLISION l_l_collisionTypeFactory)) [1.0] [0.0]) <> 0.0) [
-            return (CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface)
+            return (CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface)
         ] [
             either ((either (any [((either (any [((either (any [((either ((jm_getX2_0 l_l_collidableInterfaceCompositeInterface) <= (jm_getXP_0 l_l_ownerLayer)) [1.0] [0.0]) <> 0.0) ((either ((jm_getY2_0 l_l_collidableInterfaceCompositeInterface) <= (jm_getYP_0 l_l_ownerLayer)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either ((jm_getYP_0 l_l_collidableInterfaceCompositeInterface) >= (jm_getY2_0 l_l_ownerLayer)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either ((jm_getXP_0 l_l_collidableInterfaceCompositeInterface) >= (jm_getX2_0 l_l_ownerLayer)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
                 return 0.0
@@ -79,7 +79,7 @@ CollidableRTSBehavior__m_isCollision_2__pOO: func [l_this l_p_ownerLayer l_p_col
     return 0.0
     0.0
 ]
-CollidableRTSBehavior__m_collide_2__pOO: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface l_l_collisionTypeFactory l_l_collisionType] [
+CollidableRTSBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: func [l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface /local l_l_ownerLayer l_l_collidableInterfaceCompositeInterface l_l_collisionTypeFactory l_l_collisionType] [
     l_l_ownerLayer: 0.0 l_l_collidableInterfaceCompositeInterface: 0.0 l_l_collisionTypeFactory: 0.0 l_l_collisionType: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collidableInterfaceCompositeInterface: l_p_collidableInterfaceCompositeInterface
@@ -87,19 +87,19 @@ CollidableRTSBehavior__m_collide_2__pOO: func [l_this l_p_ownerLayer l_p_collida
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_collisionType: (jm_getCollisionTypeWith_1__hO (jm_getCollidableInferface_0 l_l_collidableInterfaceCompositeInterface) l_l_ownerLayer)
+    l_l_collisionType: (jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer (jm_getCollidableInferface_0 l_l_collidableInterfaceCompositeInterface) l_l_ownerLayer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     either ((either (l_l_collisionType == (jgetf_PICKUP l_l_collisionTypeFactory)) [1.0] [0.0]) <> 0.0) [
     ] [
         either ((either (l_l_collisionType == (jgetf_COLLISION l_l_collisionTypeFactory)) [1.0] [0.0]) <> 0.0) [
-            (CollidableDestroyableDamageableBehavior__m_collide_2__hOO l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface)
+            (CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
-            (jm_collideNone_2__hOO l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface)
+            (jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -108,7 +108,7 @@ CollidableRTSBehavior__m_collide_2__pOO: func [l_this l_p_ownerLayer l_p_collida
     return 0.0
     0.0
 ]
-CollidableRTSBehavior__m_collideNone_2__pOO: func [l_this l_p_ownerLayer l_p_collidableInterface /local l_l_ownerLayer l_l_collidableInterface] [
+CollidableRTSBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: func [l_this l_p_ownerLayer l_p_collidableInterface /local l_l_ownerLayer l_l_collidableInterface] [
     l_l_ownerLayer: 0.0 l_l_collidableInterface: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collidableInterface: l_p_collidableInterface

@@ -67,7 +67,7 @@ BasicProjectileWeaponPart__new_6: func [l_p_animationInterface l_p_sourceLayerIn
     return l_this
     0.0
 ]
-BasicProjectileWeaponPart__m_processScore_5__pOIIOO: func [l_this l_p_allbinaryLayerManager l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreableInterface /local l_l_allbinaryLayerManager l_l_angle l_l_otherAngle l_l_weaponProperties l_l_scoreableInterface l_l_weaponLayer] [
+BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface: func [l_this l_p_allbinaryLayerManager l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreableInterface /local l_l_allbinaryLayerManager l_l_angle l_l_otherAngle l_l_weaponProperties l_l_scoreableInterface l_l_weaponLayer] [
     l_l_allbinaryLayerManager: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0 l_l_weaponProperties: 0.0 l_l_scoreableInterface: 0.0 l_l_weaponLayer: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_angle: l_p_angle

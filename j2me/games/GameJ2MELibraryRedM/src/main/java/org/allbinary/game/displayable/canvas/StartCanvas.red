@@ -205,7 +205,7 @@ StartCanvas__init_7: func [l_this l_p_abeClientInformation l_p_commandListener l
     ]
     (StartCanvas__uset_overlayPaintable l_this l_l_overlayPaintable)
     (StartCanvas__uset_highScoresFactoryInterface l_this l_l_highScoresFactoryInterface)
-    (jm_setDefaultPaintableInterface_1__hO l_this l_l_paintable)
+    (jm_setDefaultPaintableInterface_1__hO__xPaintable l_this l_l_paintable)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -243,7 +243,7 @@ StartCanvas__new_7: func [l_p_abeClientInformation l_p_commandListener l_p_highS
     return l_this
     0.0
 ]
-StartCanvas__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+StartCanvas__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
@@ -253,7 +253,7 @@ StartCanvas__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObjec
     return 0.0
     0.0
 ]
-StartCanvas__m_onDisplayChangeEvent_1__pO: func [l_this l_p_displayChangeEvent /local l_l_displayChangeEvent l_l_scrollSelectionForm l_l_formType l_l_rectangle l_l_e] [
+StartCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent: func [l_this l_p_displayChangeEvent /local l_l_displayChangeEvent l_l_scrollSelectionForm l_l_formType l_l_rectangle l_l_e] [
     l_l_displayChangeEvent: 0.0 l_l_scrollSelectionForm: 0.0 l_l_formType: 0.0 l_l_rectangle: 0.0 l_l_e: 0.0
     l_l_displayChangeEvent: l_p_displayChangeEvent
     forever [
@@ -270,7 +270,7 @@ StartCanvas__m_onDisplayChangeEvent_1__pO: func [l_this l_p_displayChangeEvent /
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_init_2__hOO l_l_scrollSelectionForm l_l_rectangle l_l_formType)
+            (jm_init_2__hOO__xRectangle_FormType l_l_scrollSelectionForm l_l_rectangle l_l_formType)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -325,7 +325,7 @@ StartCanvas__m_getCustomCommands_0: func [l_this /local l_l_gameCommandsFactory 
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            if ((either (all [((either ((jm_size_0 l_l_list) > 0.0) [1.0] [0.0]) <> 0.0) ((jnot (jm_isPurchased_1__hO l_l_inApplicationPurchaseFactory (jm_get_1__hI l_l_list 0.0))) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+            if ((either (all [((either ((jm_size_0 l_l_list) > 0.0) [1.0] [0.0]) <> 0.0) ((jnot (jm_isPurchased_1__hO__xLockableFeature l_l_inApplicationPurchaseFactory (jm_get_1__hI l_l_list 0.0))) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
                 (jm_add_1__hU l_l_commandList (jgetf_BUY_COMMAND l_l_gameCommandsFactory))
                 if (not (jexc == 0.0)) [
                     return 0.0
@@ -384,8 +384,8 @@ StartCanvas__m_getCustomCommands_0: func [l_this /local l_l_gameCommandsFactory 
     return 0.0
     0.0
 ]
-StartCanvas__m_initCommands_1__pO: func [l_this l_p_cmdListener /local l_l_cmdListener l_l_commandArray l_l_size l_l_index l_jfirst_N100178] [
-    l_l_cmdListener: 0.0 l_l_commandArray: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N100178: 0.0
+StartCanvas__m_initCommands_1__pO__xCommandListener: func [l_this l_p_cmdListener /local l_l_cmdListener l_l_commandArray l_l_size l_l_index l_jfirst_N100746] [
+    l_l_cmdListener: 0.0 l_l_commandArray: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N100746: 0.0
     l_l_cmdListener: l_p_cmdListener
     (jm_removeAllCommands_0 l_this)
     if (not (jexc == 0.0)) [
@@ -397,16 +397,16 @@ StartCanvas__m_initCommands_1__pO: func [l_this l_p_cmdListener /local l_l_cmdLi
     ]
     l_l_size: (jr_alen l_l_commandArray)
     l_l_index: 0.0
-    l_jfirst_N100178: 1.0
+    l_jfirst_N100746: 1.0
     forever [
-        if (not (l_jfirst_N100178 <> 0.0)) [
+        if (not (l_jfirst_N100746 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N100178: 0.0
+        l_jfirst_N100746: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_addCommand_1__hO l_this (jr_aget l_l_commandArray l_l_index))
+        (jm_addCommand_1__hO__xCommand l_this (jr_aget l_l_commandArray l_l_index))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -418,7 +418,7 @@ StartCanvas__m_initCommands_1__pO: func [l_this l_p_cmdListener /local l_l_cmdLi
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setCommandListener_1__hO l_this l_l_cmdListener)
+    (jm_setCommandListener_1__hO__xCommandListener l_this l_l_cmdListener)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -430,14 +430,14 @@ StartCanvas__m_initPostPaint_0: func [l_this] [
     0.0
 ]
 StartCanvas__m_mediaInit_0: func [l_this] [
-    (AllBinaryMediaManager__s_init_1__hU (EarlySoundsFactory__s_getInstance_0))
+    (AllBinaryMediaManager__s_init_1__hU__xEarlySoundsFactory (EarlySoundsFactory__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-StartCanvas__m_itemStateChanged_1__pO: func [l_this l_p_item /local l_l_item] [
+StartCanvas__m_itemStateChanged_1__pO__xLcduiItem: func [l_this l_p_item /local l_l_item] [
     l_l_item: 0.0
     l_l_item: l_p_item
     (ForcedLogUtil__s_log_2__hSO (jgetf_NOT_IMPLEMENTED (StartCanvas__uget_commonStrings l_this)) l_this)
@@ -567,7 +567,7 @@ StartCanvas__m_addGameKeyEvent_2__pIZ: func [l_this l_p_keyCode l_p_repeated /lo
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_fireEvent_1__hO (DownGameKeyEventHandler__s_getInstance_0) l_l_gameKeyEvent)
+            (jm_fireEvent_1__hO__xGameKeyEvent (DownGameKeyEventHandler__s_getInstance_0) l_l_gameKeyEvent)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -607,7 +607,7 @@ StartCanvas__m_removeGameKeyEvent_2__pIZ: func [l_this l_p_keyCode l_p_repeated 
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_fireEvent_1__hO (UpGameKeyEventHandler__s_getInstance_0) l_l_gameKeyEvent)
+            (jm_fireEvent_1__hO__xGameKeyEvent (UpGameKeyEventHandler__s_getInstance_0) l_l_gameKeyEvent)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -675,7 +675,7 @@ StartCanvas__m_isGameOver_0: func [l_this] [
     return 0.0
     0.0
 ]
-StartCanvas__m_setLoadStateHashtable_1__pO: func [l_this l_p_hashtable /local l_l_hashtable] [
+StartCanvas__m_setLoadStateHashtable_1__pO__xABHashtable: func [l_this l_p_hashtable /local l_l_hashtable] [
     l_l_hashtable: 0.0
     l_l_hashtable: l_p_hashtable
     (jm_putF_3__hSOS (StartCanvas__uget_logUtil l_this) (jr_str (jr_lit "jls_df99f27a4cd8c76a")) l_this (jr_str (jr_lit "jls_e48f269ad7358895")))
@@ -709,44 +709,44 @@ StartCanvas__m_setHighScoreSubmitted_1__pZ: func [l_this l_p_isNotUsed /local l_
     return 0.0
     0.0
 ]
-StartCanvas__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+StartCanvas__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paint_1__hO (StartCanvas__uget_paintableInterface l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (StartCanvas__uget_paintableInterface l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paintXY_3__hOII (StartCanvas__uget_paintedSpecialAnimationInterface l_this) l_l_graphics 0.0 0.0)
+    (jm_paintXY_3__hOII__xGraphics_int_int (StartCanvas__uget_paintedSpecialAnimationInterface l_this) l_l_graphics 0.0 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (StartCanvas__uget_highScoresPaintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (StartCanvas__uget_highScoresPaintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (jm_getBasicGameDemoPaintable_0 l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (jm_getBasicGameDemoPaintable_0 l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (StartCanvas__uget_overlayPaintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (StartCanvas__uget_overlayPaintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (StartCanvas__uget_progressPaintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (StartCanvas__uget_progressPaintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-StartCanvas__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+StartCanvas__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paintThreed_1__hO (StartCanvas__uget_paintableInterface l_this) l_l_graphics)
+    (jm_paintThreed_1__hO__xGraphics (StartCanvas__uget_paintableInterface l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paintThreedXYZ_4__hOIII (StartCanvas__uget_paintedSpecialAnimationInterface l_this) l_l_graphics 0.0 0.0 0.0)
+    (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (StartCanvas__uget_paintedSpecialAnimationInterface l_this) l_l_graphics 0.0 0.0 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -778,7 +778,7 @@ StartCanvas__m_demoStateChange_0: func [l_this /local l_l_newState l_l_highScore
                 either ((either (l_l_highScores == (NullHighScoresSingletonFactory__s_getInstance_0)) [1.0] [0.0]) <> 0.0) [
                     l_l_newState: 0.0
                 ] [
-                    (jm_setHighScores_1__hO (jm_getRealHighScoresPaintable_0 l_this) l_l_highScores)
+                    (jm_setHighScores_1__hO__xHighScores (jm_getRealHighScoresPaintable_0 l_this) l_l_highScores)
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
@@ -1121,7 +1121,7 @@ StartCanvas__m_end_0: func [l_this /local l_l_progressCanvas] [
     return 0.0
     0.0
 ]
-StartCanvas__m_setGameState_1__pO: func [l_this l_p_gameState /local l_l_gameState] [
+StartCanvas__m_setGameState_1__pO__xGameState: func [l_this l_p_gameState /local l_l_gameState] [
     l_l_gameState: 0.0
     l_l_gameState: l_p_gameState
     return 0.0
@@ -1158,7 +1158,7 @@ StartCanvas__m_getRealHighScoresPaintable_0: func [l_this] [
     return 0.0
     0.0
 ]
-StartCanvas__m_setSpecialAnimationInterface_1__pO: func [l_this l_p_specialAnimationInterface /local l_l_specialAnimationInterface] [
+StartCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation: func [l_this l_p_specialAnimationInterface /local l_l_specialAnimationInterface] [
     l_l_specialAnimationInterface: 0.0
     l_l_specialAnimationInterface: l_p_specialAnimationInterface
     (jm_setFrame_1__hI l_l_specialAnimationInterface 0.0)
@@ -1174,7 +1174,7 @@ StartCanvas__m_getSpecialAnimationInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-StartCanvas__m_setPaintableInterface_1__pO: func [l_this l_p_paintableInterface /local l_l_paintableInterface] [
+StartCanvas__m_setPaintableInterface_1__pO__xPaintableInterface: func [l_this l_p_paintableInterface /local l_l_paintableInterface] [
     l_l_paintableInterface: 0.0
     l_l_paintableInterface: l_p_paintableInterface
     (StartCanvas__uset_paintableInterface l_this l_l_paintableInterface)
@@ -1186,7 +1186,7 @@ StartCanvas__m_getPaintableInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-StartCanvas__m_setDefaultPaintableInterface_1__pO: func [l_this l_p_defaultPaintableInterface /local l_l_defaultPaintableInterface] [
+StartCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable: func [l_this l_p_defaultPaintableInterface /local l_l_defaultPaintableInterface] [
     l_l_defaultPaintableInterface: 0.0
     l_l_defaultPaintableInterface: l_p_defaultPaintableInterface
     (StartCanvas__uset_defaultPaintableInterface l_this l_l_defaultPaintableInterface)
@@ -1203,7 +1203,7 @@ StartCanvas__m_getHighScoresFactoryInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-StartCanvas__m_setMenuInputProcessor_1__pO: func [l_this l_p_menuInputProcessor /local l_l_menuInputProcessor] [
+StartCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor: func [l_this l_p_menuInputProcessor /local l_l_menuInputProcessor] [
     l_l_menuInputProcessor: 0.0
     l_l_menuInputProcessor: l_p_menuInputProcessor
     (StartCanvas__uset_menuInputProcessor l_this l_l_menuInputProcessor)
@@ -1220,7 +1220,7 @@ StartCanvas__m_getMenuForm_0: func [l_this] [
     return 0.0
     0.0
 ]
-StartCanvas__m_setMenuForm_1__pO: func [l_this l_p_menuForm /local l_l_menuForm] [
+StartCanvas__m_setMenuForm_1__pO__xScrollSelectionForm: func [l_this l_p_menuForm /local l_l_menuForm] [
     l_l_menuForm: 0.0
     l_l_menuForm: l_p_menuForm
     (StartCanvas__uset_menuForm l_this l_l_menuForm)
@@ -1237,7 +1237,7 @@ StartCanvas__m_getOverlayPaintable_0: func [l_this] [
     return 0.0
     0.0
 ]
-StartCanvas__m_setBasicGameDemoPaintable_1__pO: func [l_this l_p_basicGameDemoPaintable /local l_l_basicGameDemoPaintable] [
+StartCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable: func [l_this l_p_basicGameDemoPaintable /local l_l_basicGameDemoPaintable] [
     l_l_basicGameDemoPaintable: 0.0
     l_l_basicGameDemoPaintable: l_p_basicGameDemoPaintable
     (StartCanvas__uset_basicGameDemoPaintable l_this l_l_basicGameDemoPaintable)

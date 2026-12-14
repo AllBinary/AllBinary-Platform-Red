@@ -130,7 +130,7 @@ BasicTouchInputFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-BasicTouchInputFactory__m_init_1__pO: func [l_this l_p_inputToGameKeyMapping /local l_l_inputToGameKeyMapping] [
+BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping: func [l_this l_p_inputToGameKeyMapping /local l_l_inputToGameKeyMapping] [
     l_l_inputToGameKeyMapping: 0.0
     l_l_inputToGameKeyMapping: l_p_inputToGameKeyMapping
     if ((jnot (BasicTouchInputFactory__uget_initialized l_this)) <> 0.0) [
@@ -151,27 +151,27 @@ BasicTouchInputFactory__m_init_1__pO: func [l_this l_p_inputToGameKeyMapping /lo
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_add_1__hO (BasicTouchInputFactory__uget_list l_this) (BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO l_this))
+        (jm_add_1__hO__xTouchButtonInput (BasicTouchInputFactory__uget_list l_this) (BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO l_this))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_add_1__hO (BasicTouchInputFactory__uget_list l_this) (BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR l_this))
+        (jm_add_1__hO__xTouchButtonInput (BasicTouchInputFactory__uget_list l_this) (BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR l_this))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_add_1__hO (BasicTouchInputFactory__uget_list l_this) (BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE l_this))
+        (jm_add_1__hO__xTouchButtonInput (BasicTouchInputFactory__uget_list l_this) (BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE l_this))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_add_1__hO (BasicTouchInputFactory__uget_list l_this) (BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE l_this))
+        (jm_add_1__hO__xTouchButtonInput (BasicTouchInputFactory__uget_list l_this) (BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE l_this))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_add_1__hO (BasicTouchInputFactory__uget_list l_this) (BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE l_this))
+        (jm_add_1__hO__xTouchButtonInput (BasicTouchInputFactory__uget_list l_this) (BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE l_this))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_add_1__hO (BasicTouchInputFactory__uget_list l_this) (BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX l_this))
+        (jm_add_1__hO__xTouchButtonInput (BasicTouchInputFactory__uget_list l_this) (BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX l_this))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -183,7 +183,7 @@ BasicTouchInputFactory__m_init_1__pO: func [l_this l_p_inputToGameKeyMapping /lo
     return 0.0
     0.0
 ]
-BasicTouchInputFactory__m_updateAll_1__pO: func [l_this l_p_inputToGameKeyMapping /local l_l_inputToGameKeyMapping] [
+BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping: func [l_this l_p_inputToGameKeyMapping /local l_l_inputToGameKeyMapping] [
     l_l_inputToGameKeyMapping: 0.0
     l_l_inputToGameKeyMapping: l_p_inputToGameKeyMapping
     (jm_updateAllList_2__hOO l_this (jm_getList_0 l_this) l_l_inputToGameKeyMapping)
@@ -193,7 +193,7 @@ BasicTouchInputFactory__m_updateAll_1__pO: func [l_this l_p_inputToGameKeyMappin
     return 0.0
     0.0
 ]
-BasicTouchInputFactory__m_updateAllList_2__pOO: func [l_this l_p_list l_p_inputToGameKeyMapping /local l_l_list l_l_inputToGameKeyMapping l_l_index l_jfirst_N71159 l_l_touchButtonInput] [
+BasicTouchInputFactory__m_updateAllList_2__pOO__xBasicArrayList_InputToGameKeyMapping: func [l_this l_p_list l_p_inputToGameKeyMapping /local l_l_list l_l_inputToGameKeyMapping l_l_index l_jfirst_N71159 l_l_touchButtonInput] [
     l_l_list: 0.0 l_l_inputToGameKeyMapping: 0.0 l_l_index: 0.0 l_jfirst_N71159: 0.0 l_l_touchButtonInput: 0.0
     l_l_list: l_p_list
     l_l_inputToGameKeyMapping: l_p_inputToGameKeyMapping
@@ -215,7 +215,7 @@ BasicTouchInputFactory__m_updateAllList_2__pOO: func [l_this l_p_list l_p_inputT
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_update_1__hO l_l_touchButtonInput l_l_inputToGameKeyMapping)
+        (jm_update_1__hO__xInputToGameKeyMapping l_l_touchButtonInput l_l_inputToGameKeyMapping)
         if (not (jexc == 0.0)) [
             break
         ]

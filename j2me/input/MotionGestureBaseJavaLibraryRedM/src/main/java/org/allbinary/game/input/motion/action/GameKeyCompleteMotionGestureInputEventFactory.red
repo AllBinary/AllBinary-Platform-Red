@@ -76,10 +76,10 @@ GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO: func [l_this l_p_gameKeyCompleteMotionGestureInputEvent /local l_l_gameKeyCompleteMotionGestureInputEvent] [
+GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent: func [l_this l_p_gameKeyCompleteMotionGestureInputEvent /local l_l_gameKeyCompleteMotionGestureInputEvent] [
     l_l_gameKeyCompleteMotionGestureInputEvent: 0.0
     l_l_gameKeyCompleteMotionGestureInputEvent: l_p_gameKeyCompleteMotionGestureInputEvent
-    (jm_add_1__hO (GameKeyCompleteMotionGestureInputEventFactory__uget_eventList l_this) l_l_gameKeyCompleteMotionGestureInputEvent)
+    (jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent (GameKeyCompleteMotionGestureInputEventFactory__uget_eventList l_this) l_l_gameKeyCompleteMotionGestureInputEvent)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

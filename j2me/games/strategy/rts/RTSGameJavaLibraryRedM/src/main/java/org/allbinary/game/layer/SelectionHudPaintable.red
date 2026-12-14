@@ -86,7 +86,7 @@ SelectionHudPaintable__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-SelectionHudPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_commonButtons l_l_font] [
+SelectionHudPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_commonButtons l_l_font] [
     l_l_graphics: 0.0 l_l_commonButtons: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
     l_l_commonButtons: (CommonButtons__s_getInstance_0)
@@ -155,7 +155,7 @@ SelectionHudPaintable__m_getPrimitiveLongUtil_0: func [l_this] [
     return 0.0
     0.0
 ]
-SelectionHudPaintable__m_setAnimationInterface_1__pO: func [l_this l_p_animationInterface /local l_l_animationInterface] [
+SelectionHudPaintable__m_setAnimationInterface_1__pO__xAnimation: func [l_this l_p_animationInterface /local l_l_animationInterface] [
     l_l_animationInterface: 0.0
     l_l_animationInterface: l_p_animationInterface
     (SelectionHudPaintable__uset_animationInterface l_this l_l_animationInterface)
@@ -179,7 +179,7 @@ SelectionHudPaintable__m_getName_0: func [l_this] [
     return 0.0
     0.0
 ]
-SelectionHudPaintable__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+SelectionHudPaintable__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
     (SelectionHudPaintable__uset_basicColor l_this l_l_basicColor)
@@ -229,10 +229,10 @@ SelectionHudPaintable__m_getX_0: func [l_this] [
     return 0.0
     0.0
 ]
-SelectionHudPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+SelectionHudPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_process_1__hO (SelectionHudPaintable__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (SelectionHudPaintable__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

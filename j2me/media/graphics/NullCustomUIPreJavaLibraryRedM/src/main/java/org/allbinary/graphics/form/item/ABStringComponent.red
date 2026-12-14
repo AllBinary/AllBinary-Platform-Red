@@ -61,7 +61,7 @@ ABStringComponent__m_getForegroundBasicColor_0: func [l_this] [
     return 0.0
     0.0
 ]
-ABStringComponent__m_setForegroundBasicColor_1__pO: func [l_this l_p_foregroundBasicColor /local l_l_foregroundBasicColor] [
+ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor: func [l_this l_p_foregroundBasicColor /local l_l_foregroundBasicColor] [
     l_l_foregroundBasicColor: 0.0
     l_l_foregroundBasicColor: l_p_foregroundBasicColor
     return 0.0

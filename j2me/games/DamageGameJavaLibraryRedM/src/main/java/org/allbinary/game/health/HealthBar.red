@@ -74,20 +74,20 @@ HealthBar__m_onHealthChange_0: func [l_this] [
     return 0.0
     0.0
 ]
-HealthBar__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+HealthBar__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paintXY_3__hOII (HealthBar__uget_animationInterface l_this) l_l_graphics 0.0 0.0)
+    (jm_paintXY_3__hOII__xGraphics_int_int (HealthBar__uget_animationInterface l_this) l_l_graphics 0.0 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-HealthBar__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+HealthBar__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (jm_paintThreedXYZ_4__hOIII (HealthBar__uget_animationInterface l_this) l_l_graphics 0.0 0.0 0.0)
+    (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (HealthBar__uget_animationInterface l_this) l_l_graphics 0.0 0.0 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

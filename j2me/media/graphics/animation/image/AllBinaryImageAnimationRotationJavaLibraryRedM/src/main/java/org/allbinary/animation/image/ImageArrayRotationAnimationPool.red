@@ -70,16 +70,16 @@ ImageArrayRotationAnimationPool__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-ImageArrayRotationAnimationPool__m_remove_1__pO: func [l_this l_p_key /local l_l_key l_l_cacheableInterface l_l_allBinaryImageRotationAnimationInfo l_l_imageArrayRotationAnimationCacheable] [
+ImageArrayRotationAnimationPool__m_remove_1__pO__xAny: func [l_this l_p_key /local l_l_key l_l_cacheableInterface l_l_allBinaryImageRotationAnimationInfo l_l_imageArrayRotationAnimationCacheable] [
     l_l_key: 0.0 l_l_cacheableInterface: 0.0 l_l_allBinaryImageRotationAnimationInfo: 0.0 l_l_imageArrayRotationAnimationCacheable: 0.0
     l_l_key: l_p_key
-    l_l_cacheableInterface: (BasicArrayListResetablePool__m_remove_1__hO l_this l_l_key)
+    l_l_cacheableInterface: (BasicArrayListResetablePool__m_remove_1__hO__xAny l_this l_l_key)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_allBinaryImageRotationAnimationInfo: l_l_key
     l_l_imageArrayRotationAnimationCacheable: l_l_cacheableInterface
-    (jm_setImageArray_1__hU l_l_imageArrayRotationAnimationCacheable (jm_getImageArray_0 l_l_allBinaryImageRotationAnimationInfo))
+    (jm_setImageArray_1__hU__xImageA l_l_imageArrayRotationAnimationCacheable (jm_getImageArray_0 l_l_allBinaryImageRotationAnimationInfo))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

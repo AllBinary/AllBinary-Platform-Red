@@ -44,13 +44,13 @@ OpenGLESGraphics__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-OpenGLESGraphics__m_updateGL_1__pO: func [l_this l_p_gl /local l_l_gl] [
+OpenGLESGraphics__m_updateGL_1__pO__xGL: func [l_this l_p_gl /local l_l_gl] [
     l_l_gl: 0.0
     l_l_gl: l_p_gl
     return 0.0
     0.0
 ]
-OpenGLESGraphics__m_set_1__pO: func [l_this l_p_gl /local l_l_gl] [
+OpenGLESGraphics__m_set_1__pO__xGL: func [l_this l_p_gl /local l_l_gl] [
     l_l_gl: 0.0
     l_l_gl: l_p_gl
     return 0.0
@@ -77,7 +77,7 @@ OpenGLESGraphics__m_getGl10_0: func [l_this] [
     return 0.0
     0.0
 ]
-OpenGLESGraphics__m_setFontDebug_2__pOO: func [l_this l_p_font l_p_fontDebug /local l_l_font l_l_fontDebug] [
+OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase: func [l_this l_p_font l_p_fontDebug /local l_l_font l_l_fontDebug] [
     l_l_font: 0.0 l_l_fontDebug: 0.0
     l_l_font: l_p_font
     l_l_fontDebug: l_p_fontDebug

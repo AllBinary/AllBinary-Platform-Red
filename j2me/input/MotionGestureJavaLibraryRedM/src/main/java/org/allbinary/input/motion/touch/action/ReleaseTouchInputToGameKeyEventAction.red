@@ -71,7 +71,7 @@ ReleaseTouchInputToGameKeyEventAction__init_0: func [l_this /local l_l_e l_l_com
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_setGameKeyEvent_1__hU l_this (jm_getInstanceForInput_2__hOO (GameKeyEventFactory__s_getInstance_0) l_this (ReleaseTouchInputToGameKeyEventAction__uget_NONE l_this)))
+        (jm_setGameKeyEvent_1__hU__xGameKeyEvent l_this (jm_getInstanceForInput_2__hOO (GameKeyEventFactory__s_getInstance_0) l_this (ReleaseTouchInputToGameKeyEventAction__uget_NONE l_this)))
         if (not (jexc == 0.0)) [
             break
         ]

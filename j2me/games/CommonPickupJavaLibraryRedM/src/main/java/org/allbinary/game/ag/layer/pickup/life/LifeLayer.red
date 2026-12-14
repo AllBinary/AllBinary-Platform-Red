@@ -49,13 +49,13 @@ LifeLayer__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-LifeLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+LifeLayer__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0
     0.0
 ]
-LifeLayer__m_visit_1__pO: func [l_this l_p_lifeInterface /local l_l_lifeInterface] [
+LifeLayer__m_visit_1__pO__xLife: func [l_this l_p_lifeInterface /local l_l_lifeInterface] [
     l_l_lifeInterface: 0.0
     l_l_lifeInterface: l_p_lifeInterface
     (jm_add_1__hI l_l_lifeInterface (jr_i16 1.0))

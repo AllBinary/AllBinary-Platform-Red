@@ -64,10 +64,10 @@ BuildingAdvancedRTSFormInput__new_2: func [l_p_groupInterface l_p_isUnitProducer
     return l_this
     0.0
 ]
-BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager l_l_geographicMapCompositeInterface l_l_geographicMapInterface] [
+BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager l_l_geographicMapCompositeInterface l_l_geographicMapInterface] [
     l_l_allBinaryGameLayerManager: 0.0 l_l_geographicMapCompositeInterface: 0.0 l_l_geographicMapInterface: 0.0
     l_l_allBinaryGameLayerManager: l_p_allBinaryGameLayerManager
-    (BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO l_this l_l_allBinaryGameLayerManager)
+    (BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager l_this l_l_allBinaryGameLayerManager)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -76,7 +76,7 @@ BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: func [l_this
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setBasicColorP_1__hU (BuildingAdvancedRTSFormInput__uget_atLeastOneHouseGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
+    (jm_setBasicColorP_1__hU__xBasicColor (BuildingAdvancedRTSFormInput__uget_atLeastOneHouseGameNotificationEvent l_this) (jm_getForegroundBasicColor_0 l_l_geographicMapInterface))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -92,7 +92,7 @@ BuildingAdvancedRTSFormInput__m_isPositionBlocked_0: func [l_this] [
     return 0.0
     0.0
 ]
-BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO: func [l_this l_p_rtsPlayerLayerInterface l_p_layerInterface /local l_l_rtsPlayerLayerInterface l_l_layerInterface l_l_advancedRTSPlayerLayerInterface l_l_advancedPlayerOwnedRTSLayers l_l_totalHouses] [
+BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer: func [l_this l_p_rtsPlayerLayerInterface l_p_layerInterface /local l_l_rtsPlayerLayerInterface l_l_layerInterface l_l_advancedRTSPlayerLayerInterface l_l_advancedPlayerOwnedRTSLayers l_l_totalHouses] [
     l_l_rtsPlayerLayerInterface: 0.0 l_l_layerInterface: 0.0 l_l_advancedRTSPlayerLayerInterface: 0.0 l_l_advancedPlayerOwnedRTSLayers: 0.0 l_l_totalHouses: 0.0
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
     l_l_layerInterface: l_p_layerInterface
@@ -106,7 +106,7 @@ BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO: func [l_this l_p_rts
         return 0.0
     ]
     if ((either (all [((either (l_l_totalHouses < 1.0) [1.0] [0.0]) <> 0.0) ((either ((jm_indexOf_1__hS (jm_getName_0 l_l_layerInterface) (jr_str (jr_lit "jls_a98903ce33b8975e"))) < 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-        (jm_add_1__hU l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
+        (jm_add_1__hU__xSound l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -118,16 +118,16 @@ BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO: func [l_this l_p_rts
         ]
         return 0.0
     ]
-    return (BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO l_this l_l_rtsPlayerLayerInterface l_l_layerInterface)
+    return (BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer l_this l_l_rtsPlayerLayerInterface l_l_layerInterface)
     return 0.0
     0.0
 ]
-BuildingAdvancedRTSFormInput__m_add_3__pOOO: func [l_this l_p_rtsPlayerLayerInterface l_p_layerManager l_p_layerInterface /local l_l_rtsPlayerLayerInterface l_l_layerManager l_l_layerInterface] [
+BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer: func [l_this l_p_rtsPlayerLayerInterface l_p_layerManager l_p_layerInterface /local l_l_rtsPlayerLayerInterface l_l_layerManager l_l_layerInterface] [
     l_l_rtsPlayerLayerInterface: 0.0 l_l_layerManager: 0.0 l_l_layerInterface: 0.0
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
     l_l_layerManager: l_p_layerManager
     l_l_layerInterface: l_p_layerInterface
-    (jm_setRtsLayer_1__hO (BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT l_this) l_l_layerInterface)
+    (jm_setRtsLayer_1__hO__xRTSLayer (BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT l_this) l_l_layerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -141,7 +141,7 @@ BuildingAdvancedRTSFormInput__m_add_3__pOOO: func [l_this l_p_rtsPlayerLayerInte
             return 0.0
         ]
     ]
-    (BuildingRTSFormInput__m_add_3__hOOO l_this l_l_rtsPlayerLayerInterface l_l_layerManager l_l_layerInterface)
+    (BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer l_this l_l_rtsPlayerLayerInterface l_l_layerManager l_l_layerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

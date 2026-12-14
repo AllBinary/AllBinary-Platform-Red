@@ -251,10 +251,10 @@ RTSLayer__new_16: func [l_p_remoteInfo l_p_groupInterface l_p_rootName l_p_name 
     return l_this
     0.0
 ]
-RTSLayer__m_setAllBinaryGameLayerManager_1__pO: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager l_l_geographicMapCompositeInterface l_l_geographicMapInterface l_l_tiledLayer l_l_viewPosition2] [
+RTSLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager l_l_geographicMapCompositeInterface l_l_geographicMapInterface l_l_tiledLayer l_l_viewPosition2] [
     l_l_allBinaryGameLayerManager: 0.0 l_l_geographicMapCompositeInterface: 0.0 l_l_geographicMapInterface: 0.0 l_l_tiledLayer: 0.0 l_l_viewPosition2: 0.0
     l_l_allBinaryGameLayerManager: l_p_allBinaryGameLayerManager
-    (MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO l_this l_l_allBinaryGameLayerManager)
+    (MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager l_this l_l_allBinaryGameLayerManager)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -271,31 +271,31 @@ RTSLayer__m_setAllBinaryGameLayerManager_1__pO: func [l_this l_p_allBinaryGameLa
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setTiledLayer_1__hO l_l_viewPosition2 l_l_tiledLayer)
+    (jm_setTiledLayer_1__hO__xAllBinaryTiledLayer l_l_viewPosition2 l_l_tiledLayer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_updateWaypointBehavior_1__hO l_this l_l_geographicMapInterface)
+    (jm_updateWaypointBehavior_1__hO__xBasicGeographicMap l_this l_l_geographicMapInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-RTSLayer__m_updateWaypointBehavior_1__pO: func [l_this l_p_geographicMapInterface /local l_l_geographicMapInterface] [
+RTSLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap: func [l_this l_p_geographicMapInterface /local l_l_geographicMapInterface] [
     l_l_geographicMapInterface: 0.0
     l_l_geographicMapInterface: l_p_geographicMapInterface
-    (jm_update_1__hO (RTSLayer__uget_geographicMapCellPositionAreaBase l_this) l_l_geographicMapInterface)
+    (jm_update_1__hO__xBasicGeographicMap (RTSLayer__uget_geographicMapCellPositionAreaBase l_this) l_l_geographicMapInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-RTSLayer__m_construct_1__pO: func [l_this l_p_rtsPlayerLayerInterface /local l_l_rtsPlayerLayerInterface] [
+RTSLayer__m_construct_1__pO__xRTSPlayerLayerInterface: func [l_this l_p_rtsPlayerLayerInterface /local l_l_rtsPlayerLayerInterface] [
     l_l_rtsPlayerLayerInterface: 0.0
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
-    (jm_addListener_1__hO (ViewPositionEventHandler__s_getInstance_0) l_this)
+    (jm_addListener_1__hO__xAllBinaryLayer (ViewPositionEventHandler__s_getInstance_0) l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -359,19 +359,19 @@ RTSLayer__m_initInputProcessors_0: func [l_this] [
     return 0.0
     0.0
 ]
-RTSLayer__m_processBuiltTick_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
+RTSLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager] [
     l_l_allBinaryLayerManager: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     (RTSLayer__uset_animationInterface l_this (RTSLayer__uget_indexedButShouldBeRotationAnimationInterface l_this))
     return 0.0
     0.0
 ]
-RTSLayer__m_processTick_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_e] [
+RTSLayer__m_processTick_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_e] [
     l_l_allBinaryLayerManager: 0.0 l_l_e: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     forever [
         either ((jm_isCompleted_0 l_this) <> 0.0) [
-            (jm_processBuiltTick_1__hO l_this l_l_allBinaryLayerManager)
+            (jm_processBuiltTick_1__hO__xAllBinaryLayerManager l_this l_l_allBinaryLayerManager)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -397,7 +397,7 @@ RTSLayer__m_processTick_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l
     return 0.0
     0.0
 ]
-RTSLayer__m_processInput_1__pO: func [l_this l_p_layerManager /local l_l_layerManager] [
+RTSLayer__m_processInput_1__pO__xAllBinaryLayerManager: func [l_this l_p_layerManager /local l_l_layerManager] [
     l_l_layerManager: 0.0
     l_l_layerManager: l_p_layerManager
     return 0.0
@@ -407,22 +407,22 @@ RTSLayer__m_reload_0: func [l_this] [
     return 0.0
     0.0
 ]
-RTSLayer__m_onMovement_1__pO: func [l_this l_p_trackingEvent /local l_l_trackingEvent] [
+RTSLayer__m_onMovement_1__pO__xTrackingEvent: func [l_this l_p_trackingEvent /local l_l_trackingEvent] [
     l_l_trackingEvent: 0.0
     l_l_trackingEvent: l_p_trackingEvent
     return 0.0
     0.0
 ]
-RTSLayer__m_onMovementFound_1__pO: func [l_this l_p_trackingEvent /local l_l_trackingEvent] [
+RTSLayer__m_onMovementFound_1__pO__xTrackingEvent: func [l_this l_p_trackingEvent /local l_l_trackingEvent] [
     l_l_trackingEvent: 0.0
     l_l_trackingEvent: l_p_trackingEvent
     return 0.0
     0.0
 ]
-RTSLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition l_l_viewX l_l_viewY] [
+RTSLayer__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition l_l_viewX l_l_viewY] [
     l_l_graphics: 0.0 l_l_viewPosition: 0.0 l_l_viewX: 0.0 l_l_viewY: 0.0
     l_l_graphics: l_p_graphics
-    (MultiPlayerGameLayer__m_paintFirst_1__hO l_this l_l_graphics)
+    (MultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -438,7 +438,7 @@ RTSLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_viewP
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paintXY_3__hOII (jm_getAnimationInterface_0 l_this) l_l_graphics l_l_viewX l_l_viewY)
+    (jm_paintXY_3__hOII__xGraphics_int_int (jm_getAnimationInterface_0 l_this) l_l_graphics l_l_viewX l_l_viewY)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -559,17 +559,17 @@ RTSLayer__m_getAnimationInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-RTSLayer__m_setAnimationInterface_1__pO: func [l_this l_p_animationInterface /local l_l_animationInterface] [
+RTSLayer__m_setAnimationInterface_1__pO__xAnimation: func [l_this l_p_animationInterface /local l_l_animationInterface] [
     l_l_animationInterface: 0.0
     l_l_animationInterface: l_p_animationInterface
     (RTSLayer__uset_animationInterface l_this l_l_animationInterface)
     return 0.0
     0.0
 ]
-RTSLayer__m_setTarget_1__pO: func [l_this l_p_targetGameLayer /local l_l_targetGameLayer l_l_anotherTargetDistance l_l_waypointBehaviorBase] [
+RTSLayer__m_setTarget_1__pO__xPathFindingLayerInterface: func [l_this l_p_targetGameLayer /local l_l_targetGameLayer l_l_anotherTargetDistance l_l_waypointBehaviorBase] [
     l_l_targetGameLayer: 0.0 l_l_anotherTargetDistance: 0.0 l_l_waypointBehaviorBase: 0.0
     l_l_targetGameLayer: l_p_targetGameLayer
-    l_l_anotherTargetDistance: (jm_getDistance_2__hOO (RTSLayer__uget_layerDistanceUtil l_this) l_this l_l_targetGameLayer)
+    l_l_anotherTargetDistance: (jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer (RTSLayer__uget_layerDistanceUtil l_this) l_this l_l_targetGameLayer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -577,7 +577,7 @@ RTSLayer__m_setTarget_1__pO: func [l_this l_p_targetGameLayer /local l_l_targetG
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setTargetWithDistance_2__hOI l_l_waypointBehaviorBase l_l_targetGameLayer l_l_anotherTargetDistance)
+    (jm_setTargetWithDistance_2__hOI__xPathFindingLayerInterface_int l_l_waypointBehaviorBase l_l_targetGameLayer l_l_anotherTargetDistance)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -617,7 +617,7 @@ RTSLayer__m_getHealthInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-RTSLayer__m_setHealthInterface_1__pO: func [l_this l_p_healthInterface /local l_l_healthInterface] [
+RTSLayer__m_setHealthInterface_1__pO__xHealth: func [l_this l_p_healthInterface /local l_l_healthInterface] [
     l_l_healthInterface: 0.0
     l_l_healthInterface: l_p_healthInterface
     (RTSLayer__uset_healthInterface l_this l_l_healthInterface)
@@ -666,7 +666,7 @@ RTSLayer__m_shouldHandleStartSameAsEnd_0: func [l_this] [
     return 0.0
     0.0
 ]
-RTSLayer__m_handleCost_1__pO: func [l_this l_p_ownerLayer /local l_l_ownerLayer] [
+RTSLayer__m_handleCost_1__pO__xPathFindingLayerInterface: func [l_this l_p_ownerLayer /local l_l_ownerLayer] [
     l_l_ownerLayer: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     return 0.0
@@ -726,7 +726,7 @@ RTSLayer__m_isShowMoreCaptionStates_0: func [l_this] [
     return 0.0
     0.0
 ]
-RTSLayer__m_init_2__pOO: func [l_this l_p_geographicMapCellHistory l_p_geographicMapCellPositionBasicArrayList /local l_l_geographicMapCellHistory l_l_geographicMapCellPositionBasicArrayList] [
+RTSLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList: func [l_this l_p_geographicMapCellHistory l_p_geographicMapCellPositionBasicArrayList /local l_l_geographicMapCellHistory l_l_geographicMapCellPositionBasicArrayList] [
     l_l_geographicMapCellHistory: 0.0 l_l_geographicMapCellPositionBasicArrayList: 0.0
     l_l_geographicMapCellHistory: l_p_geographicMapCellHistory
     l_l_geographicMapCellPositionBasicArrayList: l_p_geographicMapCellPositionBasicArrayList
@@ -749,7 +749,7 @@ RTSLayer__m_getTopLeftGeographicMapCellPosition_0: func [l_this] [
     return 0.0
     0.0
 ]
-RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
+RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
     l_l_geographicMapCellPosition: 0.0
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
     (jthrow (RuntimeException__new_0))
@@ -759,13 +759,13 @@ RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO: func [l_this l_p_geographicMapCellP
     return 0.0
     0.0
 ]
-RTSLayer__m_setClosestGeographicMapCellHistory_1__pO: func [l_this l_p_pathsList /local l_l_pathsList] [
+RTSLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList: func [l_this l_p_pathsList /local l_l_pathsList] [
     l_l_pathsList: 0.0
     l_l_pathsList: l_p_pathsList
     return 0.0
     0.0
 ]
-RTSLayer__m_teleportTo_1__pO: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
+RTSLayer__m_teleportTo_1__pO__xGeographicMapCellPosition: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
     l_l_geographicMapCellPosition: 0.0
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
     return 0.0
@@ -811,7 +811,7 @@ RTSLayer__m_getTrackingEvent_0: func [l_this] [
     return 0.0
     0.0
 ]
-RTSLayer__m_buildingChase_2__pOO: func [l_this l_p_allbinaryLayer l_p_cellPosition /local l_l_allbinaryLayer l_l_cellPosition] [
+RTSLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition: func [l_this l_p_allbinaryLayer l_p_cellPosition /local l_l_allbinaryLayer l_l_cellPosition] [
     l_l_allbinaryLayer: 0.0 l_l_cellPosition: 0.0
     l_l_allbinaryLayer: l_p_allbinaryLayer
     l_l_cellPosition: l_p_cellPosition
@@ -876,7 +876,7 @@ RTSLayer__m_setFrame_1__pI: func [l_this l_p_index /local l_l_index] [
     return 0.0
     0.0
 ]
-RTSLayer__m_setRotationAnimationInterface_1__pO: func [l_this l_p_rotationAnimationInterface /local l_l_rotationAnimationInterface] [
+RTSLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation: func [l_this l_p_rotationAnimationInterface /local l_l_rotationAnimationInterface] [
     l_l_rotationAnimationInterface: 0.0
     l_l_rotationAnimationInterface: l_p_rotationAnimationInterface
     (RTSLayer__uset_indexedButShouldBeRotationAnimationInterface l_this l_l_rotationAnimationInterface)

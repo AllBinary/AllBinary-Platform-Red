@@ -63,11 +63,11 @@ SimpleGeographicMap__init_6: func [l_this l_p_id l_p_name l_p_cellTypeIdToGeogra
     (SimpleGeographicMap__uset_name l_this l_l_name)
     (SimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType l_this l_l_cellTypeIdToGeographicMapCellType)
     (SimpleGeographicMap__uset_tiledLayer l_this l_l_tiledLayer)
-    (jm_setBackgroundBasicColor_1__hO l_this l_l_backgroundBasicColor)
+    (jm_setBackgroundBasicColor_1__hO__xBasicColor l_this l_l_backgroundBasicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setForegroundBasicColor_1__hO l_this l_l_foregroundBasicColor)
+    (jm_setForegroundBasicColor_1__hO__xBasicColor l_this l_l_foregroundBasicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -104,7 +104,7 @@ SimpleGeographicMap__m_getAllBinaryTiledLayer_0: func [l_this] [
     return 0.0
     0.0
 ]
-SimpleGeographicMap__m_getCellTypeAt_1__pO: func [l_this l_p_cellPosition /local l_l_cellPosition l_l_i_column l_l_i_row l_l_cellTypeId] [
+SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition: func [l_this l_p_cellPosition /local l_l_cellPosition l_l_i_column l_l_i_row l_l_cellTypeId] [
     l_l_cellPosition: 0.0 l_l_i_column: 0.0 l_l_i_row: 0.0 l_l_cellTypeId: 0.0
     l_l_cellPosition: l_p_cellPosition
     l_l_i_column: (jm_getColumn_0 l_l_cellPosition)
@@ -141,7 +141,7 @@ SimpleGeographicMap__m_getForegroundBasicColor_0: func [l_this] [
     return 0.0
     0.0
 ]
-SimpleGeographicMap__m_setForegroundBasicColor_1__pO: func [l_this l_p_foregroundBasicColor /local l_l_foregroundBasicColor] [
+SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor: func [l_this l_p_foregroundBasicColor /local l_l_foregroundBasicColor] [
     l_l_foregroundBasicColor: 0.0
     l_l_foregroundBasicColor: l_p_foregroundBasicColor
     (SimpleGeographicMap__uset_foregroundBasicColor l_this l_l_foregroundBasicColor)
@@ -153,7 +153,7 @@ SimpleGeographicMap__m_getBackgroundBasicColor_0: func [l_this] [
     return 0.0
     0.0
 ]
-SimpleGeographicMap__m_setBackgroundBasicColor_1__pO: func [l_this l_p_backgroundBasicColor /local l_l_backgroundBasicColor] [
+SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor: func [l_this l_p_backgroundBasicColor /local l_l_backgroundBasicColor] [
     l_l_backgroundBasicColor: 0.0
     l_l_backgroundBasicColor: l_p_backgroundBasicColor
     (SimpleGeographicMap__uset_backgroundBasicColor l_this l_l_backgroundBasicColor)

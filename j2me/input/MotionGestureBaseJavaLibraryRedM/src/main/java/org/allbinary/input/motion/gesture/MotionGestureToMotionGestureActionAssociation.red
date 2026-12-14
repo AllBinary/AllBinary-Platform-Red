@@ -60,7 +60,7 @@ MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0: func [l_thi
     return 0.0
     0.0
 ]
-MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO: func [l_this l_p_list /local l_l_list] [
+MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list] [
     l_l_list: 0.0
     l_l_list: l_p_list
     (MotionGestureToMotionGestureActionAssociation__uset_list l_this l_l_list)
@@ -72,14 +72,14 @@ MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0: func [l_thi
     return 0.0
     0.0
 ]
-MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO: func [l_this l_p_commandAction /local l_l_commandAction] [
+MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent: func [l_this l_p_commandAction /local l_l_commandAction] [
     l_l_commandAction: 0.0
     l_l_commandAction: l_p_commandAction
     (MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction l_this l_l_commandAction)
     return 0.0
     0.0
 ]
-MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO: func [l_this l_p_aList /local l_l_aList l_l_size l_l_i l_jfirst_N67100] [
+MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList: func [l_this l_p_aList /local l_l_aList l_l_size l_l_i l_jfirst_N67100] [
     l_l_aList: 0.0 l_l_size: 0.0 l_l_i: 0.0 l_jfirst_N67100: 0.0
     l_l_aList: l_p_aList
     l_l_size: (jm_size_0 l_l_aList)

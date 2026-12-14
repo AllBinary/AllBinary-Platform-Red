@@ -139,7 +139,7 @@ AllBinaryMediaManager__s_createPlayer_1__pS: func [l_p_resource /local l_l_resou
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            return (jm_createPlayerFromInputStream_2__hOS (MIDPUtil__s_getInstance_0) l_l_inputStream (jm_getName_0 (jgetf_MIME_AUDIO_WAV (AudioContentTypeDataFactory__s_getInstance_0))))
+            return (jm_createPlayerFromInputStream_2__hOS__xInputStream_String (MIDPUtil__s_getInstance_0) l_l_inputStream (jm_getName_0 (jgetf_MIME_AUDIO_WAV (AudioContentTypeDataFactory__s_getInstance_0))))
         ]
     ] [
         return (NoPlayer__sget_NO_PLAYER)

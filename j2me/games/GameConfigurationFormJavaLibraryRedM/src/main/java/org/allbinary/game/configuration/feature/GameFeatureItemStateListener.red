@@ -110,8 +110,8 @@ GameFeatureItemStateListener__s_add_1__pO: func [l_p_gameFeature /local l_l_game
     l_l_gameFeature: 0.0
     (GameFeatureItemStateListener__clinit)
     l_l_gameFeature: l_p_gameFeature
-    if ((jnot (jm_contains_1__hO (GameFeatureItemStateListener__sget_toggleList) l_l_gameFeature)) <> 0.0) [
-        (jm_add_1__hO (GameFeatureItemStateListener__sget_toggleList) l_l_gameFeature)
+    if ((jnot (jm_contains_1__hO__xGameFeature (GameFeatureItemStateListener__sget_toggleList) l_l_gameFeature)) <> 0.0) [
+        (jm_add_1__hO__xGameFeature (GameFeatureItemStateListener__sget_toggleList) l_l_gameFeature)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -119,7 +119,7 @@ GameFeatureItemStateListener__s_add_1__pO: func [l_p_gameFeature /local l_l_game
     return 0.0
     0.0
 ]
-GameFeatureItemStateListener__m_itemStateChanged_1__pO: func [l_this l_p_item /local l_l_item l_l_itemLabel l_l_gameFeatureUtil l_l_e l_l_commonStrings] [
+GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem: func [l_this l_p_item /local l_l_item l_l_itemLabel l_l_gameFeatureUtil l_l_e l_l_commonStrings] [
     l_l_item: 0.0 l_l_itemLabel: 0.0 l_l_gameFeatureUtil: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_item: l_p_item
     forever [
@@ -143,12 +143,12 @@ GameFeatureItemStateListener__m_itemStateChanged_1__pO: func [l_this l_p_item /l
                     break
                 ]
                 either ((jm_isExclusive_1__hS l_l_gameFeatureUtil l_l_itemLabel) <> 0.0) [
-                    (jm_updateExclusiveForChoiceGroup_1__hO l_l_gameFeatureUtil l_l_item)
+                    (jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup l_l_gameFeatureUtil l_l_item)
                     if (not (jexc == 0.0)) [
                         break
                     ]
                 ] [
-                    (jm_updateMultiple_1__hO l_l_gameFeatureUtil l_l_item)
+                    (jm_updateMultiple_1__hO__xChoiceGroup l_l_gameFeatureUtil l_l_item)
                     if (not (jexc == 0.0)) [
                         break
                     ]

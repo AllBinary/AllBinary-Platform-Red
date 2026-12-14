@@ -52,7 +52,7 @@ TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__new_0: fun
 TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI: func [l_this l_p_level /local l_l_level] [
     l_l_level: 0.0
     l_l_level: l_p_level
-    (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI l_this (OpenGLImageCacheFactory__s_getInstance_0) l_l_level)
+    (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI__xImageCache_int l_this (OpenGLImageCacheFactory__s_getInstance_0) l_l_level)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

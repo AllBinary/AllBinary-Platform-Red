@@ -69,7 +69,7 @@ AllBinaryVisualDebugVibration__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -96,12 +96,12 @@ AllBinaryVisualDebugVibration__m_vibrate_3__pIII: func [l_this l_p_duration l_p_
     return 0.0
     0.0
 ]
-AllBinaryVisualDebugVibration__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     if ((jm_isTimeTNT_0 (AllBinaryVisualDebugVibration__uget_timeDelayHelper l_this)) <> 0.0) [
         (jsetf_delay (AllBinaryVisualDebugVibration__uget_timeDelayHelper l_this) (Integer__sget_MAX_VALUE))
-        (jm_process_1__hO (AllBinaryVisualDebugVibration__uget_myFontProcessor l_this) l_l_graphics)
+        (jm_process_1__hO__xGraphics (AllBinaryVisualDebugVibration__uget_myFontProcessor l_this) l_l_graphics)
         if (not (jexc == 0.0)) [
             return 0.0
         ]

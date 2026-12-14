@@ -53,7 +53,7 @@ AllBinaryRendererBase3__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-AllBinaryRendererBase3__m_update_1__pO: func [l_this l_p_gl /local l_l_gl l_l_openGLESImage] [
+AllBinaryRendererBase3__m_update_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl l_l_openGLESImage] [
     l_l_gl: 0.0 l_l_openGLESImage: 0.0
     l_l_gl: l_p_gl
     while [((either ((jm_size_0 (AllBinaryRendererBase3__uget_list l_this)) > 0.0) [1.0] [0.0]) <> 0.0)] [
@@ -62,7 +62,7 @@ AllBinaryRendererBase3__m_update_1__pO: func [l_this l_p_gl /local l_l_gl l_l_op
             break
         ]
         if ((either (not (l_l_openGLESImage == 0.0)) [1.0] [0.0]) <> 0.0) [
-            (jm_set_1__hO l_l_openGLESImage l_l_gl)
+            (jm_set_1__hO__xGL10 l_l_openGLESImage l_l_gl)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -74,10 +74,10 @@ AllBinaryRendererBase3__m_update_1__pO: func [l_this l_p_gl /local l_l_gl l_l_op
     return 0.0
     0.0
 ]
-AllBinaryRendererBase3__m_add_1__pO: func [l_this l_p_image /local l_l_image] [
+AllBinaryRendererBase3__m_add_1__pO__xImage: func [l_this l_p_image /local l_l_image] [
     l_l_image: 0.0
     l_l_image: l_p_image
-    (jm_add_1__hO (AllBinaryRendererBase3__uget_list l_this) l_l_image)
+    (jm_add_1__hO__xImage (AllBinaryRendererBase3__uget_list l_this) l_l_image)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

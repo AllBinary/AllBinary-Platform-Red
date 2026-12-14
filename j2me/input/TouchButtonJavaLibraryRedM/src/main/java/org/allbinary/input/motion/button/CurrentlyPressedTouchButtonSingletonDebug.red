@@ -104,7 +104,7 @@ CurrentlyPressedTouchButtonSingletonDebug__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO: func [l_this l_p_append l_p_touchButtonInput /local l_l_append l_l_touchButtonInput l_l_stringBuffer] [
+CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput: func [l_this l_p_append l_p_touchButtonInput /local l_l_append l_l_touchButtonInput l_l_stringBuffer] [
     l_l_append: 0.0 l_l_touchButtonInput: 0.0 l_l_stringBuffer: 0.0
     l_l_append: l_p_append
     l_l_touchButtonInput: l_p_touchButtonInput
@@ -172,50 +172,50 @@ CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0: func [l_this]
     return 0.0
     0.0
 ]
-CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput] [
+CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput] [
     l_l_touchButtonInput: 0.0
     l_l_touchButtonInput: l_p_touchButtonInput
-    (jm_appendTouchButtonInput_2__hSO l_this (CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED l_this) l_l_touchButtonInput)
+    (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput l_this (CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED l_this) l_l_touchButtonInput)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput] [
+CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput] [
     l_l_touchButtonInput: 0.0
     l_l_touchButtonInput: l_p_touchButtonInput
-    (jm_appendTouchButtonInput_2__hSO l_this (CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2 l_this) l_l_touchButtonInput)
+    (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput l_this (CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2 l_this) l_l_touchButtonInput)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput] [
+CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput] [
     l_l_touchButtonInput: 0.0
     l_l_touchButtonInput: l_p_touchButtonInput
-    (jm_appendTouchButtonInput_2__hSO l_this (CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED l_this) l_l_touchButtonInput)
+    (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput l_this (CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED l_this) l_l_touchButtonInput)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput] [
+CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput] [
     l_l_touchButtonInput: 0.0
     l_l_touchButtonInput: l_p_touchButtonInput
-    (jm_appendTouchButtonInput_2__hSO l_this (CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED l_this) l_l_touchButtonInput)
+    (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput l_this (CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED l_this) l_l_touchButtonInput)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput] [
+CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput] [
     l_l_touchButtonInput: 0.0
     l_l_touchButtonInput: l_p_touchButtonInput
-    (jm_appendTouchButtonInput_2__hSO l_this (CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED l_this) l_l_touchButtonInput)
+    (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput l_this (CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED l_this) l_l_touchButtonInput)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -241,10 +241,10 @@ CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI: func [l_this l_p_in
     return 0.0
     0.0
 ]
-CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput l_l_isRemoved] [
+CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput l_l_isRemoved] [
     l_l_touchButtonInput: 0.0 l_l_isRemoved: 0.0
     l_l_touchButtonInput: l_p_touchButtonInput
-    l_l_isRemoved: (CurrentlyPressedTouchButtonSingleton__m_remove_1__hO l_this l_l_touchButtonInput)
+    l_l_isRemoved: (CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput l_this l_l_touchButtonInput)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -260,10 +260,10 @@ CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO: func [l_this l_p_touc
     return 0.0
     0.0
 ]
-CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput] [
+CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput: func [l_this l_p_touchButtonInput /local l_l_touchButtonInput] [
     l_l_touchButtonInput: 0.0
     l_l_touchButtonInput: l_p_touchButtonInput
-    (CurrentlyPressedTouchButtonSingleton__m_add_1__hO l_this l_l_touchButtonInput)
+    (CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput l_this l_l_touchButtonInput)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

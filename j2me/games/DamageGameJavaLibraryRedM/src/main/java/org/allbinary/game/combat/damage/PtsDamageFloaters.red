@@ -67,8 +67,8 @@ PtsDamageFloaters__initFields: func [l_this] [
     return 0.0
     0.0
 ]
-PtsDamageFloaters__init_1: func [l_this l_p_layerInterface /local l_l_layerInterface l_l_CHAR_ARRAY l_l_index l_jfirst_N70656] [
-    l_l_layerInterface: 0.0 l_l_CHAR_ARRAY: 0.0 l_l_index: 0.0 l_jfirst_N70656: 0.0
+PtsDamageFloaters__init_1: func [l_this l_p_layerInterface /local l_l_layerInterface l_l_CHAR_ARRAY l_l_index l_jfirst_N70671] [
+    l_l_layerInterface: 0.0 l_l_CHAR_ARRAY: 0.0 l_l_index: 0.0 l_jfirst_N70671: 0.0
     l_l_layerInterface: l_p_layerInterface
     (DamageFloaters__init_0 l_this)
     if (not (jexc == 0.0)) [
@@ -85,12 +85,12 @@ PtsDamageFloaters__init_1: func [l_this l_p_layerInterface /local l_l_layerInter
         return 0.0
     ]
     l_l_index: (ji ((jr_alen (PtsDamageFloaters__uget_lastDamageString l_this)) - 1.0))
-    l_jfirst_N70656: 1.0
+    l_jfirst_N70671: 1.0
     forever [
-        if (not (l_jfirst_N70656 <> 0.0)) [
+        if (not (l_jfirst_N70671 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N70656: 0.0
+        l_jfirst_N70671: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -142,8 +142,8 @@ PtsDamageFloaters__m_add_1__pI: func [l_this l_p_damage /local l_l_damage l_l_in
     return 0.0
     0.0
 ]
-PtsDamageFloaters__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition l_l_x l_l_y l_l_index l_jfirst_N71316 l_l_delta] [
-    l_l_graphics: 0.0 l_l_viewPosition: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_index: 0.0 l_jfirst_N71316: 0.0 l_l_delta: 0.0
+PtsDamageFloaters__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_viewPosition l_l_x l_l_y l_l_index l_jfirst_N71331 l_l_delta] [
+    l_l_graphics: 0.0 l_l_viewPosition: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_index: 0.0 l_jfirst_N71331: 0.0 l_l_delta: 0.0
     l_l_graphics: l_p_graphics
     l_l_viewPosition: (jm_getViewPosition_0 (PtsDamageFloaters__uget_layerInterface l_this))
     if (not (jexc == 0.0)) [
@@ -158,12 +158,12 @@ PtsDamageFloaters__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics 
         return 0.0
     ]
     l_l_index: (ji ((jr_alen (PtsDamageFloaters__uget_lastDamage l_this)) - 1.0))
-    l_jfirst_N71316: 1.0
+    l_jfirst_N71331: 1.0
     forever [
-        if (not (l_jfirst_N71316 <> 0.0)) [
+        if (not (l_jfirst_N71331 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N71316: 0.0
+        l_jfirst_N71331: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]

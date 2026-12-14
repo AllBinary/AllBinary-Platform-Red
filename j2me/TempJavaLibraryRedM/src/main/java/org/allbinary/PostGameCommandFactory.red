@@ -70,7 +70,7 @@ PostGameCommandFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-PostGameCommandFactory__m_addCommands_1__pO: func [l_this l_p_canvas /local l_l_canvas] [
+PostGameCommandFactory__m_addCommands_1__pO__xCanvas: func [l_this l_p_canvas /local l_l_canvas] [
     l_l_canvas: 0.0
     l_l_canvas: l_p_canvas
     return 0.0

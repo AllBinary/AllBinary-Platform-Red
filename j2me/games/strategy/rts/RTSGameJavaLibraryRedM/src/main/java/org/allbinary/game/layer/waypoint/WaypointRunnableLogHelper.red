@@ -67,13 +67,13 @@ WaypointRunnableLogHelper__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-WaypointRunnableLogHelper__m_start_1__pO: func [l_this l_p_pathFindingLayerInterface /local l_l_pathFindingLayerInterface] [
+WaypointRunnableLogHelper__m_start_1__pO__xPathFindingLayerInterface: func [l_this l_p_pathFindingLayerInterface /local l_l_pathFindingLayerInterface] [
     l_l_pathFindingLayerInterface: 0.0
     l_l_pathFindingLayerInterface: l_p_pathFindingLayerInterface
     return 0.0
     0.0
 ]
-WaypointRunnableLogHelper__m_end_1__pO: func [l_this l_p_pathFindingLayerInterface /local l_l_pathFindingLayerInterface] [
+WaypointRunnableLogHelper__m_end_1__pO__xPathFindingLayerInterface: func [l_this l_p_pathFindingLayerInterface /local l_l_pathFindingLayerInterface] [
     l_l_pathFindingLayerInterface: 0.0
     l_l_pathFindingLayerInterface: l_p_pathFindingLayerInterface
     return 0.0

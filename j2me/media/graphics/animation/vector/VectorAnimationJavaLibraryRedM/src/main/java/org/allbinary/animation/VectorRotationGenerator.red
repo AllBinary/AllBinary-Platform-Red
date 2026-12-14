@@ -81,14 +81,14 @@ VectorRotationGenerator__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-VectorRotationGenerator__m_getInstance_1__pO: func [l_this l_p_vectorRotationInfo /local l_l_vectorRotationInfo] [
+VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo: func [l_this l_p_vectorRotationInfo /local l_l_vectorRotationInfo] [
     l_l_vectorRotationInfo: 0.0
     l_l_vectorRotationInfo: l_p_vectorRotationInfo
-    return (jm_getInstanceFrames_4__hIIUI l_this (jm_getWidth_0 l_l_vectorRotationInfo) (jm_getHeight_0 l_l_vectorRotationInfo) (jm_getPoints_0 l_l_vectorRotationInfo) (jm_getTotalFrames_0 l_l_vectorRotationInfo))
+    return (jm_getInstanceFrames_4__hIIUI__xint_int_intAA_int l_this (jm_getWidth_0 l_l_vectorRotationInfo) (jm_getHeight_0 l_l_vectorRotationInfo) (jm_getPoints_0 l_l_vectorRotationInfo) (jm_getTotalFrames_0 l_l_vectorRotationInfo))
     return 0.0
     0.0
 ]
-VectorRotationGenerator__m_getInstanceFrames_4__pIIAI: func [l_this l_p_width l_p_height l_p_points l_p_frames /local l_l_width l_l_height l_l_points l_l_frames l_l_totalAngle l_l_angleIncrement l_l_pointsBasicArrayList l_l_pointBasicArrayList l_l_pointFactory l_l_size l_l_index l_jfirst_N69311 l_l_newPoints l_l_e l_l_commonStrings] [
+VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int: func [l_this l_p_width l_p_height l_p_points l_p_frames /local l_l_width l_l_height l_l_points l_l_frames l_l_totalAngle l_l_angleIncrement l_l_pointsBasicArrayList l_l_pointBasicArrayList l_l_pointFactory l_l_size l_l_index l_jfirst_N69311 l_l_newPoints l_l_e l_l_commonStrings] [
     l_l_width: 0.0 l_l_height: 0.0 l_l_points: 0.0 l_l_frames: 0.0 l_l_totalAngle: 0.0 l_l_angleIncrement: 0.0 l_l_pointsBasicArrayList: 0.0 l_l_pointBasicArrayList: 0.0 l_l_pointFactory: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N69311: 0.0 l_l_newPoints: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_width: l_p_width
     l_l_height: l_p_height
@@ -120,7 +120,7 @@ VectorRotationGenerator__m_getInstanceFrames_4__pIIAI: func [l_this l_p_width l_
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
-            (jm_add_1__hU l_l_pointBasicArrayList (jm_createXY_2__hUU l_l_pointFactory (jr_aget (jr_aget l_l_points l_l_index) 0.0) (jr_aget (jr_aget l_l_points l_l_index) 1.0)))
+            (jm_add_1__hU__xGPoint l_l_pointBasicArrayList (jm_createXY_2__hUU l_l_pointFactory (jr_aget (jr_aget l_l_points l_l_index) 0.0) (jr_aget (jr_aget l_l_points l_l_index) 1.0)))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -130,7 +130,7 @@ VectorRotationGenerator__m_getInstanceFrames_4__pIIAI: func [l_this l_p_width l_
         ]
         l_l_index: 0.0
         while [((either (l_l_index < l_l_totalAngle) [1.0] [0.0]) <> 0.0)] [
-            (jm_add_1__hO l_l_pointsBasicArrayList (jm_getListAtAngle_4__hIIOU l_this l_l_width l_l_height l_l_pointBasicArrayList (jm_getAt_1__hI (VectorRotationGenerator__uget_angleFactory l_this) l_l_index)))
+            (jm_add_1__hO l_l_pointsBasicArrayList (jm_getListAtAngle_4__hIIOU__xint_int_BasicArrayList_Angle l_this l_l_width l_l_height l_l_pointBasicArrayList (jm_getAt_1__hI (VectorRotationGenerator__uget_angleFactory l_this) l_l_index)))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -139,7 +139,7 @@ VectorRotationGenerator__m_getInstanceFrames_4__pIIAI: func [l_this l_p_width l_
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_newPoints: (jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI (VectorRotationGenerator__uget_vectorAnimationUtil l_this) l_l_pointsBasicArrayList (jm_size_0 l_l_pointBasicArrayList))
+        l_l_newPoints: (jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int (VectorRotationGenerator__uget_vectorAnimationUtil l_this) l_l_pointsBasicArrayList (jm_size_0 l_l_pointBasicArrayList))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -165,7 +165,7 @@ VectorRotationGenerator__m_getInstanceFrames_4__pIIAI: func [l_this l_p_width l_
     return 0.0
     0.0
 ]
-VectorRotationGenerator__m_getListAtAngle_4__pIIOO: func [l_this l_p_width l_p_height l_p_pointBasicArrayList l_p_angle /local l_l_width l_l_height l_l_pointBasicArrayList l_l_angle l_l_graphicsPipe] [
+VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle: func [l_this l_p_width l_p_height l_p_pointBasicArrayList l_p_angle /local l_l_width l_l_height l_l_pointBasicArrayList l_l_angle l_l_graphicsPipe] [
     l_l_width: 0.0 l_l_height: 0.0 l_l_pointBasicArrayList: 0.0 l_l_angle: 0.0 l_l_graphicsPipe: 0.0
     l_l_width: l_p_width
     l_l_height: l_p_height
@@ -183,7 +183,7 @@ VectorRotationGenerator__m_getListAtAngle_4__pIIOO: func [l_this l_p_width l_p_h
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_rotateToAngle_1__hO l_l_graphicsPipe l_l_angle)
+    (jm_rotateToAngle_1__hO__xAngle l_l_graphicsPipe l_l_angle)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

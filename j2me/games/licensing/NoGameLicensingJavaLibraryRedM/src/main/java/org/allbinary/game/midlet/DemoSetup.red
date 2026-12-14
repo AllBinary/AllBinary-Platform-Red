@@ -48,7 +48,7 @@ DemoSetup__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-DemoSetup__m_init_1__pO: func [l_this l_p_gameMidlet /local l_l_gameMidlet] [
+DemoSetup__m_init_1__pO__xGameMidlet: func [l_this l_p_gameMidlet /local l_l_gameMidlet] [
     l_l_gameMidlet: 0.0
     l_l_gameMidlet: l_p_gameMidlet
     return 0.0

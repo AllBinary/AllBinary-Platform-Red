@@ -75,7 +75,7 @@ MIDPUtil__m_createImageWH_2__pII: func [l_this l_p_width l_p_height /local l_l_w
     return 0.0
     0.0
 ]
-MIDPUtil__m_createImageFromByteArray_3__pAII: func [l_this l_p_imageData l_p_imageOffset l_p_imageLength /local l_l_imageData l_l_imageOffset l_l_imageLength] [
+MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int: func [l_this l_p_imageData l_p_imageOffset l_p_imageLength /local l_l_imageData l_l_imageOffset l_l_imageLength] [
     l_l_imageData: 0.0 l_l_imageOffset: 0.0 l_l_imageLength: 0.0
     l_l_imageData: l_p_imageData
     l_l_imageOffset: l_p_imageOffset
@@ -84,14 +84,14 @@ MIDPUtil__m_createImageFromByteArray_3__pAII: func [l_this l_p_imageData l_p_ima
     return 0.0
     0.0
 ]
-MIDPUtil__m_createImageFromInputStream_1__pO: func [l_this l_p_inputStream /local l_l_inputStream] [
+MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream: func [l_this l_p_inputStream /local l_l_inputStream] [
     l_l_inputStream: 0.0
     l_l_inputStream: l_p_inputStream
     return (Image__s_createImageFromInputStream_1 l_l_inputStream)
     return 0.0
     0.0
 ]
-MIDPUtil__m_createPlayerFromInputStream_2__pOS: func [l_this l_p_inputStream l_p_type /local l_l_inputStream l_l_type] [
+MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String: func [l_this l_p_inputStream l_p_type /local l_l_inputStream l_l_type] [
     l_l_inputStream: 0.0 l_l_type: 0.0
     l_l_inputStream: l_p_inputStream
     l_l_type: l_p_type
@@ -99,7 +99,7 @@ MIDPUtil__m_createPlayerFromInputStream_2__pOS: func [l_this l_p_inputStream l_p
     return 0.0
     0.0
 ]
-MIDPUtil__m_appendItem_2__pOO: func [l_this l_p_form l_p_item /local l_l_form l_l_item] [
+MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem: func [l_this l_p_form l_p_item /local l_l_form l_l_item] [
     l_l_form: 0.0 l_l_item: 0.0
     l_l_form: l_p_form
     l_l_item: l_p_item

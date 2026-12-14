@@ -77,7 +77,7 @@ DamageUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-DamageUtil__m_process_2__pOO: func [l_this l_p_damageableInterface l_p_damageableInterface2 /local l_l_damageableInterface l_l_damageableInterface2] [
+DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface: func [l_this l_p_damageableInterface l_p_damageableInterface2 /local l_l_damageableInterface l_l_damageableInterface2] [
     l_l_damageableInterface: 0.0 l_l_damageableInterface2: 0.0
     l_l_damageableInterface: l_p_damageableInterface
     l_l_damageableInterface2: l_p_damageableInterface2
@@ -88,7 +88,7 @@ DamageUtil__m_process_2__pOO: func [l_this l_p_damageableInterface l_p_damageabl
     return 0.0
     0.0
 ]
-DamageUtil__m_debugDamage_2__pOO: func [l_this l_p_collidableInterfaceCompositeInterface1 l_p_collidableInterfaceCompositeInterface /local l_l_collidableInterfaceCompositeInterface1 l_l_collidableInterfaceCompositeInterface l_l_collidableDestroyableDamageableLayer l_l_damage l_l_stringBuffer] [
+DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: func [l_this l_p_collidableInterfaceCompositeInterface1 l_p_collidableInterfaceCompositeInterface /local l_l_collidableInterfaceCompositeInterface1 l_l_collidableInterfaceCompositeInterface l_l_collidableDestroyableDamageableLayer l_l_damage l_l_stringBuffer] [
     l_l_collidableInterfaceCompositeInterface1: 0.0 l_l_collidableInterfaceCompositeInterface: 0.0 l_l_collidableDestroyableDamageableLayer: 0.0 l_l_damage: 0.0 l_l_stringBuffer: 0.0
     l_l_collidableInterfaceCompositeInterface1: l_p_collidableInterfaceCompositeInterface1
     l_l_collidableInterfaceCompositeInterface: l_p_collidableInterfaceCompositeInterface
@@ -126,7 +126,7 @@ DamageUtil__m_debugDamage_2__pOO: func [l_this l_p_collidableInterfaceCompositeI
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_putF_3__hSOS (DamageUtil__uget_logUtil l_this) (jm_toString_0 l_l_stringBuffer) l_l_collidableInterfaceCompositeInterface1 (DamageUtil__uget_COLLIDE l_this))
+        (jm_putF_3__hSOS__xString_CollidableCompositeLayer_String (DamageUtil__uget_logUtil l_this) (jm_toString_0 l_l_stringBuffer) l_l_collidableInterfaceCompositeInterface1 (DamageUtil__uget_COLLIDE l_this))
         if (not (jexc == 0.0)) [
             return 0.0
         ]

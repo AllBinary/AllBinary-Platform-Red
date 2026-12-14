@@ -66,10 +66,10 @@ AdvancedRTSLayerUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO: func [l_this l_p_baseRaceTrackGeographicMap /local l_l_baseRaceTrackGeographicMap l_l_hashtable] [
+AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap: func [l_this l_p_baseRaceTrackGeographicMap /local l_l_baseRaceTrackGeographicMap l_l_hashtable] [
     l_l_baseRaceTrackGeographicMap: 0.0 l_l_hashtable: 0.0
     l_l_baseRaceTrackGeographicMap: l_p_baseRaceTrackGeographicMap
-    l_l_hashtable: (jm_createFakeRTSLayerHashtable_1__hO (RTSLayerUtil__s_getInstance_0) l_l_baseRaceTrackGeographicMap)
+    l_l_hashtable: (jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap (RTSLayerUtil__s_getInstance_0) l_l_baseRaceTrackGeographicMap)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

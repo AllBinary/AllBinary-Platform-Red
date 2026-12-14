@@ -57,7 +57,7 @@ DelayedConstantVelocityMovement__new_2: func [l_p_basicDecimal l_p_velocityPrope
     return l_this
     0.0
 ]
-DelayedConstantVelocityMovement__m_init_3__pOII: func [l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle /local l_l_speedBasicDecimal l_l_angle l_l_otherAngle] [
+DelayedConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int: func [l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle /local l_l_speedBasicDecimal l_l_angle l_l_otherAngle] [
     l_l_speedBasicDecimal: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0
     l_l_speedBasicDecimal: l_p_speedBasicDecimal
     l_l_angle: l_p_angle
@@ -65,11 +65,11 @@ DelayedConstantVelocityMovement__m_init_3__pOII: func [l_this l_p_speedBasicDeci
     return 0.0
     0.0
 ]
-DelayedConstantVelocityMovement__m_process_1__pO: func [l_this l_p_layer /local l_l_layer] [
+DelayedConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer: func [l_this l_p_layer /local l_l_layer] [
     l_l_layer: 0.0
     l_l_layer: l_p_layer
     if ((jm_isTime_1__hL (DelayedConstantVelocityMovement__uget_timeDelayHelper l_this) (jgetf_startTime (GameTickTimeDelayHelperFactory__s_getInstance_0))) <> 0.0) [
-        (BasicConstantVelocityMovement__m_process_1__hO l_this l_l_layer)
+        (BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer l_this l_l_layer)
         if (not (jexc == 0.0)) [
             return 0.0
         ]

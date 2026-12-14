@@ -94,7 +94,7 @@ CompositeShaderUpdater__new_4: func [l_p_uniformBlockArray l_p_uniformArray l_p_
     return l_this
     0.0
 ]
-CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI: func [l_this l_p_gl l_p_eglConfig l_p_programHandle /local l_l_gl l_l_eglConfig l_l_programHandle] [
+CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int: func [l_this l_p_gl l_p_eglConfig l_p_programHandle /local l_l_gl l_l_eglConfig l_l_programHandle] [
     l_l_gl: 0.0 l_l_eglConfig: 0.0 l_l_programHandle: 0.0
     l_l_gl: l_p_gl
     l_l_eglConfig: l_p_eglConfig
@@ -102,7 +102,7 @@ CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI: func [l_this l_p_gl l_p_eglC
     return 0.0
     0.0
 ]
-CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO: func [l_this l_p_gl /local l_l_gl] [
+CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl] [
     l_l_gl: 0.0
     l_l_gl: l_p_gl
     return 0.0

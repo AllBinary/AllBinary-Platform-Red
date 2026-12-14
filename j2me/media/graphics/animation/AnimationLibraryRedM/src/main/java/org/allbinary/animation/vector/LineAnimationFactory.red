@@ -60,7 +60,7 @@ LineAnimationFactory__m_getInstance_1__pI: func [l_this l_p_instanceId /local l_
     return 0.0
     0.0
 ]
-LineAnimationFactory__m_setInitialScale_1__pO: func [l_this l_p_scaleProperties /local l_l_scaleProperties] [
+LineAnimationFactory__m_setInitialScale_1__pO__xScaleProperties: func [l_this l_p_scaleProperties /local l_l_scaleProperties] [
     l_l_scaleProperties: 0.0
     l_l_scaleProperties: l_p_scaleProperties
     return 0.0

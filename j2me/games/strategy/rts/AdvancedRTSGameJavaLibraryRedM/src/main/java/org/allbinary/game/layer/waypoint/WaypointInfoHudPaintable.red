@@ -58,10 +58,10 @@ WaypointInfoHudPaintable__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-WaypointInfoHudPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+WaypointInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
-    (SelectionHudPaintable__m_updateMeasurement_1__hO l_this l_l_graphics)
+    (SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -83,7 +83,7 @@ WaypointInfoHudPaintable__m_updateSelectionInfo_0: func [l_this /local l_l_rtsLa
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setAnimationInterface_1__hU l_this (jm_getVerticleBuildAnimationInterface_0 l_l_rtsLayer))
+    (jm_setAnimationInterface_1__hU__xAnimation l_this (jm_getVerticleBuildAnimationInterface_0 l_l_rtsLayer))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -94,7 +94,7 @@ WaypointInfoHudPaintable__m_updateSelectionInfo_0: func [l_this /local l_l_rtsLa
     return 0.0
     0.0
 ]
-WaypointInfoHudPaintable__m_setRtsLayer_1__pO: func [l_this l_p_rtsLayer /local l_l_rtsLayer] [
+WaypointInfoHudPaintable__m_setRtsLayer_1__pO__xRTSLayer: func [l_this l_p_rtsLayer /local l_l_rtsLayer] [
     l_l_rtsLayer: 0.0
     l_l_rtsLayer: l_p_rtsLayer
     (WaypointInfoHudPaintable__uset_rtsLayerP l_this l_l_rtsLayer)
@@ -106,14 +106,14 @@ WaypointInfoHudPaintable__m_getRtsLayer_0: func [l_this] [
     return 0.0
     0.0
 ]
-WaypointInfoHudPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+WaypointInfoHudPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (SelectionHudPaintable__m_paint_1__hO l_this l_l_graphics)
+    (SelectionHudPaintable__m_paint_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_2__hOI (WaypointInfoHudPaintable__uget_keyvalueDrawString l_this) l_l_graphics (WaypointInfoHudPaintable__uget_textLine2Y l_this))
+    (jm_paint_2__hOI__xGraphics_int (WaypointInfoHudPaintable__uget_keyvalueDrawString l_this) l_l_graphics (WaypointInfoHudPaintable__uget_textLine2Y l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -116,7 +116,7 @@ Waypoint2SelectedLogHelper__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_initRange_3__pOII: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_closeRange l_p_sensorRange /local l_l_associatedAdvancedRTSGameLayer l_l_closeRange l_l_sensorRange l_l_stringBuffer] [
+Waypoint2SelectedLogHelper__m_initRange_3__pOII__xPathFindingLayerInterface_int_int: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_closeRange l_p_sensorRange /local l_l_associatedAdvancedRTSGameLayer l_l_closeRange l_l_sensorRange l_l_stringBuffer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_closeRange: 0.0 l_l_sensorRange: 0.0 l_l_stringBuffer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_closeRange: l_p_closeRange
@@ -152,7 +152,7 @@ Waypoint2SelectedLogHelper__m_initRange_3__pOII: func [l_this l_p_associatedAdva
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_layerInterface l_p_anotherTargetDistance l_p_isShorterThanCurrentTargetDistance l_p_isCurrentTargetDestroyed /local l_l_associatedAdvancedRTSGameLayer l_l_waypointBehaviorBase l_l_layerInterface l_l_anotherTargetDistance l_l_isShorterThanCurrentTargetDistance l_l_isCurrentTargetDestroyed l_l_stringBuffer] [
+Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_layerInterface l_p_anotherTargetDistance l_p_isShorterThanCurrentTargetDistance l_p_isCurrentTargetDestroyed /local l_l_associatedAdvancedRTSGameLayer l_l_waypointBehaviorBase l_l_layerInterface l_l_anotherTargetDistance l_l_isShorterThanCurrentTargetDistance l_l_isCurrentTargetDestroyed l_l_stringBuffer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_waypointBehaviorBase: 0.0 l_l_layerInterface: 0.0 l_l_anotherTargetDistance: 0.0 l_l_isShorterThanCurrentTargetDistance: 0.0 l_l_isCurrentTargetDestroyed: 0.0 l_l_stringBuffer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_waypointBehaviorBase: l_p_waypointBehaviorBase
@@ -160,7 +160,7 @@ Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ: func [l_this l_p
     l_l_anotherTargetDistance: l_p_anotherTargetDistance
     l_l_isShorterThanCurrentTargetDistance: l_p_isShorterThanCurrentTargetDistance
     l_l_isCurrentTargetDestroyed: l_p_isCurrentTargetDestroyed
-    if ((either (all [((jm_isWaypointListEmptyOrOnlyTargets_0 l_l_waypointBehaviorBase) <> 0.0) ((jm_isInSensorRange_2__hOI l_l_waypointBehaviorBase l_l_layerInterface l_l_anotherTargetDistance) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if ((either (all [((jm_isWaypointListEmptyOrOnlyTargets_0 l_l_waypointBehaviorBase) <> 0.0) ((jm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int l_l_waypointBehaviorBase l_l_layerInterface l_l_anotherTargetDistance) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
         l_l_stringBuffer: (StringMaker__new_0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -209,7 +209,7 @@ Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ: func [l_this l_p
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_layerInterface l_p_anotherTargetDistance /local l_l_associatedAdvancedRTSGameLayer l_l_waypointBehaviorBase l_l_layerInterface l_l_anotherTargetDistance l_l_stringBuffer] [
+Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_layerInterface l_p_anotherTargetDistance /local l_l_associatedAdvancedRTSGameLayer l_l_waypointBehaviorBase l_l_layerInterface l_l_anotherTargetDistance l_l_stringBuffer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_waypointBehaviorBase: 0.0 l_l_layerInterface: 0.0 l_l_anotherTargetDistance: 0.0 l_l_stringBuffer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_waypointBehaviorBase: l_p_waypointBehaviorBase
@@ -254,7 +254,7 @@ Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI: func [l_this l_p_associ
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_layerInterface l_p_anotherTargetDistance /local l_l_associatedAdvancedRTSGameLayer l_l_waypointBehaviorBase l_l_layerInterface l_l_anotherTargetDistance l_l_stringBuffer] [
+Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_layerInterface l_p_anotherTargetDistance /local l_l_associatedAdvancedRTSGameLayer l_l_waypointBehaviorBase l_l_layerInterface l_l_anotherTargetDistance l_l_stringBuffer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_waypointBehaviorBase: 0.0 l_l_layerInterface: 0.0 l_l_anotherTargetDistance: 0.0 l_l_stringBuffer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_waypointBehaviorBase: l_p_waypointBehaviorBase
@@ -299,7 +299,7 @@ Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI: func [l_this
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_layerInterface l_p_anotherTargetDistance /local l_l_associatedAdvancedRTSGameLayer l_l_waypointBehaviorBase l_l_layerInterface l_l_anotherTargetDistance l_l_stringBuffer] [
+Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_layerInterface l_p_anotherTargetDistance /local l_l_associatedAdvancedRTSGameLayer l_l_waypointBehaviorBase l_l_layerInterface l_l_anotherTargetDistance l_l_stringBuffer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_waypointBehaviorBase: 0.0 l_l_layerInterface: 0.0 l_l_anotherTargetDistance: 0.0 l_l_stringBuffer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_waypointBehaviorBase: l_p_waypointBehaviorBase
@@ -352,7 +352,7 @@ Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI: func [l_this l_p_associatedAdv
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_setTargetPath_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+Waypoint2SelectedLogHelper__m_setTargetPath_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     (jm_putF_3__hSOS (Waypoint2SelectedLogHelper__uget_logUtil l_this) (jr_str (jr_lit "jls_1e43b296d4a4da18")) l_this (jr_str (jr_lit "jls_ecbaf5ede832e78c")))
@@ -362,7 +362,7 @@ Waypoint2SelectedLogHelper__m_setTargetPath_1__pO: func [l_this l_p_associatedAd
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase /local l_l_associatedAdvancedRTSGameLayer l_l_waypointBehaviorBase l_l_stringBuffer] [
+Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase /local l_l_associatedAdvancedRTSGameLayer l_l_waypointBehaviorBase l_l_stringBuffer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_waypointBehaviorBase: 0.0 l_l_stringBuffer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_waypointBehaviorBase: l_p_waypointBehaviorBase
@@ -386,7 +386,7 @@ Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO: func [l_this l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hU (Waypoint2SelectedLogHelper__uget_stringUtil l_this) (jm_getCurrentTargetLayerInterface_0 l_l_waypointBehaviorBase)))
+    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hU__xCollidableDestroyableDamageableLayer (Waypoint2SelectedLogHelper__uget_stringUtil l_this) (jm_getCurrentTargetLayerInterface_0 l_l_waypointBehaviorBase)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -397,7 +397,7 @@ Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO: func [l_this l_
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_targetLayer l_p_size /local l_l_associatedAdvancedRTSGameLayer l_l_waypointBehaviorBase l_l_targetLayer l_l_size l_l_stringBuffer] [
+Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_targetLayer l_p_size /local l_l_associatedAdvancedRTSGameLayer l_l_waypointBehaviorBase l_l_targetLayer l_l_size l_l_stringBuffer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_waypointBehaviorBase: 0.0 l_l_targetLayer: 0.0 l_l_size: 0.0 l_l_stringBuffer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_waypointBehaviorBase: l_p_waypointBehaviorBase
@@ -431,7 +431,7 @@ Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI: func [l_this l_p_associa
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hU (Waypoint2SelectedLogHelper__uget_stringUtil l_this) (jm_getCurrentTargetLayerInterface_0 l_l_waypointBehaviorBase)))
+    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hU__xCollidableDestroyableDamageableLayer (Waypoint2SelectedLogHelper__uget_stringUtil l_this) (jm_getCurrentTargetLayerInterface_0 l_l_waypointBehaviorBase)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -458,7 +458,7 @@ Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI: func [l_this l_p_associa
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase /local l_l_associatedAdvancedRTSGameLayer l_l_waypointBehaviorBase l_l_stringBuffer] [
+Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase /local l_l_associatedAdvancedRTSGameLayer l_l_waypointBehaviorBase l_l_stringBuffer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_waypointBehaviorBase: 0.0 l_l_stringBuffer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_waypointBehaviorBase: l_p_waypointBehaviorBase
@@ -474,7 +474,7 @@ Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO: func [l_this l_p_as
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hU (Waypoint2SelectedLogHelper__uget_stringUtil l_this) (jm_getCurrentPathGeographicMapCellPosition_0 l_l_waypointBehaviorBase)))
+    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hU__xGeographicMapCellPosition (Waypoint2SelectedLogHelper__uget_stringUtil l_this) (jm_getCurrentPathGeographicMapCellPosition_0 l_l_waypointBehaviorBase)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -482,7 +482,7 @@ Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO: func [l_this l_p_as
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hU (Waypoint2SelectedLogHelper__uget_stringUtil l_this) (jm_getNextUnvisitedPathGeographicMapCellPosition_0 l_l_waypointBehaviorBase)))
+    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hU__xGeographicMapCellPosition (Waypoint2SelectedLogHelper__uget_stringUtil l_this) (jm_getNextUnvisitedPathGeographicMapCellPosition_0 l_l_waypointBehaviorBase)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -501,7 +501,7 @@ Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO: func [l_this l_p_as
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_geographicMapCellPosition /local l_l_associatedAdvancedRTSGameLayer l_l_geographicMapCellPosition l_l_stringBuffer] [
+Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO__xPathFindingLayerInterface_GeographicMapCellPosition: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_geographicMapCellPosition /local l_l_associatedAdvancedRTSGameLayer l_l_geographicMapCellPosition l_l_stringBuffer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_stringBuffer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
@@ -517,7 +517,7 @@ Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO: func [l_this l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO (Waypoint2SelectedLogHelper__uget_stringUtil l_this) l_l_geographicMapCellPosition))
+    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO__xGeographicMapCellPosition (Waypoint2SelectedLogHelper__uget_stringUtil l_this) l_l_geographicMapCellPosition))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -528,7 +528,7 @@ Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO: func [l_this l
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_reason /local l_l_associatedAdvancedRTSGameLayer l_l_reason] [
+Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS__xPathFindingLayerInterface_String: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_reason /local l_l_associatedAdvancedRTSGameLayer l_l_reason] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_reason: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_reason: l_p_reason
@@ -539,7 +539,7 @@ Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS: func
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_wander_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+Waypoint2SelectedLogHelper__m_wander_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     (jm_putF_3__hSOS (Waypoint2SelectedLogHelper__uget_logUtil l_this) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer) l_this (jr_str (jr_lit "jls_93a7d514a5c99028")))
@@ -549,7 +549,7 @@ Waypoint2SelectedLogHelper__m_wander_1__pO: func [l_this l_p_associatedAdvancedR
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     (jm_putF_3__hSOS (Waypoint2SelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer)) (jr_str (jr_lit "jls_ab05c74f985d6011")))) l_this (jr_str (jr_lit "jls_7757c7e17b8d20e7")))
@@ -559,7 +559,7 @@ Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO: func [l_this l_p_associated
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_processTargeting_3__pOII: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_dx l_p_dy /local l_l_associatedAdvancedRTSGameLayer l_l_dx l_l_dy l_l_stringBuffer] [
+Waypoint2SelectedLogHelper__m_processTargeting_3__pOII__xPathFindingLayerInterface_int_int: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_dx l_p_dy /local l_l_associatedAdvancedRTSGameLayer l_l_dx l_l_dy l_l_stringBuffer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_stringBuffer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_dx: l_p_dx
@@ -603,7 +603,7 @@ Waypoint2SelectedLogHelper__m_processTargeting_3__pOII: func [l_this l_p_associa
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_dx l_p_dy /local l_l_associatedAdvancedRTSGameLayer l_l_dx l_l_dy l_l_stringBuffer] [
+Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII__xPathFindingLayerInterface_int_int: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_dx l_p_dy /local l_l_associatedAdvancedRTSGameLayer l_l_dx l_l_dy l_l_stringBuffer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_stringBuffer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_dx: l_p_dx
@@ -647,7 +647,7 @@ Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII: func [l_this 
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_waypointLayer l_p_reason /local l_l_associatedAdvancedRTSGameLayer l_l_unitWaypointBehavior2 l_l_waypointLayer l_l_reason l_l_stringBuffer] [
+Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_waypointLayer l_p_reason /local l_l_associatedAdvancedRTSGameLayer l_l_unitWaypointBehavior2 l_l_waypointLayer l_l_reason l_l_stringBuffer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_unitWaypointBehavior2: 0.0 l_l_waypointLayer: 0.0 l_l_reason: 0.0 l_l_stringBuffer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_unitWaypointBehavior2: l_p_unitWaypointBehavior2
@@ -692,7 +692,7 @@ Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS: func [l_this l_p_associat
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_list /local l_l_associatedAdvancedRTSGameLayer l_l_unitWaypointBehavior2 l_l_list l_l_stringBuffer] [
+Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO__xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_list /local l_l_associatedAdvancedRTSGameLayer l_l_unitWaypointBehavior2 l_l_list l_l_stringBuffer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_unitWaypointBehavior2: 0.0 l_l_list: 0.0 l_l_stringBuffer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_unitWaypointBehavior2: l_p_unitWaypointBehavior2
@@ -717,7 +717,7 @@ Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO: func [l_this l_p_assoc
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO (Waypoint2SelectedLogHelper__uget_stringUtil l_this) l_l_list))
+    (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO__xBasicArrayList (Waypoint2SelectedLogHelper__uget_stringUtil l_this) l_l_list))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -728,7 +728,7 @@ Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO: func [l_this l_p_assoc
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     (jm_putF_3__hSOS (Waypoint2SelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer)) (jr_str (jr_lit "jls_5ba7929ba4e20e6d")))) l_this (jr_str (jr_lit "jls_c3fea709a64dee3f")))
@@ -738,7 +738,7 @@ Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO: func [l_this l_p_associ
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_clearTarget_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+Waypoint2SelectedLogHelper__m_clearTarget_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     (jm_putF_3__hSOS (Waypoint2SelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer)) (jr_str (jr_lit "jls_cc9d8eb18d3b950d")))) l_this (jr_str (jr_lit "jls_bd21d82b56f3eb35")))
@@ -748,7 +748,7 @@ Waypoint2SelectedLogHelper__m_clearTarget_1__pO: func [l_this l_p_associatedAdva
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_advancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer l_l_advancedRTSGameLayer l_l_stringBuffer] [
+Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_advancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer l_l_advancedRTSGameLayer l_l_stringBuffer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_advancedRTSGameLayer: 0.0 l_l_stringBuffer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_advancedRTSGameLayer: l_p_advancedRTSGameLayer
@@ -785,7 +785,7 @@ Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO: func [l_this l_p_assoc
     return 0.0
     0.0
 ]
-Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     (jm_putF_3__hSOS (Waypoint2SelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer)) (jr_str (jr_lit "jls_2e3bd32d115a9172")))) l_this (jr_str (jr_lit "jls_735be1e9bbb4eb06")))

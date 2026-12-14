@@ -80,11 +80,11 @@ DownKeyEventHandlerBase__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-DownKeyEventHandlerBase__m_addListener_1__pO: func [l_this l_p_playerGameInput /local l_l_playerGameInput] [
+DownKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput: func [l_this l_p_playerGameInput /local l_l_playerGameInput] [
     l_l_playerGameInput: 0.0
     l_l_playerGameInput: l_p_playerGameInput
-    if ((jnot (jm_contains_1__hO (DownKeyEventHandlerBase__uget_list l_this) l_l_playerGameInput)) <> 0.0) [
-        (jm_add_1__hO (DownKeyEventHandlerBase__uget_list l_this) l_l_playerGameInput)
+    if ((jnot (jm_contains_1__hO__xPlayerGameInput (DownKeyEventHandlerBase__uget_list l_this) l_l_playerGameInput)) <> 0.0) [
+        (jm_add_1__hO__xPlayerGameInput (DownKeyEventHandlerBase__uget_list l_this) l_l_playerGameInput)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -104,35 +104,35 @@ DownKeyEventHandlerBase__m_removeAllListeners_0: func [l_this] [
     return 0.0
     0.0
 ]
-DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
+DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
     l_l_eventListenerInterface: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    (jm_remove_1__hO (DownKeyEventHandlerBase__uget_list l_this) l_l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (DownKeyEventHandlerBase__uget_list l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BasicEventHandler__m_removeListenerSingleThreaded_1__hO l_this l_l_eventListenerInterface)
+    (BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface l_this l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-DownKeyEventHandlerBase__m_removeListener_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
+DownKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
     l_l_eventListenerInterface: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    (jm_remove_1__hO (DownKeyEventHandlerBase__uget_list l_this) l_l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (DownKeyEventHandlerBase__uget_list l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BasicEventHandler__m_removeListener_1__hO l_this l_l_eventListenerInterface)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface l_this l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-DownKeyEventHandlerBase__m_fireEventI_1__pO: func [l_this l_p_eventObject /local l_l_eventObject l_l_index l_jfirst_N68394 l_l_playerGameInput l_l_e l_l_eventListenerInterface] [
+DownKeyEventHandlerBase__m_fireEventI_1__pO__xInteger: func [l_this l_p_eventObject /local l_l_eventObject l_l_index l_jfirst_N68394 l_l_playerGameInput l_l_e l_l_eventListenerInterface] [
     l_l_eventObject: 0.0 l_l_index: 0.0 l_jfirst_N68394: 0.0 l_l_playerGameInput: 0.0 l_l_e: 0.0 l_l_eventListenerInterface: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_index: (jm_size_0 (DownKeyEventHandlerBase__uget_list l_this))
@@ -147,7 +147,7 @@ DownKeyEventHandlerBase__m_fireEventI_1__pO: func [l_this l_p_eventObject /local
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_onDownKey_1__hO l_l_playerGameInput l_l_eventObject)
+            (jm_onDownKey_1__hO__xInteger l_l_playerGameInput l_l_eventObject)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -176,7 +176,7 @@ DownKeyEventHandlerBase__m_fireEventI_1__pO: func [l_this l_p_eventObject /local
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_processI_2__hOO l_this l_l_eventObject l_l_eventListenerInterface)
+            (jm_processI_2__hOO__xInteger_EventListenerInterface l_this l_l_eventObject l_l_eventListenerInterface)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -201,7 +201,7 @@ DownKeyEventHandlerBase__m_fireEventI_1__pO: func [l_this l_p_eventObject /local
     return 0.0
     0.0
 ]
-DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject l_l_size l_l_index l_jfirst_N69144 l_l_playerGameInput l_l_e l_l_eventListenerInterface] [
+DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO__xGameKeyEvent: func [l_this l_p_eventObject /local l_l_eventObject l_l_size l_l_index l_jfirst_N69144 l_l_playerGameInput l_l_e l_l_eventListenerInterface] [
     l_l_eventObject: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N69144: 0.0 l_l_playerGameInput: 0.0 l_l_e: 0.0 l_l_eventListenerInterface: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_size: (jm_size_0 (DownKeyEventHandlerBase__uget_list l_this))
@@ -220,7 +220,7 @@ DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO: func [l_this l_p_even
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_onDownKeyEvent_1__hO l_l_playerGameInput l_l_eventObject)
+            (jm_onDownKeyEvent_1__hO__xGameKeyEvent l_l_playerGameInput l_l_eventObject)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -249,7 +249,7 @@ DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO: func [l_this l_p_even
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_processEvent_2__hOO l_this l_l_eventObject l_l_eventListenerInterface)
+            (jm_processEvent_2__hOO__xGameKeyEvent_EventListenerInterface l_this l_l_eventObject l_l_eventListenerInterface)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -274,24 +274,24 @@ DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO: func [l_this l_p_even
     return 0.0
     0.0
 ]
-DownKeyEventHandlerBase__m_processI_2__pOO: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_downKeyEventListenerInterface] [
+DownKeyEventHandlerBase__m_processI_2__pOO__xInteger_EventListenerInterface: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_downKeyEventListenerInterface] [
     l_l_eventObject: 0.0 l_l_eventListenerInterface: 0.0 l_l_downKeyEventListenerInterface: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_eventListenerInterface: l_p_eventListenerInterface
     l_l_downKeyEventListenerInterface: l_l_eventListenerInterface
-    (jm_onDownKey_1__hO l_l_downKeyEventListenerInterface l_l_eventObject)
+    (jm_onDownKey_1__hO__xInteger l_l_downKeyEventListenerInterface l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-DownKeyEventHandlerBase__m_processEvent_2__pOO: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_downKeyEventListenerInterface] [
+DownKeyEventHandlerBase__m_processEvent_2__pOO__xGameKeyEvent_EventListenerInterface: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_downKeyEventListenerInterface] [
     l_l_eventObject: 0.0 l_l_eventListenerInterface: 0.0 l_l_downKeyEventListenerInterface: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_eventListenerInterface: l_p_eventListenerInterface
     l_l_downKeyEventListenerInterface: l_l_eventListenerInterface
-    (jm_onDownKeyEvent_1__hO l_l_downKeyEventListenerInterface l_l_eventObject)
+    (jm_onDownKeyEvent_1__hO__xGameKeyEvent l_l_downKeyEventListenerInterface l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -53,7 +53,7 @@ TouchJ2ME__init_0: func [l_this /local l_l_motionGesturesHandler] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addListenerInterface_1__hO l_l_motionGesturesHandler (GameMotionGestureListener__new_1 (MotionGestureReceiveInterfaceFactory__s_getInstance_0)))
+    (jm_addListenerInterface_1__hO__xGameMotionGestureListener l_l_motionGesturesHandler (GameMotionGestureListener__new_1 (MotionGestureReceiveInterfaceFactory__s_getInstance_0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

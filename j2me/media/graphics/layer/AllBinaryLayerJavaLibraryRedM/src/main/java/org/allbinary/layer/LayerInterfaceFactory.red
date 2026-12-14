@@ -88,7 +88,7 @@ LayerInterfaceFactory__m_init_0: func [l_this] [
     return 0.0
     0.0
 ]
-LayerInterfaceFactory__m_getNexInstance_4__pOIII: func [l_this l_p_hashtable l_p_x l_p_y l_p_z /local l_l_hashtable l_l_x l_l_y l_l_z l_l_commonStrings l_l_typeInteger l_l_layerInterfaceFactoryInterface] [
+LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int: func [l_this l_p_hashtable l_p_x l_p_y l_p_z /local l_l_hashtable l_l_x l_l_y l_l_z l_l_commonStrings l_l_typeInteger l_l_layerInterfaceFactoryInterface] [
     l_l_hashtable: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_z: 0.0 l_l_commonStrings: 0.0 l_l_typeInteger: 0.0 l_l_layerInterfaceFactoryInterface: 0.0
     l_l_hashtable: l_p_hashtable
     l_l_x: l_p_x
@@ -98,11 +98,11 @@ LayerInterfaceFactory__m_getNexInstance_4__pOIII: func [l_this l_p_hashtable l_p
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_putF_3__hSOS (LayerInterfaceFactory__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (LayerInterfaceFactory__uget_HASHTABLE_LABEL l_this)) (jm_toString_1__hO (StringUtil__s_getInstance_0) l_l_hashtable))) l_this (jgetf_GET_INSTANCE l_l_commonStrings))
+    (jm_putF_3__hSOS (LayerInterfaceFactory__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (LayerInterfaceFactory__uget_HASHTABLE_LABEL l_this)) (jm_toString_1__hO__xABHashtable (StringUtil__s_getInstance_0) l_l_hashtable))) l_this (jgetf_GET_INSTANCE l_l_commonStrings))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_typeInteger: (jm_get_1__hO l_l_hashtable (Layer__sget_ID))
+    l_l_typeInteger: (jm_get_1__hO__xAny l_l_hashtable (Layer__sget_ID))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -110,14 +110,14 @@ LayerInterfaceFactory__m_getNexInstance_4__pOIII: func [l_this l_p_hashtable l_p
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    return (jm_getNextInstance_4__hOIII l_l_layerInterfaceFactoryInterface l_l_hashtable l_l_x l_l_y l_l_z)
+    return (jm_getNextInstance_4__hOIII__xABHashtable_int_int_int l_l_layerInterfaceFactoryInterface l_l_hashtable l_l_x l_l_y l_l_z)
     return 0.0
     0.0
 ]
-LayerInterfaceFactory__m_add_1__pO: func [l_this l_p_layerInterfaceFactoryInterface /local l_l_layerInterfaceFactoryInterface] [
+LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface: func [l_this l_p_layerInterfaceFactoryInterface /local l_l_layerInterfaceFactoryInterface] [
     l_l_layerInterfaceFactoryInterface: 0.0
     l_l_layerInterfaceFactoryInterface: l_p_layerInterfaceFactoryInterface
-    (jm_add_1__hO (LayerInterfaceFactory__uget_list l_this) l_l_layerInterfaceFactoryInterface)
+    (jm_add_1__hO__xLayerInterfaceFactoryInterface (LayerInterfaceFactory__uget_list l_this) l_l_layerInterfaceFactoryInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

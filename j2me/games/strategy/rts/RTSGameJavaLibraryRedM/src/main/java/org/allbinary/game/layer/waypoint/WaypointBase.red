@@ -79,7 +79,7 @@ WaypointBase__m_getSound_0: func [l_this] [
     return 0.0
     0.0
 ]
-WaypointBase__m_setAllBinaryGameLayerManager_1__pO: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager] [
+WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: func [l_this l_p_allBinaryGameLayerManager /local l_l_allBinaryGameLayerManager] [
     l_l_allBinaryGameLayerManager: 0.0
     l_l_allBinaryGameLayerManager: l_p_allBinaryGameLayerManager
     (WaypointBase__uset_allBinaryGameLayerManagerP l_this l_l_allBinaryGameLayerManager)
@@ -91,7 +91,7 @@ WaypointBase__m_getConnectedWaypointList_0: func [l_this] [
     return 0.0
     0.0
 ]
-WaypointBase__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
@@ -101,7 +101,7 @@ WaypointBase__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObje
     return 0.0
     0.0
 ]
-WaypointBase__m_getPathFindingInfo_1__pO: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
+WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
     l_l_geographicMapCellPosition: 0.0
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
     (jthrow (RuntimeException__new_0))
@@ -111,7 +111,7 @@ WaypointBase__m_getPathFindingInfo_1__pO: func [l_this l_p_geographicMapCellPosi
     return 0.0
     0.0
 ]
-WaypointBase__m_getPathsList_3__pOOO: func [l_this l_p_geographicMapCellPosition l_p_pathFindingInfo l_p_multipassState /local l_l_geographicMapCellPosition l_l_pathFindingInfo l_l_multipassState] [
+WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState: func [l_this l_p_geographicMapCellPosition l_p_pathFindingInfo l_p_multipassState /local l_l_geographicMapCellPosition l_l_pathFindingInfo l_l_multipassState] [
     l_l_geographicMapCellPosition: 0.0 l_l_pathFindingInfo: 0.0 l_l_multipassState: 0.0
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
     l_l_pathFindingInfo: l_p_pathFindingInfo
@@ -123,7 +123,7 @@ WaypointBase__m_getPathsList_3__pOOO: func [l_this l_p_geographicMapCellPosition
     return 0.0
     0.0
 ]
-WaypointBase__m_getPathsListRunnable_1__pO: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
+WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
     l_l_geographicMapCellPosition: 0.0
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
     (jthrow (RuntimeException__new_0))
@@ -133,7 +133,7 @@ WaypointBase__m_getPathsListRunnable_1__pO: func [l_this l_p_geographicMapCellPo
     return 0.0
     0.0
 ]
-WaypointBase__m_getPathsListFromCacheOnly_1__pO: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
+WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition: func [l_this l_p_geographicMapCellPosition /local l_l_geographicMapCellPosition] [
     l_l_geographicMapCellPosition: 0.0
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
     (jthrow (RuntimeException__new_0))
@@ -143,7 +143,7 @@ WaypointBase__m_getPathsListFromCacheOnly_1__pO: func [l_this l_p_geographicMapC
     return 0.0
     0.0
 ]
-WaypointBase__m_visit_1__pO: func [l_this l_p_unitLayer /local l_l_unitLayer] [
+WaypointBase__m_visit_1__pO__xPathFindingLayerInterface: func [l_this l_p_unitLayer /local l_l_unitLayer] [
     l_l_unitLayer: 0.0
     l_l_unitLayer: l_p_unitLayer
     return 0.0

@@ -57,12 +57,12 @@ CommonGameInitialization__new_2: func [l_p_resourceInitializationArray l_p_porti
     return l_this
     0.0
 ]
-CommonGameInitialization__m_init_3__pOOI: func [l_this l_p_abeClientInformation l_p_commandListener l_p_level /local l_l_abeClientInformation l_l_commandListener l_l_level l_l_resourceLoadingLevelFactory l_l_progressCanvas] [
+CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int: func [l_this l_p_abeClientInformation l_p_commandListener l_p_level /local l_l_abeClientInformation l_l_commandListener l_l_level l_l_resourceLoadingLevelFactory l_l_progressCanvas] [
     l_l_abeClientInformation: 0.0 l_l_commandListener: 0.0 l_l_level: 0.0 l_l_resourceLoadingLevelFactory: 0.0 l_l_progressCanvas: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     l_l_commandListener: l_p_commandListener
     l_l_level: l_p_level
-    (BaseGameInitialization__m_init_3__hOOI l_this l_l_abeClientInformation l_l_commandListener l_l_level)
+    (BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int l_this l_l_abeClientInformation l_l_commandListener l_l_level)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

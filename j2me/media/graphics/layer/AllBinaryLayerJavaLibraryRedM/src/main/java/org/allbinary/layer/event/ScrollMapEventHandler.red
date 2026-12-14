@@ -68,12 +68,12 @@ ScrollMapEventHandler__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-ScrollMapEventHandler__m_process_2__pOO: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_scrollMapEventListenerInterface] [
+ScrollMapEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface: func [l_this l_p_eventObject l_p_eventListenerInterface /local l_l_eventObject l_l_eventListenerInterface l_l_scrollMapEventListenerInterface] [
     l_l_eventObject: 0.0 l_l_eventListenerInterface: 0.0 l_l_scrollMapEventListenerInterface: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_eventListenerInterface: l_p_eventListenerInterface
     l_l_scrollMapEventListenerInterface: l_l_eventListenerInterface
-    (jm_onMoveEvent_1__hO l_l_scrollMapEventListenerInterface l_l_eventObject)
+    (jm_onMoveEvent_1__hO__xScrollMapEvent l_l_scrollMapEventListenerInterface l_l_eventObject)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

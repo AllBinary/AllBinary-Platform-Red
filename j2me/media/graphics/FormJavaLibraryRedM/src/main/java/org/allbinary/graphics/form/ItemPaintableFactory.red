@@ -67,7 +67,7 @@ ItemPaintableFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-ItemPaintableFactory__m_getInstanceItemPaintable_1__pO: func [l_this l_p_paintableForm /local l_l_paintableForm] [
+ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm: func [l_this l_p_paintableForm /local l_l_paintableForm] [
     l_l_paintableForm: 0.0
     l_l_paintableForm: l_p_paintableForm
     return (ItemPaintableFactory__sget_instance)

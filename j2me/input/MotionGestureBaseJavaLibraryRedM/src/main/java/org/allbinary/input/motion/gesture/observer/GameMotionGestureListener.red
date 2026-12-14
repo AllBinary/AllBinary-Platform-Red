@@ -73,7 +73,7 @@ GameMotionGestureListener__new_1: func [l_p_signed /local l_this] [
     return l_this
     0.0
 ]
-GameMotionGestureListener__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject] [
+GameMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
     (ForcedLogUtil__s_log_2__hSO (jgetf_NOT_IMPLEMENTED (GameMotionGestureListener__uget_commonStrings l_this)) l_this)
@@ -83,101 +83,101 @@ GameMotionGestureListener__m_onEvent_1__pO: func [l_this l_p_eventObject /local 
     return 0.0
     0.0
 ]
-GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO: func [l_this l_p_ev /local l_l_ev] [
+GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent: func [l_this l_p_ev /local l_l_ev] [
     l_l_ev: 0.0
     l_l_ev: l_p_ev
-    (jm_onMotionGestureEvent_1__hO l_this l_l_ev)
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent l_this l_l_ev)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO: func [l_this l_p_ev /local l_l_ev] [
+GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent: func [l_this l_p_ev /local l_l_ev] [
     l_l_ev: 0.0
     l_l_ev: l_p_ev
-    (jm_onMotionGestureEvent_1__hO l_this l_l_ev)
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent l_this l_l_ev)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO: func [l_this l_p_ev /local l_l_ev] [
+GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent: func [l_this l_p_ev /local l_l_ev] [
     l_l_ev: 0.0
     l_l_ev: l_p_ev
-    (jm_onMotionGestureEvent_1__hO l_this l_l_ev)
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent l_this l_l_ev)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO: func [l_this l_p_ev /local l_l_ev] [
+GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent: func [l_this l_p_ev /local l_l_ev] [
     l_l_ev: 0.0
     l_l_ev: l_p_ev
-    (jm_onMotionGestureEvent_1__hO l_this l_l_ev)
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent l_this l_l_ev)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO: func [l_this l_p_ev /local l_l_ev] [
+GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent: func [l_this l_p_ev /local l_l_ev] [
     l_l_ev: 0.0
     l_l_ev: l_p_ev
-    (jm_onMotionGestureEvent_1__hO l_this l_l_ev)
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent l_this l_l_ev)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO: func [l_this l_p_ev /local l_l_ev] [
+GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent: func [l_this l_p_ev /local l_l_ev] [
     l_l_ev: 0.0
     l_l_ev: l_p_ev
-    (jm_onMotionGestureEvent_1__hO l_this l_l_ev)
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent l_this l_l_ev)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO: func [l_this l_p_ev /local l_l_ev] [
+GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent: func [l_this l_p_ev /local l_l_ev] [
     l_l_ev: 0.0
     l_l_ev: l_p_ev
-    (jm_onMotionGestureEvent_1__hO l_this l_l_ev)
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent l_this l_l_ev)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO: func [l_this l_p_ev /local l_l_ev] [
+GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent: func [l_this l_p_ev /local l_l_ev] [
     l_l_ev: 0.0
     l_l_ev: l_p_ev
-    (jm_onMotionGestureEvent_1__hO l_this l_l_ev)
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent l_this l_l_ev)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO: func [l_this l_p_ev /local l_l_ev] [
+GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent: func [l_this l_p_ev /local l_l_ev] [
     l_l_ev: 0.0
     l_l_ev: l_p_ev
-    (jm_add_1__hU (GameMotionGestureListener__uget_touchGestureCollection l_this) (jm_getMotionGesture_0 l_l_ev))
+    (jm_add_1__hU__xMotionGestureInput (GameMotionGestureListener__uget_touchGestureCollection l_this) (jm_getMotionGesture_0 l_l_ev))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GameMotionGestureListener__m_released_1__pO: func [l_this l_p_ev /local l_l_ev l_l_e l_l_stringBuffer] [
+GameMotionGestureListener__m_released_1__pO__xMotionGestureEvent: func [l_this l_p_ev /local l_l_ev l_l_e l_l_stringBuffer] [
     l_l_ev: 0.0 l_l_e: 0.0 l_l_stringBuffer: 0.0
     l_l_ev: l_p_ev
     forever [
-        (jm_add_1__hU (GameMotionGestureListener__uget_touchGestureCollection l_this) (jm_getMotionGesture_0 l_l_ev))
+        (jm_add_1__hU__xMotionGestureInput (GameMotionGestureListener__uget_touchGestureCollection l_this) (jm_getMotionGesture_0 l_l_ev))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -202,7 +202,7 @@ GameMotionGestureListener__m_released_1__pO: func [l_this l_p_ev /local l_l_ev l
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hU (StringUtil__s_getInstance_0) (jm_getMotionGesture_0 l_l_ev)))
+        (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hU__xMotionGestureInput (StringUtil__s_getInstance_0) (jm_getMotionGesture_0 l_l_ev)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -217,13 +217,13 @@ GameMotionGestureListener__m_released_1__pO: func [l_this l_p_ev /local l_l_ev l
     return 0.0
     0.0
 ]
-GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO: func [l_this l_p_motionGestureEvent /local l_l_motionGestureEvent] [
+GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent: func [l_this l_p_motionGestureEvent /local l_l_motionGestureEvent] [
     l_l_motionGestureEvent: 0.0
     l_l_motionGestureEvent: l_p_motionGestureEvent
     return 0.0
     0.0
 ]
-GameMotionGestureListener__m_onMotionGestureEvent_1__pO: func [l_this l_p_ev /local l_l_ev l_l_motionGestureInput l_l_e l_l_stringBuffer] [
+GameMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent: func [l_this l_p_ev /local l_l_ev l_l_motionGestureInput l_l_e l_l_stringBuffer] [
     l_l_ev: 0.0 l_l_motionGestureInput: 0.0 l_l_e: 0.0 l_l_stringBuffer: 0.0
     l_l_ev: l_p_ev
     forever [
@@ -232,18 +232,18 @@ GameMotionGestureListener__m_onMotionGestureEvent_1__pO: func [l_this l_p_ev /lo
             break
         ]
         either ((either (l_l_motionGestureInput == (jgetf_PRESSED (TouchMotionGestureFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
-            (jm_onPressedMotionGestureEvent_1__hO l_this l_l_ev)
+            (jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent l_this l_l_ev)
             if (not (jexc == 0.0)) [
                 break
             ]
         ] [
             either ((either (l_l_motionGestureInput == (jgetf_RELEASED (TouchMotionGestureFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
-                (jm_released_1__hO l_this l_l_ev)
+                (jm_released_1__hO__xMotionGestureEvent l_this l_l_ev)
                 if (not (jexc == 0.0)) [
                     break
                 ]
             ] [
-                (jm_add_1__hO (GameMotionGestureListener__uget_motionGestureCollection l_this) l_l_motionGestureInput)
+                (jm_add_1__hO__xMotionGestureInput (GameMotionGestureListener__uget_motionGestureCollection l_this) l_l_motionGestureInput)
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -274,7 +274,7 @@ GameMotionGestureListener__m_onMotionGestureEvent_1__pO: func [l_this l_p_ev /lo
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hU (StringUtil__s_getInstance_0) (jm_getMotionGesture_0 l_l_ev)))
+        (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hU__xMotionGestureInput (StringUtil__s_getInstance_0) (jm_getMotionGesture_0 l_l_ev)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]

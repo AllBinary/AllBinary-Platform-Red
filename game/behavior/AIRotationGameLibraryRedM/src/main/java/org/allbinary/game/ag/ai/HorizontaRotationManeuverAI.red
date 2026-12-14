@@ -113,7 +113,7 @@ HorizontaRotationManeuverAI__m_transition_0: func [l_this /local l_l_rotationAni
     return 0.0
     0.0
 ]
-HorizontaRotationManeuverAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_rotationAnimationInterface l_l_angleIncrementInfo l_l_frame l_l_ownerLayerInterface l_l_displayInfo l_l_index] [
+HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_rotationAnimationInterface l_l_angleIncrementInfo l_l_frame l_l_ownerLayerInterface l_l_displayInfo l_l_index] [
     l_l_allBinaryLayerManager: 0.0 l_l_rotationAnimationInterface: 0.0 l_l_angleIncrementInfo: 0.0 l_l_frame: 0.0 l_l_ownerLayerInterface: 0.0 l_l_displayInfo: 0.0 l_l_index: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     l_l_rotationAnimationInterface: (HorizontaRotationManeuverAI__uget_rotationAnimationInterface l_this)

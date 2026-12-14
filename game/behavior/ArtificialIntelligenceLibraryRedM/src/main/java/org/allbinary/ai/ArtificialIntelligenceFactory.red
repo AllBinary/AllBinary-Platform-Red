@@ -48,7 +48,7 @@ ArtificialIntelligenceFactory__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-ArtificialIntelligenceFactory__m_getInstance_1__pO: func [l_this l_p_anyType /local l_l_anyType] [
+ArtificialIntelligenceFactory__m_getInstance_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
     (jthrow (RuntimeException__new_0))

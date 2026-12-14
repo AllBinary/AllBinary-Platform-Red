@@ -49,7 +49,7 @@ CollidableAlwaysPickupNeverCollideBehavior__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO: func [l_this l_p_layerInterface /local l_l_layerInterface] [
+CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer: func [l_this l_p_layerInterface /local l_l_layerInterface] [
     l_l_layerInterface: 0.0
     l_l_layerInterface: l_p_layerInterface
     return (jgetf_PICKUP (CollisionTypeFactory__s_getInstance_0))

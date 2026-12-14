@@ -49,7 +49,7 @@ SimpleWeaponProperties__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-SimpleWeaponProperties__m_set_1__pO: func [l_this l_p_simpleWeaponProperties /local l_l_simpleWeaponProperties] [
+SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties: func [l_this l_p_simpleWeaponProperties /local l_l_simpleWeaponProperties] [
     l_l_simpleWeaponProperties: 0.0
     l_l_simpleWeaponProperties: l_p_simpleWeaponProperties
     (jm_setDamage_1__hI l_this (jm_getDamage_0 l_l_simpleWeaponProperties))

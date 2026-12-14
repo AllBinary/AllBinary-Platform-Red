@@ -198,8 +198,8 @@ ApplicationConfiguration__m_read_0: func [l_this /local l_l_fileInputStreamFacto
     return 0.0
     0.0
 ]
-ApplicationConfiguration__m_write_0: func [l_this /local l_l_closeable l_l_fileInputStreamFactory l_l_fileOutputStream l_l_dataOutputStream l_l_e l_jsave_N73076] [
-    l_l_closeable: 0.0 l_l_fileInputStreamFactory: 0.0 l_l_fileOutputStream: 0.0 l_l_dataOutputStream: 0.0 l_l_e: 0.0 l_jsave_N73076: 0.0
+ApplicationConfiguration__m_write_0: func [l_this /local l_l_closeable l_l_fileInputStreamFactory l_l_fileOutputStream l_l_dataOutputStream l_l_e l_jsave_N73196] [
+    l_l_closeable: 0.0 l_l_fileInputStreamFactory: 0.0 l_l_fileOutputStream: 0.0 l_l_dataOutputStream: 0.0 l_l_e: 0.0 l_jsave_N73196: 0.0
     l_l_closeable: (NullCloseable__sget_NULL_CLOSEABLE)
     forever [
         (jm_putF_3__hSOS (ApplicationConfiguration__uget_logUtil l_this) (jr_concat (jr_str (jr_lit "jls_6bcb755cd2c2cbdb")) (jm_toString_0 l_this)) l_this (jr_str (jr_lit "jls_80d0afcb851477df")))
@@ -266,14 +266,14 @@ ApplicationConfiguration__m_write_0: func [l_this /local l_l_closeable l_l_fileI
             return 0.0
         ]
     ]
-    l_jsave_N73076: jexc
+    l_jsave_N73196: jexc
     jexc: 0.0
-    (jm_close_1__hO (StreamUtil__s_getInstance_0) l_l_closeable)
+    (jm_close_1__hO__xCloseable (StreamUtil__s_getInstance_0) l_l_closeable)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     if (jexc == 0.0) [
-        jexc: l_jsave_N73076
+        jexc: l_jsave_N73196
     ]
     if (not (jexc == 0.0)) [
         return 0.0
@@ -281,7 +281,7 @@ ApplicationConfiguration__m_write_0: func [l_this /local l_l_closeable l_l_fileI
     return 0.0
     0.0
 ]
-ApplicationConfiguration__m_update_1__pO: func [l_this l_p_gameFeature /local l_l_gameFeature l_l_features] [
+ApplicationConfiguration__m_update_1__pO__xFeature: func [l_this l_p_gameFeature /local l_l_gameFeature l_l_features] [
     l_l_gameFeature: 0.0 l_l_features: 0.0
     l_l_gameFeature: l_p_gameFeature
     if ((either (l_l_gameFeature == (jgetf_FULL_SCREEN (MainFeatureFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
@@ -289,7 +289,7 @@ ApplicationConfiguration__m_update_1__pO: func [l_this l_p_gameFeature /local l_
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        either ((jm_isFeature_1__hO l_l_features l_l_gameFeature) <> 0.0) [
+        either ((jm_isFeature_1__hO__xFeature l_l_features l_l_gameFeature) <> 0.0) [
             if ((jnot (jm_isFullscreen_0 l_this)) <> 0.0) [
                 (jm_setFullscreen_1__hZ l_this 1.0)
                 if (not (jexc == 0.0)) [

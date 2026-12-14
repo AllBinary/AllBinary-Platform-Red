@@ -94,7 +94,7 @@ TouchButtonFactory__m_defaultList_0: func [l_this] [
     return 0.0
     0.0
 ]
-TouchButtonFactory__m_toggle_2__pZO: func [l_this l_p_save l_p_list /local l_l_save l_l_list] [
+TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList: func [l_this l_p_save l_p_list /local l_l_save l_l_list] [
     l_l_save: 0.0 l_l_list: 0.0
     l_l_save: l_p_save
     l_l_list: l_p_list
@@ -119,7 +119,7 @@ TouchButtonFactory__m_toggle_2__pZO: func [l_this l_p_save l_p_list /local l_l_s
     return 0.0
     0.0
 ]
-TouchButtonFactory__m_setList_1__pO: func [l_this l_p_list /local l_l_list] [
+TouchButtonFactory__m_setList_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list] [
     l_l_list: 0.0
     l_l_list: l_p_list
     if ((either (l_l_list == 0.0) [1.0] [0.0]) <> 0.0) [

@@ -67,11 +67,11 @@ MirrorMotionGestureEventUtil__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI: func [l_this l_p_motionGestureEvent l_p_halfWidth /local l_l_motionGestureEvent l_l_halfWidth l_l_event l_l_previousNewX l_l_currentNewX l_l_pointFactory l_l_mirroredPreviousPoint l_l_mirroredCurrentPoint] [
+MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int: func [l_this l_p_motionGestureEvent l_p_halfWidth /local l_l_motionGestureEvent l_l_halfWidth l_l_event l_l_previousNewX l_l_currentNewX l_l_pointFactory l_l_mirroredPreviousPoint l_l_mirroredCurrentPoint] [
     l_l_motionGestureEvent: 0.0 l_l_halfWidth: 0.0 l_l_event: 0.0 l_l_previousNewX: 0.0 l_l_currentNewX: 0.0 l_l_pointFactory: 0.0 l_l_mirroredPreviousPoint: 0.0 l_l_mirroredCurrentPoint: 0.0
     l_l_motionGestureEvent: l_p_motionGestureEvent
     l_l_halfWidth: l_p_halfWidth
-    l_l_event: (jm_getInstance_1__hU (MirrorMotionGestureEventUtil__uget_motionEventCircularPool l_this) (jm_getMotionGesture_0 l_l_motionGestureEvent))
+    l_l_event: (jm_getInstance_1__hU__xMotionGestureInput (MirrorMotionGestureEventUtil__uget_motionEventCircularPool l_this) (jm_getMotionGesture_0 l_l_motionGestureEvent))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -95,11 +95,11 @@ MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI: func [l_this l_p_motionGe
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setPreviousPoint_1__hO l_l_event l_l_mirroredPreviousPoint)
+    (jm_setPreviousPoint_1__hO__xGPoint l_l_event l_l_mirroredPreviousPoint)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setCurrentPoint_1__hO l_l_event l_l_mirroredCurrentPoint)
+    (jm_setCurrentPoint_1__hO__xGPoint l_l_event l_l_mirroredCurrentPoint)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

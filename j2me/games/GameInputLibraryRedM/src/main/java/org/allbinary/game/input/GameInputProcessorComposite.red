@@ -66,7 +66,7 @@ GameInputProcessorComposite__m_update_0: func [l_this /local l_l_list l_l_e] [
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_onInput_1__hO (GameInputProcessorComposite__uget_gameInputProcessorInterface l_this) l_l_list)
+        (jm_onInput_1__hO__xBasicArrayList (GameInputProcessorComposite__uget_gameInputProcessorInterface l_this) l_l_list)
         if (not (jexc == 0.0)) [
             break
         ]

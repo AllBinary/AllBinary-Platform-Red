@@ -60,7 +60,7 @@ InputProcessor__m_keyPressedByDevice_2__pII: func [l_this l_p_keyCode l_p_device
     return 0.0
     0.0
 ]
-InputProcessor__m_keyReleasedByDevice_3__pOII: func [l_this l_p_canvas l_p_keyCode l_p_deviceId /local l_l_canvas l_l_keyCode l_l_deviceId] [
+InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int: func [l_this l_p_canvas l_p_keyCode l_p_deviceId /local l_l_canvas l_l_keyCode l_l_deviceId] [
     l_l_canvas: 0.0 l_l_keyCode: 0.0 l_l_deviceId: 0.0
     l_l_canvas: l_p_canvas
     l_l_keyCode: l_p_keyCode

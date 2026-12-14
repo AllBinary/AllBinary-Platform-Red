@@ -74,24 +74,24 @@ OpenGLImageCache__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-OpenGLImageCache__m_addListener_1__pO: func [l_this l_p_renderer /local l_l_renderer] [
+OpenGLImageCache__m_addListener_1__pO__xAny: func [l_this l_p_renderer /local l_l_renderer] [
     l_l_renderer: 0.0
     l_l_renderer: l_p_renderer
     (OpenGLImageCache__uset_renderer l_this l_l_renderer)
     return 0.0
     0.0
 ]
-OpenGLImageCache__m_update_1__pO: func [l_this l_p_gl /local l_l_gl l_l_index l_jfirst_N77471 l_l_openGLESImage] [
-    l_l_gl: 0.0 l_l_index: 0.0 l_jfirst_N77471: 0.0 l_l_openGLESImage: 0.0
+OpenGLImageCache__m_update_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl l_l_index l_jfirst_N77576 l_l_openGLESImage] [
+    l_l_gl: 0.0 l_l_index: 0.0 l_jfirst_N77576: 0.0 l_l_openGLESImage: 0.0
     l_l_gl: l_p_gl
     (OpenGLImageCache__uset_gl l_this l_l_gl)
     l_l_index: (ji ((jm_size_0 (OpenGLImageCache__uget_list l_this)) - 1.0))
-    l_jfirst_N77471: 1.0
+    l_jfirst_N77576: 1.0
     forever [
-        if (not (l_jfirst_N77471 <> 0.0)) [
+        if (not (l_jfirst_N77576 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N77471: 0.0
+        l_jfirst_N77576: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -100,7 +100,7 @@ OpenGLImageCache__m_update_1__pO: func [l_this l_p_gl /local l_l_gl l_l_index l_
             break
         ]
         if ((either (not (l_l_openGLESImage == (OpenGLESImage__sget_NULL_OPENGL_IMAGE))) [1.0] [0.0]) <> 0.0) [
-            (jm_set_1__hO l_l_openGLESImage l_l_gl)
+            (jm_set_1__hO__xGL10 l_l_openGLESImage l_l_gl)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -130,12 +130,12 @@ OpenGLImageCache__m_createImage_3__pSII: func [l_this l_p_caller l_p_width l_p_h
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_image: (jm_encapsulate_1__hO (OpenGLImageCache__uget_preResourceImageUtil l_this) l_l_image2)
+    l_l_image: (jm_encapsulate_1__hO__xImage (OpenGLImageCache__uget_preResourceImageUtil l_this) l_l_image2)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     if ((either (not (l_l_image == (NullImage__sget_NULL_IMAGE))) [1.0] [0.0]) <> 0.0) [
-        (jm_add_1__hO (OpenGLImageCache__uget_list l_this) l_l_image)
+        (jm_add_1__hO__xImage (OpenGLImageCache__uget_list l_this) l_l_image)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -144,20 +144,20 @@ OpenGLImageCache__m_createImage_3__pSII: func [l_this l_p_caller l_p_width l_p_h
     return 0.0
     0.0
 ]
-OpenGLImageCache__m_createImageFromInputStream_2__pOO: func [l_this l_p_key l_p_inputStream /local l_l_key l_l_inputStream l_l_cachedImage l_l_image] [
+OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream: func [l_this l_p_key l_p_inputStream /local l_l_key l_l_inputStream l_l_cachedImage l_l_image] [
     l_l_key: 0.0 l_l_inputStream: 0.0 l_l_cachedImage: 0.0 l_l_image: 0.0
     l_l_key: l_p_key
     l_l_inputStream: l_p_inputStream
-    l_l_cachedImage: (jm_getWithKey_1__hO (OpenGLImageCache__uget_imageCache l_this) l_l_key)
+    l_l_cachedImage: (jm_getWithKey_1__hO__xAny (OpenGLImageCache__uget_imageCache l_this) l_l_key)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_image: (jm_encapsulate_1__hO (OpenGLImageCache__uget_preResourceImageUtil l_this) l_l_cachedImage)
+    l_l_image: (jm_encapsulate_1__hO__xImage (OpenGLImageCache__uget_preResourceImageUtil l_this) l_l_cachedImage)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     if ((either (not (l_l_image == (NullImage__sget_NULL_IMAGE))) [1.0] [0.0]) <> 0.0) [
-        (jm_add_1__hO (OpenGLImageCache__uget_list l_this) l_l_image)
+        (jm_add_1__hO__xImage (OpenGLImageCache__uget_list l_this) l_l_image)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -171,21 +171,21 @@ OpenGLImageCache__m_getGlP_0: func [l_this] [
     return 0.0
     0.0
 ]
-OpenGLImageCache__m_init_1__pO: func [l_this l_p_image /local l_l_image l_l_e] [
+OpenGLImageCache__m_init_1__pO__xImage: func [l_this l_p_image /local l_l_image l_l_e] [
     l_l_image: 0.0 l_l_e: 0.0
     l_l_image: l_p_image
     forever [
-        if ((jm_contains_1__hO (OpenGLImageCache__uget_list l_this) l_l_image) <> 0.0) [
+        if ((jm_contains_1__hO__xImage (OpenGLImageCache__uget_list l_this) l_l_image) <> 0.0) [
             (jthrow (RuntimeException__new_0))
             if (not (jexc == 0.0)) [
                 break
             ]
         ]
-        (jm_add_1__hO (OpenGLImageCache__uget_list l_this) l_l_image)
+        (jm_add_1__hO__xImage (OpenGLImageCache__uget_list l_this) l_l_image)
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_add_1__hO (OpenGLImageCache__uget_renderer l_this) l_l_image)
+        (jm_add_1__hO__xImage (OpenGLImageCache__uget_renderer l_this) l_l_image)
         if (not (jexc == 0.0)) [
             break
         ]

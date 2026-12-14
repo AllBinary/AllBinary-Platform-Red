@@ -73,7 +73,7 @@ SWTProcessor__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-SWTProcessor__m_process_1__pO: func [l_this l_p_display /local l_l_display] [
+SWTProcessor__m_process_1__pO__xEclipseDisplay: func [l_this l_p_display /local l_l_display] [
     l_l_display: 0.0
     l_l_display: l_p_display
     (jm_sleep_0 l_l_display)

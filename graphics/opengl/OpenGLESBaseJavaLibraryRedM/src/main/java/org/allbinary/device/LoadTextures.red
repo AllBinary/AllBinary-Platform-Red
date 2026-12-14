@@ -48,7 +48,7 @@ LoadTextures__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-LoadTextures__m_load_1__pO: func [l_this l_p_gl /local l_l_gl] [
+LoadTextures__m_load_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl] [
     l_l_gl: 0.0
     l_l_gl: l_p_gl
     return 0.0

@@ -179,23 +179,23 @@ AllBinaryLayer__m_isVisible_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+AllBinaryLayer__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
-    (Layer__m_paint_1__hO l_this l_l_graphics)
+    (Layer__m_paint_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-AllBinaryLayer__m_onChangeEvent_1__pO: func [l_this l_p_layerManagerEvent /local l_l_layerManagerEvent] [
+AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent: func [l_this l_p_layerManagerEvent /local l_l_layerManagerEvent] [
     l_l_layerManagerEvent: 0.0
     l_l_layerManagerEvent: l_p_layerManagerEvent
     return 0.0
     0.0
 ]
-AllBinaryLayer__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+AllBinaryLayer__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0
@@ -255,7 +255,7 @@ AllBinaryLayer__m_getViewPosition_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryLayer__m_setViewPosition_1__pO: func [l_this l_p_viewPosition /local l_l_viewPosition] [
+AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase: func [l_this l_p_viewPosition /local l_l_viewPosition] [
     l_l_viewPosition: 0.0
     l_l_viewPosition: l_p_viewPosition
     (AllBinaryLayer__uset_viewPosition l_this l_l_viewPosition)
@@ -302,7 +302,7 @@ AllBinaryLayer__m_getMultiPlayerType_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryLayer__m_toStringAppend_1__pO: func [l_this l_p_stringBuffer /local l_l_stringBuffer l_l_commonSeps l_l_positionStrings l_l_commonLabels] [
+AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker: func [l_this l_p_stringBuffer /local l_l_stringBuffer l_l_commonSeps l_l_positionStrings l_l_commonLabels] [
     l_l_stringBuffer: 0.0 l_l_commonSeps: 0.0 l_l_positionStrings: 0.0 l_l_commonLabels: 0.0
     l_l_stringBuffer: l_p_stringBuffer
     l_l_commonSeps: (CommonSeps__s_getInstance_0)
@@ -402,7 +402,7 @@ AllBinaryLayer__m_toString_0: func [l_this /local l_l_stringBuffer] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_toStringAppend_1__hO l_this l_l_stringBuffer)
+    (jm_toStringAppend_1__hO__xStringMaker l_this l_l_stringBuffer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

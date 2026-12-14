@@ -68,8 +68,8 @@ DropLayerProcessor__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-DropLayerProcessor__m_process_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_list l_l_size l_l_layerInterface l_l_dropLayerInterface l_l_index l_jfirst_N70131] [
-    l_l_allBinaryLayerManager: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_layerInterface: 0.0 l_l_dropLayerInterface: 0.0 l_l_index: 0.0 l_jfirst_N70131: 0.0
+DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_list l_l_size l_l_layerInterface l_l_dropLayerInterface l_l_index l_jfirst_N70146] [
+    l_l_allBinaryLayerManager: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_layerInterface: 0.0 l_l_dropLayerInterface: 0.0 l_l_index: 0.0 l_jfirst_N70146: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     l_l_list: (jm_getList_0 l_this)
     if (not (jexc == 0.0)) [
@@ -82,12 +82,12 @@ DropLayerProcessor__m_process_1__pO: func [l_this l_p_allBinaryLayerManager /loc
     l_l_layerInterface: 0.0
     l_l_dropLayerInterface: 0.0
     l_l_index: 0.0
-    l_jfirst_N70131: 1.0
+    l_jfirst_N70146: 1.0
     forever [
-        if (not (l_jfirst_N70131 <> 0.0)) [
+        if (not (l_jfirst_N70146 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N70131: 0.0
+        l_jfirst_N70146: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]

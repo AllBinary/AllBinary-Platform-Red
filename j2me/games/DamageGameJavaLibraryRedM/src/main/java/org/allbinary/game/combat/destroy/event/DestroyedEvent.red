@@ -46,7 +46,7 @@ DestroyedEvent__init_1: func [l_this l_p_combatGameCanvas /local l_l_combatGameC
         return 0.0
     ]
     (DestroyedEvent__initFields l_this)
-    (jm_setAllBinaryGameCanvas_1__hO l_this l_l_combatGameCanvas)
+    (jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas l_this l_l_combatGameCanvas)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -74,14 +74,14 @@ DestroyedEvent__m_getLayerInterface_0: func [l_this] [
     return 0.0
     0.0
 ]
-DestroyedEvent__m_setAllBinaryGameCanvas_1__pO: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
+DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas: func [l_this l_p_allBinaryGameCanvas /local l_l_allBinaryGameCanvas] [
     l_l_allBinaryGameCanvas: 0.0
     l_l_allBinaryGameCanvas: l_p_allBinaryGameCanvas
     (DestroyedEvent__uset_allBinaryGameCanvas l_this l_l_allBinaryGameCanvas)
     return 0.0
     0.0
 ]
-DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO: func [l_this l_p_allBinaryLayerInterface /local l_l_allBinaryLayerInterface] [
+DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer: func [l_this l_p_allBinaryLayerInterface /local l_l_allBinaryLayerInterface] [
     l_l_allBinaryLayerInterface: 0.0
     l_l_allBinaryLayerInterface: l_p_allBinaryLayerInterface
     (DestroyedEvent__uset_allBinaryLayerInterface l_this l_l_allBinaryLayerInterface)

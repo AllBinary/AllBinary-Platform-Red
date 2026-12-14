@@ -69,7 +69,7 @@ UpDownVectorAI__new_2: func [l_p_ownerLayerInterface l_p_gameInput /local l_this
     return l_this
     0.0
 ]
-UpDownVectorAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_y l_l_basicDecimal] [
+UpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_y l_l_basicDecimal] [
     l_l_allBinaryLayerManager: 0.0 l_l_y: 0.0 l_l_basicDecimal: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     l_l_y: (ji (jr_imul (jm_getHeight_0 (jm_getOwnerLayerInterface_0 l_this)) 270.0))
@@ -107,7 +107,7 @@ UpDownVectorAI__m_processAI_1__pO: func [l_this l_p_allBinaryLayerManager /local
             (UpDownVectorAI__uset_index l_this (ji ((UpDownVectorAI__uget_index l_this) + 1.0)))
         ] [
             (UpDownVectorAI__uset_index l_this 0.0)
-            (jm_processAI_1__hO l_this l_l_allBinaryLayerManager)
+            (jm_processAI_1__hO__xAllBinaryLayerManager l_this l_l_allBinaryLayerManager)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]

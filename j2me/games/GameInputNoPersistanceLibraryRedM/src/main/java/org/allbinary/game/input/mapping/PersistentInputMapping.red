@@ -120,7 +120,7 @@ PersistentInputMapping__m_getDefault_0: func [l_this] [
     return 0.0
     0.0
 ]
-PersistentInputMapping__m_setDefault_1__pO: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
+PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
     l_l_abeClientInformation: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     (jm_removeAll_0 (jm_getInputMapping_0 l_this))
@@ -131,28 +131,28 @@ PersistentInputMapping__m_setDefault_1__pO: func [l_this l_p_abeClientInformatio
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_save_1__hO l_this l_l_abeClientInformation)
+    (jm_save_1__hO__xAbeClientInformationInterface l_this l_l_abeClientInformation)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-PersistentInputMapping__m_update_1__pO: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
+PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
     l_l_abeClientInformation: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
-    (jm_deleteAll_1__hO (PersistentInputMapping__uget_inputPersistance l_this) l_l_abeClientInformation)
+    (jm_deleteAll_1__hO__xAbeClientInformationInterface (PersistentInputMapping__uget_inputPersistance l_this) l_l_abeClientInformation)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_save_1__hO l_this l_l_abeClientInformation)
+    (jm_save_1__hO__xAbeClientInformationInterface l_this l_l_abeClientInformation)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-PersistentInputMapping__m_save_1__pO: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
+PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation] [
     l_l_abeClientInformation: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     (jm_save_2__hOU (PersistentInputMapping__uget_inputPersistance l_this) l_l_abeClientInformation (jm_getHashtable_0 (jm_getInputMapping_0 l_this)))
@@ -172,15 +172,15 @@ PersistentInputMapping__m_save_1__pO: func [l_this l_p_abeClientInformation /loc
     return 0.0
     0.0
 ]
-PersistentInputMapping__m_init_1__pO: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation l_l_e l_l_list l_l_totalMappedTo l_l_size l_l_hashtable l_l_enumeration l_l_mappedToInput l_l_gameActionInput l_l_index l_jfirst_N72047 l_l_stringBuffer] [
-    l_l_abeClientInformation: 0.0 l_l_e: 0.0 l_l_list: 0.0 l_l_totalMappedTo: 0.0 l_l_size: 0.0 l_l_hashtable: 0.0 l_l_enumeration: 0.0 l_l_mappedToInput: 0.0 l_l_gameActionInput: 0.0 l_l_index: 0.0 l_jfirst_N72047: 0.0 l_l_stringBuffer: 0.0
+PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation l_l_e l_l_list l_l_totalMappedTo l_l_size l_l_hashtable l_l_enumeration l_l_mappedToInput l_l_gameActionInput l_l_index l_jfirst_N72090 l_l_stringBuffer] [
+    l_l_abeClientInformation: 0.0 l_l_e: 0.0 l_l_list: 0.0 l_l_totalMappedTo: 0.0 l_l_size: 0.0 l_l_hashtable: 0.0 l_l_enumeration: 0.0 l_l_mappedToInput: 0.0 l_l_gameActionInput: 0.0 l_l_index: 0.0 l_jfirst_N72090: 0.0 l_l_stringBuffer: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     (jm_putF_3__hSOS (PersistentInputMapping__uget_logUtil l_this) (jgetf_START (PersistentInputMapping__uget_commonStrings l_this)) l_this (jgetf_INIT (PersistentInputMapping__uget_commonStrings l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     forever [
-        (jm_loadAll_1__hO (PersistentInputMapping__uget_inputPersistance l_this) l_l_abeClientInformation)
+        (jm_loadAll_1__hO__xAbeClientInformationInterface (PersistentInputMapping__uget_inputPersistance l_this) l_l_abeClientInformation)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -193,15 +193,15 @@ PersistentInputMapping__m_init_1__pO: func [l_this l_p_abeClientInformation /loc
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_deleteRecoreStore_1__hO (PersistentInputMapping__uget_inputPersistance l_this) l_l_abeClientInformation)
+        (jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface (PersistentInputMapping__uget_inputPersistance l_this) l_l_abeClientInformation)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_setDefault_1__hO l_this l_l_abeClientInformation)
+        (jm_setDefault_1__hO__xAbeClientInformationInterface l_this l_l_abeClientInformation)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_loadAll_1__hO (PersistentInputMapping__uget_inputPersistance l_this) l_l_abeClientInformation)
+        (jm_loadAll_1__hO__xAbeClientInformationInterface (PersistentInputMapping__uget_inputPersistance l_this) l_l_abeClientInformation)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -223,12 +223,12 @@ PersistentInputMapping__m_init_1__pO: func [l_this l_p_abeClientInformation /loc
     l_l_mappedToInput: 0.0
     l_l_gameActionInput: 0.0
     l_l_index: 0.0
-    l_jfirst_N72047: 1.0
+    l_jfirst_N72090: 1.0
     forever [
-        if (not (l_jfirst_N72047 <> 0.0)) [
+        if (not (l_jfirst_N72090 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N72047: 0.0
+        l_jfirst_N72090: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -240,17 +240,17 @@ PersistentInputMapping__m_init_1__pO: func [l_this l_p_abeClientInformation /loc
         if (not (jexc == 0.0)) [
             break
         ]
-        while [((jm_hasMoreElements_1__hO (PersistentInputMapping__uget_enumerationUtil l_this) l_l_enumeration) <> 0.0)] [
-            l_l_mappedToInput: (jm_nextElement_1__hO (PersistentInputMapping__uget_enumerationUtil l_this) l_l_enumeration)
+        while [((jm_hasMoreElements_1__hO__xEnumeration (PersistentInputMapping__uget_enumerationUtil l_this) l_l_enumeration) <> 0.0)] [
+            l_l_mappedToInput: (jm_nextElement_1__hO__xEnumeration (PersistentInputMapping__uget_enumerationUtil l_this) l_l_enumeration)
             if (not (jexc == 0.0)) [
                 break
             ]
-            l_l_gameActionInput: (jm_get_1__hO l_l_hashtable l_l_mappedToInput)
+            l_l_gameActionInput: (jm_get_1__hO__xInput l_l_hashtable l_l_mappedToInput)
             if (not (jexc == 0.0)) [
                 break
             ]
             l_l_totalMappedTo: (ji (l_l_totalMappedTo + 1.0))
-            (jm_add_2__hOO (jm_getInputMapping_0 l_this) l_l_gameActionInput l_l_mappedToInput)
+            (jm_add_2__hOO__xInput_Input (jm_getInputMapping_0 l_this) l_l_gameActionInput l_l_mappedToInput)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -289,7 +289,7 @@ PersistentInputMapping__m_init_1__pO: func [l_this l_p_abeClientInformation /loc
     return 0.0
     0.0
 ]
-PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO: func [l_this l_p_inputMappingEventListenerInterface /local l_l_inputMappingEventListenerInterface] [
+PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface: func [l_this l_p_inputMappingEventListenerInterface /local l_l_inputMappingEventListenerInterface] [
     l_l_inputMappingEventListenerInterface: 0.0
     l_l_inputMappingEventListenerInterface: l_p_inputMappingEventListenerInterface
     (PersistentInputMapping__uset_inputMappingEventListenerInterface l_this l_l_inputMappingEventListenerInterface)
@@ -306,7 +306,7 @@ PersistentInputMapping__m_getInputMapping_0: func [l_this] [
     return 0.0
     0.0
 ]
-PersistentInputMapping__m_isDelete_1__pO: func [l_this l_p_input /local l_l_input] [
+PersistentInputMapping__m_isDelete_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
     (jthrow (Exception__new_1 (jgetf_NOT_IMPLEMENTED (PersistentInputMapping__uget_commonStrings l_this))))
@@ -316,7 +316,7 @@ PersistentInputMapping__m_isDelete_1__pO: func [l_this l_p_input /local l_l_inpu
     return 0.0
     0.0
 ]
-PersistentInputMapping__m_isSystemInput_1__pO: func [l_this l_p_input /local l_l_input] [
+PersistentInputMapping__m_isSystemInput_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
     (jthrow (Exception__new_1 (jgetf_NOT_IMPLEMENTED (PersistentInputMapping__uget_commonStrings l_this))))

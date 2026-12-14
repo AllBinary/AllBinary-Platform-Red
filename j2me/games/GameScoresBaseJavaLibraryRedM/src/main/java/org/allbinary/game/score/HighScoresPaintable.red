@@ -70,7 +70,7 @@ HighScoresPaintable__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-HighScoresPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -88,7 +88,7 @@ HighScoresPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local
     return 0.0
     0.0
 ]
-HighScoresPaintable__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_eventObject l_l_colorChangeEvent] [
+HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject l_l_colorChangeEvent] [
     l_l_eventObject: 0.0 l_l_colorChangeEvent: 0.0
     l_l_eventObject: l_p_eventObject
     l_l_colorChangeEvent: l_l_eventObject
@@ -99,10 +99,10 @@ HighScoresPaintable__m_onEvent_1__pO: func [l_this l_p_eventObject /local l_l_ev
     return 0.0
     0.0
 ]
-HighScoresPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_width l_l_height l_l_heading l_l_topScoresWidth l_l_charHeight l_l_columnTwoHeading l_l_columnTwoHeadingWidth l_l_index l_l_largestSecondColumnWidth l_l_list l_l_size l_l_vectorIndex l_l_highScore l_l_nextScoreWidth] [
+HighScoresPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_width l_l_height l_l_heading l_l_topScoresWidth l_l_charHeight l_l_columnTwoHeading l_l_columnTwoHeadingWidth l_l_index l_l_largestSecondColumnWidth l_l_list l_l_size l_l_vectorIndex l_l_highScore l_l_nextScoreWidth] [
     l_l_graphics: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_heading: 0.0 l_l_topScoresWidth: 0.0 l_l_charHeight: 0.0 l_l_columnTwoHeading: 0.0 l_l_columnTwoHeadingWidth: 0.0 l_l_index: 0.0 l_l_largestSecondColumnWidth: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_vectorIndex: 0.0 l_l_highScore: 0.0 l_l_nextScoreWidth: 0.0
     l_l_graphics: l_p_graphics
-    (jm_process_1__hO (HighScoresPaintable__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (HighScoresPaintable__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -199,7 +199,7 @@ HighScoresPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphic
     return 0.0
     0.0
 ]
-HighScoresPaintable__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
     (HighScoresPaintable__uset_basicColor l_this l_l_basicColor)
@@ -211,7 +211,7 @@ HighScoresPaintable__m_getBasicColorP_0: func [l_this] [
     return 0.0
     0.0
 ]
-HighScoresPaintable__m_setHighScores_1__pO: func [l_this l_p_highScores /local l_l_highScores] [
+HighScoresPaintable__m_setHighScores_1__pO__xHighScores: func [l_this l_p_highScores /local l_l_highScores] [
     l_l_highScores: 0.0
     l_l_highScores: l_p_highScores
     (HighScoresPaintable__uset_highScores l_this l_l_highScores)

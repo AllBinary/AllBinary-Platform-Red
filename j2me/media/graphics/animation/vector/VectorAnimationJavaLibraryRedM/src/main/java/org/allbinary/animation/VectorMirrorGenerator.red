@@ -77,7 +77,7 @@ VectorMirrorGenerator__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-VectorMirrorGenerator__m_getInstance_2__pAI: func [l_this l_p_points l_p_width /local l_l_points l_l_width l_l_pointFactory l_l_pointBasicArrayList l_l_nextPoints l_l_size2 l_l_size l_l_pointsBasicArrayList l_l_frame l_jfirst_N68710 l_l_index l_jfirst_N68828 l_jfirst_N69097 l_l_newPoints l_l_e l_l_commonStrings] [
+VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int: func [l_this l_p_points l_p_width /local l_l_points l_l_width l_l_pointFactory l_l_pointBasicArrayList l_l_nextPoints l_l_size2 l_l_size l_l_pointsBasicArrayList l_l_frame l_jfirst_N68710 l_l_index l_jfirst_N68828 l_jfirst_N69097 l_l_newPoints l_l_e l_l_commonStrings] [
     l_l_points: 0.0 l_l_width: 0.0 l_l_pointFactory: 0.0 l_l_pointBasicArrayList: 0.0 l_l_nextPoints: 0.0 l_l_size2: 0.0 l_l_size: 0.0 l_l_pointsBasicArrayList: 0.0 l_l_frame: 0.0 l_jfirst_N68710: 0.0 l_l_index: 0.0 l_jfirst_N68828: 0.0 l_jfirst_N69097: 0.0 l_l_newPoints: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_points: l_p_points
     l_l_width: l_p_width
@@ -123,7 +123,7 @@ VectorMirrorGenerator__m_getInstance_2__pAI: func [l_this l_p_points l_p_width /
                 if (not ((either (l_l_index < l_l_size2) [1.0] [0.0]) <> 0.0)) [
                     break
                 ]
-                (jm_add_1__hU l_l_pointBasicArrayList (jm_createXY_2__hUU l_l_pointFactory (jr_aget (jr_aget l_l_nextPoints l_l_index) 0.0) (jr_aget (jr_aget l_l_nextPoints l_l_index) 1.0)))
+                (jm_add_1__hU__xGPoint l_l_pointBasicArrayList (jm_createXY_2__hUU l_l_pointFactory (jr_aget (jr_aget l_l_nextPoints l_l_index) 0.0) (jr_aget (jr_aget l_l_nextPoints l_l_index) 1.0)))
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -131,7 +131,7 @@ VectorMirrorGenerator__m_getInstance_2__pAI: func [l_this l_p_points l_p_width /
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_add_1__hO l_l_pointsBasicArrayList l_l_pointBasicArrayList)
+            (jm_add_1__hO__xBasicArrayList l_l_pointsBasicArrayList l_l_pointBasicArrayList)
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -149,7 +149,7 @@ VectorMirrorGenerator__m_getInstance_2__pAI: func [l_this l_p_points l_p_width /
             if (not ((either (l_l_index < (jr_alen l_l_points)) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
-            (jm_add_1__hU l_l_pointsBasicArrayList (jm_getInstance_2__hOI l_this (jr_aget (jgetf_objectArray l_l_pointsBasicArrayList) l_l_index) l_l_width))
+            (jm_add_1__hU l_l_pointsBasicArrayList (jm_getInstance_2__hOI__xBasicArrayList_int l_this (jr_aget (jgetf_objectArray l_l_pointsBasicArrayList) l_l_index) l_l_width))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -157,7 +157,7 @@ VectorMirrorGenerator__m_getInstance_2__pAI: func [l_this l_p_points l_p_width /
         if (not (jexc == 0.0)) [
             break
         ]
-        l_l_newPoints: (jm_toAnimationArrayFromListOfPointList_1__hO (VectorMirrorGenerator__uget_vectorAnimationUtil l_this) l_l_pointsBasicArrayList)
+        l_l_newPoints: (jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList (VectorMirrorGenerator__uget_vectorAnimationUtil l_this) l_l_pointsBasicArrayList)
         if (not (jexc == 0.0)) [
             break
         ]
@@ -183,7 +183,7 @@ VectorMirrorGenerator__m_getInstance_2__pAI: func [l_this l_p_points l_p_width /
     return 0.0
     0.0
 ]
-VectorMirrorGenerator__m_getInstance_2__pOI: func [l_this l_p_pointBasicArrayList l_p_width /local l_l_pointBasicArrayList l_l_width l_l_graphicsPipe] [
+VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int: func [l_this l_p_pointBasicArrayList l_p_width /local l_l_pointBasicArrayList l_l_width l_l_graphicsPipe] [
     l_l_pointBasicArrayList: 0.0 l_l_width: 0.0 l_l_graphicsPipe: 0.0
     l_l_pointBasicArrayList: l_p_pointBasicArrayList
     l_l_width: l_p_width

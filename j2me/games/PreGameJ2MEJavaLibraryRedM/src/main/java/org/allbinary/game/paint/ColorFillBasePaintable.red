@@ -42,7 +42,7 @@ ColorFillBasePaintable__init_1: func [l_this l_p_basicColor /local l_l_basicColo
         return 0.0
     ]
     (ColorFillBasePaintable__initFields l_this)
-    (jm_setBasicColorP_1__hO l_this l_l_basicColor)
+    (jm_setBasicColorP_1__hO__xBasicColor l_this l_l_basicColor)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -60,7 +60,7 @@ ColorFillBasePaintable__new_1: func [l_p_basicColor /local l_this] [
     return l_this
     0.0
 ]
-ColorFillBasePaintable__m_setBasicColorP_1__pO: func [l_this l_p_basicColor /local l_l_basicColor] [
+ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor /local l_l_basicColor] [
     l_l_basicColor: 0.0
     l_l_basicColor: l_p_basicColor
     (ColorFillBasePaintable__uset_basicColor l_this l_l_basicColor)
@@ -88,7 +88,7 @@ ColorFillBasePaintable__m_setColor_1__pI: func [l_this l_p_color /local l_l_colo
     return 0.0
     0.0
 ]
-ColorFillBasePaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+ColorFillBasePaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0

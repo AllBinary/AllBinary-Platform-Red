@@ -95,15 +95,15 @@ Features__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-Features__m_addDefault_1__pO: func [l_this l_p_gameFeature /local l_l_gameFeature] [
+Features__m_addDefault_1__pO__xFeature: func [l_this l_p_gameFeature /local l_l_gameFeature] [
     l_l_gameFeature: 0.0
     l_l_gameFeature: l_p_gameFeature
-    (jm_add_1__hO l_this l_l_gameFeature)
+    (jm_add_1__hO__xFeature l_this l_l_gameFeature)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((jnot (jm_contains_1__hO (Features__uget_defaultList l_this) l_l_gameFeature)) <> 0.0) [
-        (jm_add_1__hO (Features__uget_defaultList l_this) l_l_gameFeature)
+    if ((jnot (jm_contains_1__hO__xFeature (Features__uget_defaultList l_this) l_l_gameFeature)) <> 0.0) [
+        (jm_add_1__hO__xFeature (Features__uget_defaultList l_this) l_l_gameFeature)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -111,19 +111,19 @@ Features__m_addDefault_1__pO: func [l_this l_p_gameFeature /local l_l_gameFeatur
     return 0.0
     0.0
 ]
-Features__m_add_1__pO: func [l_this l_p_gameFeature /local l_l_gameFeature] [
+Features__m_add_1__pO__xFeature: func [l_this l_p_gameFeature /local l_l_gameFeature] [
     l_l_gameFeature: 0.0
     l_l_gameFeature: l_p_gameFeature
-    if ((jnot (jm_contains_1__hO (Features__uget_list l_this) l_l_gameFeature)) <> 0.0) [
+    if ((jnot (jm_contains_1__hO__xFeature (Features__uget_list l_this) l_l_gameFeature)) <> 0.0) [
         (jm_putF_3__hSOS (Features__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jm_toString_0 l_l_gameFeature))) l_this (jgetf_ADD (Features__uget_commonStrings l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_add_1__hO (Features__uget_list l_this) l_l_gameFeature)
+        (jm_add_1__hO__xFeature (Features__uget_list l_this) l_l_gameFeature)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_fireEvent_1__hO (GameFeatureEventHandler__s_getInstance_0) (GameFeatureEvent__new_2 l_l_gameFeature (jm_toString_0 l_l_gameFeature)))
+        (jm_fireEvent_1__hO__xGameFeatureEvent (GameFeatureEventHandler__s_getInstance_0) (GameFeatureEvent__new_2 l_l_gameFeature (jm_toString_0 l_l_gameFeature)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -131,37 +131,37 @@ Features__m_add_1__pO: func [l_this l_p_gameFeature /local l_l_gameFeature] [
     return 0.0
     0.0
 ]
-Features__m_removeDefault_1__pO: func [l_this l_p_gameFeature /local l_l_gameFeature] [
+Features__m_removeDefault_1__pO__xFeature: func [l_this l_p_gameFeature /local l_l_gameFeature] [
     l_l_gameFeature: 0.0
     l_l_gameFeature: l_p_gameFeature
     (jm_putF_3__hSOS (Features__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jm_toString_0 l_l_gameFeature))) l_this (jr_str (jr_lit "jls_de10b8502e63f822")))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_remove_1__hO l_this l_l_gameFeature)
+    (jm_remove_1__hO__xFeature l_this l_l_gameFeature)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_remove_1__hO (Features__uget_defaultList l_this) l_l_gameFeature)
+    (jm_remove_1__hO__xFeature (Features__uget_defaultList l_this) l_l_gameFeature)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-Features__m_remove_1__pO: func [l_this l_p_gameFeature /local l_l_gameFeature] [
+Features__m_remove_1__pO__xFeature: func [l_this l_p_gameFeature /local l_l_gameFeature] [
     l_l_gameFeature: 0.0
     l_l_gameFeature: l_p_gameFeature
-    if ((jm_contains_1__hO (Features__uget_list l_this) l_l_gameFeature) <> 0.0) [
+    if ((jm_contains_1__hO__xFeature (Features__uget_list l_this) l_l_gameFeature) <> 0.0) [
         (jm_putF_3__hSOS (Features__uget_logUtil l_this) (jgetf_START (Features__uget_commonStrings l_this)) l_this (jgetf_REMOVE (Features__uget_commonStrings l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_remove_1__hO (Features__uget_list l_this) l_l_gameFeature)
+        (jm_remove_1__hO__xFeature (Features__uget_list l_this) l_l_gameFeature)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_fireEvent_1__hO (GameFeatureEventHandler__s_getInstance_0) (GameFeatureEvent__new_2 l_l_gameFeature (jm_toString_0 l_l_gameFeature)))
+        (jm_fireEvent_1__hO__xGameFeatureEvent (GameFeatureEventHandler__s_getInstance_0) (GameFeatureEvent__new_2 l_l_gameFeature (jm_toString_0 l_l_gameFeature)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -271,30 +271,30 @@ Features__m_init_0: func [l_this /local l_l_gameFeatureFactory l_l_inputFeatureF
     return 0.0
     0.0
 ]
-Features__m_isDefault_1__pO: func [l_this l_p_gameFeature /local l_l_gameFeature] [
+Features__m_isDefault_1__pO__xFeature: func [l_this l_p_gameFeature /local l_l_gameFeature] [
     l_l_gameFeature: 0.0
     l_l_gameFeature: l_p_gameFeature
-    return (jm_contains_1__hO (Features__uget_defaultList l_this) l_l_gameFeature)
+    return (jm_contains_1__hO__xFeature (Features__uget_defaultList l_this) l_l_gameFeature)
     return 0.0
     0.0
 ]
-Features__m_isFeature_1__pO: func [l_this l_p_gameFeature /local l_l_gameFeature] [
+Features__m_isFeature_1__pO__xFeature: func [l_this l_p_gameFeature /local l_l_gameFeature] [
     l_l_gameFeature: 0.0
     l_l_gameFeature: l_p_gameFeature
-    return (jm_contains_1__hO (Features__uget_list l_this) l_l_gameFeature)
+    return (jm_contains_1__hO__xFeature (Features__uget_list l_this) l_l_gameFeature)
     return 0.0
     0.0
 ]
-Features__m_toggle_1__pO: func [l_this l_p_gameFeature /local l_l_gameFeature] [
+Features__m_toggle_1__pO__xFeature: func [l_this l_p_gameFeature /local l_l_gameFeature] [
     l_l_gameFeature: 0.0
     l_l_gameFeature: l_p_gameFeature
-    either ((jm_isFeature_1__hO l_this l_l_gameFeature) <> 0.0) [
-        (jm_remove_1__hO l_this l_l_gameFeature)
+    either ((jm_isFeature_1__hO__xFeature l_this l_l_gameFeature) <> 0.0) [
+        (jm_remove_1__hO__xFeature l_this l_l_gameFeature)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
-        (jm_add_1__hO l_this l_l_gameFeature)
+        (jm_add_1__hO__xFeature l_this l_l_gameFeature)
         if (not (jexc == 0.0)) [
             return 0.0
         ]

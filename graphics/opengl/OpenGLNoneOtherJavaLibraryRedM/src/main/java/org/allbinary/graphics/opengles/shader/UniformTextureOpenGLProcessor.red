@@ -52,7 +52,7 @@ UniformTextureOpenGLProcessor__new_2: func [l_p_shaderComposite l_p_handleIndex 
     return l_this
     0.0
 ]
-UniformTextureOpenGLProcessor__m_process_3__pOOI: func [l_this l_p_gl l_p_unused l_p_index /local l_l_gl l_l_unused l_l_index] [
+UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int: func [l_this l_p_gl l_p_unused l_p_index /local l_l_gl l_l_unused l_l_index] [
     l_l_gl: 0.0 l_l_unused: 0.0 l_l_index: 0.0
     l_l_gl: l_p_gl
     l_l_unused: l_p_unused

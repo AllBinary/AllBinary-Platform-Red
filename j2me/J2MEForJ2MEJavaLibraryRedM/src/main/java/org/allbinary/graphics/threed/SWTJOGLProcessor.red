@@ -67,7 +67,7 @@ SWTJOGLProcessor__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-SWTJOGLProcessor__m_init_2__pOO: func [l_this l_p_display l_p_comp /local l_l_display l_l_comp] [
+SWTJOGLProcessor__m_init_2__pOO__xAny_Any: func [l_this l_p_display l_p_comp /local l_l_display l_l_comp] [
     l_l_display: 0.0 l_l_comp: 0.0
     l_l_display: l_p_display
     l_l_comp: l_p_comp
@@ -79,7 +79,7 @@ SWTJOGLProcessor__m_isHolderCreated_0: func [l_this] [
     return 0.0
     0.0
 ]
-SWTJOGLProcessor__m_setRenderer_1__pO: func [l_this l_p_renderer /local l_l_renderer] [
+SWTJOGLProcessor__m_setRenderer_1__pO__xAny: func [l_this l_p_renderer /local l_l_renderer] [
     l_l_renderer: 0.0
     l_l_renderer: l_p_renderer
     return 0.0
@@ -98,7 +98,7 @@ SWTJOGLProcessor__m_onSurfaceCreated_0: func [l_this] [
     return 0.0
     0.0
 ]
-SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO: func [l_this l_p_event /local l_l_event] [
+SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny: func [l_this l_p_event /local l_l_event] [
     l_l_event: 0.0
     l_l_event: l_p_event
     return 0.0
@@ -119,7 +119,7 @@ SWTJOGLProcessor__m_addListener_0: func [l_this] [
     return 0.0
     0.0
 ]
-SWTJOGLProcessor__m_addListeners_1__pO: func [l_this l_p_midlet /local l_l_midlet] [
+SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet: func [l_this l_p_midlet /local l_l_midlet] [
     l_l_midlet: 0.0
     l_l_midlet: l_p_midlet
     return 0.0
@@ -141,7 +141,7 @@ SWTJOGLProcessor__m_setCustom_3__pIID: func [l_this l_p_width l_p_height l_p_rat
     return 0.0
     0.0
 ]
-SWTJOGLProcessor__m_setRatioProcessor_1__pO: func [l_this l_p_ratioProcessor /local l_l_ratioProcessor] [
+SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor: func [l_this l_p_ratioProcessor /local l_l_ratioProcessor] [
     l_l_ratioProcessor: 0.0
     l_l_ratioProcessor: l_p_ratioProcessor
     return 0.0
@@ -152,7 +152,7 @@ SWTJOGLProcessor__m_isPortraitRatioProcessor_0: func [l_this] [
     return 0.0
     0.0
 ]
-SWTJOGLProcessor__m_charWidth_2__pOC: func [l_this l_p_font l_p_ch /local l_l_font l_l_ch] [
+SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char: func [l_this l_p_font l_p_ch /local l_l_font l_l_ch] [
     l_l_font: 0.0 l_l_ch: 0.0
     l_l_font: l_p_font
     l_l_ch: l_p_ch
@@ -163,7 +163,7 @@ SWTJOGLProcessor__m_charWidth_2__pOC: func [l_this l_p_font l_p_ch /local l_l_fo
     return 0.0
     0.0
 ]
-SWTJOGLProcessor__m_charsWidth_4__pOAII: func [l_this l_p_font l_p_ch l_p_offset l_p_length /local l_l_font l_l_ch l_l_offset l_l_length] [
+SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int: func [l_this l_p_font l_p_ch l_p_offset l_p_length /local l_l_font l_l_ch l_l_offset l_l_length] [
     l_l_font: 0.0 l_l_ch: 0.0 l_l_offset: 0.0 l_l_length: 0.0
     l_l_font: l_p_font
     l_l_ch: l_p_ch
@@ -176,7 +176,7 @@ SWTJOGLProcessor__m_charsWidth_4__pOAII: func [l_this l_p_font l_p_ch l_p_offset
     return 0.0
     0.0
 ]
-SWTJOGLProcessor__m_stringWidth_2__pOS: func [l_this l_p_font l_p_str /local l_l_font l_l_str] [
+SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String: func [l_this l_p_font l_p_str /local l_l_font l_l_str] [
     l_l_font: 0.0 l_l_str: 0.0
     l_l_font: l_p_font
     l_l_str: l_p_str
@@ -187,7 +187,7 @@ SWTJOGLProcessor__m_stringWidth_2__pOS: func [l_this l_p_font l_p_str /local l_l
     return 0.0
     0.0
 ]
-SWTJOGLProcessor__m_substringWidth_4__pOSII: func [l_this l_p_font l_p_str l_p_offset l_p_len /local l_l_font l_l_str l_l_offset l_l_len] [
+SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int: func [l_this l_p_font l_p_str l_p_offset l_p_len /local l_l_font l_l_str l_l_offset l_l_len] [
     l_l_font: 0.0 l_l_str: 0.0 l_l_offset: 0.0 l_l_len: 0.0
     l_l_font: l_p_font
     l_l_str: l_p_str

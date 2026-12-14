@@ -56,14 +56,14 @@ SimpleGravityVelocityMovement__new_1: func [l_p_speedBasicDecimal /local l_this]
     return l_this
     0.0
 ]
-SimpleGravityVelocityMovement__m_process_1__pO: func [l_this l_p_layer /local l_l_layer] [
+SimpleGravityVelocityMovement__m_process_1__pO__xAllBinaryGameLayer: func [l_this l_p_layer /local l_l_layer] [
     l_l_layer: 0.0
     l_l_layer: l_p_layer
     (jm_process_2__hUI (SimpleGravityVelocityMovement__uget_gravityUtil l_this) (jm_getVelocityProperties_0 l_this) (jgetf_GAME_GRAVITY_VELOCITY (SimpleGravityVelocityMovement__uget_gravityUtil l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BasicConstantVelocityMovement__m_process_1__hO l_this l_l_layer)
+    (BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer l_this l_l_layer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

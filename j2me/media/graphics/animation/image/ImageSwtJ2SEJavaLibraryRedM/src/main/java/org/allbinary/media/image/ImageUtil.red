@@ -116,12 +116,12 @@ ImageUtil__m_create_2__pII: func [l_this l_p_width l_p_height /local l_l_width l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    return (Image__new_3 l_l_display l_l_width l_l_height)
+    return (SwtGraphicsImage__new_3 l_l_display l_l_width l_l_height)
     return 0.0
     0.0
 ]
-ImageUtil__m_createBufferedImage_3__pAIZ: func [l_this l_p_bufferedImageArray l_p_percent l_p_scale /local l_l_bufferedImageArray l_l_percent l_l_scale l_l_size l_l_scaledBufferedImageArray l_l_bufferedImage l_l_imageData l_l_index l_jfirst_N91094 l_l_newWidth l_l_newHeight] [
-    l_l_bufferedImageArray: 0.0 l_l_percent: 0.0 l_l_scale: 0.0 l_l_size: 0.0 l_l_scaledBufferedImageArray: 0.0 l_l_bufferedImage: 0.0 l_l_imageData: 0.0 l_l_index: 0.0 l_jfirst_N91094: 0.0 l_l_newWidth: 0.0 l_l_newHeight: 0.0
+ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean: func [l_this l_p_bufferedImageArray l_p_percent l_p_scale /local l_l_bufferedImageArray l_l_percent l_l_scale l_l_size l_l_scaledBufferedImageArray l_l_bufferedImage l_l_imageData l_l_index l_jfirst_N96644 l_l_newWidth l_l_newHeight] [
+    l_l_bufferedImageArray: 0.0 l_l_percent: 0.0 l_l_scale: 0.0 l_l_size: 0.0 l_l_scaledBufferedImageArray: 0.0 l_l_bufferedImage: 0.0 l_l_imageData: 0.0 l_l_index: 0.0 l_jfirst_N96644: 0.0 l_l_newWidth: 0.0 l_l_newHeight: 0.0
     l_l_bufferedImageArray: l_p_bufferedImageArray
     l_l_percent: l_p_percent
     l_l_scale: l_p_scale
@@ -133,12 +133,12 @@ ImageUtil__m_createBufferedImage_3__pAIZ: func [l_this l_p_bufferedImageArray l_
     l_l_bufferedImage: 0.0
     l_l_imageData: 0.0
     l_l_index: 0.0
-    l_jfirst_N91094: 1.0
+    l_jfirst_N96644: 1.0
     forever [
-        if (not (l_jfirst_N91094 <> 0.0)) [
+        if (not (l_jfirst_N96644 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N91094: 0.0
+        l_jfirst_N96644: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -152,7 +152,7 @@ ImageUtil__m_createBufferedImage_3__pAIZ: func [l_this l_p_bufferedImageArray l_
         ]
         l_l_newWidth: (jidiv (ji (jr_imul (jgetf_width l_l_imageData) l_l_percent)) 100.0)
         l_l_newHeight: (jidiv (ji (jr_imul (jgetf_height l_l_imageData) l_l_percent)) 100.0)
-        (jr_aset l_l_scaledBufferedImageArray l_l_index (jm_createBufferedImage5_4__hOIIZ l_this l_l_bufferedImage l_l_newWidth l_l_newHeight l_l_scale))
+        (jr_aset l_l_scaledBufferedImageArray l_l_index (jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean l_this l_l_bufferedImage l_l_newWidth l_l_newHeight l_l_scale))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -164,8 +164,8 @@ ImageUtil__m_createBufferedImage_3__pAIZ: func [l_this l_p_bufferedImageArray l_
     return 0.0
     0.0
 ]
-ImageUtil__m_createBufferedImage2_3__pADZ: func [l_this l_p_bufferedImageArray l_p_percent l_p_scale /local l_l_bufferedImageArray l_l_percent l_l_scale l_l_size l_l_scaledBufferedImageArray l_l_bufferedImage l_l_imageData l_l_index l_jfirst_N91769 l_l_newWidth l_l_newHeight] [
-    l_l_bufferedImageArray: 0.0 l_l_percent: 0.0 l_l_scale: 0.0 l_l_size: 0.0 l_l_scaledBufferedImageArray: 0.0 l_l_bufferedImage: 0.0 l_l_imageData: 0.0 l_l_index: 0.0 l_jfirst_N91769: 0.0 l_l_newWidth: 0.0 l_l_newHeight: 0.0
+ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean: func [l_this l_p_bufferedImageArray l_p_percent l_p_scale /local l_l_bufferedImageArray l_l_percent l_l_scale l_l_size l_l_scaledBufferedImageArray l_l_bufferedImage l_l_imageData l_l_index l_jfirst_N97319 l_l_newWidth l_l_newHeight] [
+    l_l_bufferedImageArray: 0.0 l_l_percent: 0.0 l_l_scale: 0.0 l_l_size: 0.0 l_l_scaledBufferedImageArray: 0.0 l_l_bufferedImage: 0.0 l_l_imageData: 0.0 l_l_index: 0.0 l_jfirst_N97319: 0.0 l_l_newWidth: 0.0 l_l_newHeight: 0.0
     l_l_bufferedImageArray: l_p_bufferedImageArray
     l_l_percent: l_p_percent
     l_l_scale: l_p_scale
@@ -177,12 +177,12 @@ ImageUtil__m_createBufferedImage2_3__pADZ: func [l_this l_p_bufferedImageArray l
     l_l_bufferedImage: 0.0
     l_l_imageData: 0.0
     l_l_index: 0.0
-    l_jfirst_N91769: 1.0
+    l_jfirst_N97319: 1.0
     forever [
-        if (not (l_jfirst_N91769 <> 0.0)) [
+        if (not (l_jfirst_N97319 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N91769: 0.0
+        l_jfirst_N97319: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -196,7 +196,7 @@ ImageUtil__m_createBufferedImage2_3__pADZ: func [l_this l_p_bufferedImageArray l
         ]
         l_l_newWidth: (jr_d2i (jr_f32 ((jr_f32 (jgetf_width l_l_imageData)) * l_l_percent)))
         l_l_newHeight: (jr_d2i (jr_f32 ((jr_f32 (jgetf_height l_l_imageData)) * l_l_percent)))
-        (jr_aset l_l_scaledBufferedImageArray l_l_index (jm_createBufferedImage5_4__hOIIZ l_this l_l_bufferedImage l_l_newWidth l_l_newHeight l_l_scale))
+        (jr_aset l_l_scaledBufferedImageArray l_l_index (jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean l_this l_l_bufferedImage l_l_newWidth l_l_newHeight l_l_scale))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -208,8 +208,8 @@ ImageUtil__m_createBufferedImage2_3__pADZ: func [l_this l_p_bufferedImageArray l
     return 0.0
     0.0
 ]
-ImageUtil__m_createBufferedImage3_4__pAIIZ: func [l_this l_p_bufferedImageArray l_p_width l_p_height l_p_scale /local l_l_bufferedImageArray l_l_width l_l_height l_l_scale l_l_size l_l_scaledBufferedImageArray l_l_index l_jfirst_N92372] [
-    l_l_bufferedImageArray: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_scale: 0.0 l_l_size: 0.0 l_l_scaledBufferedImageArray: 0.0 l_l_index: 0.0 l_jfirst_N92372: 0.0
+ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean: func [l_this l_p_bufferedImageArray l_p_width l_p_height l_p_scale /local l_l_bufferedImageArray l_l_width l_l_height l_l_scale l_l_size l_l_scaledBufferedImageArray l_l_index l_jfirst_N97922] [
+    l_l_bufferedImageArray: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_scale: 0.0 l_l_size: 0.0 l_l_scaledBufferedImageArray: 0.0 l_l_index: 0.0 l_jfirst_N97922: 0.0
     l_l_bufferedImageArray: l_p_bufferedImageArray
     l_l_width: l_p_width
     l_l_height: l_p_height
@@ -220,12 +220,12 @@ ImageUtil__m_createBufferedImage3_4__pAIIZ: func [l_this l_p_bufferedImageArray 
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N92372: 1.0
+    l_jfirst_N97922: 1.0
     forever [
-        if (not (l_jfirst_N92372 <> 0.0)) [
+        if (not (l_jfirst_N97922 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N92372: 0.0
+        l_jfirst_N97922: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -241,26 +241,26 @@ ImageUtil__m_createBufferedImage3_4__pAIIZ: func [l_this l_p_bufferedImageArray 
     return 0.0
     0.0
 ]
-ImageUtil__m_createBufferedImage4_3__pOII: func [l_this l_p_bufferedImage l_p_newWidth l_p_newHeight /local l_l_bufferedImage l_l_newWidth l_l_newHeight] [
+ImageUtil__m_createBufferedImage4_3__pOII__xSwtGraphicsImage_int_int: func [l_this l_p_bufferedImage l_p_newWidth l_p_newHeight /local l_l_bufferedImage l_l_newWidth l_l_newHeight] [
     l_l_bufferedImage: 0.0 l_l_newWidth: 0.0 l_l_newHeight: 0.0
     l_l_bufferedImage: l_p_bufferedImage
     l_l_newWidth: l_p_newWidth
     l_l_newHeight: l_p_newHeight
-    return (jm_createBufferedImage5_4__hOIIZ l_this l_l_bufferedImage l_l_newWidth l_l_newHeight 1.0)
+    return (jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean l_this l_l_bufferedImage l_l_newWidth l_l_newHeight 1.0)
     return 0.0
     0.0
 ]
-ImageUtil__m_createBufferedImage5_4__pOIIZ: func [l_this l_p_bufferedImage l_p_newWidth l_p_newHeight l_p_scale /local l_l_bufferedImage l_l_newWidth l_l_newHeight l_l_scale] [
+ImageUtil__m_createBufferedImage5_4__pOIIZ__xSwtGraphicsImage_int_int_boolean: func [l_this l_p_bufferedImage l_p_newWidth l_p_newHeight l_p_scale /local l_l_bufferedImage l_l_newWidth l_l_newHeight l_l_scale] [
     l_l_bufferedImage: 0.0 l_l_newWidth: 0.0 l_l_newHeight: 0.0 l_l_scale: 0.0
     l_l_bufferedImage: l_p_bufferedImage
     l_l_newWidth: l_p_newWidth
     l_l_newHeight: l_p_newHeight
     l_l_scale: l_p_scale
-    return (jm_createBufferedImage6_5__hOIIZZ l_this l_l_bufferedImage l_l_newWidth l_l_newHeight l_l_scale 0.0)
+    return (jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean l_this l_l_bufferedImage l_l_newWidth l_l_newHeight l_l_scale 0.0)
     return 0.0
     0.0
 ]
-ImageUtil__m_createBufferedImage6_5__pOIIZZ: func [l_this l_p_bufferedImage l_p_newWidth l_p_newHeight l_p_scale l_p_allowTranslate /local l_l_bufferedImage l_l_newWidth l_l_newHeight l_l_scale l_l_allowTranslate l_l_imageData l_l_width l_l_height l_l_d_newWidth l_l_d_newHeight l_l_widthRatio l_l_heightRatio l_l_ratioX l_l_ratioY l_l_dx l_l_dy l_l_newBufferedImage l_l_gc l_l_affineTransform] [
+ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean: func [l_this l_p_bufferedImage l_p_newWidth l_p_newHeight l_p_scale l_p_allowTranslate /local l_l_bufferedImage l_l_newWidth l_l_newHeight l_l_scale l_l_allowTranslate l_l_imageData l_l_width l_l_height l_l_d_newWidth l_l_d_newHeight l_l_widthRatio l_l_heightRatio l_l_ratioX l_l_ratioY l_l_dx l_l_dy l_l_newBufferedImage l_l_gc l_l_affineTransform] [
     l_l_bufferedImage: 0.0 l_l_newWidth: 0.0 l_l_newHeight: 0.0 l_l_scale: 0.0 l_l_allowTranslate: 0.0 l_l_imageData: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_d_newWidth: 0.0 l_l_d_newHeight: 0.0 l_l_widthRatio: 0.0 l_l_heightRatio: 0.0 l_l_ratioX: 0.0 l_l_ratioY: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_newBufferedImage: 0.0 l_l_gc: 0.0 l_l_affineTransform: 0.0
     l_l_bufferedImage: l_p_bufferedImage
     l_l_newWidth: l_p_newWidth
@@ -297,7 +297,7 @@ ImageUtil__m_createBufferedImage6_5__pOIIZZ: func [l_this l_p_bufferedImage l_p_
             return 0.0
         ]
     ]
-    l_l_newBufferedImage: (Image__new_3 (jm_getDisplay_0 (BareMain__sget_shell)) l_l_newWidth l_l_newHeight)
+    l_l_newBufferedImage: (SwtGraphicsImage__new_3 (jm_getDisplay_0 (BareMain__sget_shell)) l_l_newWidth l_l_newHeight)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -317,7 +317,7 @@ ImageUtil__m_createBufferedImage6_5__pOIIZZ: func [l_this l_p_bufferedImage l_p_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setTransform_1__hO l_l_gc l_l_affineTransform)
+    (jm_setTransform_1__hO__xTransform l_l_gc l_l_affineTransform)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -329,7 +329,7 @@ ImageUtil__m_createBufferedImage6_5__pOIIZZ: func [l_this l_p_bufferedImage l_p_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_drawImage_9__hOIIUIIIII l_l_gc l_l_bufferedImage 0.0 0.0 (jgetf_width (jm_getBounds_0 l_l_bufferedImage)) (jgetf_height (jm_getBounds_0 l_l_bufferedImage)) 0.0 0.0 l_l_newWidth l_l_newHeight)
+    (jm_drawImage_9__hOIIUUIIII l_l_gc l_l_bufferedImage 0.0 0.0 (jgetf_width (jm_getBounds_0 l_l_bufferedImage)) (jgetf_height (jm_getBounds_0 l_l_bufferedImage)) 0.0 0.0 l_l_newWidth l_l_newHeight)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -341,7 +341,7 @@ ImageUtil__m_createBufferedImage6_5__pOIIZZ: func [l_this l_p_bufferedImage l_p_
     return 0.0
     0.0
 ]
-ImageUtil__m_drawTransformedImage_6__pOOIIII: func [l_this l_p_image l_p_parent l_p_dx l_p_dy l_p_width l_p_height /local l_l_image l_l_parent l_l_dx l_l_dy l_l_width l_l_height l_l_imageCanvas] [
+ImageUtil__m_drawTransformedImage_6__pOOIIII__xSwtGraphicsImage_Composite_int_int_int_int: func [l_this l_p_image l_p_parent l_p_dx l_p_dy l_p_width l_p_height /local l_l_image l_l_parent l_l_dx l_l_dy l_l_width l_l_height l_l_imageCanvas] [
     l_l_image: 0.0 l_l_parent: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_imageCanvas: 0.0
     l_l_image: l_p_image
     l_l_parent: l_p_parent
@@ -349,11 +349,11 @@ ImageUtil__m_drawTransformedImage_6__pOOIIII: func [l_this l_p_image l_p_parent 
     l_l_dy: l_p_dy
     l_l_width: l_p_width
     l_l_height: l_p_height
-    l_l_imageCanvas: (Canvas__new_2 l_l_parent (SWT__sget_NONE))
+    l_l_imageCanvas: (SwtWidgetsCanvas__new_2 l_l_parent (SWT__sget_NONE))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_addPaintListener_1__hO l_l_imageCanvas (ImageUtil_1__new_6 l_this l_l_dx l_l_dy l_l_image l_l_width l_l_height))
+    (jm_addPaintListener_1__hO__xPaintListener l_l_imageCanvas (ImageUtil_1__new_6 l_this l_l_dx l_l_dy l_l_image l_l_width l_l_height))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -361,7 +361,7 @@ ImageUtil__m_drawTransformedImage_6__pOOIIII: func [l_this l_p_image l_p_parent 
     return 0.0
     0.0
 ]
-ImageUtil__m_toString_1__pO: func [l_this l_p_bufferedImage /local l_l_bufferedImage l_l_commonLabels l_l_stringBuffer l_l_imageData] [
+ImageUtil__m_toString_1__pO__xSwtGraphicsImage: func [l_this l_p_bufferedImage /local l_l_bufferedImage l_l_commonLabels l_l_stringBuffer l_l_imageData] [
     l_l_bufferedImage: 0.0 l_l_commonLabels: 0.0 l_l_stringBuffer: 0.0 l_l_imageData: 0.0
     l_l_bufferedImage: l_p_bufferedImage
     l_l_commonLabels: (CommonLabels__s_getInstance_0)
@@ -439,7 +439,7 @@ ImageUtil_1__new_6: func [l_p_jouter l_p_c_dx l_p_c_dy l_p_c_image l_p_c_width l
     return l_this
     0.0
 ]
-ImageUtil_1__m_paintControl_1__pO: func [l_this l_p_event /local l_l_event l_l_gc l_l_affineTransform] [
+ImageUtil_1__m_paintControl_1__pO__xPaintEvent: func [l_this l_p_event /local l_l_event l_l_gc l_l_affineTransform] [
     l_l_event: 0.0 l_l_gc: 0.0 l_l_affineTransform: 0.0
     l_l_event: l_p_event
     l_l_gc: (jgetf_gc l_l_event)
@@ -459,7 +459,7 @@ ImageUtil_1__m_paintControl_1__pO: func [l_this l_p_event /local l_l_event l_l_g
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_drawImage_9__hOIIUIIIII l_l_gc (ImageUtil_1__uget_c_image l_this) 0.0 0.0 (jgetf_width (jm_getBounds_0 (ImageUtil_1__uget_c_image l_this))) (jgetf_height (jm_getBounds_0 (ImageUtil_1__uget_c_image l_this))) 0.0 0.0 (ImageUtil_1__uget_c_width l_this) (ImageUtil_1__uget_c_height l_this))
+    (jm_drawImage_9__hOIIUUIIII l_l_gc (ImageUtil_1__uget_c_image l_this) 0.0 0.0 (jgetf_width (jm_getBounds_0 (ImageUtil_1__uget_c_image l_this))) (jgetf_height (jm_getBounds_0 (ImageUtil_1__uget_c_image l_this))) 0.0 0.0 (ImageUtil_1__uget_c_width l_this) (ImageUtil_1__uget_c_height l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

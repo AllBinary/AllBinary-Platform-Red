@@ -59,7 +59,7 @@ BasePathFinderGraphVisitor__new_4: func [l_p_geographicMapInterface l_p_edgeMini
     return l_this
     0.0
 ]
-BasePathFinderGraphVisitor__m_visit_3__pOOO: func [l_this l_p_graph l_p_startPathFindingNodeList l_p_endPathFindingNodeList /local l_l_graph l_l_startPathFindingNodeList l_l_endPathFindingNodeList] [
+BasePathFinderGraphVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList: func [l_this l_p_graph l_p_startPathFindingNodeList l_p_endPathFindingNodeList /local l_l_graph l_l_startPathFindingNodeList l_l_endPathFindingNodeList] [
     l_l_graph: 0.0 l_l_startPathFindingNodeList: 0.0 l_l_endPathFindingNodeList: 0.0
     l_l_graph: l_p_graph
     l_l_startPathFindingNodeList: l_p_startPathFindingNodeList
@@ -67,7 +67,7 @@ BasePathFinderGraphVisitor__m_visit_3__pOOO: func [l_this l_p_graph l_p_startPat
     return 0.0
     0.0
 ]
-BasePathFinderGraphVisitor__m_fixPath_3__pOOO: func [l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_pathList /local l_l_startPathFindingNodeList l_l_endPathFindingNodeList l_l_pathList l_l_startPathFindingNode l_l_index l_jfirst_N68980] [
+BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList: func [l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_pathList /local l_l_startPathFindingNodeList l_l_endPathFindingNodeList l_l_pathList l_l_startPathFindingNode l_l_index l_jfirst_N68980] [
     l_l_startPathFindingNodeList: 0.0 l_l_endPathFindingNodeList: 0.0 l_l_pathList: 0.0 l_l_startPathFindingNode: 0.0 l_l_index: 0.0 l_jfirst_N68980: 0.0
     l_l_startPathFindingNodeList: l_p_startPathFindingNodeList
     l_l_endPathFindingNodeList: l_p_endPathFindingNodeList
@@ -102,14 +102,14 @@ BasePathFinderGraphVisitor__m_fixPath_3__pOOO: func [l_this l_p_startPathFinding
     return 0.0
     0.0
 ]
-BasePathFinderGraphVisitor__m_isValid_1__pO: func [l_this l_p_graphPath /local l_l_graphPath] [
+BasePathFinderGraphVisitor__m_isValid_1__pO__xAny: func [l_this l_p_graphPath /local l_l_graphPath] [
     l_l_graphPath: 0.0
     l_l_graphPath: l_p_graphPath
     return 0.0
     return 0.0
     0.0
 ]
-BasePathFinderGraphVisitor__m_getInvalidReason_1__pO: func [l_this l_p_graphPath /local l_l_graphPath] [
+BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xAny: func [l_this l_p_graphPath /local l_l_graphPath] [
     l_l_graphPath: 0.0
     l_l_graphPath: l_p_graphPath
     return (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))

@@ -73,7 +73,7 @@ PropertyInitUtil__s_getInstance_1__pI: func [l_p_value /local l_l_value l_l_comm
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_putF_3__hSOS l_l_logUtil (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_f62e09e4168f1061"))) l_l_value)) l_l_logUtil (jgetf_CONSTRUCTOR l_l_commonStrings))
+    (jm_putF_3__hSOS__xString_LogUtil_String l_l_logUtil (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_f62e09e4168f1061"))) l_l_value)) l_l_logUtil (jgetf_CONSTRUCTOR l_l_commonStrings))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

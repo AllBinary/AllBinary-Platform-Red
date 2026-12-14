@@ -98,7 +98,7 @@ GameInputMappingInstructionsCanvas__init_2: func [l_this l_p_commandListener l_p
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (GameInputMappingInstructionsCanvas__uset_colorFillPaintable l_this (jm_getInstance_2__hUZ (ColorFillPaintableFactory__s_getInstance_0) (jm_getBackgroundBasicColor_0 l_l_allBinaryGameLayerManager) 0.0))
+    (GameInputMappingInstructionsCanvas__uset_colorFillPaintable l_this (jm_getInstance_2__hUZ__xBasicColor_boolean (ColorFillPaintableFactory__s_getInstance_0) (jm_getBackgroundBasicColor_0 l_l_allBinaryGameLayerManager) 0.0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -116,7 +116,7 @@ GameInputMappingInstructionsCanvas__new_2: func [l_p_commandListener l_p_allBina
     return l_this
     0.0
 ]
-GameInputMappingInstructionsCanvas__m_initCommands_1__pO: func [l_this l_p_cmdListener /local l_l_cmdListener] [
+GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener: func [l_this l_p_cmdListener /local l_l_cmdListener] [
     l_l_cmdListener: 0.0
     l_l_cmdListener: l_p_cmdListener
     (jm_removeAllCommands_0 l_this)
@@ -127,21 +127,21 @@ GameInputMappingInstructionsCanvas__m_initCommands_1__pO: func [l_this l_p_cmdLi
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setCommandListener_1__hO l_this l_l_cmdListener)
+    (jm_setCommandListener_1__hO__xCommandListener l_this l_l_cmdListener)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GameInputMappingInstructionsCanvas__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_halfWidth l_l_beginWidth] [
+GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_halfWidth l_l_beginWidth] [
     l_l_graphics: 0.0 l_l_halfWidth: 0.0 l_l_beginWidth: 0.0
     l_l_graphics: l_p_graphics
-    (jm_process_1__hO (GameInputMappingInstructionsCanvas__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (GameInputMappingInstructionsCanvas__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paint_1__hO (GameInputMappingInstructionsCanvas__uget_colorFillPaintable l_this) l_l_graphics)
+    (jm_paint_1__hO__xGraphics (GameInputMappingInstructionsCanvas__uget_colorFillPaintable l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -165,7 +165,7 @@ GameInputMappingInstructionsCanvas__m_paint_1__pO: func [l_this l_p_graphics /lo
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (GameCommandCanvas__m_paint_1__hO l_this l_l_graphics)
+    (GameCommandCanvas__m_paint_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -75,10 +75,10 @@ KeyValueFactory__s_getInstance_0: func [] [
 KeyValueFactory__m_get_1__pS: func [l_this l_p_key /local l_l_key] [
     l_l_key: 0.0
     l_l_key: l_p_key
-    if ((jnot (jm_containsKey_1__hO (KeyValueFactory__uget_MAP l_this) l_l_key)) <> 0.0) [
+    if ((jnot (jm_containsKey_1__hO__xAny (KeyValueFactory__uget_MAP l_this) l_l_key)) <> 0.0) [
         return l_l_key
     ]
-    return (jm_get_1__hO (KeyValueFactory__uget_MAP l_this) l_l_key)
+    return (jm_get_1__hO__xAny (KeyValueFactory__uget_MAP l_this) l_l_key)
     return 0.0
     0.0
 ]

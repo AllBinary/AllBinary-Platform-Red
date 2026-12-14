@@ -300,8 +300,8 @@ ScrollMapPlayerGameInput__m_processInputKey_1__pI: func [l_this l_p_key /local l
     return 0.0
     0.0
 ]
-ScrollMapPlayerGameInput__m_processInput_1__pO: func [l_this l_p_layerManager /local l_l_layerManager l_l_size l_l_key l_l_index l_jfirst_N81940 l_l_gameKeyEvent l_l_e] [
-    l_l_layerManager: 0.0 l_l_size: 0.0 l_l_key: 0.0 l_l_index: 0.0 l_jfirst_N81940: 0.0 l_l_gameKeyEvent: 0.0 l_l_e: 0.0
+ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager: func [l_this l_p_layerManager /local l_l_layerManager l_l_size l_l_key l_l_index l_jfirst_N82018 l_l_gameKeyEvent l_l_e] [
+    l_l_layerManager: 0.0 l_l_size: 0.0 l_l_key: 0.0 l_l_index: 0.0 l_jfirst_N82018: 0.0 l_l_gameKeyEvent: 0.0 l_l_e: 0.0
     l_l_layerManager: l_p_layerManager
     forever [
         l_l_size: (jm_size_0 (ScrollMapPlayerGameInput__uget_inputList l_this))
@@ -310,12 +310,12 @@ ScrollMapPlayerGameInput__m_processInput_1__pO: func [l_this l_p_layerManager /l
         ]
         l_l_key: 0.0
         l_l_index: 0.0
-        l_jfirst_N81940: 1.0
+        l_jfirst_N82018: 1.0
         forever [
-            if (not (l_jfirst_N81940 <> 0.0)) [
+            if (not (l_jfirst_N82018 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N81940: 0.0
+            l_jfirst_N82018: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]

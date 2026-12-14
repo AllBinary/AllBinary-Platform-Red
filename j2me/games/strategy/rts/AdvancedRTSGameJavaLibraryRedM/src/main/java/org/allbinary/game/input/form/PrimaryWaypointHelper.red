@@ -78,7 +78,7 @@ PrimaryWaypointHelper__m_getWaypointLayer_0: func [l_this] [
     return 0.0
     0.0
 ]
-PrimaryWaypointHelper__m_setWaypointLayer_1__pO: func [l_this l_p_waypointLayer /local l_l_waypointLayer] [
+PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer: func [l_this l_p_waypointLayer /local l_l_waypointLayer] [
     l_l_waypointLayer: 0.0
     l_l_waypointLayer: l_p_waypointLayer
     (PrimaryWaypointHelper__uset_waypointLayer l_this l_l_waypointLayer)

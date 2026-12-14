@@ -79,7 +79,7 @@ BasicPopupMenuPaintable__init_3: func [l_this l_p_rectangle l_p_backgroundBasicC
             return 0.0
         ]
     ]
-    (jm_init_1__hO l_this l_l_rectangle)
+    (jm_init_1__hO__xRectangle l_this l_l_rectangle)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -97,7 +97,7 @@ BasicPopupMenuPaintable__new_3: func [l_p_rectangle l_p_backgroundBasicColor l_p
     return l_this
     0.0
 ]
-BasicPopupMenuPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_features l_l_isOpenGL l_l_BORDER] [
+BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font l_l_features l_l_isOpenGL l_l_BORDER] [
     l_l_graphics: 0.0 l_l_font: 0.0 l_l_features: 0.0 l_l_isOpenGL: 0.0 l_l_BORDER: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -112,24 +112,24 @@ BasicPopupMenuPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_updateMeasurement_2__hOS (BasicPopupMenuPaintable__uget_drawStringUtil l_this) l_l_graphics (BasicPopupMenuPaintable__uget_label l_this))
+    (jm_updateMeasurement_2__hOS__xGraphics_String (BasicPopupMenuPaintable__uget_drawStringUtil l_this) l_l_graphics (BasicPopupMenuPaintable__uget_label l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_BORDER: 0.0
     either ((either (any [((J2MEUtil__s_isHTML_0) <> 0.0) (l_l_isOpenGL <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-        l_l_BORDER: (jidiv (MyFontProcessor__s_defaultCharWidth_1__hO l_l_font) 2.0)
+        l_l_BORDER: (jidiv (MyFontProcessor__s_defaultCharWidth_1__hO__xFont l_l_font) 2.0)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
         either ((either (any [((either (any [((AndroidUtil__s_isAndroid_0) <> 0.0) ((J2MEUtil__s_isJ2SE_0) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((SWTUtil__sget_isSWT) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-            l_l_BORDER: (MyFontProcessor__s_defaultCharWidth_1__hO l_l_font)
+            l_l_BORDER: (MyFontProcessor__s_defaultCharWidth_1__hO__xFont l_l_font)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
-            l_l_BORDER: (ji (jr_imul (MyFontProcessor__s_defaultCharWidth_1__hO l_l_font) 2.0))
+            l_l_BORDER: (ji (jr_imul (MyFontProcessor__s_defaultCharWidth_1__hO__xFont l_l_font) 2.0))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -168,7 +168,7 @@ BasicPopupMenuPaintable__m_updateMeasurement_1__pO: func [l_this l_p_graphics /l
     return 0.0
     0.0
 ]
-BasicPopupMenuPaintable__m_init_1__pO: func [l_this l_p_rectangle /local l_l_rectangle l_l_width l_l_height l_l_rectangleFilledAnimation] [
+BasicPopupMenuPaintable__m_init_1__pO__xRectangle: func [l_this l_p_rectangle /local l_l_rectangle l_l_width l_l_height l_l_rectangleFilledAnimation] [
     l_l_rectangle: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_rectangleFilledAnimation: 0.0
     l_l_rectangle: l_p_rectangle
     (BasicPopupMenuPaintable__uset_rectangle l_this l_l_rectangle)
@@ -195,10 +195,10 @@ BasicPopupMenuPaintable__m_init_1__pO: func [l_this l_p_rectangle /local l_l_rec
     return 0.0
     0.0
 ]
-BasicPopupMenuPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_point l_l_x l_l_y l_l_width l_l_height] [
+BasicPopupMenuPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_point l_l_x l_l_y l_l_width l_l_height] [
     l_l_graphics: 0.0 l_l_point: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_width: 0.0 l_l_height: 0.0
     l_l_graphics: l_p_graphics
-    (jm_process_1__hO (BasicPopupMenuPaintable__uget_myFontProcessor l_this) l_l_graphics)
+    (jm_process_1__hO__xGraphics (BasicPopupMenuPaintable__uget_myFontProcessor l_this) l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -222,7 +222,7 @@ BasicPopupMenuPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_gra
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paintXY_3__hOII (BasicPopupMenuPaintable__uget_animationInterface l_this) l_l_graphics l_l_x l_l_y)
+    (jm_paintXY_3__hOII__xGraphics_int_int (BasicPopupMenuPaintable__uget_animationInterface l_this) l_l_graphics l_l_x l_l_y)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -230,7 +230,7 @@ BasicPopupMenuPaintable__m_paint_1__pO: func [l_this l_p_graphics /local l_l_gra
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paintVerticle_5__hOSIII (BasicPopupMenuPaintable__uget_drawStringUtil l_this) l_l_graphics (BasicPopupMenuPaintable__uget_label l_this) (ji (l_l_x + (BasicPopupMenuPaintable__uget_BORDER l_this))) (ji (l_l_y + (BasicPopupMenuPaintable__uget_offset l_this))) 0.0)
+    (jm_paintVerticle_5__hOSIII__xGraphics_String_int_int_int (BasicPopupMenuPaintable__uget_drawStringUtil l_this) l_l_graphics (BasicPopupMenuPaintable__uget_label l_this) (ji (l_l_x + (BasicPopupMenuPaintable__uget_BORDER l_this))) (ji (l_l_y + (BasicPopupMenuPaintable__uget_offset l_this))) 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

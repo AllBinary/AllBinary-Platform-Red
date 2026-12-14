@@ -67,7 +67,7 @@ TiledLayerUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII: func [l_this l_p_terrainTiledLayer l_p_x l_p_width l_p_mapBorderBufferWidth /local l_l_terrainTiledLayer l_l_x l_l_width l_l_mapBorderBufferWidth l_l_newX l_l_maxRight] [
+TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int: func [l_this l_p_terrainTiledLayer l_p_x l_p_width l_p_mapBorderBufferWidth /local l_l_terrainTiledLayer l_l_x l_l_width l_l_mapBorderBufferWidth l_l_newX l_l_maxRight] [
     l_l_terrainTiledLayer: 0.0 l_l_x: 0.0 l_l_width: 0.0 l_l_mapBorderBufferWidth: 0.0 l_l_newX: 0.0 l_l_maxRight: 0.0
     l_l_terrainTiledLayer: l_p_terrainTiledLayer
     l_l_x: l_p_x
@@ -88,7 +88,7 @@ TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII: func [l_this l_p_terrainTiledLayer
     return 0.0
     0.0
 ]
-TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII: func [l_this l_p_terrainTiledLayer l_p_y l_p_height l_p_mapBorderBufferHeight /local l_l_terrainTiledLayer l_l_y l_l_height l_l_mapBorderBufferHeight l_l_newY l_l_maxBottom] [
+TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int: func [l_this l_p_terrainTiledLayer l_p_y l_p_height l_p_mapBorderBufferHeight /local l_l_terrainTiledLayer l_l_y l_l_height l_l_mapBorderBufferHeight l_l_newY l_l_maxBottom] [
     l_l_terrainTiledLayer: 0.0 l_l_y: 0.0 l_l_height: 0.0 l_l_mapBorderBufferHeight: 0.0 l_l_newY: 0.0 l_l_maxBottom: 0.0
     l_l_terrainTiledLayer: l_p_terrainTiledLayer
     l_l_y: l_p_y
@@ -109,7 +109,7 @@ TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII: func [l_this l_p_terrainTiledLayer
     return 0.0
     0.0
 ]
-TiledLayerUtil__m_keepOnMapX_3__pOII: func [l_this l_p_terrainTiledLayer l_p_x l_p_width /local l_l_terrainTiledLayer l_l_x l_l_width l_l_newX l_l_maxRight] [
+TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int: func [l_this l_p_terrainTiledLayer l_p_x l_p_width /local l_l_terrainTiledLayer l_l_x l_l_width l_l_newX l_l_maxRight] [
     l_l_terrainTiledLayer: 0.0 l_l_x: 0.0 l_l_width: 0.0 l_l_newX: 0.0 l_l_maxRight: 0.0
     l_l_terrainTiledLayer: l_p_terrainTiledLayer
     l_l_x: l_p_x
@@ -129,7 +129,7 @@ TiledLayerUtil__m_keepOnMapX_3__pOII: func [l_this l_p_terrainTiledLayer l_p_x l
     return 0.0
     0.0
 ]
-TiledLayerUtil__m_keepOnMapY_3__pOII: func [l_this l_p_terrainTiledLayer l_p_y l_p_height /local l_l_terrainTiledLayer l_l_y l_l_height l_l_newY l_l_maxBottom] [
+TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int: func [l_this l_p_terrainTiledLayer l_p_y l_p_height /local l_l_terrainTiledLayer l_l_y l_l_height l_l_newY l_l_maxBottom] [
     l_l_terrainTiledLayer: 0.0 l_l_y: 0.0 l_l_height: 0.0 l_l_newY: 0.0 l_l_maxBottom: 0.0
     l_l_terrainTiledLayer: l_p_terrainTiledLayer
     l_l_y: l_p_y

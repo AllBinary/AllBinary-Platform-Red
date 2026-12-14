@@ -96,11 +96,11 @@ BasicPlayer__m_close_0: func [l_this] [
     return 0.0
     0.0
 ]
-BasicPlayer__m_addPlayerListener_1__pO: func [l_this l_p_playerListener /local l_l_playerListener] [
+BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener: func [l_this l_p_playerListener /local l_l_playerListener] [
     l_l_playerListener: 0.0
     l_l_playerListener: l_p_playerListener
-    if ((jnot (jm_contains_1__hO (BasicPlayer__uget_listenersList l_this) l_l_playerListener)) <> 0.0) [
-        (jm_add_1__hO (BasicPlayer__uget_listenersList l_this) l_l_playerListener)
+    if ((jnot (jm_contains_1__hO__xPlayerListener (BasicPlayer__uget_listenersList l_this) l_l_playerListener)) <> 0.0) [
+        (jm_add_1__hO__xPlayerListener (BasicPlayer__uget_listenersList l_this) l_l_playerListener)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -108,10 +108,10 @@ BasicPlayer__m_addPlayerListener_1__pO: func [l_this l_p_playerListener /local l
     return 0.0
     0.0
 ]
-BasicPlayer__m_removePlayerListener_1__pO: func [l_this l_p_playerListener /local l_l_playerListener] [
+BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener: func [l_this l_p_playerListener /local l_l_playerListener] [
     l_l_playerListener: 0.0
     l_l_playerListener: l_p_playerListener
-    (jm_remove_1__hO (BasicPlayer__uget_listenersList l_this) l_l_playerListener)
+    (jm_remove_1__hO__xPlayerListener (BasicPlayer__uget_listenersList l_this) l_l_playerListener)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -145,7 +145,7 @@ BasicPlayer__m_getTimeBase_0: func [l_this] [
     return 0.0
     0.0
 ]
-BasicPlayer__m_setTimeBase_1__pO: func [l_this l_p_timeBase /local l_l_timeBase] [
+BasicPlayer__m_setTimeBase_1__pO__xTimeBase: func [l_this l_p_timeBase /local l_l_timeBase] [
     l_l_timeBase: 0.0
     l_l_timeBase: l_p_timeBase
     (BasicPlayer__uset_timeBase l_this l_l_timeBase)

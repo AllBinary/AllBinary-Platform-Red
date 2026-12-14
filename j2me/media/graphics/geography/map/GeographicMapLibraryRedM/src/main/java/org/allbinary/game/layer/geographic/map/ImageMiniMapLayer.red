@@ -78,14 +78,14 @@ ImageMiniMapLayer__m_init_0: func [l_this /local l_l_aWidth l_l_aHeight] [
     return 0.0
     0.0
 ]
-ImageMiniMapLayer__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+ImageMiniMapLayer__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     (jm_drawImage_4__hOUUI l_l_graphics (ImageMiniMapLayer__uget_image l_this) (ImageMiniMapLayer__uget_x l_this) (ImageMiniMapLayer__uget_y l_this) (ImageMiniMapLayer__uget_anchor l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_paintDots_1__hO l_this l_l_graphics)
+    (jm_paintDots_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

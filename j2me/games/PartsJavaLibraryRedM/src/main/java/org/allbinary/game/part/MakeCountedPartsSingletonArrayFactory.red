@@ -76,7 +76,7 @@ MakeCountedPartsSingletonArrayFactory__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA: func [l_this l_p_partInterfaceArray /local l_l_partInterfaceArray l_l_index l_jfirst_N69594 l_l_countedBasicArrayList l_l_layerInterfaceFactoryInterface l_l_size l_jfirst_N69846 l_l_stringBuffer l_l_commonStrings l_l_newPartInterfaceArray l_l_newSize l_jfirst_N70449] [
+MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA: func [l_this l_p_partInterfaceArray /local l_l_partInterfaceArray l_l_index l_jfirst_N69594 l_l_countedBasicArrayList l_l_layerInterfaceFactoryInterface l_l_size l_jfirst_N69846 l_l_stringBuffer l_l_commonStrings l_l_newPartInterfaceArray l_l_newSize l_jfirst_N70449] [
     l_l_partInterfaceArray: 0.0 l_l_index: 0.0 l_jfirst_N69594: 0.0 l_l_countedBasicArrayList: 0.0 l_l_layerInterfaceFactoryInterface: 0.0 l_l_size: 0.0 l_jfirst_N69846: 0.0 l_l_stringBuffer: 0.0 l_l_commonStrings: 0.0 l_l_newPartInterfaceArray: 0.0 l_l_newSize: 0.0 l_jfirst_N70449: 0.0
     l_l_partInterfaceArray: l_p_partInterfaceArray
     (MakeCountedPartsSingletonArrayFactory__uset_list l_this (BasicArrayListD__new_0))
@@ -124,7 +124,7 @@ MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA: func [l_this l_p_part
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_add_1__hO (MakeCountedPartsSingletonArrayFactory__uget_list l_this) (CountedLayerInterfaceFactoryPart__new_2 0.0 l_l_layerInterfaceFactoryInterface))
+        (jm_add_1__hO__xCountedLayerInterfaceFactoryPart (MakeCountedPartsSingletonArrayFactory__uget_list l_this) (CountedLayerInterfaceFactoryPart__new_2 0.0 l_l_layerInterfaceFactoryInterface))
         if (not (jexc == 0.0)) [
             break
         ]

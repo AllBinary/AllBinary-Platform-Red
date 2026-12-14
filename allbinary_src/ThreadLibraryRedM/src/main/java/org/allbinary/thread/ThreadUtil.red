@@ -76,7 +76,7 @@ ThreadUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-ThreadUtil__m_isRunning_1__pO: func [l_this l_p_thread /local l_l_thread] [
+ThreadUtil__m_isRunning_1__pO__xThread: func [l_this l_p_thread /local l_l_thread] [
     l_l_thread: 0.0
     l_l_thread: l_p_thread
     either ((either (all [((either (not (l_l_thread == 0.0)) [1.0] [0.0]) <> 0.0) ((jm_isAlive_0 l_l_thread) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
@@ -87,10 +87,10 @@ ThreadUtil__m_isRunning_1__pO: func [l_this l_p_thread /local l_l_thread] [
     return 0.0
     0.0
 ]
-ThreadUtil__m_join_1__pO: func [l_this l_p_thread /local l_l_thread] [
+ThreadUtil__m_join_1__pO__xThread: func [l_this l_p_thread /local l_l_thread] [
     l_l_thread: 0.0
     l_l_thread: l_p_thread
-    if ((jm_isRunning_1__hO (ThreadUtil__s_getInstance_0) l_l_thread) <> 0.0) [
+    if ((jm_isRunning_1__hO__xThread (ThreadUtil__s_getInstance_0) l_l_thread) <> 0.0) [
         (jm_putF_3__hSOS (ThreadUtil__uget_logUtil l_this) (jr_str (jr_lit "jls_2c3e22031e8f6cc5")) l_this (ThreadUtil__uget_JOIN l_this))
         if (not (jexc == 0.0)) [
             return 0.0

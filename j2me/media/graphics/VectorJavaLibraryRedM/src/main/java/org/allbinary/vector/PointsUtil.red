@@ -67,7 +67,7 @@ PointsUtil__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-PointsUtil__m_adjustXY_3__pAII: func [l_this l_p_points l_p_x l_p_y /local l_l_points l_l_x l_l_y l_l_size l_l_newPoints l_l_index l_jfirst_N66026 l_l_size2 l_l_index2 l_jfirst_N66152] [
+PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int: func [l_this l_p_points l_p_x l_p_y /local l_l_points l_l_x l_l_y l_l_size l_l_newPoints l_l_index l_jfirst_N66026 l_l_size2 l_l_index2 l_jfirst_N66152] [
     l_l_points: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_size: 0.0 l_l_newPoints: 0.0 l_l_index: 0.0 l_jfirst_N66026: 0.0 l_l_size2: 0.0 l_l_index2: 0.0 l_jfirst_N66152: 0.0
     l_l_points: l_p_points
     l_l_x: l_p_x
@@ -136,15 +136,15 @@ PointsUtil__m_adjustXY_3__pAII: func [l_this l_p_points l_p_x l_p_y /local l_l_p
     return 0.0
     0.0
 ]
-PointsUtil__m_adjust_2__pAI: func [l_this l_p_points l_p_both /local l_l_points l_l_both] [
+PointsUtil__m_adjust_2__pAI__xintAA_int: func [l_this l_p_points l_p_both /local l_l_points l_l_both] [
     l_l_points: 0.0 l_l_both: 0.0
     l_l_points: l_p_points
     l_l_both: l_p_both
-    return (jm_adjust_3__hAII l_this l_l_points l_l_both l_l_both)
+    return (jm_adjust_3__hAII__xintAA_int_int l_this l_l_points l_l_both l_l_both)
     return 0.0
     0.0
 ]
-PointsUtil__m_adjust_3__pAII: func [l_this l_p_points l_p_x l_p_y /local l_l_points l_l_x l_l_y l_l_newPoints l_l_index2 l_jfirst_N67001] [
+PointsUtil__m_adjust_3__pAII__xintAA_int_int: func [l_this l_p_points l_p_x l_p_y /local l_l_points l_l_x l_l_y l_l_newPoints l_l_index2 l_jfirst_N67001] [
     l_l_points: 0.0 l_l_x: 0.0 l_l_y: 0.0 l_l_newPoints: 0.0 l_l_index2: 0.0 l_jfirst_N67001: 0.0
     l_l_points: l_p_points
     l_l_x: l_p_x

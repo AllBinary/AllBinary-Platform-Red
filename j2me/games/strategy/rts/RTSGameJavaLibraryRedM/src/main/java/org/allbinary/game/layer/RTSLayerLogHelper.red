@@ -67,14 +67,14 @@ RTSLayerLogHelper__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-RTSLayerLogHelper__m_setClosestGeographicMapCellHistory_2__pOO: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_pathsList /local l_l_associatedAdvancedRTSGameLayer l_l_pathsList] [
+RTSLayerLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_pathsList /local l_l_associatedAdvancedRTSGameLayer l_l_pathsList] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_pathsList: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_pathsList: l_p_pathsList
     return 0.0
     0.0
 ]
-RTSLayerLogHelper__m_trackTo_5__pOOIIS: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_nextUnvisitedPathGeographicMapCellPosition l_p_dx l_p_dy l_p_reason /local l_l_associatedAdvancedRTSGameLayer l_l_nextUnvisitedPathGeographicMapCellPosition l_l_dx l_l_dy l_l_reason] [
+RTSLayerLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_nextUnvisitedPathGeographicMapCellPosition l_p_dx l_p_dy l_p_reason /local l_l_associatedAdvancedRTSGameLayer l_l_nextUnvisitedPathGeographicMapCellPosition l_l_dx l_l_dy l_l_reason] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_nextUnvisitedPathGeographicMapCellPosition: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_reason: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_nextUnvisitedPathGeographicMapCellPosition: l_p_nextUnvisitedPathGeographicMapCellPosition
@@ -84,7 +84,7 @@ RTSLayerLogHelper__m_trackTo_5__pOOIIS: func [l_this l_p_associatedAdvancedRTSGa
     return 0.0
     0.0
 ]
-RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_dx l_p_dy l_p_angleInfo l_p_angle l_p_movementAngle l_p_evading l_p_targetAngle /local l_l_associatedAdvancedRTSGameLayer l_l_dx l_l_dy l_l_angleInfo l_l_angle l_l_movementAngle l_l_evading l_l_targetAngle] [
+RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_dx l_p_dy l_p_angleInfo l_p_angle l_p_movementAngle l_p_evading l_p_targetAngle /local l_l_associatedAdvancedRTSGameLayer l_l_dx l_l_dy l_l_angleInfo l_l_angle l_l_movementAngle l_l_evading l_l_targetAngle] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_angleInfo: 0.0 l_l_angle: 0.0 l_l_movementAngle: 0.0 l_l_evading: 0.0 l_l_targetAngle: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_dx: l_p_dx
@@ -97,80 +97,80 @@ RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI: func [l_this l_p_associatedAdvancedRTS
     return 0.0
     0.0
 ]
-RTSLayerLogHelper__m_doneMoving_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     return 0.0
     0.0
 ]
-RTSLayerLogHelper__m_closeEnough_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     return 0.0
     0.0
 ]
-RTSLayerLogHelper__m_movingLeft_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     return 0.0
     0.0
 ]
-RTSLayerLogHelper__m_movingRight_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     return 0.0
     0.0
 ]
-RTSLayerLogHelper__m_movingUp_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     return 0.0
     0.0
 ]
-RTSLayerLogHelper__m_movingDown_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     return 0.0
     0.0
 ]
-RTSLayerLogHelper__m_currentMoveEnded_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     return 0.0
     0.0
 ]
-RTSLayerLogHelper__m_evade_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerLogHelper__m_evade_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     return 0.0
     0.0
 ]
-RTSLayerLogHelper__m_rotateLeft_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     return 0.0
     0.0
 ]
-RTSLayerLogHelper__m_rotateRight_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     return 0.0
     0.0
 ]
-RTSLayerLogHelper__m_handle_2__pOO: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_movementAngle /local l_l_associatedAdvancedRTSGameLayer l_l_movementAngle] [
+RTSLayerLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_movementAngle /local l_l_associatedAdvancedRTSGameLayer l_l_movementAngle] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_movementAngle: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_movementAngle: l_p_movementAngle
     return 0.0
     0.0
 ]
-RTSLayerLogHelper__m_noRotation_1__pO: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
+RTSLayerLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface: func [l_this l_p_associatedAdvancedRTSGameLayer /local l_l_associatedAdvancedRTSGameLayer] [
     l_l_associatedAdvancedRTSGameLayer: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     return 0.0
     0.0
 ]
-RTSLayerLogHelper__m_notOnPath_4__pOOOO: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_geographicMapCellHistory l_p_currentGeographicMapCellPosition l_p_pathList /local l_l_associatedAdvancedRTSGameLayer l_l_geographicMapCellHistory l_l_currentGeographicMapCellPosition l_l_pathList] [
+RTSLayerLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList: func [l_this l_p_associatedAdvancedRTSGameLayer l_p_geographicMapCellHistory l_p_currentGeographicMapCellPosition l_p_pathList /local l_l_associatedAdvancedRTSGameLayer l_l_geographicMapCellHistory l_l_currentGeographicMapCellPosition l_l_pathList] [
     l_l_associatedAdvancedRTSGameLayer: 0.0 l_l_geographicMapCellHistory: 0.0 l_l_currentGeographicMapCellPosition: 0.0 l_l_pathList: 0.0
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_geographicMapCellHistory: l_p_geographicMapCellHistory

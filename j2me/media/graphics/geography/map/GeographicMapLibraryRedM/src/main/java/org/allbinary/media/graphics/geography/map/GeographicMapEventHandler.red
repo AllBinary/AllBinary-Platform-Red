@@ -73,11 +73,11 @@ GeographicMapEventHandler__new_0: func [/local l_this] [
     return l_this
     0.0
 ]
-GeographicMapEventHandler__m_addListener_1__pO: func [l_this l_p_gameLayer /local l_l_gameLayer] [
+GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer: func [l_this l_p_gameLayer /local l_l_gameLayer] [
     l_l_gameLayer: 0.0
     l_l_gameLayer: l_p_gameLayer
-    if ((jnot (jm_contains_1__hO (GeographicMapEventHandler__uget_list l_this) l_l_gameLayer)) <> 0.0) [
-        (jm_add_1__hO (GeographicMapEventHandler__uget_list l_this) l_l_gameLayer)
+    if ((jnot (jm_contains_1__hO__xAllBinaryGameLayer (GeographicMapEventHandler__uget_list l_this) l_l_gameLayer)) <> 0.0) [
+        (jm_add_1__hO__xAllBinaryGameLayer (GeographicMapEventHandler__uget_list l_this) l_l_gameLayer)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -97,26 +97,26 @@ GeographicMapEventHandler__m_removeAllListeners_0: func [l_this] [
     return 0.0
     0.0
 ]
-GeographicMapEventHandler__m_removeListener_1__pO: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
+GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface: func [l_this l_p_eventListenerInterface /local l_l_eventListenerInterface] [
     l_l_eventListenerInterface: 0.0
     l_l_eventListenerInterface: l_p_eventListenerInterface
-    (jm_remove_1__hO (GeographicMapEventHandler__uget_list l_this) l_l_eventListenerInterface)
+    (jm_remove_1__hO__xEventListenerInterface (GeographicMapEventHandler__uget_list l_this) l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BasicEventHandler__m_removeListener_1__hO l_this l_l_eventListenerInterface)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface l_this l_l_eventListenerInterface)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-GeographicMapEventHandler__m_fireEvent_0: func [l_this /local l_l_index l_jfirst_N69961 l_l_gameLayer l_l_e] [
-    l_l_index: 0.0 l_jfirst_N69961: 0.0 l_l_gameLayer: 0.0 l_l_e: 0.0
+GeographicMapEventHandler__m_fireEvent_0: func [l_this /local l_l_index l_jfirst_N69976 l_l_gameLayer l_l_e] [
+    l_l_index: 0.0 l_jfirst_N69976: 0.0 l_l_gameLayer: 0.0 l_l_e: 0.0
     l_l_index: (jm_size_0 (GeographicMapEventHandler__uget_list l_this))
-    l_jfirst_N69961: 1.0
+    l_jfirst_N69976: 1.0
     forever [
-        l_jfirst_N69961: 0.0
+        l_jfirst_N69976: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]

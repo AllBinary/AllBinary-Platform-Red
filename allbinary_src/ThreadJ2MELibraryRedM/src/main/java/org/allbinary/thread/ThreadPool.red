@@ -158,7 +158,7 @@ ThreadPool__m_runAPriorityTask_0: func [l_this] [
     return 0.0
     0.0
 ]
-ThreadPool__m_runTaskWithPriority_1__pO: func [l_this l_p_task /local l_l_task l_l_size l_l_runnable l_l_lowerPriorityRunnable l_l_index l_jfirst_N71167] [
+ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable: func [l_this l_p_task /local l_l_task l_l_size l_l_runnable l_l_lowerPriorityRunnable l_l_index l_jfirst_N71167] [
     l_l_task: 0.0 l_l_size: 0.0 l_l_runnable: 0.0 l_l_lowerPriorityRunnable: 0.0 l_l_index: 0.0 l_jfirst_N71167: 0.0
     l_l_task: l_p_task
     if ((jnot (ThreadPool__uget_isAlive l_this)) <> 0.0) [
@@ -197,16 +197,16 @@ ThreadPool__m_runTaskWithPriority_1__pO: func [l_this l_p_task /local l_l_task l
             return 0.0
         ]
         either ((either (l_l_lowerPriorityRunnable == (jgetf_NULL_PRIORITY_RUNNABLE (ThreadPool__uget_threadObjectUtil l_this))) [1.0] [0.0]) <> 0.0) [
-            (jm_add_1__hO (ThreadPool__uget_taskQueue l_this) l_l_task)
+            (jm_add_1__hO__xPriorityRunnable (ThreadPool__uget_taskQueue l_this) l_l_task)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
-            l_l_index: (jm_indexOf_1__hO (ThreadPool__uget_taskQueue l_this) l_l_lowerPriorityRunnable)
+            l_l_index: (jm_indexOf_1__hO__xPriorityRunnable (ThreadPool__uget_taskQueue l_this) l_l_lowerPriorityRunnable)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            (jm_addAt_2__hIO (ThreadPool__uget_taskQueue l_this) l_l_index l_l_task)
+            (jm_addAt_2__hIO__xint_PriorityRunnable (ThreadPool__uget_taskQueue l_this) l_l_index l_l_task)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
@@ -219,7 +219,7 @@ ThreadPool__m_runTaskWithPriority_1__pO: func [l_this l_p_task /local l_l_task l
     return 0.0
     0.0
 ]
-ThreadPool__m_runTask_1__pO: func [l_this l_p_task /local l_l_task] [
+ThreadPool__m_runTask_1__pO__xRunnable: func [l_this l_p_task /local l_l_task] [
     l_l_task: 0.0
     l_l_task: l_p_task
     if ((jnot (ThreadPool__uget_isAlive l_this)) <> 0.0) [
@@ -229,7 +229,7 @@ ThreadPool__m_runTask_1__pO: func [l_this l_p_task /local l_l_task] [
         ]
     ]
     if ((either (not (l_l_task == 0.0)) [1.0] [0.0]) <> 0.0) [
-        (jm_add_1__hO (ThreadPool__uget_taskQueue l_this) l_l_task)
+        (jm_add_1__hO__xRunnable (ThreadPool__uget_taskQueue l_this) l_l_task)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -326,13 +326,13 @@ ThreadPool__m_threadStopped_0: func [l_this] [
     return 0.0
     0.0
 ]
-ThreadPool__m_startTask_1__pO: func [l_this l_p_task /local l_l_task] [
+ThreadPool__m_startTask_1__pO__xRunnable: func [l_this l_p_task /local l_l_task] [
     l_l_task: 0.0
     l_l_task: l_p_task
     return 0.0
     0.0
 ]
-ThreadPool__m_completedTask_1__pO: func [l_this l_p_task /local l_l_task] [
+ThreadPool__m_completedTask_1__pO__xRunnable: func [l_this l_p_task /local l_l_task] [
     l_l_task: 0.0
     l_l_task: l_p_task
     return 0.0

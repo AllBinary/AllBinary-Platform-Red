@@ -84,7 +84,7 @@ LevelHudWidget__new_3: func [l_p_maxlevel l_p_location l_p_direction /local l_th
     return l_this
     0.0
 ]
-LevelHudWidget__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
+LevelHudWidget__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l_l_font] [
     l_l_graphics: 0.0 l_l_font: 0.0
     l_l_graphics: l_p_graphics
     l_l_font: (jm_getFont_0 l_l_graphics)
@@ -99,7 +99,7 @@ LevelHudWidget__m_updateMeasurement_1__pO: func [l_this l_p_graphics /local l_l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (BasicHud__m_updateMeasurement_1__hO l_this l_l_graphics)
+    (BasicHud__m_updateMeasurement_1__hO__xGraphics l_this l_l_graphics)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -159,7 +159,7 @@ LevelHudWidget__m_isComplete_0: func [l_this] [
     return 0.0
     0.0
 ]
-LevelHudWidget__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+LevelHudWidget__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     (BasicHud__m_paintDX_8__hOAIIAIII l_this l_l_graphics (LevelHudWidget__uget_levelString l_this) 0.0 (jr_alen (LevelHudWidget__uget_levelString l_this)) (LevelHudWidget__uget_levelNumberCharArray l_this) 0.0 (LevelHudWidget__uget_levelNumberTotalDigits l_this) (LevelHudWidget__uget_offset l_this))
@@ -169,7 +169,7 @@ LevelHudWidget__m_paint_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
     return 0.0
     0.0
 ]
-LevelHudWidget__m_paintThreed_1__pO: func [l_this l_p_graphics /local l_l_graphics] [
+LevelHudWidget__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics] [
     l_l_graphics: 0.0
     l_l_graphics: l_p_graphics
     return 0.0

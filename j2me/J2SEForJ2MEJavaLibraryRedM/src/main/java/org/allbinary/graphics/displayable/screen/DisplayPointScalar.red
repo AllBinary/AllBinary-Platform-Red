@@ -82,7 +82,7 @@ DisplayPointScalar__m_processY_1__pI: func [l_this l_p_value /local l_l_value] [
     return 0.0
     0.0
 ]
-DisplayPointScalar__m_process_1__pO: func [l_this l_p_point /local l_l_point] [
+DisplayPointScalar__m_process_1__pO__xGPoint: func [l_this l_p_point /local l_l_point] [
     l_l_point: 0.0
     l_l_point: l_p_point
     return l_l_point

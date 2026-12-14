@@ -55,7 +55,7 @@ PreGameScrollSelectionForm__new_5: func [l_p_title l_p_items l_p_formPaintableFa
     return l_this
     0.0
 ]
-PreGameScrollSelectionForm__m_init_1__pO: func [l_this l_p_rectangle /local l_l_rectangle] [
+PreGameScrollSelectionForm__m_init_1__pO__xRectangle: func [l_this l_p_rectangle /local l_l_rectangle] [
     l_l_rectangle: 0.0
     l_l_rectangle: l_p_rectangle
     (ScrollCurrentSelectionForm__m_init_2__hOU l_this l_l_rectangle (jgetf_TEMP_HORIZONTAL_FORM (FormTypeFactory__s_getInstance_0)))

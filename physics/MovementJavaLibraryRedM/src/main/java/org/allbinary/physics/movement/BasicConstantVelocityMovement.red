@@ -47,7 +47,7 @@ BasicConstantVelocityMovement__init_2: func [l_this l_p_basicDecimal l_p_velocit
         return 0.0
     ]
     (BasicConstantVelocityMovement__initFields l_this)
-    (jm_setSpeedBasicDecimal_1__hO l_this l_l_basicDecimal)
+    (jm_setSpeedBasicDecimal_1__hO__xBasicDecimal l_this l_l_basicDecimal)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -66,7 +66,7 @@ BasicConstantVelocityMovement__new_2: func [l_p_basicDecimal l_p_velocityPropert
     return l_this
     0.0
 ]
-BasicConstantVelocityMovement__m_init_3__pOII: func [l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle /local l_l_speedBasicDecimal l_l_angle l_l_otherAngle l_l_angleFactory] [
+BasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int: func [l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle /local l_l_speedBasicDecimal l_l_angle l_l_otherAngle l_l_angleFactory] [
     l_l_speedBasicDecimal: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0 l_l_angleFactory: 0.0
     l_l_speedBasicDecimal: l_p_speedBasicDecimal
     l_l_angle: l_p_angle
@@ -76,14 +76,14 @@ BasicConstantVelocityMovement__m_init_3__pOII: func [l_this l_p_speedBasicDecima
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setVelocityWithBigDecimal_3__hOUU (BasicConstantVelocityMovement__uget_velocityProperties l_this) l_l_speedBasicDecimal (jm_getAt_1__hI l_l_angleFactory l_l_angle) (jm_getAt_1__hI l_l_angleFactory l_l_otherAngle))
+    (jm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_Angle_Angle (BasicConstantVelocityMovement__uget_velocityProperties l_this) l_l_speedBasicDecimal (jm_getAt_1__hI l_l_angleFactory l_l_angle) (jm_getAt_1__hI l_l_angleFactory l_l_otherAngle))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     return 0.0
     0.0
 ]
-BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII: func [l_this l_p_layer l_p_radius l_p_angle l_p_otherAngle /local l_l_layer l_l_radius l_l_angle l_l_otherAngle l_l_scaleFactorValue l_l_xVector l_l_yVector l_l_zVector] [
+BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int: func [l_this l_p_layer l_p_radius l_p_angle l_p_otherAngle /local l_l_layer l_l_radius l_l_angle l_l_otherAngle l_l_scaleFactorValue l_l_xVector l_l_yVector l_l_zVector] [
     l_l_layer: 0.0 l_l_radius: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0 l_l_scaleFactorValue: 0.0 l_l_xVector: 0.0 l_l_yVector: 0.0 l_l_zVector: 0.0
     l_l_layer: l_p_layer
     l_l_radius: l_p_radius
@@ -112,7 +112,7 @@ BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII: func [l_this l_p_la
     return 0.0
     0.0
 ]
-BasicConstantVelocityMovement__m_process_1__pO: func [l_this l_p_layer /local l_l_layer] [
+BasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer: func [l_this l_p_layer /local l_l_layer] [
     l_l_layer: 0.0
     l_l_layer: l_p_layer
     (jm_moveDXYZ_3__hIII l_l_layer (jm_getScaled_0 (jm_getVelocityXBasicDecimalP_0 (BasicConstantVelocityMovement__uget_velocityProperties l_this))) (jm_getScaled_0 (jm_getVelocityYBasicDecimalP_0 (BasicConstantVelocityMovement__uget_velocityProperties l_this))) (jm_getScaled_0 (jm_getVelocityZBasicDecimalP_0 (BasicConstantVelocityMovement__uget_velocityProperties l_this))))
@@ -140,14 +140,14 @@ BasicConstantVelocityMovement__m_getVelocityProperties_0: func [l_this] [
     return 0.0
     0.0
 ]
-BasicConstantVelocityMovement__m_setVelocityProperties_1__pO: func [l_this l_p_velocityProperties /local l_l_velocityProperties] [
+BasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties: func [l_this l_p_velocityProperties /local l_l_velocityProperties] [
     l_l_velocityProperties: 0.0
     l_l_velocityProperties: l_p_velocityProperties
     (BasicConstantVelocityMovement__uset_velocityProperties l_this l_l_velocityProperties)
     return 0.0
     0.0
 ]
-BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO: func [l_this l_p_speedBasicDecimal /local l_l_speedBasicDecimal] [
+BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal: func [l_this l_p_speedBasicDecimal /local l_l_speedBasicDecimal] [
     l_l_speedBasicDecimal: 0.0
     l_l_speedBasicDecimal: l_p_speedBasicDecimal
     (BasicConstantVelocityMovement__uset_speedBasicDecimal l_this l_l_speedBasicDecimal)
