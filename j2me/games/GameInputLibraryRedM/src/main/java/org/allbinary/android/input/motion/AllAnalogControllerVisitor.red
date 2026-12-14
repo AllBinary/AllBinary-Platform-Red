@@ -64,7 +64,7 @@ AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocat
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N68345: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_analogLocationInput: (jm_get_1__hI l_l_analogLocationInputList l_l_index)

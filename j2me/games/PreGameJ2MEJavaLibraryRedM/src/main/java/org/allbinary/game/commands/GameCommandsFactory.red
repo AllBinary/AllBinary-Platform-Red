@@ -153,7 +153,7 @@ GameCommandsFactory__initFields: func [l_this] [
 ]
 GameCommandsFactory__s_getInstance_0: func [] [
     (GameCommandsFactory__clinit)
-    if ((either ((GameCommandsFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((GameCommandsFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (GameCommandsFactory__sset_instance (GameCommandsFactory__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

@@ -247,7 +247,7 @@ RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not (l_l_angleInfo == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_angleInfo == 0.0)) [
         l_l_angleIncrement: (jm_getAngleIncrement_0 (jm_getAngleIncrementInfo_0 l_l_angleInfo))
         if (not (jexc == 0.0)) [
             return 0.0

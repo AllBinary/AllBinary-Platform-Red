@@ -89,7 +89,7 @@ BasicEventHandler__m_addListeners_1__pO__xBasicArrayList: func [l_this l_p_vecto
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N68515: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_eventListenerInterface: (jm_get_1__hI l_l_vector l_l_index)
@@ -122,7 +122,7 @@ BasicEventHandler__m_removeListeners_1__pO__xBasicArrayList: func [l_this l_p_ve
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N68815: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_eventListenerInterface: (jm_get_1__hI l_l_vector l_l_index)
@@ -189,7 +189,7 @@ BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_ev
     l_l_eventObject: l_p_eventObject
     l_l_eventListenerInterface: 0.0
     l_l_index: 0.0
-    while [((either (l_l_index < (jm_size_0 (BasicEventHandler__uget_eventListenerInterfaceList l_this))) [1.0] [0.0]) <> 0.0)] [
+    while [(l_l_index < (jm_size_0 (BasicEventHandler__uget_eventListenerInterfaceList l_this)))] [
         forever [
             l_l_eventListenerInterface: (jm_get_1__hI (BasicEventHandler__uget_eventListenerInterfaceList l_this) l_l_index)
             if (not (jexc == 0.0)) [
@@ -252,7 +252,7 @@ BasicEventHandler__m_toString_0: func [l_this /local l_l_stringBuffer l_l_eventL
     ]
     l_l_eventListenerInterface: 0.0
     l_l_index: 0.0
-    while [((either (l_l_index < (jm_size_0 (BasicEventHandler__uget_eventListenerInterfaceList l_this))) [1.0] [0.0]) <> 0.0)] [
+    while [(l_l_index < (jm_size_0 (BasicEventHandler__uget_eventListenerInterfaceList l_this)))] [
         forever [
             l_l_eventListenerInterface: (jm_get_1__hI (BasicEventHandler__uget_eventListenerInterfaceList l_this) l_l_index)
             if (not (jexc == 0.0)) [

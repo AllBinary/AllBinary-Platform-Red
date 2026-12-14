@@ -65,13 +65,13 @@ EndGameProcessor__m_process_0: func [l_this /local l_l_highScoresBase l_l_highSc
     l_l_highScoresBase: 0.0 l_l_highScores: 0.0
     if ((jm_isHighScoreSubmitted_0 (EndGameProcessor__uget_gameCanvas l_this)) <> 0.0) [
         if ((jm_isElapsedTNT_1__hL (jm_getGameStateTimeHelper_0 (EndGameProcessor__uget_gameCanvas l_this)) (EndGameProcessor__uget_WAIT l_this)) <> 0.0) [
-            either ((either ((jm_getGameState_0 (EndGameProcessor__uget_gameCanvas l_this)) == (jgetf_SHOW_END_RESULT_GAME_STATE (EndGameProcessor__uget_gameStateFactory l_this))) [1.0] [0.0]) <> 0.0) [
+            either ((jm_getGameState_0 (EndGameProcessor__uget_gameCanvas l_this)) == (jgetf_SHOW_END_RESULT_GAME_STATE (EndGameProcessor__uget_gameStateFactory l_this))) [
                 l_l_highScoresBase: (jgetf_highScoresHelper (EndGameProcessor__uget_gameCanvas l_this))
                 l_l_highScores: (jm_getSelectedHighScores_0 l_l_highScoresBase)
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
-                if ((either (not (l_l_highScores == (NullHighScoresSingletonFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+                if (not (l_l_highScores == (NullHighScoresSingletonFactory__s_getInstance_0))) [
                     (jm_selectHighScores_0 l_l_highScoresBase)
                     if (not (jexc == 0.0)) [
                         return 0.0
@@ -90,7 +90,7 @@ EndGameProcessor__m_process_0: func [l_this /local l_l_highScoresBase l_l_highSc
                     ]
                 ]
             ] [
-                if ((either ((jm_getGameState_0 (EndGameProcessor__uget_gameCanvas l_this)) == (jgetf_SHOW_HIGH_SCORE_GAME_STATE (EndGameProcessor__uget_gameStateFactory l_this))) [1.0] [0.0]) <> 0.0) [
+                if ((jm_getGameState_0 (EndGameProcessor__uget_gameCanvas l_this)) == (jgetf_SHOW_HIGH_SCORE_GAME_STATE (EndGameProcessor__uget_gameStateFactory l_this))) [
                     (jm_setGameState_1__hU (EndGameProcessor__uget_gameCanvas l_this) (jgetf_SHOW_END_RESULT_GAME_STATE (EndGameProcessor__uget_gameStateFactory l_this)))
                     if (not (jexc == 0.0)) [
                         return 0.0

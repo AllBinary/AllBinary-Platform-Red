@@ -64,7 +64,7 @@ AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA:
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N67648: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_index2: 0.0
@@ -74,7 +74,7 @@ AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA:
                 l_l_index2: (ji (l_l_index2 + 7.0))
             ]
             l_jfirst_N67656: 0.0
-            if (not ((either (l_l_index2 < l_l_size2) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index2 < l_l_size2)) [
                 break
             ]
             (jr_aset (jr_aget l_l_mapData l_l_index) l_l_index2 1.0)

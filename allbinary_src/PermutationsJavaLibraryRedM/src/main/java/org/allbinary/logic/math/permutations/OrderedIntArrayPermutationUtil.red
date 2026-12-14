@@ -82,14 +82,14 @@ OrderedIntArrayPermutationUtil__m_getNext_1__pA__xintA: func [l_this l_p_data /l
     l_l_data: l_p_data
     l_l_length: (jr_alen l_l_data)
     l_l_i: (ji (l_l_length - 1.0))
-    while [((either ((jr_aget l_l_data (ji (l_l_i - 1.0))) >= (jr_aget l_l_data l_l_i)) [1.0] [0.0]) <> 0.0)] [
+    while [((jr_aget l_l_data (ji (l_l_i - 1.0))) >= (jr_aget l_l_data l_l_i))] [
         l_l_i: (ji (l_l_i - 1.0))
     ]
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_j: l_l_length
-    while [((either ((jr_aget l_l_data (ji (l_l_j - 1.0))) <= (jr_aget l_l_data (ji (l_l_i - 1.0)))) [1.0] [0.0]) <> 0.0)] [
+    while [((jr_aget l_l_data (ji (l_l_j - 1.0))) <= (jr_aget l_l_data (ji (l_l_i - 1.0))))] [
         l_l_j: (ji (l_l_j - 1.0))
     ]
     if (not (jexc == 0.0)) [
@@ -101,7 +101,7 @@ OrderedIntArrayPermutationUtil__m_getNext_1__pA__xintA: func [l_this l_p_data /l
     ]
     l_l_i: (ji (l_l_i + 1.0))
     l_l_j: l_l_length
-    while [((either (l_l_i < l_l_j) [1.0] [0.0]) <> 0.0)] [
+    while [(l_l_i < l_l_j)] [
         (jm_swap_3__hAII__xintA_int_int l_this l_l_data (ji (l_l_i - 1.0)) (ji (l_l_j - 1.0)))
         if (not (jexc == 0.0)) [
             break
@@ -139,7 +139,7 @@ OrderedIntArrayPermutationUtil__m_factorial_1__pI: func [l_this l_p_dataLength /
     l_l_dataLength: 0.0 l_l_temp: 0.0 l_l_i: 0.0 l_jfirst_N67690: 0.0
     l_l_dataLength: l_p_dataLength
     l_l_temp: 1.0
-    if ((either (l_l_dataLength > 1.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_dataLength > 1.0) [
         l_l_i: 1.0
         l_jfirst_N67690: 1.0
         forever [
@@ -147,7 +147,7 @@ OrderedIntArrayPermutationUtil__m_factorial_1__pI: func [l_this l_p_dataLength /
                 l_l_i: (ji (l_l_i + 1.0))
             ]
             l_jfirst_N67690: 0.0
-            if (not ((either (l_l_i <= l_l_dataLength) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_i <= l_l_dataLength)) [
                 break
             ]
             l_l_temp: (jlmul l_l_temp l_l_i)
@@ -180,7 +180,7 @@ OrderedIntArrayPermutationUtil__m_generate_2__pAO__xintA_Visitor: func [l_this l
             l_l_count: (jladd l_l_count 1.0)
         ]
         l_jfirst_N67980: 0.0
-        if (not ((either (l_l_count < (jlsub l_l_iterations 1.0)) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_count < (jlsub l_l_iterations 1.0))) [
             break
         ]
         (jm_getNext_1__hA__xintA l_this l_l_data)
@@ -218,7 +218,7 @@ OrderedIntArrayPermutationUtil__s_main_1__pA: func [l_p_args /local l_l_args l_l
             l_l_i: (ji (l_l_i + 1.0))
         ]
         l_jfirst_N68316: 0.0
-        if (not ((either (l_l_i < l_l_TOTAL) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_i < l_l_TOTAL)) [
             break
         ]
         (jr_aset l_l_data l_l_i l_l_i)

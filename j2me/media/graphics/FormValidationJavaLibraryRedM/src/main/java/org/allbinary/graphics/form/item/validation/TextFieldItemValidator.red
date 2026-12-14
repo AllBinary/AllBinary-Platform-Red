@@ -74,12 +74,12 @@ TextFieldItemValidator__m_isValid_0: func [l_this /local l_l_booleanFactory l_l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (any [((either (all [((either (l_l_textLength == 0.0) [1.0] [0.0]) <> 0.0) ((TextFieldItemValidator__uget_allowOnEmpty l_this) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (all [((either (l_l_textLength > (TextFieldItemValidator__uget_min l_this)) [1.0] [0.0]) <> 0.0) ((either (l_l_textLength < (TextFieldItemValidator__uget_max l_this)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [(all [(l_l_textLength == 0.0) ((TextFieldItemValidator__uget_allowOnEmpty l_this) <> 0.0)]) (all [(l_l_textLength > (TextFieldItemValidator__uget_min l_this)) (l_l_textLength < (TextFieldItemValidator__uget_max l_this))])]) [
     ] [
-        either ((either (l_l_textLength < (TextFieldItemValidator__uget_min l_this)) [1.0] [0.0]) <> 0.0) [
+        either (l_l_textLength < (TextFieldItemValidator__uget_min l_this)) [
             l_l_result: (jgetf_FALSE l_l_booleanFactory)
         ] [
-            if ((either (l_l_textLength > (TextFieldItemValidator__uget_max l_this)) [1.0] [0.0]) <> 0.0) [
+            if (l_l_textLength > (TextFieldItemValidator__uget_max l_this)) [
                 l_l_result: (jgetf_FALSE l_l_booleanFactory)
             ]
         ]
@@ -102,7 +102,7 @@ TextFieldItemValidator__m_toList_0: func [l_this /local l_l_list l_l_string l_l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (all [((either (l_l_textLength > (TextFieldItemValidator__uget_min l_this)) [1.0] [0.0]) <> 0.0) ((either (l_l_textLength < (TextFieldItemValidator__uget_max l_this)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (all [(l_l_textLength > (TextFieldItemValidator__uget_min l_this)) (l_l_textLength < (TextFieldItemValidator__uget_max l_this))]) [
     ] [
         l_l_label: (jm_getLabel_0 (TextFieldItemValidator__uget_textFieldItem l_this))
         if (not (jexc == 0.0)) [
@@ -112,13 +112,13 @@ TextFieldItemValidator__m_toList_0: func [l_this /local l_l_list l_l_string l_l_
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        either ((either (l_l_textLength < (TextFieldItemValidator__uget_min l_this)) [1.0] [0.0]) <> 0.0) [
+        either (l_l_textLength < (TextFieldItemValidator__uget_min l_this)) [
             (jm_add_1__hS l_l_list (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) l_l_name) (jr_str (jr_lit "jls_62085dc0c57cfd5c")))))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
-            if ((either (l_l_textLength > (TextFieldItemValidator__uget_max l_this)) [1.0] [0.0]) <> 0.0) [
+            if (l_l_textLength > (TextFieldItemValidator__uget_max l_this)) [
                 (jm_add_1__hS l_l_list (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) l_l_name) (jr_str (jr_lit "jls_caa7f0213eb4903f")))))
                 if (not (jexc == 0.0)) [
                     return 0.0

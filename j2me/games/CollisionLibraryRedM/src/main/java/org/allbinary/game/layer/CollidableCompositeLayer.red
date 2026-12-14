@@ -49,7 +49,7 @@ CollidableCompositeLayer__initFields: func [l_this] [
 ]
 CollidableCompositeLayer__s_getNullInstance_0: func [] [
     (CollidableCompositeLayer__clinit)
-    if ((either ((CollidableCompositeLayer__sget_NULL_COLLIDABLE_COMPOSITE_LAYER) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((CollidableCompositeLayer__sget_NULL_COLLIDABLE_COMPOSITE_LAYER) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (CollidableCompositeLayer__sset_NULL_COLLIDABLE_COMPOSITE_LAYER (CollidableCompositeLayer__new_4 (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) (RectangleFactory__sget_SINGLETON) (ViewPositionBase__sget_NULL_VIEW_POSITION) (CollidableNeverCollideBehaviorFactory__s_getInstance_0)))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -70,7 +70,7 @@ CollidableCompositeLayer__init_4: func [l_this l_p_name l_p_layerInfo l_p_viewPo
         return 0.0
     ]
     (CollidableCompositeLayer__initFields l_this)
-    if ((either (not (l_l_collidableBaseBehaviorFactory == (CollidableNeverCollideBehaviorFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_collidableBaseBehaviorFactory == (CollidableNeverCollideBehaviorFactory__s_getInstance_0))) [
         (jm_setCollidableInferface_1__hU__xCollidableBaseBehavior l_this (jm_createBehavior_0 l_l_collidableBaseBehaviorFactory))
         if (not (jexc == 0.0)) [
             return 0.0

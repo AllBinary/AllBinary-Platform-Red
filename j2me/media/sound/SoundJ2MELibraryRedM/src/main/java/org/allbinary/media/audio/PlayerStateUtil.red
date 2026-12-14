@@ -95,19 +95,19 @@ PlayerStateUtil__s_getInstance_0: func [] [
 PlayerStateUtil__m_convert_1__pI: func [l_this l_p_state /local l_l_state] [
     l_l_state: 0.0
     l_l_state: l_p_state
-    either ((either (l_l_state == (Player__sget_UNREALIZED)) [1.0] [0.0]) <> 0.0) [
+    either (l_l_state == (Player__sget_UNREALIZED)) [
         return (PlayerStateUtil__uget_UNREALIZED l_this)
     ] [
-        either ((either (l_l_state == (Player__sget_REALIZED)) [1.0] [0.0]) <> 0.0) [
+        either (l_l_state == (Player__sget_REALIZED)) [
             return (PlayerStateUtil__uget_REALIZED l_this)
         ] [
-            either ((either (l_l_state == (Player__sget_PREFETCHED)) [1.0] [0.0]) <> 0.0) [
+            either (l_l_state == (Player__sget_PREFETCHED)) [
                 return (PlayerStateUtil__uget_PREFETCHED l_this)
             ] [
-                either ((either (l_l_state == (Player__sget_STARTED)) [1.0] [0.0]) <> 0.0) [
+                either (l_l_state == (Player__sget_STARTED)) [
                     return (PlayerStateUtil__uget_STARTED l_this)
                 ] [
-                    if ((either (l_l_state == (Player__sget_CLOSED)) [1.0] [0.0]) <> 0.0) [
+                    if (l_l_state == (Player__sget_CLOSED)) [
                         return (PlayerStateUtil__uget_CLOSED l_this)
                     ]
                 ]

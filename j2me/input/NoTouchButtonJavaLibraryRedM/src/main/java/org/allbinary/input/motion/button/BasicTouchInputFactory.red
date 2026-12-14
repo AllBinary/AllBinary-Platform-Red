@@ -120,7 +120,7 @@ BasicTouchInputFactory__new_0: func [/local l_this] [
 ]
 BasicTouchInputFactory__s_getInstance_0: func [] [
     (BasicTouchInputFactory__clinit)
-    if ((either ((BasicTouchInputFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((BasicTouchInputFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (BasicTouchInputFactory__sset_instance (BasicTouchInputFactory__new_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -208,7 +208,7 @@ BasicTouchInputFactory__m_updateAllList_2__pOO__xBasicArrayList_InputToGameKeyMa
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N71159: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_touchButtonInput: (jm_get_1__hI l_l_list l_l_index)

@@ -44,7 +44,7 @@ RightTrackballInputToGameKeyEventAction__initFields: func [l_this] [
 ]
 RightTrackballInputToGameKeyEventAction__s_getInstance_0: func [] [
     (RightTrackballInputToGameKeyEventAction__clinit)
-    if ((either ((RightTrackballInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((RightTrackballInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (RightTrackballInputToGameKeyEventAction__sset_instance (RightTrackballInputToGameKeyEventAction__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

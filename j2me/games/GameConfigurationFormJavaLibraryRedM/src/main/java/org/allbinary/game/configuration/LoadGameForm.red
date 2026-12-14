@@ -111,7 +111,7 @@ LoadGameForm__m_update_0: func [l_this /local l_l_list] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either ((jm_size_0 l_l_list) > 0.0) [1.0] [0.0]) <> 0.0) [
+    either ((jm_size_0 l_l_list) > 0.0) [
         (jm_add_3__hOSI__xBasicArrayList_String_int l_this l_l_list (jr_str (jr_lit "jls_42f6c435eac3d83b")) (Choice__sget_EXCLUSIVE))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -140,7 +140,7 @@ LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int: func [l_this l_p_list l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((jm_size_0 l_l_list) > 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((jm_size_0 l_l_list) > 0.0) [
         (jm_setSelectedIndex_2__hIZ l_l_choiceGroup 0.0 1.0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -175,7 +175,7 @@ LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int: func [l_this
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N81226: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_anyType: (jr_aget (jgetf_objectArray l_l_list) l_l_index)

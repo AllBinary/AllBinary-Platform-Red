@@ -60,7 +60,7 @@ HighScoresHelperBase__new_0: func [/local l_this] [
 HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA: func [l_this l_p_highScoresArrayP /local l_l_highScoresArrayP l_l_commonStrings] [
     l_l_highScoresArrayP: 0.0 l_l_commonStrings: 0.0
     l_l_highScoresArrayP: l_p_highScoresArrayP
-    either ((either (not (l_l_highScoresArrayP == 0.0)) [1.0] [0.0]) <> 0.0) [
+    either (not (l_l_highScoresArrayP == 0.0)) [
         l_l_commonStrings: (CommonStrings__s_getInstance_0)
         if (not (jexc == 0.0)) [
             return 0.0

@@ -197,7 +197,7 @@ ClientInformation__m_toHashtable_0: func [l_this /local l_l_abeClientInformation
 ClientInformation__m_isSameId_1__pS: func [l_this l_p_alicenseId /local l_l_alicenseId] [
     l_l_alicenseId: 0.0
     l_l_alicenseId: l_p_alicenseId
-    either ((either ((jm_compareTo_2__hOS (ClientInformation__uget_tsUtil l_this) (jm_getLicenseId_0 l_this) l_l_alicenseId) == 0.0) [1.0] [0.0]) <> 0.0) [
+    either ((jm_compareTo_2__hOS (ClientInformation__uget_tsUtil l_this) (jm_getLicenseId_0 l_this) l_l_alicenseId) == 0.0) [
         return 1.0
     ] [
         return 0.0
@@ -216,7 +216,7 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList: func 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_size > l_l_currentSize) [1.0] [0.0]) <> 0.0) [
+    if (l_l_size > l_l_currentSize) [
         return 1.0
     ]
     l_l_index: l_l_size
@@ -226,7 +226,7 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList: func 
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N89949: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_newServerName: (jr_aget (jgetf_objectArray l_l_list) l_l_index)
@@ -240,14 +240,14 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList: func 
                 l_l_index2: (ji (l_l_index2 - 1.0))
             ]
             l_jfirst_N90031: 0.0
-            if (not ((either (l_l_index2 >= 0.0) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index2 >= 0.0)) [
                 break
             ]
             l_l_nextOldServerName: (jr_aget (jgetf_objectArray (ClientInformation__uget_licenseServers l_this)) l_l_index)
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either (not ((jm_compareTo_2__hSS (ClientInformation__uget_tsUtil l_this) l_l_newServerName l_l_nextOldServerName) == 0.0)) [1.0] [0.0]) <> 0.0) [
+            if (not ((jm_compareTo_2__hSS (ClientInformation__uget_tsUtil l_this) l_l_newServerName l_l_nextOldServerName) == 0.0)) [
                 return 1.0
             ]
         ]

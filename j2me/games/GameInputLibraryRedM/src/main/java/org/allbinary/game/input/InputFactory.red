@@ -73,7 +73,7 @@ InputFactory__initFields: func [l_this] [
 ]
 InputFactory__s_getInstance_0: func [] [
     (InputFactory__clinit)
-    if ((either ((InputFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((InputFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (InputFactory__sset_instance (InputFactory__new_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -98,7 +98,7 @@ InputFactory__init_0: func [l_this /local l_l_size l_l_index l_jfirst_N68488] [
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N68488: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         (jr_aset (InputFactory__uget_inputIntegerArray l_this) l_l_index (InputFactory__uget_NO_INPUT l_this))
@@ -137,10 +137,10 @@ InputFactory__m_add_2__pIO__xint_Input: func [l_this l_p_id l_p_input /local l_l
 InputFactory__m_getInstanceById_1__pI: func [l_this l_p_id /local l_l_id] [
     l_l_id: 0.0
     l_l_id: l_p_id
-    if ((either (l_l_id < 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_id < 0.0) [
         l_l_id: (ji (0.0 - l_l_id))
     ]
-    if ((either (l_l_id > (jr_alen (InputFactory__uget_inputIntegerArray l_this))) [1.0] [0.0]) <> 0.0) [
+    if (l_l_id > (jr_alen (InputFactory__uget_inputIntegerArray l_this))) [
         (jm_putF_3__hSOS (InputFactory__uget_logUtil l_this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_40bf372778d346e5"))) l_l_id)) l_this (jgetf_GET_INSTANCE (InputFactory__uget_commonStrings l_this)))
         if (not (jexc == 0.0)) [
             return 0.0

@@ -61,7 +61,7 @@ SimultaneousCompoundRotationAnimation__m_setFrame_1__pI: func [l_this l_p_frameI
     l_jfirst_N69077: 1.0
     forever [
         l_jfirst_N69077: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jm_setFrame_1__hI (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_frameIndex)
@@ -96,7 +96,7 @@ SimultaneousCompoundRotationAnimation__m_previousFrame_0: func [l_this /local l_
     l_jfirst_N69471: 1.0
     forever [
         l_jfirst_N69471: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jm_previousFrame_0 (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index))
@@ -116,7 +116,7 @@ SimultaneousCompoundRotationAnimation__m_nextFrame_0: func [l_this /local l_l_in
     l_jfirst_N69616: 1.0
     forever [
         l_jfirst_N69616: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jm_nextFrame_0 (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index))
@@ -136,7 +136,7 @@ SimultaneousCompoundRotationAnimation__m_previousRotation_0: func [l_this /local
     l_jfirst_N69772: 1.0
     forever [
         l_jfirst_N69772: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jm_previousRotation_0 (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index))
@@ -156,7 +156,7 @@ SimultaneousCompoundRotationAnimation__m_nextRotation_0: func [l_this /local l_l
     l_jfirst_N69917: 1.0
     forever [
         l_jfirst_N69917: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jm_nextRotation_0 (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index))
@@ -190,7 +190,7 @@ SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int: fun
     l_jfirst_N70184: 1.0
     forever [
         l_jfirst_N70184: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_graphics l_l_x l_l_y)
@@ -214,7 +214,7 @@ SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_
     l_jfirst_N70423: 1.0
     forever [
         l_jfirst_N70423: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_graphics l_l_x l_l_y l_l_z)
@@ -235,7 +235,7 @@ SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection: 
     l_jfirst_N70690: 1.0
     forever [
         l_jfirst_N70690: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jm_setFrameByDirection_1__hO__xDirection (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_direction)
@@ -256,7 +256,7 @@ SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle: func [l_
     l_jfirst_N70873: 1.0
     forever [
         l_jfirst_N70873: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jm_setFrameToAngle_1__hO__xAngle (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_angle)
@@ -287,7 +287,7 @@ SimultaneousCompoundRotationAnimation__m_adjustFrame_1__pI: func [l_this l_p_ang
     l_jfirst_N71153: 1.0
     forever [
         l_jfirst_N71153: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jm_adjustFrame_1__hI (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_angle)
@@ -325,7 +325,7 @@ SimultaneousCompoundRotationAnimation__m_set_1__pO__xGL: func [l_this l_p_gl /lo
     l_jfirst_N71547: 1.0
     forever [
         l_jfirst_N71547: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jm_set_1__hO__xGL (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_gl)

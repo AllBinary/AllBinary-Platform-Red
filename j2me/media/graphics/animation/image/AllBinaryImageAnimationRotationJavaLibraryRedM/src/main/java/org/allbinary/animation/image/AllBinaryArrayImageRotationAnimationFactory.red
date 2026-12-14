@@ -140,7 +140,7 @@ AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI: func [l_this l
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N74418: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         (jr_aset l_l_scaledImageArray l_l_index (jm_createImage_5__hOIIII__xImage_int_int_int_int (AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil l_this) l_l_image (jm_getWidth_0 l_l_image) (jm_getHeight_0 l_l_image) (jgetf_scaleWidth (AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties l_this)) (jgetf_scaleHeight (AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties l_this))))
@@ -151,7 +151,7 @@ AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI: func [l_this l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (any [((either (not ((jgetf_dx (AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0)) [1.0] [0.0]) <> 0.0) ((either (not ((jgetf_dy (AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [(not ((jgetf_dx (AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0)) (not ((jgetf_dy (AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0))]) [
         (jm_processAdjust_1__hO (AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil l_this) l_this)
         if (not (jexc == 0.0)) [
             return 0.0

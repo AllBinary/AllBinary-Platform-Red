@@ -70,7 +70,7 @@ RTSFormInput__init_1: func [l_this l_p_groupInterfaceArray /local l_l_groupInter
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N84405: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         (jr_aset (RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_this) l_l_index (CollidableDestroyableDamageableLayer__s_getNullInstance_0))
@@ -86,7 +86,7 @@ RTSFormInput__init_1: func [l_this l_p_groupInterfaceArray /local l_l_groupInter
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not (l_l_groupInterfaceArray == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_groupInterfaceArray == 0.0)) [
         (jm_put_2__hUA (RTSFormInput__uget_hashtable l_this) (jgetf_ID (RTSFormInput__uget_groupCommonFactory l_this)) l_l_groupInterfaceArray)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -122,7 +122,7 @@ RTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_R
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_index < 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_index < 0.0) [
         return 0.0
     ]
     l_l_scrollSelectionForm: (jm_getCurrentScrollSelectionForm_0 l_l_rtsPlayerLayerInterface)
@@ -133,7 +133,7 @@ RTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_R
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_item == 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_item == 0.0) [
         return 0.0
     ]
     (jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int l_this l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index)
@@ -173,7 +173,7 @@ RTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RT
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_index < 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_index < 0.0) [
         return 0.0
     ]
     l_l_scrollSelectionForm: (jm_getCurrentScrollSelectionForm_0 l_l_rtsPlayerLayerInterface)
@@ -184,7 +184,7 @@ RTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RT
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_item == 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_item == 0.0) [
         return 0.0
     ]
     (jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int l_this l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index)
@@ -251,7 +251,7 @@ RTSFormInput__m_getInstance_3__pOOO__xAllBinaryLayerManager_ABCustomItem_Geograp
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not (l_l_layerInterfaceFactoryInterface == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_layerInterfaceFactoryInterface == 0.0)) [
         (jm_put_2__hUO (RTSFormInput__uget_hashtable l_this) (AllBinaryGameLayerManager__sget_ID) l_l_layerManager)
         if (not (jexc == 0.0)) [
             return 0.0

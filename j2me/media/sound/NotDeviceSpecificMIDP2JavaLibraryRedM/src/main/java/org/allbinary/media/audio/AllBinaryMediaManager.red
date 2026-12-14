@@ -132,7 +132,7 @@ AllBinaryMediaManager__s_createPlayer_1__pS: func [l_p_resource /local l_l_resou
     (AllBinaryMediaManager__clinit)
     l_l_resource: l_p_resource
     either ((jm_isFeature_1__hU (Features__s_getInstance_0) (jgetf_SOUND (GameFeatureFactory__s_getInstance_0))) <> 0.0) [
-        either ((either ((jm_compareTo_2__hSS (TsUtil__s_getInstance_0) l_l_resource (Manager__sget_TONE_DEVICE_LOCATOR)) == 0.0) [1.0] [0.0]) <> 0.0) [
+        either ((jm_compareTo_2__hSS (TsUtil__s_getInstance_0) l_l_resource (Manager__sget_TONE_DEVICE_LOCATOR)) == 0.0) [
             return (Manager__s_createPlayer_1__hS l_l_resource)
         ] [
             l_l_inputStream: (jm_getResourceAsStream_1__hS (ResourceUtil__s_getInstance_0) l_l_resource)

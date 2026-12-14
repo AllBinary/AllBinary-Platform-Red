@@ -199,7 +199,7 @@ CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable: func [l_this l_p_
         return 0.0
     ]
     (CurrentDisplayableFactory__uset_runnable l_this l_l_runnable)
-    either ((either (not ((CurrentDisplayableFactory__uget_usedRunnable l_this) == (CurrentDisplayableFactory__uget_runnable l_this))) [1.0] [0.0]) <> 0.0) [
+    either (not ((CurrentDisplayableFactory__uget_usedRunnable l_this) == (CurrentDisplayableFactory__uget_runnable l_this))) [
         (jm_update_0 l_this)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -243,7 +243,7 @@ CurrentDisplayableFactory__m_update_0: func [l_this /local l_l_commonSeps l_l_fe
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (all [((SWTUtil__sget_isSWT) <> 0.0) ((jnot (jm_isDefault_1__hU l_l_features (jgetf_OPENGL (OpenGLFeatureFactory__s_getInstance_0)))) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (all [((SWTUtil__sget_isSWT) <> 0.0) ((jnot (jm_isDefault_1__hU l_l_features (jgetf_OPENGL (OpenGLFeatureFactory__s_getInstance_0)))) <> 0.0)]) [
         (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hU (jm_append_1__hS (jm_append_1__hU l_l_stringMaker (jgetf_SPACE l_l_commonSeps)) (SWTUtil__sget_SWT)) (jgetf_SPACE l_l_commonSeps)) (CurrentDisplayableFactory__uget_RUNNABLE l_this)) (jm_toString_1__hU__xNullRunnable (CurrentDisplayableFactory__uget_stringUtil l_this) (NullRunnable__s_getInstance_0)))) l_this (jgetf_UPDATE (CurrentDisplayableFactory__uget_commonStrings l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -263,7 +263,7 @@ CurrentDisplayableFactory__m_update_0: func [l_this /local l_l_commonSeps l_l_fe
                 return 0.0
             ]
         ] [
-            either ((either (any [((either (any [((jisa (jclass (CurrentDisplayableFactory__uget_openGlReadydisplayable l_this)) jcid_DemoCanvas) <> 0.0) ((jisa (jclass (CurrentDisplayableFactory__uget_openGlReadydisplayable l_this)) jcid_AllBinaryGameCanvas) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((jm_isDefault_1__hU l_l_features (jgetf_OPENGL (OpenGLFeatureFactory__s_getInstance_0))) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+            either (any [((jisa (jclass (CurrentDisplayableFactory__uget_openGlReadydisplayable l_this)) jcid_DemoCanvas) <> 0.0) ((jisa (jclass (CurrentDisplayableFactory__uget_openGlReadydisplayable l_this)) jcid_AllBinaryGameCanvas) <> 0.0) ((jm_isDefault_1__hU l_l_features (jgetf_OPENGL (OpenGLFeatureFactory__s_getInstance_0))) <> 0.0)]) [
                 (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hU (jm_append_1__hS (jm_append_1__hU l_l_stringMaker (jgetf_SPACE l_l_commonSeps)) (jm_toString_0 (jgetf_OPENGL (OpenGLFeatureFactory__s_getInstance_0)))) (jgetf_SPACE l_l_commonSeps)) (CurrentDisplayableFactory__uget_RUNNABLE l_this)) (jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil l_this) (CurrentDisplayableFactory__uget_runnable l_this)))) l_this (jgetf_UPDATE (CurrentDisplayableFactory__uget_commonStrings l_this)))
                 if (not (jexc == 0.0)) [
                     return 0.0

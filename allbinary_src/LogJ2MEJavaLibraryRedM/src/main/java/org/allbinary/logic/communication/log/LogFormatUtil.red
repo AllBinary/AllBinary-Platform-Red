@@ -215,7 +215,7 @@ LogFormatUtil__m_getF_2__pSS: func [l_this l_p_className l_p_functionName /local
 LogFormatUtil__m_getO_1__pO__xAny: func [l_this l_p_exception /local l_l_exception l_l_stringBuffer l_l_exceptionAsString] [
     l_l_exception: 0.0 l_l_stringBuffer: 0.0 l_l_exceptionAsString: 0.0
     l_l_exception: l_p_exception
-    either ((either (not (l_l_exception == (jgetf_NULL_OBJECT (LogFormatUtil__uget_nullUtil l_this)))) [1.0] [0.0]) <> 0.0) [
+    either (not (l_l_exception == (jgetf_NULL_OBJECT (LogFormatUtil__uget_nullUtil l_this)))) [
         l_l_stringBuffer: (StringMaker__new_0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -236,7 +236,7 @@ LogFormatUtil__m_getO_1__pO__xAny: func [l_this l_p_exception /local l_l_excepti
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        either ((either (not (l_l_exception == (jgetf_NULL_OBJECT (LogFormatUtil__uget_nullUtil l_this)))) [1.0] [0.0]) <> 0.0) [
+        either (not (l_l_exception == (jgetf_NULL_OBJECT (LogFormatUtil__uget_nullUtil l_this)))) [
             (jm_append_1__hS l_l_stringBuffer (jm_getStackTrace_1__hO__xThrowable (LogFormatUtil__uget_exceptionUtil l_this) l_l_exception))
             if (not (jexc == 0.0)) [
                 return 0.0

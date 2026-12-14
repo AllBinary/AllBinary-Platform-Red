@@ -70,7 +70,7 @@ GeographicMapCellType__init_2: func [l_this l_p_type l_p_reset /local l_l_type l
     ]
     (GeographicMapCellType__initFields l_this)
     (GeographicMapCellType__uset_type l_this l_l_type)
-    if ((either (not (l_l_type == (Integer__sget_MIN_VALUE))) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_type == (Integer__sget_MIN_VALUE))) [
         l_l_geographicMapCellTypeFactory: (GeographicMapCellTypeFactory__s_getInstance_0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -79,13 +79,13 @@ GeographicMapCellType__init_2: func [l_this l_p_type l_p_reset /local l_l_type l
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        either ((either (any [((either ((jr_aget l_l_geographicMapCellTypeArray l_l_type) == 0.0) [1.0] [0.0]) <> 0.0) ((either (l_l_reset == 1.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        either (any [((jr_aget l_l_geographicMapCellTypeArray l_l_type) == 0.0) (l_l_reset == 1.0)]) [
             (jr_aset l_l_geographicMapCellTypeArray l_l_type l_this)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
-            if ((either (not (l_l_reset == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0) [
+            if (not (l_l_reset == (0.0 - 1.0))) [
                 (jthrow (RuntimeException__new_0))
                 if (not (jexc == 0.0)) [
                     return 0.0

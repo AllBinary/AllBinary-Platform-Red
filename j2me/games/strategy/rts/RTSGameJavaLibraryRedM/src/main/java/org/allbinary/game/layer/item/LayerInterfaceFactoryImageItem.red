@@ -78,7 +78,7 @@ LayerInterfaceFactoryImageItem__m_paintXY_3__pOII__xGraphics_int_int: func [l_th
     l_jfirst_N76026: 1.0
     forever [
         l_jfirst_N76026: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (LayerInterfaceFactoryImageItem__uget_animationArray l_this) l_l_index) l_l_graphics l_l_x l_l_y)

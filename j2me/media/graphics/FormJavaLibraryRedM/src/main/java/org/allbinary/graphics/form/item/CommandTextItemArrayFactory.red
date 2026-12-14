@@ -80,11 +80,11 @@ CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor: 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_isLargeEnoughDisplayForBigMenu: (either (any [((either (all [((jm_isPortrait_0 l_l_displayInfo) <> 0.0) ((either ((jm_getLastHeight_0 l_l_displayInfo) >= (jgetf_MEDIUM_WIDTH (ScreenInfo__s_getInstance_0))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (all [((jnot (jm_isPortrait_0 l_l_displayInfo)) <> 0.0) ((either ((jm_getLastWidth_0 l_l_displayInfo) >= (jgetf_MEDIUM_WIDTH (ScreenInfo__s_getInstance_0))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0])
+    l_l_isLargeEnoughDisplayForBigMenu: (either (any [(all [((jm_isPortrait_0 l_l_displayInfo) <> 0.0) ((jm_getLastHeight_0 l_l_displayInfo) >= (jgetf_MEDIUM_WIDTH (ScreenInfo__s_getInstance_0)))]) (all [((jnot (jm_isPortrait_0 l_l_displayInfo)) <> 0.0) ((jm_getLastWidth_0 l_l_displayInfo) >= (jgetf_MEDIUM_WIDTH (ScreenInfo__s_getInstance_0)))])]) [1.0] [0.0])
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (all [((jnot l_l_isLargeEnoughDisplayForBigMenu) <> 0.0) ((either (l_l_size > 3.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (all [((jnot l_l_isLargeEnoughDisplayForBigMenu) <> 0.0) (l_l_size > 3.0)]) [
         l_l_priorityLimit: 3.0
     ]
     l_l_command: 0.0
@@ -95,14 +95,14 @@ CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor: 
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N73899: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_command: (jm_elementAt_2__hOI__xAny_int l_l_vectorUtil l_l_vector l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either ((jm_getPriority_0 l_l_command) < l_l_priorityLimit) [1.0] [0.0]) <> 0.0) [
+        if ((jm_getPriority_0 l_l_command) < l_l_priorityLimit) [
             l_l_aBoolean: (jm_visit_1__hO__xCommand (CommandTextItemArrayFactory__uget_visitorInterface l_this) l_l_command)
             if (not (jexc == 0.0)) [
                 break
@@ -134,7 +134,7 @@ CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor: 
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N74434: 0.0
-        if (not ((either (l_l_index < l_l_size2) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size2)) [
             break
         ]
         (jr_aset l_l_textItemArray l_l_index (jr_aget (jgetf_objectArray (CommandTextItemArrayFactory__uget_list l_this)) l_l_index))

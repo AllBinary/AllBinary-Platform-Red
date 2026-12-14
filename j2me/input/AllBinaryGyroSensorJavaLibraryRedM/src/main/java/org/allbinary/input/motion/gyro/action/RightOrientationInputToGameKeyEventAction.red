@@ -44,7 +44,7 @@ RightOrientationInputToGameKeyEventAction__initFields: func [l_this] [
 ]
 RightOrientationInputToGameKeyEventAction__s_getInstance_0: func [] [
     (RightOrientationInputToGameKeyEventAction__clinit)
-    if ((either ((RightOrientationInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((RightOrientationInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (RightOrientationInputToGameKeyEventAction__sset_instance (RightOrientationInputToGameKeyEventAction__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

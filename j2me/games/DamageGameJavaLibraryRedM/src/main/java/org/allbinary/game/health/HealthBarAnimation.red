@@ -49,16 +49,16 @@ HealthBarAnimation__init_2: func [l_this l_p_layerInterface l_p_location /local 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (all [((either (not ((HealthBarAnimation__uget_location l_this) == (jgetf_TOPLEFT l_l_basicHudFactory))) [1.0] [0.0]) <> 0.0) ((either (not ((HealthBarAnimation__uget_location l_this) == (jgetf_BOTTOMLEFT l_l_basicHudFactory))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (all [(not ((HealthBarAnimation__uget_location l_this) == (jgetf_TOPLEFT l_l_basicHudFactory))) (not ((HealthBarAnimation__uget_location l_this) == (jgetf_BOTTOMLEFT l_l_basicHudFactory)))]) [
         (jthrow (Exception__new_1 (jr_str (jr_lit "jls_09656b392f76d14a"))))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ]
-    either ((either ((jm_getWidth_0 l_l_layerInterface) > 40.0) [1.0] [0.0]) <> 0.0) [
+    either ((jm_getWidth_0 l_l_layerInterface) > 40.0) [
         (HealthBarAnimation__uset_thickness l_this 3.0)
     ] [
-        either ((either ((jm_getWidth_0 l_l_layerInterface) > 20.0) [1.0] [0.0]) <> 0.0) [
+        either ((jm_getWidth_0 l_l_layerInterface) > 20.0) [
             (HealthBarAnimation__uset_thickness l_this 2.0)
         ] [
             (HealthBarAnimation__uset_thickness l_this 1.0)
@@ -86,21 +86,21 @@ HealthBarAnimation__m_onHealthChange_1__pI: func [l_this l_p_newX2 /local l_l_ne
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either ((HealthBarAnimation__uget_x2 l_this) > (ji (jr_imul l_l_quarter 3.0))) [1.0] [0.0]) <> 0.0) [
+    either ((HealthBarAnimation__uget_x2 l_this) > (ji (jr_imul l_l_quarter 3.0))) [
         (HealthBarAnimation__uset_basicColor l_this (jgetf_GREEN (HealthBarAnimation__uget_basicColorFactory l_this)))
         (HealthBarAnimation__uset_colorP l_this (jm_intValue_0 (HealthBarAnimation__uget_basicColor l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
-        either ((either ((HealthBarAnimation__uget_x2 l_this) > (ji (jr_imul l_l_quarter 2.0))) [1.0] [0.0]) <> 0.0) [
+        either ((HealthBarAnimation__uget_x2 l_this) > (ji (jr_imul l_l_quarter 2.0))) [
             (HealthBarAnimation__uset_basicColor l_this (jgetf_YELLOW (HealthBarAnimation__uget_basicColorFactory l_this)))
             (HealthBarAnimation__uset_colorP l_this (jm_intValue_0 (HealthBarAnimation__uget_basicColor l_this)))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
-            either ((either ((HealthBarAnimation__uget_x2 l_this) > l_l_quarter) [1.0] [0.0]) <> 0.0) [
+            either ((HealthBarAnimation__uget_x2 l_this) > l_l_quarter) [
                 (HealthBarAnimation__uset_basicColor l_this (jgetf_ORANGE (HealthBarAnimation__uget_basicColorFactory l_this)))
                 (HealthBarAnimation__uset_colorP l_this (jm_intValue_0 (HealthBarAnimation__uget_basicColor l_this)))
                 if (not (jexc == 0.0)) [
@@ -124,10 +124,10 @@ HealthBarAnimation__m_getY_0: func [l_this /local l_l_basicHudFactory] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either ((HealthBarAnimation__uget_location l_this) == (jgetf_TOPLEFT l_l_basicHudFactory)) [1.0] [0.0]) <> 0.0) [
+    either ((HealthBarAnimation__uget_location l_this) == (jgetf_TOPLEFT l_l_basicHudFactory)) [
         return (ji ((jm_getY_0 (jm_getViewPosition_0 (HealthBarAnimation__uget_allbinaryLayer l_this))) - 4.0))
     ] [
-        if ((either ((HealthBarAnimation__uget_location l_this) == (jgetf_BOTTOMLEFT l_l_basicHudFactory)) [1.0] [0.0]) <> 0.0) [
+        if ((HealthBarAnimation__uget_location l_this) == (jgetf_BOTTOMLEFT l_l_basicHudFactory)) [
             return (ji ((jm_getY2_0 (jm_getViewPosition_0 (HealthBarAnimation__uget_allbinaryLayer l_this))) + 4.0))
         ]
     ]

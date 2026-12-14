@@ -59,7 +59,7 @@ BasicGeographicMapExtractedPathsCacheFactory__m_init_2__pII: func [l_this l_p_ma
     l_l_maxConcurrentPaths: 0.0 l_l_maxPaths: 0.0 l_l_index: 0.0 l_jfirst_N66640: 0.0
     l_l_maxConcurrentPaths: l_p_maxConcurrentPaths
     l_l_maxPaths: l_p_maxPaths
-    if ((either (not (l_l_maxConcurrentPaths == (BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths l_this))) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_maxConcurrentPaths == (BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths l_this))) [
         l_l_index: l_l_maxConcurrentPaths
         l_jfirst_N66640: 1.0
         forever [
@@ -67,7 +67,7 @@ BasicGeographicMapExtractedPathsCacheFactory__m_init_2__pII: func [l_this l_p_ma
                 l_l_index: (ji (l_l_index - 1.0))
             ]
             l_jfirst_N66640: 0.0
-            if (not ((either (l_l_index >= (BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths l_this)) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index >= (BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths l_this))) [
                 break
             ]
             (jm_add_1__hO__xBasicArrayListS (BasicGeographicMapExtractedPathsCacheFactory__uget_list l_this) (BasicArrayListS__new_1 l_l_maxPaths))
@@ -85,7 +85,7 @@ BasicGeographicMapExtractedPathsCacheFactory__m_init_2__pII: func [l_this l_p_ma
     0.0
 ]
 BasicGeographicMapExtractedPathsCacheFactory__m_getPaths_0: func [l_this] [
-    either ((either ((jm_size_0 (BasicGeographicMapExtractedPathsCacheFactory__uget_list l_this)) > 0.0) [1.0] [0.0]) <> 0.0) [
+    either ((jm_size_0 (BasicGeographicMapExtractedPathsCacheFactory__uget_list l_this)) > 0.0) [
         return (jm_removeAt_1__hI (BasicGeographicMapExtractedPathsCacheFactory__uget_list l_this) 0.0)
     ] [
         return (BasicArrayListS__new_1 (BasicGeographicMapExtractedPathsCacheFactory__uget_maxPaths l_this))
@@ -103,7 +103,7 @@ BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList: 
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N67035: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         (jm_release_1__hO__xBasicArrayList (BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0) (jm_get_1__hI l_l_list l_l_index))

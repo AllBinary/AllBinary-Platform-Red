@@ -62,7 +62,7 @@ SimultaneousCompoundIndexedAnimation__m_setFrame_1__pI: func [l_this l_p_frameIn
     l_jfirst_N68138: 1.0
     forever [
         l_jfirst_N68138: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_indexedAnimation: (jr_aget (SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray l_this) l_l_index)
@@ -107,7 +107,7 @@ SimultaneousCompoundIndexedAnimation__m_previousFrame_0: func [l_this /local l_l
     l_jfirst_N68625: 1.0
     forever [
         l_jfirst_N68625: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_indexedAnimation: (jr_aget (SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray l_this) l_l_index)
@@ -142,7 +142,7 @@ SimultaneousCompoundIndexedAnimation__m_nextFrame_0: func [l_this /local l_l_ind
     l_jfirst_N68929: 1.0
     forever [
         l_jfirst_N68929: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jm_nextFrame_0 (jr_aget (SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray l_this) l_l_index))
@@ -169,7 +169,7 @@ SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int: func
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69127: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_graphics l_l_x l_l_y)
@@ -197,7 +197,7 @@ SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_i
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69408: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (jr_aget (SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_graphics l_l_x l_l_y l_l_z)

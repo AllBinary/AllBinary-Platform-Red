@@ -113,7 +113,7 @@ CombatGameCanvas__m_initConfigurablePortion_1__pI: func [l_this l_p_portion /loc
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (all [((jm_isFeature_1__hU l_l_features (jgetf_DROPPED_ITEMS l_l_gameFeatureFactory)) <> 0.0) ((jm_isFeature_1__hU l_l_features (jgetf_DROPPED_ITEMS_FROM_DEATH l_l_gameFeatureFactory)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (all [((jm_isFeature_1__hU l_l_features (jgetf_DROPPED_ITEMS l_l_gameFeatureFactory)) <> 0.0) ((jm_isFeature_1__hU l_l_features (jgetf_DROPPED_ITEMS_FROM_DEATH l_l_gameFeatureFactory)) <> 0.0)]) [
         (CombatGameCanvas__sset_basicLayerProcessor (jr_newArray 2.0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -149,7 +149,7 @@ CombatGameCanvas__m_processPlayingGame_0: func [l_this /local l_l_index l_jfirst
     l_jfirst_N84503: 1.0
     forever [
         l_jfirst_N84503: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jm_process_1__hU (jr_aget (CombatGameCanvas__sget_basicLayerProcessor) l_l_index) (CombatGameCanvas__uget_gameLayerManager l_this))
@@ -173,7 +173,7 @@ CombatGameCanvas__m_cleanupGame_0: func [l_this /local l_l_index l_jfirst_N84698
     l_jfirst_N84698: 1.0
     forever [
         l_jfirst_N84698: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jm_clear_0 (jm_getList_0 (jr_aget (CombatGameCanvas__sget_basicLayerProcessor) l_l_index)))

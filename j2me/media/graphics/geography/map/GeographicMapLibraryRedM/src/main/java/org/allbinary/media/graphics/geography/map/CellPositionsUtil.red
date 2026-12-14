@@ -99,7 +99,7 @@ CellPositionsUtil__m_getAll_5__pOOIIO__xBasicGeographicMap_GeographicMapCellPosi
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (any [((either (all [((either (l_l_columns > 1.0) [1.0] [0.0]) <> 0.0) ((either (l_l_lastColumn > (jm_getColumns_0 (jm_getAllBinaryTiledLayer_0 l_l_geographicMapInterface))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (all [((either (l_l_rows > 1.0) [1.0] [0.0]) <> 0.0) ((either (l_l_lastRow > (jm_getRows_0 (jm_getAllBinaryTiledLayer_0 l_l_geographicMapInterface))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (any [(all [(l_l_columns > 1.0) (l_l_lastColumn > (jm_getColumns_0 (jm_getAllBinaryTiledLayer_0 l_l_geographicMapInterface)))]) (all [(l_l_rows > 1.0) (l_l_lastRow > (jm_getRows_0 (jm_getAllBinaryTiledLayer_0 l_l_geographicMapInterface)))])]) [
         return l_l_reusableList
     ]
     l_l_rowIndex: 0.0
@@ -109,7 +109,7 @@ CellPositionsUtil__m_getAll_5__pOOIIO__xBasicGeographicMap_GeographicMapCellPosi
             l_l_rowIndex: (ji (l_l_rowIndex + 1.0))
         ]
         l_jfirst_N69417: 0.0
-        if (not ((either (l_l_rowIndex < l_l_rows) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_rowIndex < l_l_rows)) [
             break
         ]
         l_l_columnIndex: 0.0
@@ -119,7 +119,7 @@ CellPositionsUtil__m_getAll_5__pOOIIO__xBasicGeographicMap_GeographicMapCellPosi
                 l_l_columnIndex: (ji (l_l_columnIndex + 1.0))
             ]
             l_jfirst_N69425: 0.0
-            if (not ((either (l_l_columnIndex < l_l_columns) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_columnIndex < l_l_columns)) [
                 break
             ]
             l_l_geographicMapCellPosition: (jm_getAt_2__hII l_l_geographicMapCellPositionFactory (ji ((jm_getColumn_0 l_l_topRightGeographicMapCellPosition) + l_l_columnIndex)) (ji ((jm_getRow_0 l_l_topRightGeographicMapCellPosition) + l_l_rowIndex)))
@@ -158,7 +158,7 @@ CellPositionsUtil__m_getAllSurrounding_3__pOOO__xBasicGeographicMap_BasicArrayLi
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N69957: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_layerGeographicMapCellPosition: (jm_get_1__hI l_l_occupyList l_l_index)
@@ -176,14 +176,14 @@ CellPositionsUtil__m_getAllSurrounding_3__pOOO__xBasicGeographicMap_BasicArrayLi
                 l_l_index2: (ji (l_l_index2 - 1.0))
             ]
             l_jfirst_N70113: 0.0
-            if (not ((either (l_l_index2 >= 0.0) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index2 >= 0.0)) [
                 break
             ]
             l_l_geographicMapCellPosition: (jm_get_1__hI l_l_surroundingGeographicMapCellPositionList l_l_index2)
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either (all [((jnot (jm_contains_1__hO__xGeographicMapCellPosition l_l_reusableList l_l_geographicMapCellPosition)) <> 0.0) ((jnot (jm_contains_1__hO__xGeographicMapCellPosition l_l_occupyList l_l_geographicMapCellPosition)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+            if (all [((jnot (jm_contains_1__hO__xGeographicMapCellPosition l_l_reusableList l_l_geographicMapCellPosition)) <> 0.0) ((jnot (jm_contains_1__hO__xGeographicMapCellPosition l_l_occupyList l_l_geographicMapCellPosition)) <> 0.0)]) [
                 (jm_add_1__hO__xGeographicMapCellPosition l_l_reusableList l_l_geographicMapCellPosition)
                 if (not (jexc == 0.0)) [
                     break
@@ -227,7 +227,7 @@ CellPositionsUtil__m_getAllSurroundingAt_3__pOOO__xBasicGeographicMap_Geographic
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N70967: 0.0
-        if (not ((either (l_l_index < 8.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < 8.0)) [
             break
         ]
         l_l_column: (ji ((jm_getColumn_0 l_l_layerGeographicMapCellPosition) + (jr_aget (jr_aget (CellPositionsUtil__uget_surroundArray l_this) l_l_index) 0.0)))

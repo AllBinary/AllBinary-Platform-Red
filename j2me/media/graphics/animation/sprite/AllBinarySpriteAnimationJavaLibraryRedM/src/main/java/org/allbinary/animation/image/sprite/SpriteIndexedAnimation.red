@@ -44,7 +44,7 @@ SpriteIndexedAnimation__init_4: func [l_this l_p_sprite l_p_image l_p_basicColor
     (SpriteIndexedAnimation__uset_sprite l_this l_l_sprite)
     (SpriteIndexedAnimation__uset_image l_this l_l_image)
     (SpriteIndexedAnimation__uset_basicColorArray l_this l_l_basicColorArray)
-    if ((either (all [((either (not ((jr_alen (SpriteIndexedAnimation__uget_basicColorArray l_this)) == 0.0)) [1.0] [0.0]) <> 0.0) ((either (not ((jm_getSize_0 l_this) == (jr_alen (SpriteIndexedAnimation__uget_basicColorArray l_this)))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (all [(not ((jr_alen (SpriteIndexedAnimation__uget_basicColorArray l_this)) == 0.0)) (not ((jm_getSize_0 l_this) == (jr_alen (SpriteIndexedAnimation__uget_basicColorArray l_this))))]) [
         (jthrow (Exception__new_1 (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_TOTAL_LABEL (CommonLabels__s_getInstance_0))) (jm_getSize_0 l_this)) (jr_str (jr_lit "jls_e26b735b5bcf7977"))) (jr_alen (SpriteIndexedAnimation__uget_basicColorArray l_this))))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -79,10 +79,10 @@ SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_ba
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N73789: 0.0
-        if (not ((either (l_l_index < (jr_alen (SpriteIndexedAnimation__uget_basicColorArray l_this))) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < (jr_alen (SpriteIndexedAnimation__uget_basicColorArray l_this)))) [
             break
         ]
-        if ((either (l_l_basicColor == (jr_aget (SpriteIndexedAnimation__uget_basicColorArray l_this) l_l_index)) [1.0] [0.0]) <> 0.0) [
+        if (l_l_basicColor == (jr_aget (SpriteIndexedAnimation__uget_basicColorArray l_this) l_l_index)) [
             (jm_setFrame_1__hI l_this l_l_index)
             if (not (jexc == 0.0)) [
                 break
@@ -97,7 +97,7 @@ SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_ba
     0.0
 ]
 SpriteIndexedAnimation__m_getBasicColorP_0: func [l_this] [
-    either ((either ((jr_alen (SpriteIndexedAnimation__uget_basicColorArray l_this)) < (jm_getFrame_0 l_this)) [1.0] [0.0]) <> 0.0) [
+    either ((jr_alen (SpriteIndexedAnimation__uget_basicColorArray l_this)) < (jm_getFrame_0 l_this)) [
         return (jr_aget (SpriteIndexedAnimation__uget_basicColorArray l_this) (jm_getFrame_0 l_this))
     ] [
         return (jgetf_WHITE (BasicColorFactory__s_getInstance_0))
@@ -189,7 +189,7 @@ SpriteIndexedAnimation__m_getFrame_0: func [l_this] [
     0.0
 ]
 SpriteIndexedAnimation__m_isLastFrame_0: func [l_this] [
-    either ((either ((jm_getFrame_0 (SpriteIndexedAnimation__uget_sprite l_this)) == (ji ((jm_getSize_0 l_this) - 1.0))) [1.0] [0.0]) <> 0.0) [
+    either ((jm_getFrame_0 (SpriteIndexedAnimation__uget_sprite l_this)) == (ji ((jm_getSize_0 l_this) - 1.0))) [
         return 1.0
     ] [
         return 0.0

@@ -119,7 +119,7 @@ HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInte
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N72793: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_integer: (jr_aget (jgetf_objectArray (HighScoreNamePersistanceSingleton__uget_nameBasicArrayList l_this)) l_l_index)
@@ -179,7 +179,7 @@ HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterf
     ]
     l_jsave_N73241: jexc
     jexc: 0.0
-    if ((either (not (l_l_recordStore == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_recordStore == 0.0)) [
         (PreLogUtil__s_put_3__hSOS (jr_str (jr_lit "jls_a32d9b266c7d3474")) l_this (jgetf_delete (HighScoreNamePersistanceSingleton__uget_commonStrings l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -209,7 +209,7 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface
     l_l_gameInfo: l_p_gameInfo
     l_l_recordStore: (NullRecordStore__sget_NULL_RECORD_STORE)
     forever [
-        if ((either ((HighScoreNamePersistanceSingleton__uget_name l_this) == (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+        if ((HighScoreNamePersistanceSingleton__uget_name l_this) == (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))) [
             l_l_LOADING_ID: (jr_str (jr_lit "jls_4d41178d8c7b5adc"))
             l_l_recordStore: (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO__xAbeClientInformationInterface l_this l_l_abeClientInformation) 1.0)
             if (not (jexc == 0.0)) [
@@ -247,7 +247,7 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                while [((either ((jm_available_0 l_l_inputStream) > 0.0) [1.0] [0.0]) <> 0.0)] [
+                while [((jm_available_0 l_l_inputStream) > 0.0)] [
                     (HighScoreNamePersistanceSingleton__uset_name l_this (jm_readUTF_0 l_l_inputStream))
                     if (not (jexc == 0.0)) [
                         break
@@ -282,7 +282,7 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface
     l_jsave_N73788: jexc
     jexc: 0.0
     forever [
-        if ((either (not (l_l_recordStore == 0.0)) [1.0] [0.0]) <> 0.0) [
+        if (not (l_l_recordStore == 0.0)) [
             (PreLogUtil__s_put_3__hSOS (jr_str (jr_lit "jls_a32d9b266c7d3474")) l_this (jgetf_LOAD (HighScoreNamePersistanceSingleton__uget_commonStrings l_this)))
             if (not (jexc == 0.0)) [
                 break
@@ -364,7 +364,7 @@ HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterfac
     l_jsave_N75197: jexc
     jexc: 0.0
     forever [
-        if ((either (not (l_l_recordStore == 0.0)) [1.0] [0.0]) <> 0.0) [
+        if (not (l_l_recordStore == 0.0)) [
             (PreLogUtil__s_put_3__hSOS (jr_str (jr_lit "jls_a32d9b266c7d3474")) l_this (jgetf_SAVE (HighScoreNamePersistanceSingleton__uget_commonStrings l_this)))
             if (not (jexc == 0.0)) [
                 break

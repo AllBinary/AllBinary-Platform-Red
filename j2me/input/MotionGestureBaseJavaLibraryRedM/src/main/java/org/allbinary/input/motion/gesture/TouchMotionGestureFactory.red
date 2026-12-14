@@ -45,7 +45,7 @@ TouchMotionGestureFactory__initFields: func [l_this] [
 ]
 TouchMotionGestureFactory__s_getInstance_0: func [] [
     (TouchMotionGestureFactory__clinit)
-    if ((either ((TouchMotionGestureFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((TouchMotionGestureFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (TouchMotionGestureFactory__sset_instance (TouchMotionGestureFactory__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

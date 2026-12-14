@@ -57,7 +57,7 @@ CommandForm__initFields: func [l_this] [
 ]
 CommandForm__s_getNullCommandForm_0: func [] [
     (CommandForm__clinit)
-    if ((either ((CommandForm__sget_NULL_COMMAND_FORM) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((CommandForm__sget_NULL_COMMAND_FORM) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (CommandForm__sset_NULL_COMMAND_FORM (CommandForm__new_4 (NullCommandListener__sget_NULL_COMMAND_LISTENER) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) (jgetf_BLACK (BasicColorFactory__s_getInstance_0)) (jgetf_WHITE (BasicColorFactory__s_getInstance_0))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -176,7 +176,7 @@ CommandForm__m_removeAllCommands_0: func [l_this /local l_l_size l_l_index l_jfi
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N78666: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         (Form__m_removeCommand_1__hO__xCommand l_this (jm_pop_0 (CommandForm__uget_commandStack l_this)))

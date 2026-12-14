@@ -164,7 +164,7 @@ BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (all [((either (l_l_fromColumn == l_l_goColumn) [1.0] [0.0]) <> 0.0) ((either (l_l_fromRow == l_l_goRow) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (all [(l_l_fromColumn == l_l_goColumn) (l_l_fromRow == l_l_goRow)]) [
         return 1.0
     ] [
         return 0.0
@@ -195,7 +195,7 @@ BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicM
     l_jfirst_N70989: 1.0
     forever [
         l_jfirst_N70989: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= l_l_startIndex) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= l_l_startIndex)) [
             break
         ]
         l_l_geographicMapInterface: (jr_aget l_l_geographicMapInterfaceArray l_l_index)
@@ -225,7 +225,7 @@ BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int: func [l_th
     l_jfirst_N71357: 1.0
     forever [
         l_jfirst_N71357: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_geographicMapInterface: (jr_aget l_l_geographicMapInterfaceArray l_l_index)
@@ -254,7 +254,7 @@ BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int: fun
     l_jfirst_N71678: 1.0
     forever [
         l_jfirst_N71678: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_geographicMapInterface: (jr_aget l_l_geographicMapInterfaceArray l_l_index)

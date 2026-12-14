@@ -111,10 +111,10 @@ SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI: func [l_this l_p_colorAsInt
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N66862: 0.0
-        if (not ((either (l_l_index < (SmallBasicColorCacheFactory__uget_SIZE l_this)) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < (SmallBasicColorCacheFactory__uget_SIZE l_this))) [
             break
         ]
-        if ((either ((jr_aget (SmallBasicColorCacheFactory__uget_INDEX_TO_COLOR l_this) l_l_index) == l_l_colorAsInt) [1.0] [0.0]) <> 0.0) [
+        if ((jr_aget (SmallBasicColorCacheFactory__uget_INDEX_TO_COLOR l_this) l_l_index) == l_l_colorAsInt) [
             return (jr_aget (SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY l_this) l_l_index)
         ]
     ]

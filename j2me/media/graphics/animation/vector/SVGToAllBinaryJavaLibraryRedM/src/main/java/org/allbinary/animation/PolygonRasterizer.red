@@ -72,7 +72,7 @@ PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int: 
             l_l_i: (ji (l_l_i + 1.0))
         ]
         l_jfirst_N66157: 0.0
-        if (not ((either (l_l_i < (jr_alen l_l_pixelBuffer)) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_i < (jr_alen l_l_pixelBuffer))) [
             break
         ]
         (jr_aset l_l_pixelBuffer l_l_i (ji 4294967295.0))
@@ -100,7 +100,7 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int: f
     l_l_width: l_p_width
     l_l_height: l_p_height
     l_l_colorRGB: l_p_colorRGB
-    if ((either (l_l_numPoints < 3.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_numPoints < 3.0) [
         return 0.0
     ]
     l_l_fixedPoint: (FixedPoint__s_getInstance_0)
@@ -124,7 +124,7 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int: f
             l_l_i: (ji (l_l_i + 1.0))
         ]
         l_jfirst_N66767: 0.0
-        if (not ((either (l_l_i < l_l_numPoints) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_i < l_l_numPoints)) [
             break
         ]
         (jr_aset l_l_x l_l_i (jm_toInt_1__hI l_l_fixedPoint (jr_aget l_l_polyX l_l_i)))
@@ -135,13 +135,13 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int: f
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either ((jr_aget l_l_y l_l_i) < l_l_minY) [1.0] [0.0]) <> 0.0) [
+        if ((jr_aget l_l_y l_l_i) < l_l_minY) [
             l_l_minY: (jr_aget l_l_y l_l_i)
             if (not (jexc == 0.0)) [
                 break
             ]
         ]
-        if ((either ((jr_aget l_l_y l_l_i) > l_l_maxY) [1.0] [0.0]) <> 0.0) [
+        if ((jr_aget l_l_y l_l_i) > l_l_maxY) [
             l_l_maxY: (jr_aget l_l_y l_l_i)
             if (not (jexc == 0.0)) [
                 break
@@ -151,10 +151,10 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int: f
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_minY < 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_minY < 0.0) [
         l_l_minY: 0.0
     ]
-    if ((either (l_l_maxY >= l_l_height) [1.0] [0.0]) <> 0.0) [
+    if (l_l_maxY >= l_l_height) [
         l_l_maxY: (ji (l_l_height - 1.0))
     ]
     l_l_scanlineX: (jr_newArray l_l_numPoints)
@@ -168,7 +168,7 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int: f
             l_l_scanY: (ji (l_l_scanY + 1.0))
         ]
         l_jfirst_N67285: 0.0
-        if (not ((either (l_l_scanY <= l_l_maxY) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_scanY <= l_l_maxY)) [
             break
         ]
         l_l_intersectCount: 0.0
@@ -179,7 +179,7 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int: f
                 l_l_i: (ji (l_l_i + 1.0))
             ]
             l_jfirst_N67320: 0.0
-            if (not ((either (l_l_i < l_l_numPoints) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_i < l_l_numPoints)) [
                 break
             ]
             l_l_next: (jirem (ji (l_l_i + 1.0)) l_l_numPoints)
@@ -193,8 +193,8 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int: f
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either (any [((either (all [((either (l_l_y1 < l_l_scanY) [1.0] [0.0]) <> 0.0) ((either (l_l_y2 >= l_l_scanY) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (all [((either (l_l_y2 < l_l_scanY) [1.0] [0.0]) <> 0.0) ((either (l_l_y1 >= l_l_scanY) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-                if ((either (not (l_l_y2 == l_l_y1)) [1.0] [0.0]) <> 0.0) [
+            if (any [(all [(l_l_y1 < l_l_scanY) (l_l_y2 >= l_l_scanY)]) (all [(l_l_y2 < l_l_scanY) (l_l_y1 >= l_l_scanY)])]) [
+                if (not (l_l_y2 == l_l_y1)) [
                     l_l_interX: (ji (l_l_x1 + (jidiv (ji (jr_imul (ji (l_l_scanY - l_l_y1)) (ji (l_l_x2 - l_l_x1)))) (ji (l_l_y2 - l_l_y1)))))
                     (jr_aset l_l_scanlineX (ji ((l_l_intersectCount: (ji (l_l_intersectCount + 1.0))) - 1.0)) l_l_interX)
                     if (not (jexc == 0.0)) [
@@ -213,7 +213,7 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int: f
                 l_l_i: (ji (l_l_i + 1.0))
             ]
             l_jfirst_N67922: 0.0
-            if (not ((either (l_l_i < (ji (l_l_intersectCount - 1.0))) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_i < (ji (l_l_intersectCount - 1.0)))) [
                 break
             ]
             l_l_j: (ji (l_l_i + 1.0))
@@ -223,10 +223,10 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int: f
                     l_l_j: (ji (l_l_j + 1.0))
                 ]
                 l_jfirst_N67930: 0.0
-                if (not ((either (l_l_j < l_l_intersectCount) [1.0] [0.0]) <> 0.0)) [
+                if (not (l_l_j < l_l_intersectCount)) [
                     break
                 ]
-                if ((either ((jr_aget l_l_scanlineX l_l_i) > (jr_aget l_l_scanlineX l_l_j)) [1.0] [0.0]) <> 0.0) [
+                if ((jr_aget l_l_scanlineX l_l_i) > (jr_aget l_l_scanlineX l_l_j)) [
                     l_l_temp: (jr_aget l_l_scanlineX l_l_i)
                     if (not (jexc == 0.0)) [
                         break
@@ -255,10 +255,10 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int: f
                 l_l_i: (ji (l_l_i + 2.0))
             ]
             l_jfirst_N68281: 0.0
-            if (not ((either (l_l_i < l_l_intersectCount) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_i < l_l_intersectCount)) [
                 break
             ]
-            if ((either ((ji (l_l_i + 1.0)) >= l_l_intersectCount) [1.0] [0.0]) <> 0.0) [
+            if ((ji (l_l_i + 1.0)) >= l_l_intersectCount) [
                 break
             ]
             l_l_startX: (jr_aget l_l_scanlineX l_l_i)
@@ -269,10 +269,10 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int: f
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either (l_l_startX < 0.0) [1.0] [0.0]) <> 0.0) [
+            if (l_l_startX < 0.0) [
                 l_l_startX: 0.0
             ]
-            if ((either (l_l_endX >= l_l_width) [1.0] [0.0]) <> 0.0) [
+            if (l_l_endX >= l_l_width) [
                 l_l_endX: (ji (l_l_width - 1.0))
             ]
             l_l_rowOffset: (ji (jr_imul l_l_scanY l_l_width))
@@ -283,7 +283,7 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int: f
                     l_l_pixelX: (ji (l_l_pixelX + 1.0))
                 ]
                 l_jfirst_N68566: 0.0
-                if (not ((either (l_l_pixelX <= l_l_endX) [1.0] [0.0]) <> 0.0)) [
+                if (not (l_l_pixelX <= l_l_endX)) [
                     break
                 ]
                 (jr_aset l_l_buffer (ji (l_l_rowOffset + l_l_pixelX)) l_l_colorRGB)

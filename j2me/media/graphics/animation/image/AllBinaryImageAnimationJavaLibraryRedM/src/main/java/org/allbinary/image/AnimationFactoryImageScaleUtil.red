@@ -80,10 +80,10 @@ AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int:
     l_l_scaleWidth: l_p_scaleWidth
     l_l_scaleHeight: l_p_scaleHeight
     l_l_scaledImage: 0.0
-    either ((either (all [((either (not (l_l_scaleWidth == 0.0)) [1.0] [0.0]) <> 0.0) ((either (not (l_l_scaleHeight == 0.0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (all [(not (l_l_scaleWidth == 0.0)) (not (l_l_scaleHeight == 0.0))]) [
         l_l_scaleX: (jr_f32 ((jr_f32 l_l_scaleWidth) / (jr_f32 l_l_width)))
         l_l_scaleY: (jr_f32 ((jr_f32 l_l_scaleHeight) / (jr_f32 l_l_height)))
-        either ((either (any [((either (all [((either (jr_feq l_l_scaleX 1.0) [1.0] [0.0]) <> 0.0) ((either (jr_feq l_l_scaleY 1.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (any [((either (jr_feq l_l_scaleX 0.0) [1.0] [0.0]) <> 0.0) ((either (jr_feq l_l_scaleY 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        either (any [(all [(jr_feq l_l_scaleX 1.0) (jr_feq l_l_scaleY 1.0)]) (any [(jr_feq l_l_scaleX 0.0) (jr_feq l_l_scaleY 0.0)])]) [
             l_l_scaledImage: l_l_image
         ] [
             l_l_scaledWidth: (jr_d2i (jr_f32 (l_l_scaleX * (jr_f32 l_l_width))))
@@ -107,14 +107,14 @@ AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactor
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (all [((either (not ((jgetf_scaleWidth l_l_scaleProperties) == 0.0)) [1.0] [0.0]) <> 0.0) ((either (not ((jgetf_scaleHeight l_l_scaleProperties) == 0.0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (all [(not ((jgetf_scaleWidth l_l_scaleProperties) == 0.0)) (not ((jgetf_scaleHeight l_l_scaleProperties) == 0.0))]) [
         l_l_animationFactoryInitializationVisitor: (jm_getAnimationFactoryInitializationVisitorP_0 l_l_baseImageAnimationFactory)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
         l_l_scaleX: (jr_f32 ((jr_f32 (jgetf_scaleWidth l_l_scaleProperties)) / (jr_f32 (jgetf_width l_l_animationFactoryInitializationVisitor))))
         l_l_scaleY: (jr_f32 ((jr_f32 (jgetf_scaleHeight l_l_scaleProperties)) / (jr_f32 (jgetf_height l_l_animationFactoryInitializationVisitor))))
-        either ((either (any [((either (all [((either (jr_feq l_l_scaleX 1.0) [1.0] [0.0]) <> 0.0) ((either (jr_feq l_l_scaleY 1.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (any [((either (jr_feq l_l_scaleX 0.0) [1.0] [0.0]) <> 0.0) ((either (jr_feq l_l_scaleY 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        either (any [(all [(jr_feq l_l_scaleX 1.0) (jr_feq l_l_scaleY 1.0)]) (any [(jr_feq l_l_scaleX 0.0) (jr_feq l_l_scaleY 0.0)])]) [
         ] [
             (jsetf_dx l_l_animationFactoryInitializationVisitor (jr_d2i (jr_f32 ((jr_f32 (jgetf_originalDx l_l_animationFactoryInitializationVisitor)) * l_l_scaleX))))
             (jsetf_dy l_l_animationFactoryInitializationVisitor (jr_d2i (jr_f32 ((jr_f32 (jgetf_originalDy l_l_animationFactoryInitializationVisitor)) * l_l_scaleY))))

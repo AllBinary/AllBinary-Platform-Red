@@ -72,7 +72,7 @@ DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResource
     l_l_basicGameResources: l_p_basicGameResources
     l_l_basicColor: l_p_basicColor
     l_l_animationInterfaceFactoryInterface: 0.0
-    either ((either (l_l_basicColor == (jgetf_RED (BasicColorFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    either (l_l_basicColor == (jgetf_RED (BasicColorFactory__s_getInstance_0))) [
         l_l_animationInterfaceFactoryInterface: (jm_get_1__hS (FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0) (jgetf_RESOURCE l_l_basicGameResources))
         if (not (jexc == 0.0)) [
             return 0.0

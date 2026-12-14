@@ -80,7 +80,7 @@ BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_Ba
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N68980: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_startPathFindingNode: (jm_get_1__hI l_l_startPathFindingNodeList l_l_index)

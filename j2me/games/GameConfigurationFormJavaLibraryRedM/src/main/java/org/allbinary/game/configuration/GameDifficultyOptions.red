@@ -161,7 +161,7 @@ GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int: func [l_this l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((jm_size_0 l_l_list) > 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((jm_size_0 l_l_list) > 0.0) [
         (jm_setSelectedIndex_2__hIZ l_l_choiceGroup 0.0 1.0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -197,7 +197,7 @@ GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int: fun
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N80178: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_anyType: (jr_aget (jgetf_objectArray l_l_list) l_l_index)

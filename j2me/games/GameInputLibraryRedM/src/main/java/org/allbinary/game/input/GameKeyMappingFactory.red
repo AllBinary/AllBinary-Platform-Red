@@ -49,7 +49,7 @@ GameKeyMappingFactory__initFields: func [l_this] [
 ]
 GameKeyMappingFactory__s_getInstance_0: func [] [
     (GameKeyMappingFactory__clinit)
-    if ((either ((GameKeyMappingFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((GameKeyMappingFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (GameKeyMappingFactory__sset_instance (GameKeyMappingFactory__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

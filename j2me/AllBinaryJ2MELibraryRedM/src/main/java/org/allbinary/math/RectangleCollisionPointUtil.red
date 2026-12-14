@@ -66,7 +66,7 @@ RectangleCollisionPointUtil__s_allPointsInside_5__pIIIIO: func [l_p_rectX1 l_p_r
     l_jfirst_N66480: 1.0
     forever [
         l_jfirst_N66480: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_point: (jr_aget (jgetf_objectArray l_l_list) l_l_index)
@@ -103,7 +103,7 @@ RectangleCollisionPointUtil__s_allPointsInsideCell_7__pIIIIOII: func [l_p_rectX1
     l_jfirst_N66902: 1.0
     forever [
         l_jfirst_N66902: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_point: (jr_aget (jgetf_objectArray l_l_list) l_l_index)

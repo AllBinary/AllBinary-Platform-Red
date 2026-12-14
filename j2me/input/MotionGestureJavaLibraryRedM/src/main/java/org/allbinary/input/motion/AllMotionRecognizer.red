@@ -194,7 +194,7 @@ AllMotionRecognizer__m_processMovedMotionEvent_4__pIIII: func [l_this l_p_x l_p_
     l_l_y: l_p_y
     l_l_deviceId: l_p_deviceId
     l_l_modifiers: l_p_modifiers
-    if ((either (any [((either (not (l_l_x == (AllMotionRecognizer__uget_lastX l_this))) [1.0] [0.0]) <> 0.0) ((either (not (l_l_y == (AllMotionRecognizer__uget_lastY l_this))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (any [(not (l_l_x == (AllMotionRecognizer__uget_lastX l_this))) (not (l_l_y == (AllMotionRecognizer__uget_lastY l_this)))]) [
         (AllMotionRecognizer__uset_lastX l_this l_l_x)
         (AllMotionRecognizer__uset_lastY l_this l_l_y)
         l_l_point: (jm_getNextInstance_0 (AllMotionRecognizer__sget_pointCircularPool))

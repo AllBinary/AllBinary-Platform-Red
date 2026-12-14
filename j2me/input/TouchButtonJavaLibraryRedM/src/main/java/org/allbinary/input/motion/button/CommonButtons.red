@@ -61,7 +61,7 @@ CommonButtons__init_0: func [l_this /local l_l_displayInfo l_l_commonButtonSize 
         return 0.0
     ]
     l_l_commonButtonSize: 128.0
-    while [((either (l_l_commonButtonSize > 64.0) [1.0] [0.0]) <> 0.0)] [
+    while [(l_l_commonButtonSize > 64.0)] [
         l_l_totalColumns: (jidiv (jm_getLastWidth_0 l_l_displayInfo) l_l_commonButtonSize)
         if (not (jexc == 0.0)) [
             break
@@ -71,10 +71,10 @@ CommonButtons__init_0: func [l_this /local l_l_displayInfo l_l_commonButtonSize 
             break
         ]
         l_l_max: l_l_totalColumns
-        if ((either (l_l_totalRows > l_l_max) [1.0] [0.0]) <> 0.0) [
+        if (l_l_totalRows > l_l_max) [
             l_l_max: l_l_totalRows
         ]
-        if ((either (l_l_max > 9.0) [1.0] [0.0]) <> 0.0) [
+        if (l_l_max > 9.0) [
             break
         ]
         l_l_commonButtonSize: (jishr l_l_commonButtonSize 1.0)

@@ -138,7 +138,7 @@ BasicCrypt__m_mutilate_1__pA__xbyteA: func [l_this l_p_array /local l_l_array l_
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N67760: 0.0
-        if (not ((either (l_l_index < (jr_alen (BasicCrypt__uget_key l_this))) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < (jr_alen (BasicCrypt__uget_key l_this)))) [
             break
         ]
         l_l_value: (jr_aget (BasicCrypt__uget_key l_this) l_l_index)

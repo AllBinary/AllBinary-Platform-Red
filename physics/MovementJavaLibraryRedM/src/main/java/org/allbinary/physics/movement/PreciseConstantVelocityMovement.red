@@ -78,13 +78,13 @@ PreciseConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer: func [l_t
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((jm_abs_1__hI l_l_mathUtil (PreciseConstantVelocityMovement__uget_accumulatedX l_this)) > (PreciseConstantVelocityMovement__uget_factorValue l_this)) [1.0] [0.0]) <> 0.0) [
+    if ((jm_abs_1__hI l_l_mathUtil (PreciseConstantVelocityMovement__uget_accumulatedX l_this)) > (PreciseConstantVelocityMovement__uget_factorValue l_this)) [
         (PreciseConstantVelocityMovement__uset_accumulatedX l_this 0.0)
     ]
-    if ((either ((jm_abs_1__hI l_l_mathUtil (PreciseConstantVelocityMovement__uget_accumulatedY l_this)) > (PreciseConstantVelocityMovement__uget_factorValue l_this)) [1.0] [0.0]) <> 0.0) [
+    if ((jm_abs_1__hI l_l_mathUtil (PreciseConstantVelocityMovement__uget_accumulatedY l_this)) > (PreciseConstantVelocityMovement__uget_factorValue l_this)) [
         (PreciseConstantVelocityMovement__uset_accumulatedY l_this 0.0)
     ]
-    if ((either ((jm_abs_1__hI l_l_mathUtil (PreciseConstantVelocityMovement__uget_accumulatedZ l_this)) > (PreciseConstantVelocityMovement__uget_factorValue l_this)) [1.0] [0.0]) <> 0.0) [
+    if ((jm_abs_1__hI l_l_mathUtil (PreciseConstantVelocityMovement__uget_accumulatedZ l_this)) > (PreciseConstantVelocityMovement__uget_factorValue l_this)) [
         (PreciseConstantVelocityMovement__uset_accumulatedZ l_this 0.0)
     ]
     return 0.0

@@ -89,14 +89,14 @@ ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicAr
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N69522: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_association: (jr_aget (jgetf_objectArray l_l_commandActionsList) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either ((jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList l_l_association l_l_list) == 1.0) [1.0] [0.0]) <> 0.0) [
+        if ((jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList l_l_association l_l_list) == 1.0) [
             l_l_completeMotionGestureInputEvent: (jm_getCommandAction_0 l_l_association)
             if (not (jexc == 0.0)) [
                 break

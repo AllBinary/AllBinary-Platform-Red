@@ -83,7 +83,7 @@ ImageArrayBaseRotationAnimation__m_getAnimationSize_0: func [l_this] [
 ImageArrayBaseRotationAnimation__m_setAlpha_1__pI: func [l_this l_p_alpha /local l_l_alpha l_l_index] [
     l_l_alpha: 0.0 l_l_index: 0.0
     l_l_alpha: l_p_alpha
-    if ((either (not ((ImageArrayBaseRotationAnimation__uget_alphaP l_this) == l_l_alpha)) [1.0] [0.0]) <> 0.0) [
+    if (not ((ImageArrayBaseRotationAnimation__uget_alphaP l_this) == l_l_alpha)) [
         (RotationAnimation__m_setAlpha_1__hI l_this l_l_alpha)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -217,7 +217,7 @@ ImageArrayBaseRotationAnimation__m_close_0: func [l_this /local l_l_disposalUtil
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N75182: 0.0
-        if (not ((either (l_l_index < l_l_size2) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size2)) [
             break
         ]
         (jm_disposeImage_1__hO l_l_disposalUtil (jr_aget (ImageArrayBaseRotationAnimation__uget_imageArray l_this) l_l_index))
@@ -236,7 +236,7 @@ ImageArrayBaseRotationAnimation__m_close_0: func [l_this /local l_l_disposalUtil
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N75351: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         (jm_disposeImage_1__hO l_l_disposalUtil (jr_aget (ImageArrayBaseRotationAnimation__uget_originalImageArray l_this) l_l_index))
@@ -268,7 +268,7 @@ ImageArrayBaseRotationAnimation__m_finalize_0: func [l_this /local l_l_disposalU
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N75640: 0.0
-        if (not ((either (l_l_index < l_l_size2) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size2)) [
             break
         ]
         (jm_disposeImage_1__hO l_l_disposalUtil (jr_aget (ImageArrayBaseRotationAnimation__uget_imageArray l_this) l_l_index))
@@ -287,7 +287,7 @@ ImageArrayBaseRotationAnimation__m_finalize_0: func [l_this /local l_l_disposalU
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N75809: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         (jm_disposeImage_1__hO l_l_disposalUtil (jr_aget (ImageArrayBaseRotationAnimation__uget_originalImageArray l_this) l_l_index))

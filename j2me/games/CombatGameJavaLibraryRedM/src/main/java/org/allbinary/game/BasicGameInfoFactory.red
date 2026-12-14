@@ -65,7 +65,7 @@ BasicGameInfoFactory__m_init_1__pI: func [l_this l_p_total /local l_l_total] [
     0.0
 ]
 BasicGameInfoFactory__m_isPeaked_0: func [l_this] [
-    either ((either ((BasicGameInfoFactory__uget_currentDestroyIndex l_this) >= (BasicGameInfoFactory__uget_total l_this)) [1.0] [0.0]) <> 0.0) [
+    either ((BasicGameInfoFactory__uget_currentDestroyIndex l_this) >= (BasicGameInfoFactory__uget_total l_this)) [
         return 1.0
     ] [
         return 0.0

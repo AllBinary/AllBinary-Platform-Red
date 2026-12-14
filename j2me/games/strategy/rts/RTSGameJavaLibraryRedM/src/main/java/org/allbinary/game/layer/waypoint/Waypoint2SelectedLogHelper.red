@@ -160,7 +160,7 @@ Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLaye
     l_l_anotherTargetDistance: l_p_anotherTargetDistance
     l_l_isShorterThanCurrentTargetDistance: l_p_isShorterThanCurrentTargetDistance
     l_l_isCurrentTargetDestroyed: l_p_isCurrentTargetDestroyed
-    if ((either (all [((jm_isWaypointListEmptyOrOnlyTargets_0 l_l_waypointBehaviorBase) <> 0.0) ((jm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int l_l_waypointBehaviorBase l_l_layerInterface l_l_anotherTargetDistance) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (all [((jm_isWaypointListEmptyOrOnlyTargets_0 l_l_waypointBehaviorBase) <> 0.0) ((jm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int l_l_waypointBehaviorBase l_l_layerInterface l_l_anotherTargetDistance) <> 0.0)]) [
         l_l_stringBuffer: (StringMaker__new_0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -768,7 +768,7 @@ Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInter
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not ((jm_getParentLayer_0 l_l_advancedRTSGameLayer) == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not ((jm_getParentLayer_0 l_l_advancedRTSGameLayer) == 0.0)) [
         (jm_append_1__hS l_l_stringBuffer (jr_str (jr_lit "jls_eae96f9ceb51a0d0")))
         if (not (jexc == 0.0)) [
             return 0.0

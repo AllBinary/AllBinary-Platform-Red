@@ -70,7 +70,7 @@ SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI: func [l
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N67747: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         (jr_aset l_l_animationInterfaceArray l_l_index (jm_getInstance_1__hI (jr_aget (SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray l_this) l_l_index) l_l_instanceId))

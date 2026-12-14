@@ -93,7 +93,7 @@ ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int: func [l_this 
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N70842: 0.0
-        if (not ((either (l_l_index < l_l_totalFrames) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_totalFrames)) [
             break
         ]
         (jr_aset l_l_imageArray l_l_index (jm_createRotatedImage_2__hOI__xImage_int l_l_imageRotationUtil l_l_image (ji (jr_imul l_l_index l_l_angleIncrement))))

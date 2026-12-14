@@ -121,7 +121,7 @@ ScrollSelectionForm__s_createForm_6__pSAOIOO: func [l_p_title l_p_items l_p_form
     l_l_backgroundBasicColor: l_p_backgroundBasicColor
     l_l_foregroundBasicColor: l_p_foregroundBasicColor
     forever [
-        either ((either (l_l_formPaintableFactory == (ItemPaintableFactory__s_getInstance_0)) [1.0] [0.0]) <> 0.0) [
+        either (l_l_formPaintableFactory == (ItemPaintableFactory__s_getInstance_0)) [
             return (ScrollSelectionForm__new_7 l_l_title l_l_items l_l_formPaintableFactory l_l_border (0.0 - 3.0) l_l_backgroundBasicColor l_l_foregroundBasicColor)
         ] [
             l_l_commonStrings: (CommonStrings__s_getInstance_0)
@@ -165,7 +165,7 @@ ScrollSelectionForm__s_createForm_6__pSAOIOO: func [l_p_title l_p_items l_p_form
 ]
 ScrollSelectionForm__s_getNullScrollSelectionForm_0: func [] [
     (ScrollSelectionForm__clinit)
-    if ((either ((ScrollSelectionForm__sget_NULL_SCROLL_SELECTION_FORM) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((ScrollSelectionForm__sget_NULL_SCROLL_SELECTION_FORM) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_FORM (ScrollSelectionForm__s_createForm_6__hSAUIUU (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) (jr_newArray 0.0) (ItemPaintableFactory__s_getInstance_0) 0.0 (jgetf_BLACK (BasicColorFactory__s_getInstance_0)) (jgetf_WHITE (BasicColorFactory__s_getInstance_0))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -177,7 +177,7 @@ ScrollSelectionForm__s_getNullScrollSelectionForm_0: func [] [
 ]
 ScrollSelectionForm__s_getNullScrollSelectionFormHorizontal_0: func [] [
     (ScrollSelectionForm__clinit)
-    if ((either ((ScrollSelectionForm__sget_NULL_SCROLL_SELECTION_HORIZONTAL_FORM) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((ScrollSelectionForm__sget_NULL_SCROLL_SELECTION_HORIZONTAL_FORM) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_HORIZONTAL_FORM (ScrollSelectionForm__s_createForm_6__hSAUIUU (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) (jr_newArray 0.0) (ItemPaintableFactory__s_getInstance_0) 0.0 (jgetf_BLACK (BasicColorFactory__s_getInstance_0)) (jgetf_WHITE (BasicColorFactory__s_getInstance_0))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -235,7 +235,7 @@ ScrollSelectionForm__m_init_2__pOO__xRectangle_FormType: func [l_this l_p_rectan
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_formType == (jgetf_HORIZONTAL_FORM l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) [
+    either (l_l_formType == (jgetf_HORIZONTAL_FORM l_l_formTypeFactory)) [
         (ScrollSelectionForm__uset_scrollSelectionFormFormTypeItemIndexPaintable l_this (ScrollSelectionFormHorizontalPaintable__new_1 l_this))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -245,7 +245,7 @@ ScrollSelectionForm__m_init_2__pOO__xRectangle_FormType: func [l_this l_p_rectan
             return 0.0
         ]
     ] [
-        either ((either (l_l_formType == (jgetf_VERTICAL_CENTER_FORM l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) [
+        either (l_l_formType == (jgetf_VERTICAL_CENTER_FORM l_l_formTypeFactory)) [
             (ScrollSelectionForm__uset_scrollSelectionFormFormTypeItemIndexPaintable l_this (ScrollSelectionFormVerticalPaintable__new_1 l_this))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -255,7 +255,7 @@ ScrollSelectionForm__m_init_2__pOO__xRectangle_FormType: func [l_this l_p_rectan
                 return 0.0
             ]
         ] [
-            either ((either (l_l_formType == (jgetf_TEMP_HORIZONTAL_FORM l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) [
+            either (l_l_formType == (jgetf_TEMP_HORIZONTAL_FORM l_l_formTypeFactory)) [
                 (ScrollSelectionForm__uset_scrollSelectionFormFormTypeItemIndexPaintable l_this (ScrollSelectionFormTempHorizontalPaintable__new_1 l_this))
                 if (not (jexc == 0.0)) [
                     return 0.0
@@ -265,7 +265,7 @@ ScrollSelectionForm__m_init_2__pOO__xRectangle_FormType: func [l_this l_p_rectan
                     return 0.0
                 ]
             ] [
-                either ((either (l_l_formType == (jgetf_NULL_FORM_TYPE l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) [
+                either (l_l_formType == (jgetf_NULL_FORM_TYPE l_l_formTypeFactory)) [
                 ] [
                     (jthrow (Exception__new_1 (jgetf_UNK l_l_formTypeFactory)))
                     if (not (jexc == 0.0)) [
@@ -363,7 +363,7 @@ ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint: func [l_this l_p_point /l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (not (l_l_index == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0) [
+    either (not (l_l_index == (0.0 - 1.0))) [
         return (jm_get_1__hI l_this l_l_index)
     ] [
         return (ABCustomItem__s_getNullInstance_0)
@@ -386,14 +386,14 @@ ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem: func [l_this l_p_item 
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N84507: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_nextItem: (jm_get_1__hI l_this l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (l_l_nextItem == l_l_item) [1.0] [0.0]) <> 0.0) [
+        if (l_l_nextItem == l_l_item) [
             return l_l_index
         ]
     ]
@@ -475,7 +475,7 @@ ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint: func [l_this l_p
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N85469: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_item: (jm_get_1__hI l_this l_l_index)
@@ -525,19 +525,19 @@ ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint: func [l_this l_p
             ]
             return l_l_index
         ]
-        either ((either ((ScrollSelectionForm__uget_formType l_this) == (jgetf_HORIZONTAL_FORM l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) [
+        either ((ScrollSelectionForm__uget_formType l_this) == (jgetf_HORIZONTAL_FORM l_l_formTypeFactory)) [
             l_l_dx: (ji ((ji (l_l_dx + l_l_width)) + (ScrollSelectionForm__uget_border l_this)))
-            if ((either (l_l_dx > (jm_getMaxX_0 (ScrollSelectionForm__uget_rectangle l_this))) [1.0] [0.0]) <> 0.0) [
+            if (l_l_dx > (jm_getMaxX_0 (ScrollSelectionForm__uget_rectangle l_this))) [
                 break
             ]
         ] [
-            either ((either ((ScrollSelectionForm__uget_formType l_this) == (jgetf_VERTICAL_CENTER_FORM l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) [
+            either ((ScrollSelectionForm__uget_formType l_this) == (jgetf_VERTICAL_CENTER_FORM l_l_formTypeFactory)) [
                 l_l_dy: (ji ((ji (l_l_dy + l_l_height)) + (ScrollSelectionForm__uget_border l_this)))
-                if ((either (l_l_dy > (jm_getMaxY_0 (ScrollSelectionForm__uget_rectangle l_this))) [1.0] [0.0]) <> 0.0) [
+                if (l_l_dy > (jm_getMaxY_0 (ScrollSelectionForm__uget_rectangle l_this))) [
                     break
                 ]
             ] [
-                either ((either ((ScrollSelectionForm__uget_formType l_this) == (jgetf_NULL_FORM_TYPE l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) [
+                either ((ScrollSelectionForm__uget_formType l_this) == (jgetf_NULL_FORM_TYPE l_l_formTypeFactory)) [
                 ] [
                     (jthrow (Exception__new_1 (jgetf_UNK l_l_formTypeFactory)))
                     if (not (jexc == 0.0)) [
@@ -561,32 +561,32 @@ ScrollSelectionForm__m_processInputKey_1__pI: func [l_this l_p_gameKeyCode /loca
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((jm_size_0 l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((jm_size_0 l_this) == 0.0) [
         return (0.0 - 1.0)
     ]
     l_l_index: (jm_getSelectedIndex_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (any [((either ((ScrollSelectionForm__uget_formType l_this) == (jgetf_HORIZONTAL_FORM l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) ((either ((ScrollSelectionForm__uget_formType l_this) == (jgetf_TEMP_HORIZONTAL_FORM l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-        either ((either (l_l_gameKeyCode == (Canvas__sget_RIGHT)) [1.0] [0.0]) <> 0.0) [
+    either (any [((ScrollSelectionForm__uget_formType l_this) == (jgetf_HORIZONTAL_FORM l_l_formTypeFactory)) ((ScrollSelectionForm__uget_formType l_this) == (jgetf_TEMP_HORIZONTAL_FORM l_l_formTypeFactory))]) [
+        either (l_l_gameKeyCode == (Canvas__sget_RIGHT)) [
             l_l_index: (ji (l_l_index + 1.0))
         ] [
-            if ((either (l_l_gameKeyCode == (Canvas__sget_LEFT)) [1.0] [0.0]) <> 0.0) [
+            if (l_l_gameKeyCode == (Canvas__sget_LEFT)) [
                 l_l_index: (ji (l_l_index - 1.0))
             ]
         ]
     ] [
-        either ((either ((ScrollSelectionForm__uget_formType l_this) == (jgetf_VERTICAL_CENTER_FORM l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) [
-            either ((either (l_l_gameKeyCode == (Canvas__sget_DOWN)) [1.0] [0.0]) <> 0.0) [
+        either ((ScrollSelectionForm__uget_formType l_this) == (jgetf_VERTICAL_CENTER_FORM l_l_formTypeFactory)) [
+            either (l_l_gameKeyCode == (Canvas__sget_DOWN)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ] [
-                if ((either (l_l_gameKeyCode == (Canvas__sget_UP)) [1.0] [0.0]) <> 0.0) [
+                if (l_l_gameKeyCode == (Canvas__sget_UP)) [
                     l_l_index: (ji (l_l_index - 1.0))
                 ]
             ]
         ] [
-            either ((either ((ScrollSelectionForm__uget_formType l_this) == (jgetf_NULL_FORM_TYPE l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) [
+            either ((ScrollSelectionForm__uget_formType l_this) == (jgetf_NULL_FORM_TYPE l_l_formTypeFactory)) [
             ] [
                 (jthrow (Exception__new_1 (jgetf_UNK l_l_formTypeFactory)))
                 if (not (jexc == 0.0)) [
@@ -599,13 +599,13 @@ ScrollSelectionForm__m_processInputKey_1__pI: func [l_this l_p_gameKeyCode /loca
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_index < 0.0) [1.0] [0.0]) <> 0.0) [
+    either (l_l_index < 0.0) [
         (jm_setSelectedIndex_1__hI l_this 0.0)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
-        either ((either (l_l_index > l_l_max) [1.0] [0.0]) <> 0.0) [
+        either (l_l_index > l_l_max) [
             (jm_setSelectedIndex_1__hI l_this l_l_max)
             if (not (jexc == 0.0)) [
                 return 0.0

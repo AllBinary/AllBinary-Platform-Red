@@ -163,7 +163,7 @@ StartIntermissionPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics 
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N83800: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         if ((StartIntermissionPaintable__uget_hasChanged l_this) <> 0.0) [
@@ -209,7 +209,7 @@ StartIntermissionPaintable__m_update_0: func [l_this /local l_l_level l_l_index 
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N84546: 0.0
-        if (not ((either (l_l_index >= 1.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 1.0)) [
             break
         ]
         (jr_aset (StartIntermissionPaintable__uget_stringArray l_this) l_l_index (StartIntermissionPaintable__uget_EMPTY_STRING l_this))

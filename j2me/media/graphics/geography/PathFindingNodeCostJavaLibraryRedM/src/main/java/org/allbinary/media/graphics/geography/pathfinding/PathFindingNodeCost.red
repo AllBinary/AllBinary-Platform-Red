@@ -58,13 +58,13 @@ PathFindingNodeCost__init_3: func [l_this l_p_parent l_p_geographicMapCellPositi
     ]
     (PathFindingNodeCost__initFields l_this)
     (PathFindingNodeCost__uset_pathFindingNodeCostInfoP l_this l_l_pathFindingNodeCostInfo)
-    if ((either ((PathFindingNodeCost__uget_geographicMapCellPosition l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((PathFindingNodeCost__uget_geographicMapCellPosition l_this) == 0.0) [
         (jthrow (Exception__new_1 (jr_str (jr_lit "jls_c316e1f1c9bf2236"))))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ]
-    if ((either ((jm_getPathFindingNodeCostInfo_0 l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((jm_getPathFindingNodeCostInfo_0 l_this) == 0.0) [
         (jthrow (Exception__new_1 (jr_str (jr_lit "jls_99446d78f0fb79b0"))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -130,7 +130,7 @@ PathFindingNodeCost__m_toString_0: func [l_this /local l_l_stringBuffer l_l_path
         return 0.0
     ]
     l_l_pathFindingNode: (PathFindingNodeCost__uget_parent l_this)
-    while [((either (not (l_l_pathFindingNode == 0.0)) [1.0] [0.0]) <> 0.0)] [
+    while [(not (l_l_pathFindingNode == 0.0))] [
         (jm_append_1__hS l_l_stringBuffer (jm_toString_0 (jgetf_geographicMapCellPosition l_l_pathFindingNode)))
         if (not (jexc == 0.0)) [
             break

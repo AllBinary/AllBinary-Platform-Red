@@ -127,7 +127,7 @@ ThreadPool__m_init_0: func [l_this /local l_l_pooledThread l_l_i l_jfirst_N70721
                 l_l_i: (ji (l_l_i + 1.0))
             ]
             l_jfirst_N70721: 0.0
-            if (not ((either (l_l_i < (ThreadPool__uget_numThreads l_this)) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_i < (ThreadPool__uget_numThreads l_this))) [
                 break
             ]
             l_l_pooledThread: (PooledThread__new_1 l_this)
@@ -167,7 +167,7 @@ ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable: func [l_this l_p_tas
             return 0.0
         ]
     ]
-    if ((either (not (l_l_task == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_task == 0.0)) [
         l_l_size: (jm_size_0 (ThreadPool__uget_taskQueue l_this))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -181,14 +181,14 @@ ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable: func [l_this l_p_tas
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N71167: 0.0
-            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index < l_l_size)) [
                 break
             ]
             l_l_runnable: (jm_get_1__hI (ThreadPool__uget_taskQueue l_this) l_l_index)
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either ((jm_getPriority_0 l_l_runnable) > (jm_getPriority_0 l_l_task)) [1.0] [0.0]) <> 0.0) [
+            if ((jm_getPriority_0 l_l_runnable) > (jm_getPriority_0 l_l_task)) [
                 l_l_lowerPriorityRunnable: l_l_runnable
                 break
             ]
@@ -196,7 +196,7 @@ ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable: func [l_this l_p_tas
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        either ((either (l_l_lowerPriorityRunnable == (jgetf_NULL_PRIORITY_RUNNABLE (ThreadPool__uget_threadObjectUtil l_this))) [1.0] [0.0]) <> 0.0) [
+        either (l_l_lowerPriorityRunnable == (jgetf_NULL_PRIORITY_RUNNABLE (ThreadPool__uget_threadObjectUtil l_this))) [
             (jm_add_1__hO__xPriorityRunnable (ThreadPool__uget_taskQueue l_this) l_l_task)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -228,7 +228,7 @@ ThreadPool__m_runTask_1__pO__xRunnable: func [l_this l_p_task /local l_l_task] [
             return 0.0
         ]
     ]
-    if ((either (not (l_l_task == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_task == 0.0)) [
         (jm_add_1__hO__xRunnable (ThreadPool__uget_taskQueue l_this) l_l_task)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -243,7 +243,7 @@ ThreadPool__m_runTask_1__pO__xRunnable: func [l_this l_p_task /local l_l_task] [
 ]
 ThreadPool__m_getTask_0: func [l_this /local l_l_runnable] [
     l_l_runnable: 0.0
-    while [((either ((jm_size_0 (ThreadPool__uget_taskQueue l_this)) == 0.0) [1.0] [0.0]) <> 0.0)] [
+    while [((jm_size_0 (ThreadPool__uget_taskQueue l_this)) == 0.0)] [
         if ((jnot (ThreadPool__uget_isAlive l_this)) <> 0.0) [
             return (ThreadPool__uget_NULL_RUNNABLE l_this)
         ]
@@ -301,7 +301,7 @@ ThreadPool__m_isBusy_0: func [l_this] [
     if ((jnot (ThreadPool__uget_isAlive l_this)) <> 0.0) [
         return 0.0
     ]
-    if ((either ((jm_size_0 (ThreadPool__uget_taskQueue l_this)) > 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((jm_size_0 (ThreadPool__uget_taskQueue l_this)) > 0.0) [
         return 1.0
     ]
     if ((ThreadPool__uget_runningTask l_this) <> 0.0) [
@@ -316,7 +316,7 @@ ThreadPool__m_threadStarted_0: func [l_this] [
     0.0
 ]
 ThreadPool__m_threadStopped_0: func [l_this] [
-    if ((either ((ThreadPool__uget_numThreads l_this) == 1.0) [1.0] [0.0]) <> 0.0) [
+    if ((ThreadPool__uget_numThreads l_this) == 1.0) [
         (ThreadPool__uset_isAlive l_this 0.0)
         (jm_clear_0 (ThreadPool__uget_taskQueue l_this))
         if (not (jexc == 0.0)) [

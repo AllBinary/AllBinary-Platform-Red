@@ -77,10 +77,10 @@ HardwareFactory__s_getInstance_1__pO: func [l_p_os /local l_l_os l_l_operatingSy
         if (not (jexc == 0.0)) [
             break
         ]
-        either ((either ((jm_compareTo_1__hS (jm_getName_0 l_l_os) (jgetf_LINUX l_l_operatingSystems)) == 0.0) [1.0] [0.0]) <> 0.0) [
+        either ((jm_compareTo_1__hS (jm_getName_0 l_l_os) (jgetf_LINUX l_l_operatingSystems)) == 0.0) [
             return (LinuxHardware__new_0)
         ] [
-            if ((either ((jm_indexOf_1__hS (jm_getName_0 l_l_os) (jgetf_WINDOWS l_l_operatingSystems)) >= 0.0) [1.0] [0.0]) <> 0.0) [
+            if ((jm_indexOf_1__hS (jm_getName_0 l_l_os) (jgetf_WINDOWS l_l_operatingSystems)) >= 0.0) [
                 return (WindowsHardware__new_0)
             ]
         ]

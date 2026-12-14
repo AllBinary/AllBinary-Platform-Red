@@ -87,7 +87,7 @@ CircularIndexUtil__new_2: func [l_p_index l_p_size /local l_this] [
     0.0
 ]
 CircularIndexUtil__m_next_0: func [l_this] [
-    either ((either ((CircularIndexUtil__uget_index l_this) >= (CircularIndexUtil__uget_lastIndex l_this)) [1.0] [0.0]) <> 0.0) [
+    either ((CircularIndexUtil__uget_index l_this) >= (CircularIndexUtil__uget_lastIndex l_this)) [
         (CircularIndexUtil__uset_index l_this 0.0)
     ] [
         (CircularIndexUtil__uset_index l_this (ji ((CircularIndexUtil__uget_index l_this) + 1.0)))
@@ -97,7 +97,7 @@ CircularIndexUtil__m_next_0: func [l_this] [
     0.0
 ]
 CircularIndexUtil__m_previous_0: func [l_this] [
-    either ((either ((CircularIndexUtil__uget_index l_this) < 1.0) [1.0] [0.0]) <> 0.0) [
+    either ((CircularIndexUtil__uget_index l_this) < 1.0) [
         (CircularIndexUtil__uset_index l_this (CircularIndexUtil__uget_lastIndex l_this))
     ] [
         (CircularIndexUtil__uset_index l_this (ji ((CircularIndexUtil__uget_index l_this) - 1.0)))
@@ -109,7 +109,7 @@ CircularIndexUtil__m_previous_0: func [l_this] [
 CircularIndexUtil__m_setIndex_1__pI: func [l_this l_p_index /local l_l_index] [
     l_l_index: 0.0
     l_l_index: l_p_index
-    if ((either (l_l_index > (CircularIndexUtil__uget_lastIndex l_this)) [1.0] [0.0]) <> 0.0) [
+    if (l_l_index > (CircularIndexUtil__uget_lastIndex l_this)) [
         return 0.0
     ]
     (CircularIndexUtil__uset_index l_this l_l_index)

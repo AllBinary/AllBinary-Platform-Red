@@ -68,7 +68,7 @@ OpenGLFeatureUtil__init_0: func [l_this /local l_l_openGLConfiguration l_l_featu
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (OpenGLFeatureUtil__uset_anyThreed l_this (either (all [((jm_isOpenGL_0 l_l_openGLConfiguration) <> 0.0) ((either (any [((jm_isFeature_1__hU l_l_features (jgetf_OPENGL_2D_AND_3D l_l_openGLFeatureFactory)) <> 0.0) ((jm_isFeature_1__hU l_l_features (jgetf_OPENGL_3D l_l_openGLFeatureFactory)) <> 0.0)]) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]))
+    (OpenGLFeatureUtil__uset_anyThreed l_this (either (all [((jm_isOpenGL_0 l_l_openGLConfiguration) <> 0.0) (any [((jm_isFeature_1__hU l_l_features (jgetf_OPENGL_2D_AND_3D l_l_openGLFeatureFactory)) <> 0.0) ((jm_isFeature_1__hU l_l_features (jgetf_OPENGL_3D l_l_openGLFeatureFactory)) <> 0.0)])]) [1.0] [0.0]))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -81,8 +81,8 @@ PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBin
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_direction == (jgetf_LEFT l_l_directionFactory)) [1.0] [0.0]) <> 0.0) [
-        if ((either (any [((either (not ((PacePatrolAI__uget_lastKeyDirection l_this) == (PacePatrolAI__uget_keyDirection l_this))) [1.0] [0.0]) <> 0.0) ((jnot (PacePatrolAI__uget_isFollowLimitedByTerrain l_this)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (l_l_direction == (jgetf_LEFT l_l_directionFactory)) [
+        if (any [(not ((PacePatrolAI__uget_lastKeyDirection l_this) == (PacePatrolAI__uget_keyDirection l_this))) ((jnot (PacePatrolAI__uget_isFollowLimitedByTerrain l_this)) <> 0.0)]) [
             (BasePatrolAI__m_processKeyAI_1__hU l_this (Canvas__sget_LEFT))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -96,8 +96,8 @@ PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBin
             return 0.0
         ]
     ] [
-        either ((either (l_l_direction == (jgetf_RIGHT l_l_directionFactory)) [1.0] [0.0]) <> 0.0) [
-            if ((either (any [((either (not ((PacePatrolAI__uget_lastKeyDirection l_this) == (PacePatrolAI__uget_keyDirection l_this))) [1.0] [0.0]) <> 0.0) ((jnot (PacePatrolAI__uget_isFollowLimitedByTerrain l_this)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        either (l_l_direction == (jgetf_RIGHT l_l_directionFactory)) [
+            if (any [(not ((PacePatrolAI__uget_lastKeyDirection l_this) == (PacePatrolAI__uget_keyDirection l_this))) ((jnot (PacePatrolAI__uget_isFollowLimitedByTerrain l_this)) <> 0.0)]) [
                 (BasePatrolAI__m_processKeyAI_1__hU l_this (Canvas__sget_RIGHT))
                 if (not (jexc == 0.0)) [
                     return 0.0
@@ -145,7 +145,7 @@ PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0: func [l_this /local l_l_
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N79412: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_lastTrackingEvent: (jm_get_1__hI (PacePatrolAI__uget_trackingList l_this) 0.0)
@@ -180,16 +180,16 @@ PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0: func [l_this /local l_l_
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (l_l_absYDistance <= 100.0) [1.0] [0.0]) <> 0.0) [
-            if ((either (l_l_absXDistance < (jidiv (PacePatrolAI__u_getFiringDistance_0 l_this) 2.0)) [1.0] [0.0]) <> 0.0) [
+        if (l_l_absYDistance <= 100.0) [
+            if (l_l_absXDistance < (jidiv (PacePatrolAI__u_getFiringDistance_0 l_this) 2.0)) [
                 l_l_directionCompositeInterface: (jm_getOwnerLayerInterface_0 l_this)
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                either ((either (all [((either (l_l_xDistance < 0.0) [1.0] [0.0]) <> 0.0) ((either ((jm_getDirection_0 l_l_directionCompositeInterface) == (jgetf_RIGHT l_l_directionFactory)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                either (all [(l_l_xDistance < 0.0) ((jm_getDirection_0 l_l_directionCompositeInterface) == (jgetf_RIGHT l_l_directionFactory))]) [
                     l_l_direction: (jgetf_RIGHT l_l_directionFactory)
                 ] [
-                    if ((either (all [((either (l_l_xDistance > 0.0) [1.0] [0.0]) <> 0.0) ((either ((jm_getDirection_0 l_l_directionCompositeInterface) == (jgetf_LEFT l_l_directionFactory)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                    if (all [(l_l_xDistance > 0.0) ((jm_getDirection_0 l_l_directionCompositeInterface) == (jgetf_LEFT l_l_directionFactory))]) [
                         l_l_direction: (jgetf_LEFT l_l_directionFactory)
                     ]
                 ]

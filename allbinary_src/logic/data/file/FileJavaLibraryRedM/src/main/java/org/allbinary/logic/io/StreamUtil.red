@@ -84,7 +84,7 @@ StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA: func [l_this l_p_inp
         if (not (jexc == 0.0)) [
             break
         ]
-        either ((either (not (l_l_len == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0) [
+        either (not (l_l_len == (0.0 - 1.0))) [
         ] [
             break
         ]
@@ -141,7 +141,7 @@ StreamUtil__m_close_1__pO__xCloseable: func [l_this l_p_closeable /local l_l_clo
     l_l_closeable: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_closeable: l_p_closeable
     forever [
-        if ((either (not (l_l_closeable == 0.0)) [1.0] [0.0]) <> 0.0) [
+        if (not (l_l_closeable == 0.0)) [
             (jm_close_0 l_l_closeable)
             if (not (jexc == 0.0)) [
                 break

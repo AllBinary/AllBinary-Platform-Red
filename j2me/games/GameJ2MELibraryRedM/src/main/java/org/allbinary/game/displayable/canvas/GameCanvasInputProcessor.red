@@ -98,7 +98,7 @@ GameCanvasInputProcessor__m_keyPressedByDevice_2__pII: func [l_this l_p_keyCode 
         if (not (jexc == 0.0)) [
             break
         ]
-        either ((either (not (l_l_gameKey == (GameCanvasInputProcessor__uget_NONE l_this))) [1.0] [0.0]) <> 0.0) [
+        either (not (l_l_gameKey == (GameCanvasInputProcessor__uget_NONE l_this))) [
             l_l_gameKeyEvent: (jm_getInstanceForInput_2__hOO (GameCanvasInputProcessor__uget_gameKeyEventFactory l_this) (GameCanvasInputProcessor__uget_allBinaryGameCanvas l_this) l_l_gameKey)
             if (not (jexc == 0.0)) [
                 break
@@ -168,7 +168,7 @@ GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean
         if (not (jexc == 0.0)) [
             break
         ]
-        either ((either (not (l_l_gameKey == (GameCanvasInputProcessor__uget_NONE l_this))) [1.0] [0.0]) <> 0.0) [
+        either (not (l_l_gameKey == (GameCanvasInputProcessor__uget_NONE l_this))) [
             l_l_gameKeyEventSourceInterface: l_l_canvas
             l_l_gameKeyEvent: (jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey (GameCanvasInputProcessor__uget_gameKeyEventFactory l_this) l_l_gameKeyEventSourceInterface l_l_gameKey)
             if (not (jexc == 0.0)) [

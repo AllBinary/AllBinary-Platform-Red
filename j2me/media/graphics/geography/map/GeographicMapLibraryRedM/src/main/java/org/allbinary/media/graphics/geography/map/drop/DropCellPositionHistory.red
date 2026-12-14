@@ -106,7 +106,7 @@ DropCellPositionHistory__m_addAll_2__pOO__xBasicArrayList_AllBinaryLayer: func [
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N69163: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         (jm_add_2__hOO__xCellPosition_AllBinaryLayer l_this (jm_get_1__hI l_l_list l_l_index) l_l_layerInterface)
@@ -127,7 +127,7 @@ DropCellPositionHistory__m_remove_1__pO__xCellPosition: func [l_this l_p_cellPos
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_index >= 0.0) [
         (jm_removeAt_1__hI (DropCellPositionHistory__uget_positionList l_this) l_l_index)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -144,12 +144,12 @@ DropCellPositionHistory__m_removeAll_1__pO__xAllBinaryLayer: func [l_this l_p_la
     l_l_layerInterface: 0.0 l_l_index: 0.0
     l_l_layerInterface: l_p_layerInterface
     l_l_index: 0.0
-    while [((either (not (l_l_index == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0)] [
+    while [(not (l_l_index == (0.0 - 1.0)))] [
         l_l_index: (jm_indexOf_1__hO__xAllBinaryLayer (DropCellPositionHistory__uget_layerList l_this) l_l_layerInterface)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0) [
+        if (l_l_index >= 0.0) [
             (jm_removeAt_1__hI (DropCellPositionHistory__uget_positionList l_this) l_l_index)
             if (not (jexc == 0.0)) [
                 break
@@ -195,7 +195,7 @@ DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList: func 
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N70009: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         if ((jm_isCellPositionWithDrop_1__hO__xCellPosition l_this (jm_get_1__hI l_l_list l_l_index)) <> 0.0) [
@@ -220,7 +220,7 @@ DropCellPositionHistory__m_getCellPositionWithDrop_1__pO__xBasicArrayList: func 
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N70260: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_cellPosition: (jm_get_1__hI l_l_list l_l_index)
@@ -245,7 +245,7 @@ DropCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition: func [l_this 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0) [
+    either (l_l_index >= 0.0) [
         return (jm_get_1__hI (DropCellPositionHistory__uget_layerList l_this) l_l_index)
     ] [
         return (AllBinaryLayer__sget_NULL_ALLBINARY_LAYER)

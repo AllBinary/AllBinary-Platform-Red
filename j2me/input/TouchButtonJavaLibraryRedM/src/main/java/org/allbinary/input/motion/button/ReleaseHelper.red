@@ -66,7 +66,7 @@ ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int: func [l_this l_p_touchBu
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N67207: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_nextTouchButtonInput: (jm_get_1__hI (jgetf_currentlyPressedTouchButtonSingleton (ReleaseHelper__uget_touchButtonRecognizer l_this)) l_l_index)

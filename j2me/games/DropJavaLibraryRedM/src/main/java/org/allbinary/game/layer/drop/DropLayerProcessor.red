@@ -88,7 +88,7 @@ DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager: func [l_this l_p_al
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N70146: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_layerInterface: (jr_aget (jgetf_objectArray l_l_list) l_l_index)

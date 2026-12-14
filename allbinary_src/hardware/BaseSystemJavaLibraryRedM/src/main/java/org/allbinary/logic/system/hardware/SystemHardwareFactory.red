@@ -85,7 +85,7 @@ SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem: func [l_thi
     l_l_operatingSystemInterface: 0.0 l_l_e: 0.0
     l_l_operatingSystemInterface: l_p_operatingSystemInterface
     forever [
-        if ((either ((SystemHardwareFactory__uget_hardwareInterface l_this) == (NoHardware__s_getInstance_0)) [1.0] [0.0]) <> 0.0) [
+        if ((SystemHardwareFactory__uget_hardwareInterface l_this) == (NoHardware__s_getInstance_0)) [
             (SystemHardwareFactory__uset_hardwareInterface l_this (jm_getInstance_1__hO__xGenericOperatingSystem (HardwareFactory__s_getInstance_0) l_l_operatingSystemInterface))
             if (not (jexc == 0.0)) [
                 break
@@ -127,7 +127,7 @@ SystemHardwareFactory__s_static_toString_0: func [/local l_l_systemHardwareFacto
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (not ((jgetf_hardwareInterface l_l_systemHardwareFactory) == 0.0)) [1.0] [0.0]) <> 0.0) [
+    either (not ((jgetf_hardwareInterface l_l_systemHardwareFactory) == 0.0)) [
         (jm_append_1__hS l_l_osBuffer (jm_toString_0 (jgetf_hardwareInterface l_l_systemHardwareFactory)))
         if (not (jexc == 0.0)) [
             return 0.0

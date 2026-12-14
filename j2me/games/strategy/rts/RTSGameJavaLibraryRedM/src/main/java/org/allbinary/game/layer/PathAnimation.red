@@ -96,7 +96,7 @@ PathAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (not (l_l_waypointBehaviorBase == 0.0)) [1.0] [0.0]) <> 0.0) [
+        if (not (l_l_waypointBehaviorBase == 0.0)) [
             l_l_geographicMapCellHistory: (jm_getCurrentGeographicMapCellHistory_0 l_l_waypointBehaviorBase)
             if (not (jexc == 0.0)) [
                 break
@@ -109,7 +109,7 @@ PathAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either (l_l_size > 0.0) [1.0] [0.0]) <> 0.0) [
+            if (l_l_size > 0.0) [
                 l_l_geographicMapCompositeInterface: (PathAnimation__uget_allBinaryGameLayerManagerP l_this)
                 l_l_geographicMapInterface: (jr_aget (jm_getGeographicMapInterface_0 l_l_geographicMapCompositeInterface) 0.0)
                 if (not (jexc == 0.0)) [
@@ -130,10 +130,10 @@ PathAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics l
                         l_l_index: (ji (l_l_index + 1.0))
                     ]
                     l_jfirst_N76938: 0.0
-                    if (not ((either (l_l_index < (ji (l_l_size - 1.0))) [1.0] [0.0]) <> 0.0)) [
+                    if (not (l_l_index < (ji (l_l_size - 1.0)))) [
                         break
                     ]
-                    either ((either (l_l_index == l_l_start) [1.0] [0.0]) <> 0.0) [
+                    either (l_l_index == l_l_start) [
                         (jm_setBasicColorP_1__hO l_this (PathAnimation__uget_startColor l_this))
                         if (not (jexc == 0.0)) [
                             break

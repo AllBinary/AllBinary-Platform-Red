@@ -119,7 +119,7 @@ WeaponProperties__init_5: func [l_this l_p_reloadTime l_p_targetingTime l_p_spee
         return 0.0
     ]
     (WeaponProperties__initFields l_this)
-    if ((either (all [((either (all [((either (l_l_speed < (WeaponProperties__uget_MAX l_this)) [1.0] [0.0]) <> 0.0) ((either (not (l_l_speed == 0.0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((jnot (WeaponProperties__sget_messageSent)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (all [(l_l_speed < (WeaponProperties__uget_MAX l_this)) (not (l_l_speed == 0.0)) ((jnot (WeaponProperties__sget_messageSent)) <> 0.0)]) [
         l_l_MESSAGE: (jr_str (jr_lit "jls_afcf141ad1d12c6a"))
         l_l_commonStrings: (CommonStrings__s_getInstance_0)
         if (not (jexc == 0.0)) [
@@ -151,7 +151,7 @@ WeaponProperties__init_5: func [l_this l_p_reloadTime l_p_targetingTime l_p_spee
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not (l_l_dissipation == (WeaponProperties__uget_ZERO l_this))) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_dissipation == (WeaponProperties__uget_ZERO l_this))) [
         l_l_unscaledDamage: (jlmul (jm_getUnscaled_0 (WeaponProperties__uget_speed l_this)) l_l_damage)
         if (not (jexc == 0.0)) [
             return 0.0

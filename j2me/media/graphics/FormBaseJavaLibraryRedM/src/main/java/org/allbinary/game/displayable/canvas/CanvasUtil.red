@@ -57,19 +57,19 @@ CanvasUtil__s_getKeyName_1__pI: func [l_p_key /local l_l_key l_l_commonPhoneStri
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_key == (Canvas__sget_UP)) [1.0] [0.0]) <> 0.0) [
+    either (l_l_key == (Canvas__sget_UP)) [
         return (jgetf_UP l_l_commonPhoneStrings)
     ] [
-        either ((either (l_l_key == (Canvas__sget_DOWN)) [1.0] [0.0]) <> 0.0) [
+        either (l_l_key == (Canvas__sget_DOWN)) [
             return (jgetf_DOWN l_l_commonPhoneStrings)
         ] [
-            either ((either (l_l_key == (Canvas__sget_RIGHT)) [1.0] [0.0]) <> 0.0) [
+            either (l_l_key == (Canvas__sget_RIGHT)) [
                 return (jgetf_RIGHT l_l_commonPhoneStrings)
             ] [
-                either ((either (l_l_key == (Canvas__sget_LEFT)) [1.0] [0.0]) <> 0.0) [
+                either (l_l_key == (Canvas__sget_LEFT)) [
                     return (jgetf_LEFT l_l_commonPhoneStrings)
                 ] [
-                    if ((either (l_l_key == (Canvas__sget_FIRE)) [1.0] [0.0]) <> 0.0) [
+                    if (l_l_key == (Canvas__sget_FIRE)) [
                         return (jgetf_FIRE l_l_commonPhoneStrings)
                     ]
                 ]

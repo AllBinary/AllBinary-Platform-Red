@@ -118,7 +118,7 @@ CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics: func [l_thi
 CustomTextBoxIndexedAnimation__m_setText_1__pS: func [l_this l_p_text /local l_l_text] [
     l_l_text: 0.0
     l_l_text: l_p_text
-    if ((either (not ((CustomTextBoxIndexedAnimation__uget_lastText l_this) == l_l_text)) [1.0] [0.0]) <> 0.0) [
+    if (not ((CustomTextBoxIndexedAnimation__uget_lastText l_this) == l_l_text)) [
         (CustomTextBoxIndexedAnimation__uset_hasChanged l_this 1.0)
         (CustomTextBoxIndexedAnimation__uset_lastText l_this l_l_text)
         (jm_setString_1__hS (jm_getTextFieldItem_0 (CustomTextBoxIndexedAnimation__uget_customTextBox l_this)) l_l_text)

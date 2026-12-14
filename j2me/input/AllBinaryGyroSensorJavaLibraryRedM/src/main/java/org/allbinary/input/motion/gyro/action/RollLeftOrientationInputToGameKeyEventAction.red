@@ -44,7 +44,7 @@ RollLeftOrientationInputToGameKeyEventAction__initFields: func [l_this] [
 ]
 RollLeftOrientationInputToGameKeyEventAction__s_getInstance_0: func [] [
     (RollLeftOrientationInputToGameKeyEventAction__clinit)
-    if ((either ((RollLeftOrientationInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((RollLeftOrientationInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (RollLeftOrientationInputToGameKeyEventAction__sset_instance (RollLeftOrientationInputToGameKeyEventAction__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

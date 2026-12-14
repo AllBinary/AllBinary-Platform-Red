@@ -78,7 +78,7 @@ StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper: func [l_this l_p_visitorI
     ]
     l_l_index: 0.0
     while [((jm_visitBool_1__hO__xVisitor l_this l_l_visitorInterface) <> 0.0)] [
-        if ((either ((jirem l_l_index 10.0) == 0.0) [1.0] [0.0]) <> 0.0) [
+        if ((jirem l_l_index 10.0) == 0.0) [
             (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) l_l_WAITING_FOR) l_l_index)) l_this (jgetf_VISIT (StupidTimer__uget_commonStrings l_this)))
             if (not (jexc == 0.0)) [
                 break

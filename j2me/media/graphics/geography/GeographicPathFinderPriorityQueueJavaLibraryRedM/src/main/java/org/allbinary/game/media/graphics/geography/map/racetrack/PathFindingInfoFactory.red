@@ -179,7 +179,7 @@ PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_Pat
             l_l_column: (ji (l_l_column + 1.0))
         ]
         l_jfirst_N71926: 0.0
-        if (not ((either (l_l_column < l_l_totalColumns) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_column < l_l_totalColumns)) [
             break
         ]
         l_l_row: 0.0
@@ -189,7 +189,7 @@ PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_Pat
                 l_l_row: (ji (l_l_row + 1.0))
             ]
             l_jfirst_N71934: 0.0
-            if (not ((either (l_l_row < l_l_totalRows) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_row < l_l_totalRows)) [
                 break
             ]
             (jm_buildPathFindingNodesForCellPosition_4__hOOAU__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray (jm_getAt_2__hII l_l_geographicMapCellPositionFactory l_l_column l_l_row))

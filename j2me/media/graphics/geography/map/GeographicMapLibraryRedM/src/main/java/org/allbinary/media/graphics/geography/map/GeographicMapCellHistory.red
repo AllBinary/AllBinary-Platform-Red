@@ -163,7 +163,7 @@ GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList: func [l_this l_p_li
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N74055: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_geographicMapCellPosition: (jm_get_1__hI l_l_list l_l_index)
@@ -215,7 +215,7 @@ GeographicMapCellHistory__m_getAfterIfNotLast_1__pO__xGeographicMapCellPosition:
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((jm_size_0 l_l_localList) > (ji (l_l_index + 1.0))) [1.0] [0.0]) <> 0.0) [
+    if ((jm_size_0 l_l_localList) > (ji (l_l_index + 1.0))) [
         return (jm_get_1__hI l_l_localList (ji (l_l_index + 1.0)))
     ]
     return l_l_geographicMapCellPosition
@@ -238,14 +238,14 @@ GeographicMapCellHistory__m_getFirstUnvisited_0: func [l_this /local l_l_localLi
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N74966: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_value: (jm_get_1__hI (GeographicMapCellHistory__uget_visitedList l_this) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (l_l_value == (jgetf_FALSE (GeographicMapCellHistory__uget_booleanFactory l_this))) [1.0] [0.0]) <> 0.0) [
+        if (l_l_value == (jgetf_FALSE (GeographicMapCellHistory__uget_booleanFactory l_this))) [
             return (jm_get_1__hI l_l_localList l_l_index)
         ]
     ]
@@ -271,14 +271,14 @@ GeographicMapCellHistory__m_getFirstUnvisitedIndex_0: func [l_this /local l_l_lo
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N75358: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_value: (jm_get_1__hI (GeographicMapCellHistory__uget_visitedList l_this) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (l_l_value == (jgetf_FALSE (GeographicMapCellHistory__uget_booleanFactory l_this))) [1.0] [0.0]) <> 0.0) [
+        if (l_l_value == (jgetf_FALSE (GeographicMapCellHistory__uget_booleanFactory l_this))) [
             return l_l_index
         ]
     ]
@@ -309,7 +309,7 @@ GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList: func 
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N75744: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_geographicMapCellPosition: (jm_get_1__hI l_l_pathList l_l_index)
@@ -337,12 +337,12 @@ GeographicMapCellHistory__m_isVisited_1__pO__xGeographicMapCellPosition: func [l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (not (l_l_index == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0) [
+    either (not (l_l_index == (0.0 - 1.0))) [
         l_l_value: (jm_get_1__hI (GeographicMapCellHistory__uget_visitedList l_this) l_l_index)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if ((either (l_l_value == (jgetf_TRUE (GeographicMapCellHistory__uget_booleanFactory l_this))) [1.0] [0.0]) <> 0.0) [
+        if (l_l_value == (jgetf_TRUE (GeographicMapCellHistory__uget_booleanFactory l_this))) [
             return 1.0
         ]
     ] [
@@ -359,13 +359,13 @@ GeographicMapCellHistory__m_visit_1__pO__xGeographicMapCellPosition: func [l_thi
         return 0.0
     ]
     l_l_value: 0.0
-    either ((either (not (l_l_index == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0) [
+    either (not (l_l_index == (0.0 - 1.0))) [
         l_l_value: (jm_get_1__hI (GeographicMapCellHistory__uget_visitedList l_this) l_l_index)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
         l_l_TRUE: (jgetf_TRUE (GeographicMapCellHistory__uget_booleanFactory l_this))
-        if ((either (not (l_l_value == l_l_TRUE)) [1.0] [0.0]) <> 0.0) [
+        if (not (l_l_value == l_l_TRUE)) [
             (jm_set_2__hIO__xint_Boolean (GeographicMapCellHistory__uget_visitedList l_this) l_l_index l_l_TRUE)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -380,7 +380,7 @@ GeographicMapCellHistory__m_visit_1__pO__xGeographicMapCellPosition: func [l_thi
     0.0
 ]
 GeographicMapCellHistory__m_isAllVisited_0: func [l_this] [
-    either ((either ((GeographicMapCellHistory__uget_totalVisited l_this) == (ji ((jm_getSize_0 l_this) - 1.0))) [1.0] [0.0]) <> 0.0) [
+    either ((GeographicMapCellHistory__uget_totalVisited l_this) == (ji ((jm_getSize_0 l_this) - 1.0))) [
         return 1.0
     ] [
         return 0.0
@@ -389,7 +389,7 @@ GeographicMapCellHistory__m_isAllVisited_0: func [l_this] [
     0.0
 ]
 GeographicMapCellHistory__m_isAllVisited2_0: func [l_this] [
-    either ((either ((GeographicMapCellHistory__uget_totalVisited l_this) == (jm_getSize_0 l_this)) [1.0] [0.0]) <> 0.0) [
+    either ((GeographicMapCellHistory__uget_totalVisited l_this) == (jm_getSize_0 l_this)) [
         return 1.0
     ] [
         return 0.0
@@ -412,7 +412,7 @@ GeographicMapCellHistory__m_isPortionVisited_1__pO__xBasicDecimal: func [l_this 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either ((ji (l_l_size - l_l_numberNotVisited)) > l_l_numberRequired) [1.0] [0.0]) <> 0.0) [
+    either ((ji (l_l_size - l_l_numberNotVisited)) > l_l_numberRequired) [
         return 1.0
     ] [
         return 0.0
@@ -435,7 +435,7 @@ GeographicMapCellHistory__m_reset_0: func [l_this /local l_l_localVisitedList l_
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N77356: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         (jm_set_2__hIO__xint_Boolean l_l_localVisitedList l_l_index l_l_localFalseBoolean)
@@ -463,7 +463,7 @@ GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO__xGraphics_Al
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((GeographicMapCellHistory__uget_halfWidth l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((GeographicMapCellHistory__uget_halfWidth l_this) == 0.0) [
         (GeographicMapCellHistory__uset_halfWidth l_this (jishr (jm_stringWidth_1__hS (jm_getFont_0 l_l_graphics) (GeographicMapCellHistory__uget_MISSED_INFO l_this)) 1.0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -501,7 +501,7 @@ GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap
         l_jfirst_N78302: 1.0
         forever [
             l_jfirst_N78302: 0.0
-            if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+            if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
                 break
             ]
             l_l_geographicMapCellPosition: (jm_get_1__hI (GeographicMapCellHistory__uget_list l_this) l_l_index)

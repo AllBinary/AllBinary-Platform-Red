@@ -86,14 +86,14 @@ OrderedObjectArrayPermutationUtil__m_getNext_1__pA__xAnyA: func [l_this l_p_data
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    while [((either ((jm_hashCode_1__hO l_l_tsUtil (jr_aget l_l_data (ji (l_l_i - 1.0)))) >= (jm_hashCode_1__hO l_l_tsUtil (jr_aget l_l_data l_l_i))) [1.0] [0.0]) <> 0.0)] [
+    while [((jm_hashCode_1__hO l_l_tsUtil (jr_aget l_l_data (ji (l_l_i - 1.0)))) >= (jm_hashCode_1__hO l_l_tsUtil (jr_aget l_l_data l_l_i)))] [
         l_l_i: (ji (l_l_i - 1.0))
     ]
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_j: l_l_length
-    while [((either ((jm_hashCode_1__hO l_l_tsUtil (jr_aget l_l_data (ji (l_l_j - 1.0)))) <= (jm_hashCode_1__hO l_l_tsUtil (jr_aget l_l_data (ji (l_l_i - 1.0))))) [1.0] [0.0]) <> 0.0)] [
+    while [((jm_hashCode_1__hO l_l_tsUtil (jr_aget l_l_data (ji (l_l_j - 1.0)))) <= (jm_hashCode_1__hO l_l_tsUtil (jr_aget l_l_data (ji (l_l_i - 1.0)))))] [
         l_l_j: (ji (l_l_j - 1.0))
     ]
     if (not (jexc == 0.0)) [
@@ -105,7 +105,7 @@ OrderedObjectArrayPermutationUtil__m_getNext_1__pA__xAnyA: func [l_this l_p_data
     ]
     l_l_i: (ji (l_l_i + 1.0))
     l_l_j: l_l_length
-    while [((either (l_l_i < l_l_j) [1.0] [0.0]) <> 0.0)] [
+    while [(l_l_i < l_l_j)] [
         (jm_swap_3__hAII__xAnyA_int_int l_this l_l_data (ji (l_l_i - 1.0)) (ji (l_l_j - 1.0)))
         if (not (jexc == 0.0)) [
             break
@@ -143,7 +143,7 @@ OrderedObjectArrayPermutationUtil__m_factorial_1__pI: func [l_this l_p_dataLengt
     l_l_dataLength: 0.0 l_l_temp: 0.0 l_l_i: 0.0 l_jfirst_N68028: 0.0
     l_l_dataLength: l_p_dataLength
     l_l_temp: 1.0
-    if ((either (l_l_dataLength > 1.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_dataLength > 1.0) [
         l_l_i: 1.0
         l_jfirst_N68028: 1.0
         forever [
@@ -151,7 +151,7 @@ OrderedObjectArrayPermutationUtil__m_factorial_1__pI: func [l_this l_p_dataLengt
                 l_l_i: (ji (l_l_i + 1.0))
             ]
             l_jfirst_N68028: 0.0
-            if (not ((either (l_l_i <= l_l_dataLength) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_i <= l_l_dataLength)) [
                 break
             ]
             l_l_temp: (jlmul l_l_temp l_l_i)
@@ -184,7 +184,7 @@ OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor: func [l_thi
             l_l_count: (jladd l_l_count 1.0)
         ]
         l_jfirst_N68318: 0.0
-        if (not ((either (l_l_count < (jlsub l_l_iterations 1.0)) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_count < (jlsub l_l_iterations 1.0))) [
             break
         ]
         (jm_getNext_1__hA__xAnyA l_this l_l_data)
@@ -222,7 +222,7 @@ OrderedObjectArrayPermutationUtil__s_main_1__pA: func [l_p_args /local l_l_args 
             l_l_i: (ji (l_l_i + 1.0))
         ]
         l_jfirst_N68670: 0.0
-        if (not ((either (l_l_i < l_l_TOTAL) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_i < l_l_TOTAL)) [
             break
         ]
         (jr_aset l_l_data l_l_i (ComparableObject__new_0))

@@ -75,7 +75,7 @@ DisposalUtil__s_getInstance_0: func [] [
 DisposalUtil__m_disposeImage_1__pO__xImage: func [l_this l_p_image /local l_l_image l_l_mutableImage] [
     l_l_image: 0.0 l_l_mutableImage: 0.0
     l_l_image: l_p_image
-    if ((either (l_l_image == 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_image == 0.0) [
         return 0.0
     ]
     either ((jm_isMutable_0 l_l_image) <> 0.0) [

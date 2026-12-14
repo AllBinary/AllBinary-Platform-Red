@@ -112,7 +112,7 @@ LogUtil__m_putF_3__pSOS__xString_Any_String: func [l_this l_p_specialMessage l_p
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not ((jr_classNameOf l_l_anyType) == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not ((jr_classNameOf l_l_anyType) == 0.0)) [
         l_l_className: (jr_newString1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_classNameOf l_l_anyType)) (jgetf_COLON (CommonSeps__s_getInstance_0))) (Integer__s_toHexString_1__hI (jm_hashCode_1__hO__xAny (TsUtil__s_getInstance_0) l_l_anyType)))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -163,7 +163,7 @@ LogUtil__m_put_4__pSOSO__xString_Any_String_Any: func [l_this l_p_specialMessage
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not ((jr_classNameOf l_l_anyType) == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not ((jr_classNameOf l_l_anyType) == 0.0)) [
         l_l_hashCodeValue: (jm_hashCode_1__hO__xAny (TsUtil__s_getInstance_0) l_l_anyType)
         if (not (jexc == 0.0)) [
             return 0.0

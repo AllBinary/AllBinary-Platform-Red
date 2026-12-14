@@ -75,7 +75,7 @@ BasicPlatormGeographicMapCellType__init_1: func [l_this l_p_types /local l_l_typ
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N67208: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_typeAsInteger: (jm_get_1__hI l_l_types l_l_index)
@@ -131,10 +131,10 @@ BasicPlatormGeographicMapCellType__m_hasType_1__pI: func [l_this l_p_type /local
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N67657: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
-        if ((either ((jr_aget (BasicPlatormGeographicMapCellType__uget_types l_this) l_l_index) == l_l_type) [1.0] [0.0]) <> 0.0) [
+        if ((jr_aget (BasicPlatormGeographicMapCellType__uget_types l_this) l_l_index) == l_l_type) [
             return 1.0
         ]
     ]

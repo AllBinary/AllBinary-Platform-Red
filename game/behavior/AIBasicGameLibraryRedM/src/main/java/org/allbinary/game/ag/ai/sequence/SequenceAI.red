@@ -84,7 +84,7 @@ SequenceAI__m_next_0: func [l_this /local l_l_artificialIntelligenceInterface l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((jm_getId_0 l_l_artificialIntelligenceInterface) == (ArtificialIntelligence__sget_AI_ID)) [1.0] [0.0]) <> 0.0) [
+    if ((jm_getId_0 l_l_artificialIntelligenceInterface) == (ArtificialIntelligence__sget_AI_ID)) [
         l_l_artificialIntelligenceTransitionInterface: l_l_artificialIntelligenceInterface
         (jm_transition_0 l_l_artificialIntelligenceTransitionInterface)
         if (not (jexc == 0.0)) [

@@ -90,14 +90,14 @@ BasicUserRoles__m_getRole_1__pS: func [l_this l_p_role /local l_l_role l_l_roleV
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N66691: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_userRole: (jm_get_1__hI l_l_roleVector l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either ((jm_compareTo_1__hS l_l_role (jm_toString_0 l_l_userRole)) == 0.0) [1.0] [0.0]) <> 0.0) [
+        if ((jm_compareTo_1__hS l_l_role (jm_toString_0 l_l_userRole)) == 0.0) [
             return l_l_userRole
         ]
     ]

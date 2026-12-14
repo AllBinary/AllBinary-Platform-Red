@@ -58,7 +58,7 @@ TextItemUserIdentifierVisitor__m_visit_1__pO__xAny: func [l_this l_p_anyType /lo
     l_l_anyType: 0.0 l_l_value: 0.0 l_l_charValue: 0.0 l_l_stringValidationUtil: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_anyType: l_p_anyType
     l_l_value: l_l_anyType
-    either ((either ((jm_length_0 l_l_value) < 2.0) [1.0] [0.0]) <> 0.0) [
+    either ((jm_length_0 l_l_value) < 2.0) [
         l_l_charValue: (jm_charAt_1__hI l_l_value 0.0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -108,7 +108,7 @@ TextItemUserIdentifierVisitor__m_isLetter_1__pC: func [l_this l_p_charValue /loc
     l_l_charValue: 0.0 l_l_value: 0.0
     l_l_charValue: l_p_charValue
     l_l_value: l_l_charValue
-    return (either (any [((either (all [((either (l_l_value > 64.0) [1.0] [0.0]) <> 0.0) ((either (l_l_value < 91.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (all [((either (l_l_value > 96.0) [1.0] [0.0]) <> 0.0) ((either (l_l_value < 123.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0])
+    return (either (any [(all [(l_l_value > 64.0) (l_l_value < 91.0)]) (all [(l_l_value > 96.0) (l_l_value < 123.0)])]) [1.0] [0.0])
     return 0.0
     0.0
 ]

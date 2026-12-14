@@ -162,7 +162,7 @@ HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO__xAllBinaryLayerMana
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_motionGestureInput == (HumanRTSPlayerGameInput__uget_PRESSED l_this)) [1.0] [0.0]) <> 0.0) [
+    either (l_l_motionGestureInput == (HumanRTSPlayerGameInput__uget_PRESSED l_this)) [
         l_l_point: (jm_getCurrentPoint_0 l_l_motionGestureEvent)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -174,7 +174,7 @@ HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO__xAllBinaryLayerMana
             ]
         ]
     ] [
-        if ((either (l_l_motionGestureInput == (HumanRTSPlayerGameInput__uget_RELEASED l_this)) [1.0] [0.0]) <> 0.0) [
+        if (l_l_motionGestureInput == (HumanRTSPlayerGameInput__uget_RELEASED l_this)) [
             l_l_point: (jm_getCurrentPoint_0 l_l_motionGestureEvent)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -251,14 +251,14 @@ HumanRTSPlayerGameInput__m_makeSelection_0: func [l_this /local l_l_rtsLayerList
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_rectX1 > l_l_rectX2) [1.0] [0.0]) <> 0.0) [
+    if (l_l_rectX1 > l_l_rectX2) [
         l_l_rectX2: l_l_rectX1
         l_l_rectX1: (jm_getX_0 (HumanRTSPlayerGameInput__uget_endPoint l_this))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ]
-    if ((either (l_l_rectY1 > l_l_rectY2) [1.0] [0.0]) <> 0.0) [
+    if (l_l_rectY1 > l_l_rectY2) [
         l_l_rectY2: l_l_rectY1
         l_l_rectY1: (jm_getY_0 (HumanRTSPlayerGameInput__uget_endPoint l_this))
         if (not (jexc == 0.0)) [
@@ -313,7 +313,7 @@ HumanRTSPlayerGameInput__m_makeSelection_0: func [l_this /local l_l_rtsLayerList
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N101017: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_rtsLayer: (jm_get_1__hI l_l_rtsLayerList l_l_index)
@@ -382,9 +382,9 @@ HumanRTSPlayerGameInput__m_makeSelection_0: func [l_this /local l_l_rtsLayerList
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not (l_l_gameLayer == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_gameLayer == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) [
         l_l_lastRTSLayer: l_l_gameLayer
-        if ((either (not ((jm_getScrollSelectionForm_0 l_l_lastRTSLayer) == (ScrollSelectionForm__s_getNullScrollSelectionForm_0))) [1.0] [0.0]) <> 0.0) [
+        if (not ((jm_getScrollSelectionForm_0 l_l_lastRTSLayer) == (ScrollSelectionForm__s_getNullScrollSelectionForm_0))) [
             (jm_updateForm_2__hUU__xScrollSelectionForm_RTSFormInput l_this (jm_getScrollSelectionForm_0 l_l_lastRTSLayer) (jm_getRTSFormInput_0 l_l_lastRTSLayer))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -412,7 +412,7 @@ HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBinaryLayer
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N102233: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_motionGestureEvent: (jm_get_1__hI (jm_getMotionGestureInputList_0 l_this) l_l_index)
@@ -427,11 +427,11 @@ HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBinaryLayer
         if (not (jexc == 0.0)) [
             break
         ]
-        either ((either (l_l_motionGestureInput == (jgetf_PRESSED (HumanRTSPlayerGameInput__uget_touchMotionGestureFactory l_this))) [1.0] [0.0]) <> 0.0) [
+        either (l_l_motionGestureInput == (jgetf_PRESSED (HumanRTSPlayerGameInput__uget_touchMotionGestureFactory l_this))) [
             (HumanRTSPlayerGameInput__uset_startPoint l_this l_l_point)
             (HumanRTSPlayerGameInput__uset_endPoint l_this l_l_point)
         ] [
-            either ((either (l_l_motionGestureInput == (jgetf_RELEASED (HumanRTSPlayerGameInput__uget_touchMotionGestureFactory l_this))) [1.0] [0.0]) <> 0.0) [
+            either (l_l_motionGestureInput == (jgetf_RELEASED (HumanRTSPlayerGameInput__uget_touchMotionGestureFactory l_this))) [
                 (HumanRTSPlayerGameInput__uset_endPoint l_this l_l_point)
                 (jm_makeSelection_0 l_this)
                 if (not (jexc == 0.0)) [
@@ -459,7 +459,7 @@ HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBinaryLayer
 HumanRTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager: func [l_this l_p_layerManager /local l_l_layerManager l_l_endDrag] [
     l_l_layerManager: 0.0 l_l_endDrag: 0.0
     l_l_layerManager: l_p_layerManager
-    if ((either ((jm_size_0 (jm_getMotionGestureInputList_0 l_this)) > 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((jm_size_0 (jm_getMotionGestureInputList_0 l_this)) > 0.0) [
         l_l_endDrag: (jm_processDraggingMotionInput_1__hO__xAllBinaryLayerManager l_this l_l_layerManager)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -510,7 +510,7 @@ HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO__xRTSLayer: func [l_this l_p
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (all [((either (not (l_l_scrollSelectionForm == (ScrollSelectionForm__s_getNullScrollSelectionForm_0))) [1.0] [0.0]) <> 0.0) ((either ((jr_aget (jm_getGroupInterface_0 (jm_getRtsPlayerLayerInterface_0 l_this)) 0.0) == (jr_aget (jm_getGroupInterface_0 l_l_rtsLayer) 0.0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (all [(not (l_l_scrollSelectionForm == (ScrollSelectionForm__s_getNullScrollSelectionForm_0))) ((jr_aget (jm_getGroupInterface_0 (jm_getRtsPlayerLayerInterface_0 l_this)) 0.0) == (jr_aget (jm_getGroupInterface_0 l_l_rtsLayer) 0.0))]) [
         (jm_updateForm_2__hOU__xScrollSelectionForm_RTSFormInput l_this l_l_scrollSelectionForm (jm_getRTSFormInput_0 l_l_rtsLayer))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -559,7 +559,7 @@ HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDam
     l_l_rtSLayer: 0.0 l_l_geographicMapCellPosition: 0.0 l_l_gameCanvas: 0.0 l_l_rtsLayer_c1: 0.0 l_l_endLevelTouchButtonsBuilder: 0.0 l_l_endLevelNoBuildingSelectedTouchButtonsBuilder: 0.0
     l_l_rtSLayer: l_p_rtSLayer
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
-    if ((either (all [((either (not (l_l_rtSLayer == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) [1.0] [0.0]) <> 0.0) ((either (not ((jr_aget (jm_getGroupInterface_0 (jm_getRtsPlayerLayerInterface_0 l_this)) 0.0) == (jr_aget (jm_getGroupInterface_0 l_l_rtSLayer) 0.0))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (all [(not (l_l_rtSLayer == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) (not ((jr_aget (jm_getGroupInterface_0 (jm_getRtsPlayerLayerInterface_0 l_this)) 0.0) == (jr_aget (jm_getGroupInterface_0 l_l_rtSLayer) 0.0)))]) [
         (jm_add_1__hU__xSound (jm_getRtsPlayerLayerInterface_0 l_this) (ErrorSound__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -574,7 +574,7 @@ HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDam
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (not (l_l_rtSLayer == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) [1.0] [0.0]) <> 0.0) [
+    either (not (l_l_rtSLayer == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) [
         (jm_add_1__hU__xSound (jm_getRtsPlayerLayerInterface_0 l_this) (SelectBuildingSound__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -588,7 +588,7 @@ HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDam
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        either ((either ((jm_getGameState_0 l_l_gameCanvas) == (jgetf_PLAYING_GAME_STATE (HumanRTSPlayerGameInput__uget_gameStateFactory l_this))) [1.0] [0.0]) <> 0.0) [
+        either ((jm_getGameState_0 l_l_gameCanvas) == (jgetf_PLAYING_GAME_STATE (HumanRTSPlayerGameInput__uget_gameStateFactory l_this))) [
             either ((jm_isSelfUpgradeable_0 l_l_rtsLayer_c1) <> 0.0) [
                 (jm_updateCurrentTouchInputFactory_1__hO__xRTSTouchButtonsBuilder l_l_gameCanvas (RTSTouchButtonsBuilder__new_0))
                 if (not (jexc == 0.0)) [
@@ -605,7 +605,7 @@ HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDam
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            if ((either (not ((HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory l_this) == 0.0)) [1.0] [0.0]) <> 0.0) [
+            if (not ((HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory l_this) == 0.0)) [
                 (jm_add_1__hU__xBaseTouchInput l_l_endLevelTouchButtonsBuilder (jm_getInstance_0 (HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory l_this)))
                 if (not (jexc == 0.0)) [
                     return 0.0
@@ -633,7 +633,7 @@ HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDam
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        either ((either ((jm_getGameState_0 l_l_gameCanvas) == (jgetf_PLAYING_GAME_STATE (HumanRTSPlayerGameInput__uget_gameStateFactory l_this))) [1.0] [0.0]) <> 0.0) [
+        either ((jm_getGameState_0 l_l_gameCanvas) == (jgetf_PLAYING_GAME_STATE (HumanRTSPlayerGameInput__uget_gameStateFactory l_this))) [
             (jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder l_l_gameCanvas (NoBuildingSelectedTouchButtonsBuilder__new_0))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -643,7 +643,7 @@ HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDam
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            if ((either (not ((HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory l_this) == 0.0)) [1.0] [0.0]) <> 0.0) [
+            if (not ((HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory l_this) == 0.0)) [
                 (jm_add_1__hU__xBaseTouchInput l_l_endLevelNoBuildingSelectedTouchButtonsBuilder (jm_getInstance_0 (HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory l_this)))
                 if (not (jexc == 0.0)) [
                     return 0.0
@@ -676,7 +676,7 @@ HumanRTSPlayerGameInput__m_updatePaintable_0: func [l_this /local l_l_list l_l_g
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either ((jm_size_0 l_l_list) > 1.0) [1.0] [0.0]) <> 0.0) [
+    either ((jm_size_0 l_l_list) > 1.0) [
         l_l_geographicMapCompositeInterface: (jm_getGameCanvas_0 l_this)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -698,7 +698,7 @@ HumanRTSPlayerGameInput__m_updatePaintable_0: func [l_this /local l_l_list l_l_g
             return 0.0
         ]
     ] [
-        either ((either ((jm_size_0 l_l_list) == 1.0) [1.0] [0.0]) <> 0.0) [
+        either ((jm_size_0 l_l_list) == 1.0) [
             l_l_rtsLayer: (jm_get_1__hI l_l_list 0.0)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -724,7 +724,7 @@ HumanRTSPlayerGameInput__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /lo
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (all [((either (not ((HumanRTSPlayerGameInput__uget_startPoint l_this) == (jgetf_ZERO_ZERO (PointFactory__s_getInstance_0)))) [1.0] [0.0]) <> 0.0) ((either (not ((HumanRTSPlayerGameInput__uget_endPoint l_this) == (jgetf_ZERO_ZERO (PointFactory__s_getInstance_0)))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (all [(not ((HumanRTSPlayerGameInput__uget_startPoint l_this) == (jgetf_ZERO_ZERO (PointFactory__s_getInstance_0)))) (not ((HumanRTSPlayerGameInput__uget_endPoint l_this) == (jgetf_ZERO_ZERO (PointFactory__s_getInstance_0))))]) [
         (jm_setColor_1__hI l_l_graphics (jm_intValue_0 (jgetf_RED (BasicColorFactory__s_getInstance_0))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -745,14 +745,14 @@ HumanRTSPlayerGameInput__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /lo
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if ((either (l_l_rectX1 > l_l_rectX2) [1.0] [0.0]) <> 0.0) [
+        if (l_l_rectX1 > l_l_rectX2) [
             l_l_rectX2: l_l_rectX1
             l_l_rectX1: (jm_getX_0 (HumanRTSPlayerGameInput__uget_endPoint l_this))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ]
-        if ((either (l_l_rectY1 > l_l_rectY2) [1.0] [0.0]) <> 0.0) [
+        if (l_l_rectY1 > l_l_rectY2) [
             l_l_rectY2: l_l_rectY1
             l_l_rectY1: (jm_getY_0 (HumanRTSPlayerGameInput__uget_endPoint l_this))
             if (not (jexc == 0.0)) [

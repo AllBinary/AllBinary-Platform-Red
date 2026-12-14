@@ -78,7 +78,7 @@ RectangleCollisionUtil__m_isCollision_8__pIIIIIIII: func [l_this l_p_rectX1 l_p_
     l_l_rect2Y1: l_p_rect2Y1
     l_l_rect2X2: l_p_rect2X2
     l_l_rect2Y2: l_p_rect2Y2
-    either ((either (any [((either (any [((either (any [((either (l_l_rect2X1 >= l_l_rectX2) [1.0] [0.0]) <> 0.0) ((either (l_l_rect2Y1 >= l_l_rectY2) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_rect2X2 <= l_l_rectX1) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_rect2Y2 <= l_l_rectY1) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [(l_l_rect2X1 >= l_l_rectX2) (l_l_rect2Y1 >= l_l_rectY2) (l_l_rect2X2 <= l_l_rectX1) (l_l_rect2Y2 <= l_l_rectY1)]) [
         return 0.0
     ] [
         return 1.0
@@ -94,7 +94,7 @@ RectangleCollisionUtil__m_isInside_6__pIIIIII: func [l_this l_p_rectX1 l_p_rectY
     l_l_rectY2: l_p_rectY2
     l_l_x: l_p_x
     l_l_y: l_p_y
-    either ((either (any [((either (any [((either (any [((either (l_l_x >= l_l_rectX2) [1.0] [0.0]) <> 0.0) ((either (l_l_y >= l_l_rectY2) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_x <= l_l_rectX1) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_y <= l_l_rectY1) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [(l_l_x >= l_l_rectX2) (l_l_y >= l_l_rectY2) (l_l_x <= l_l_rectX1) (l_l_y <= l_l_rectY1)]) [
         return 0.0
     ] [
         return 1.0

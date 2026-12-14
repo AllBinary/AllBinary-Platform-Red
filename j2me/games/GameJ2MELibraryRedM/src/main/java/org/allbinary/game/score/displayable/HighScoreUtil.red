@@ -125,7 +125,7 @@ HighScoreUtil__m_saveHighScore_0: func [l_this /local l_l_size l_l_highScores l_
         return 0.0
     ]
     l_l_size: (jr_alen (HighScoreUtil__uget_highScoresArray l_this))
-    if ((either (all [((HighScoreUtil__uget_firstTime l_this) <> 0.0) ((either (l_l_size == 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (all [((HighScoreUtil__uget_firstTime l_this) <> 0.0) (l_l_size == 0.0)]) [
         (jm_putF_3__hSOS (HighScoreUtil__uget_logUtil l_this) (jr_str (jr_lit "jls_09b0612f2607d98c")) l_this (jr_str (jr_lit "jls_a3e56dd859883685")))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -145,7 +145,7 @@ HighScoreUtil__m_saveHighScore_0: func [l_this /local l_l_size l_l_highScores l_
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N80167: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_highScores: (jr_aget (HighScoreUtil__uget_highScoresArray l_this) l_l_index)

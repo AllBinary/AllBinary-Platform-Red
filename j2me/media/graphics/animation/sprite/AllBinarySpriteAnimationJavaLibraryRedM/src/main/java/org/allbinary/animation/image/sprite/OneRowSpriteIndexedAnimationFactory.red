@@ -146,7 +146,7 @@ OneRowSpriteIndexedAnimationFactory__m_getInstance_1__pI: func [l_this l_p_insta
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (any [((either (not ((jgetf_dx (OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0)) [1.0] [0.0]) <> 0.0) ((either (not ((jgetf_dy (OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [(not ((jgetf_dx (OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0)) (not ((jgetf_dy (OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0))]) [
         return (AdjustedSpriteIndexedAnimation__new_6 l_l_sprite (jm_getImage_0 l_this) (jgetf_ZERO_ARRAY (BasicColorUtil__s_getInstance_0)) (jgetf_dx (OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) (jgetf_dy (OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) (jm_getOrCreateInstance_0 (OneRowSpriteIndexedAnimationFactory__uget_animationBehaviorFactory l_this)))
     ] [
         return (SpriteIndexedAnimation__new_4 l_l_sprite (jm_getImage_0 l_this) (jgetf_ZERO_ARRAY (BasicColorUtil__s_getInstance_0)) (jm_getOrCreateInstance_0 (OneRowSpriteIndexedAnimationFactory__uget_animationBehaviorFactory l_this)))

@@ -140,7 +140,7 @@ LevelHudWidget__m_nextLevel_0: func [l_this] [
 ]
 LevelHudWidget__m_previousLevel_0: func [l_this] [
     (LevelHudWidget__uset_level l_this (ji ((LevelHudWidget__uget_level l_this) - 1.0)))
-    if ((either ((LevelHudWidget__uget_level l_this) < 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((LevelHudWidget__uget_level l_this) < 0.0) [
         (LevelHudWidget__uset_level l_this 0.0)
     ]
     (jm_update_0 l_this)
@@ -151,7 +151,7 @@ LevelHudWidget__m_previousLevel_0: func [l_this] [
     0.0
 ]
 LevelHudWidget__m_isComplete_0: func [l_this] [
-    either ((either ((LevelHudWidget__uget_level l_this) <= (LevelHudWidget__uget_maxlevel l_this)) [1.0] [0.0]) <> 0.0) [
+    either ((LevelHudWidget__uget_level l_this) <= (LevelHudWidget__uget_maxlevel l_this)) [
         return 0.0
     ] [
         return 1.0

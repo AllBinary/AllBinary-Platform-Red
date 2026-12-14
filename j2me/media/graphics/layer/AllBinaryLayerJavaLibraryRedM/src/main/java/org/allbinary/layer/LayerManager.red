@@ -94,14 +94,14 @@ LayerManager__m_update_1__pO__xAllBinaryLayer: func [l_this l_p_layerInterface /
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N71528: 0.0
-            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index < l_l_size)) [
                 break
             ]
             l_l_nextLayerInterface: (jm_get_1__hI (LayerManager__uget_list l_this) l_l_index)
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either ((jm_getZP_0 l_l_layerInterface) > (jm_getZP_0 l_l_nextLayerInterface)) [1.0] [0.0]) <> 0.0) [
+            if ((jm_getZP_0 l_l_layerInterface) > (jm_getZP_0 l_l_nextLayerInterface)) [
                 (jm_addAt_2__hIO__xint_AllBinaryLayer (LayerManager__uget_list l_this) l_l_index l_l_layerInterface)
                 if (not (jexc == 0.0)) [
                     break
@@ -135,14 +135,14 @@ LayerManager__m_insert_1__pO__xAllBinaryLayer: func [l_this l_p_layerInterface /
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N71930: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_nextLayerInterface: (jm_get_1__hI (LayerManager__uget_list l_this) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either ((jm_getZP_0 l_l_layerInterface) > (jm_getZP_0 l_l_nextLayerInterface)) [1.0] [0.0]) <> 0.0) [
+        if ((jm_getZP_0 l_l_layerInterface) > (jm_getZP_0 l_l_nextLayerInterface)) [
             (jm_appendAt_2__hOI__xAllBinaryLayer_int l_this l_l_layerInterface l_l_index)
             if (not (jexc == 0.0)) [
                 break
@@ -249,14 +249,14 @@ LayerManager__m_paint_3__pOII__xGraphics_int_int: func [l_this l_p_g l_p_x l_p_y
     l_jfirst_N73101: 1.0
     forever [
         l_jfirst_N73101: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_comp: (jr_aget (jgetf_objectArray (LayerManager__uget_list l_this)) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (all [((either (not (l_l_comp == 0.0)) [1.0] [0.0]) <> 0.0) ((jm_isVisible_0 l_l_comp) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        if (all [(not (l_l_comp == 0.0)) ((jm_isVisible_0 l_l_comp) <> 0.0)]) [
             (jm_paint_1__hO__xGraphics l_l_comp l_l_g)
             if (not (jexc == 0.0)) [
                 break

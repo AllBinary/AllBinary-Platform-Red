@@ -73,7 +73,7 @@ AllBinaryMidlet__initFields: func [l_this] [
 ]
 AllBinaryMidlet__s_getNullInstance_0: func [] [
     (AllBinaryMidlet__clinit)
-    if ((either ((AllBinaryMidlet__sget_NULL_ALLBINARY_MIDLET) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((AllBinaryMidlet__sget_NULL_ALLBINARY_MIDLET) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (AllBinaryMidlet__sset_NULL_ALLBINARY_MIDLET (AllBinaryMidlet__new_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -114,7 +114,7 @@ AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable: func [l_this l_p_newDisplay /
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not (l_l_newDisplay == (NullCanvas__sget_NULL_CANVAS))) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_newDisplay == (NullCanvas__sget_NULL_CANVAS))) [
         l_l_title: (jm_getTitle_0 l_l_newDisplay)
         if (not (jexc == 0.0)) [
             return 0.0

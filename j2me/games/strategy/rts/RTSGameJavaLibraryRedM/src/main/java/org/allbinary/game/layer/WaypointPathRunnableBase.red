@@ -98,7 +98,7 @@ WaypointPathRunnableBase__m_setPriority_0: func [l_this /local l_l_pathFindingLa
     l_l_pathFindingLayer: 0.0 l_l_targetLayer: 0.0 l_l_distance: 0.0 l_l_distanceCategory: 0.0
     l_l_pathFindingLayer: (WaypointPathRunnableBase__uget_pathFindingLayer l_this)
     l_l_targetLayer: (WaypointPathRunnableBase__uget_targetPathFindingLayer l_this)
-    if ((either (not (l_l_targetLayer == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_targetLayer == 0.0)) [
         l_l_distance: (jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer (WaypointPathRunnableBase__uget_layerDistanceUtil l_this) l_l_targetLayer l_l_pathFindingLayer)
         if (not (jexc == 0.0)) [
             return 0.0

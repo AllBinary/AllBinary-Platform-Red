@@ -53,7 +53,7 @@ Features__initFields: func [l_this] [
 ]
 Features__s_getInstance_0: func [] [
     (Features__clinit)
-    if ((either ((Features__sget_SINGLETON) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((Features__sget_SINGLETON) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (Features__sset_SINGLETON (Features__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

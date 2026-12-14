@@ -81,7 +81,7 @@ IndexedBasicArrayListCache__new_0: func [/local l_this] [
 IndexedBasicArrayListCache__m_init_1__pI: func [l_this l_p_size /local l_l_size l_l_index l_jfirst_N67157] [
     l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N67157: 0.0
     l_l_size: l_p_size
-    if ((either ((IndexedBasicArrayListCache__uget_size l_this) < l_l_size) [1.0] [0.0]) <> 0.0) [
+    if ((IndexedBasicArrayListCache__uget_size l_this) < l_l_size) [
         (jm_ensureCapacity_1__hI (IndexedBasicArrayListCache__uget_list l_this) l_l_size)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -93,7 +93,7 @@ IndexedBasicArrayListCache__m_init_1__pI: func [l_this l_p_size /local l_l_size 
                 l_l_index: (ji (l_l_index - 1.0))
             ]
             l_jfirst_N67157: 0.0
-            if (not ((either (l_l_index >= (IndexedBasicArrayListCache__uget_size l_this)) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index >= (IndexedBasicArrayListCache__uget_size l_this))) [
                 break
             ]
             (jm_addDefault_0 l_this)

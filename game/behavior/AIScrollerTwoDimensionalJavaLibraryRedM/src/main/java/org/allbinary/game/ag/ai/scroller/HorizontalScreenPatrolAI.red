@@ -85,7 +85,7 @@ HorizontalScreenPatrolAI__init_3: func [l_this l_p_hashtable l_p_ownerLayerInter
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((HorizontalScreenPatrolAI__uget_sound l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((HorizontalScreenPatrolAI__uget_sound l_this) == 0.0) [
         (jthrow (Exception__new_1 (jr_str (jr_lit "jls_3e8dddbdd4aaf737"))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -121,7 +121,7 @@ HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_thi
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if ((either (l_l_currentOwnerLayerX < (ji (0.0 - (jm_getWidth_0 l_l_layerInterface)))) [1.0] [0.0]) <> 0.0) [
+        if (l_l_currentOwnerLayerX < (ji (0.0 - (jm_getWidth_0 l_l_layerInterface)))) [
             l_l_y: (jm_getAbsoluteNextIntAllowZero_1__hI (MyRandomFactory__s_getInstance_0) 50.0)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -140,7 +140,7 @@ HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_thi
                 return 0.0
             ]
         ]
-        if ((either (all [((either (l_l_currentOwnerLayerX < (HorizontalScreenPatrolAI__uget_firingX l_this)) [1.0] [0.0]) <> 0.0) ((either (l_l_currentOwnerLayerX > (ji (0.0 - (jm_getWidth_0 l_l_layerInterface)))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        if (all [(l_l_currentOwnerLayerX < (HorizontalScreenPatrolAI__uget_firingX l_this)) (l_l_currentOwnerLayerX > (ji (0.0 - (jm_getWidth_0 l_l_layerInterface))))]) [
             (BasicAI__m_processKeyAI_1__hI l_this (Canvas__sget_KEY_NUM1))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -150,10 +150,10 @@ HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_thi
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            if ((either (l_l_FIRE > (HorizontalScreenPatrolAI__uget_MAX_FIRE l_this)) [1.0] [0.0]) <> 0.0) [
+            if (l_l_FIRE > (HorizontalScreenPatrolAI__uget_MAX_FIRE l_this)) [
                 l_l_FIRE: (HorizontalScreenPatrolAI__uget_MAX_FIRE l_this)
             ]
-            if ((either ((HorizontalScreenPatrolAI__uget_firedIndex l_this) > l_l_FIRE) [1.0] [0.0]) <> 0.0) [
+            if ((HorizontalScreenPatrolAI__uget_firedIndex l_this) > l_l_FIRE) [
                 (HorizontalScreenPatrolAI__uset_firedIndex l_this 0.0)
                 (HorizontalScreenPatrolAI__uset_firingX l_this (Integer__sget_MIN_VALUE))
             ]

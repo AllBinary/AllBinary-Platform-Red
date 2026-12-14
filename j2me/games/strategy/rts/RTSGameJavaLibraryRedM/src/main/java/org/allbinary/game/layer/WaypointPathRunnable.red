@@ -69,7 +69,7 @@ WaypointPathRunnable__m_run_0: func [l_this /local l_l_waypointBehavior l_l_geog
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (l_l_geographicMapCellPosition == 0.0) [1.0] [0.0]) <> 0.0) [
+        if (l_l_geographicMapCellPosition == 0.0) [
             (jthrow (Exception__new_1 (jr_str (jr_lit "jls_5d78374f51a35866"))))
             if (not (jexc == 0.0)) [
                 break

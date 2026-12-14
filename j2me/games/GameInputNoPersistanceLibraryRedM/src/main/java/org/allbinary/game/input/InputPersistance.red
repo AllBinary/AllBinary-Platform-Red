@@ -140,7 +140,7 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable: fun
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N71338: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_gameActionInput: (jr_aget l_l_inputObjectArray l_l_index)
@@ -158,7 +158,7 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable: fun
                 l_l_index2: (ji (l_l_index2 + 1.0))
             ]
             l_jfirst_N71463: 0.0
-            if (not ((either (l_l_index2 < (jm_size_0 l_l_list)) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index2 < (jm_size_0 l_l_list))) [
                 break
             ]
             l_l_input: (jm_get_1__hI l_l_list l_l_index2)

@@ -160,7 +160,7 @@ GameKeyFactory__new_0: func [/local l_this] [
 ]
 GameKeyFactory__s_getInstance_0: func [] [
     (GameKeyFactory__clinit)
-    if ((either ((GameKeyFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((GameKeyFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (GameKeyFactory__sset_instance (GameKeyFactory__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

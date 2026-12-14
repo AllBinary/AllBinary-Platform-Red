@@ -92,14 +92,14 @@ OpenGLImageCache__m_update_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl l_l_i
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N77576: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_openGLESImage: (jr_aget (jgetf_objectArray (OpenGLImageCache__uget_list l_this)) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (not (l_l_openGLESImage == (OpenGLESImage__sget_NULL_OPENGL_IMAGE))) [1.0] [0.0]) <> 0.0) [
+        if (not (l_l_openGLESImage == (OpenGLESImage__sget_NULL_OPENGL_IMAGE))) [
             (jm_set_1__hO__xGL10 l_l_openGLESImage l_l_gl)
             if (not (jexc == 0.0)) [
                 break
@@ -118,10 +118,10 @@ OpenGLImageCache__m_createImage_3__pSII: func [l_this l_p_caller l_p_width l_p_h
     l_l_width: l_p_width
     l_l_height: l_p_height
     l_l_textureSize: l_l_width
-    if ((either (l_l_height > l_l_width) [1.0] [0.0]) <> 0.0) [
+    if (l_l_height > l_l_width) [
         l_l_textureSize: l_l_height
     ]
-    while [((either (not ((jirem l_l_textureSize 4.0) == 0.0)) [1.0] [0.0]) <> 0.0)] [
+    while [(not ((jirem l_l_textureSize 4.0) == 0.0))] [
         l_l_textureSize: (ji (l_l_textureSize + 1.0))
     ]
     l_l_width: l_l_textureSize
@@ -134,7 +134,7 @@ OpenGLImageCache__m_createImage_3__pSII: func [l_this l_p_caller l_p_width l_p_h
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not (l_l_image == (NullImage__sget_NULL_IMAGE))) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_image == (NullImage__sget_NULL_IMAGE))) [
         (jm_add_1__hO__xImage (OpenGLImageCache__uget_list l_this) l_l_image)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -156,7 +156,7 @@ OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream: func [l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not (l_l_image == (NullImage__sget_NULL_IMAGE))) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_image == (NullImage__sget_NULL_IMAGE))) [
         (jm_add_1__hO__xImage (OpenGLImageCache__uget_list l_this) l_l_image)
         if (not (jexc == 0.0)) [
             return 0.0

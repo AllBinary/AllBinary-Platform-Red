@@ -125,7 +125,7 @@ AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface: func [l_
     l_l_rtsPlayerLayerInterface: 0.0 l_l_advancedRTSPlayerLayerInterface: 0.0
     l_l_rtsPlayerLayerInterface: l_p_rtsPlayerLayerInterface
     l_l_advancedRTSPlayerLayerInterface: l_l_rtsPlayerLayerInterface
-    either ((either (any [((jm_isLocalPlayer_0 l_l_advancedRTSPlayerLayerInterface) <> 0.0) ((either ((jm_getGameType_0 l_l_advancedRTSPlayerLayerInterface) == (jgetf_BOT (GameTypeFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [((jm_isLocalPlayer_0 l_l_advancedRTSPlayerLayerInterface) <> 0.0) ((jm_getGameType_0 l_l_advancedRTSPlayerLayerInterface) == (jgetf_BOT (GameTypeFactory__s_getInstance_0)))]) [
         (jm_setVisible_1__hZ l_this 1.0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -226,9 +226,9 @@ AdvancedRTSGameLayer__m_getWaypointRunnableLogHelper_0: func [l_this] [
 ]
 AdvancedRTSGameLayer__m_shouldAddWaypointFromBuilding_0: func [l_this /local l_l_parentAdvancedRTSGameLayer] [
     l_l_parentAdvancedRTSGameLayer: 0.0
-    if ((either (not ((AdvancedRTSGameLayer__uget_parentLayer l_this) == (NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER))) [1.0] [0.0]) <> 0.0) [
+    if (not ((AdvancedRTSGameLayer__uget_parentLayer l_this) == (NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER))) [
         l_l_parentAdvancedRTSGameLayer: (AdvancedRTSGameLayer__uget_parentLayer l_this)
-        if ((either (not ((jm_getType_0 l_l_parentAdvancedRTSGameLayer) == 1.0)) [1.0] [0.0]) <> 0.0) [
+        if (not ((jm_getType_0 l_l_parentAdvancedRTSGameLayer) == 1.0)) [
             return 1.0
         ]
     ]
@@ -237,7 +237,7 @@ AdvancedRTSGameLayer__m_shouldAddWaypointFromBuilding_0: func [l_this /local l_l
     0.0
 ]
 AdvancedRTSGameLayer__m_isWaypointListEmptyOrOnlyTargets_0: func [l_this] [
-    if ((either (not ((jm_getType_0 l_this) == 1.0)) [1.0] [0.0]) <> 0.0) [
+    if (not ((jm_getType_0 l_this) == 1.0)) [
         return 1.0
     ]
     return 0.0
@@ -268,12 +268,12 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_buildingDirection == (jgetf_UP (DirectionFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    either (l_l_buildingDirection == (jgetf_UP (DirectionFactory__s_getInstance_0))) [
         (jm_buildingAbove_1__hO (AdvancedRTSGameLayer__uget_rtsLayer2LogHelper l_this) l_this)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        either ((either (all [((either (l_l_angle > 180.0) [1.0] [0.0]) <> 0.0) ((either (l_l_angle < 360.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        either (all [(l_l_angle > 180.0) (l_l_angle < 360.0)]) [
             (jm_buildingChaseLeft_2__hOI (AdvancedRTSGameLayer__uget_rtsLayer2LogHelper l_this) l_this l_l_angle)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -282,7 +282,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            if ((either (l_l_angle <= 190.0) [1.0] [0.0]) <> 0.0) [
+            if (l_l_angle <= 190.0) [
                 return 1.0
             ]
         ] [
@@ -294,17 +294,17 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            if ((either (l_l_angle >= 170.0) [1.0] [0.0]) <> 0.0) [
+            if (l_l_angle >= 170.0) [
                 return 1.0
             ]
         ]
     ] [
-        either ((either (l_l_buildingDirection == (jgetf_DOWN (DirectionFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+        either (l_l_buildingDirection == (jgetf_DOWN (DirectionFactory__s_getInstance_0))) [
             (jm_buildingDown_1__hO (AdvancedRTSGameLayer__uget_rtsLayer2LogHelper l_this) l_this)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            either ((either (all [((either (l_l_angle > 180.0) [1.0] [0.0]) <> 0.0) ((either (l_l_angle < 360.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+            either (all [(l_l_angle > 180.0) (l_l_angle < 360.0)]) [
                 (jm_buildingChaseLeft_2__hOI (AdvancedRTSGameLayer__uget_rtsLayer2LogHelper l_this) l_this l_l_angle)
                 if (not (jexc == 0.0)) [
                     return 0.0
@@ -313,7 +313,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
-                if ((either (l_l_angle > 315.0) [1.0] [0.0]) <> 0.0) [
+                if (l_l_angle > 315.0) [
                     return 1.0
                 ]
             ] [
@@ -325,17 +325,17 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
-                if ((either (l_l_angle < 45.0) [1.0] [0.0]) <> 0.0) [
+                if (l_l_angle < 45.0) [
                     return 1.0
                 ]
             ]
         ] [
-            either ((either (l_l_buildingDirection == (jgetf_LEFT (DirectionFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+            either (l_l_buildingDirection == (jgetf_LEFT (DirectionFactory__s_getInstance_0))) [
                 (jm_buildingLeft_0 (AdvancedRTSGameLayer__uget_rtsLayer2LogHelper l_this))
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
-                either ((either (all [((either (l_l_angle > 90.0) [1.0] [0.0]) <> 0.0) ((either (l_l_angle < 270.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                either (all [(l_l_angle > 90.0) (l_l_angle < 270.0)]) [
                     (jm_buildingChaseDown_2__hOI (AdvancedRTSGameLayer__uget_rtsLayer2LogHelper l_this) l_this l_l_angle)
                     if (not (jexc == 0.0)) [
                         return 0.0
@@ -344,7 +344,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
-                    if ((either (l_l_angle < 135.0) [1.0] [0.0]) <> 0.0) [
+                    if (l_l_angle < 135.0) [
                         return 1.0
                     ]
                 ] [
@@ -356,17 +356,17 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
-                    if ((either (l_l_angle > 45.0) [1.0] [0.0]) <> 0.0) [
+                    if (l_l_angle > 45.0) [
                         return 1.0
                     ]
                 ]
             ] [
-                either ((either (l_l_buildingDirection == (jgetf_RIGHT (DirectionFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+                either (l_l_buildingDirection == (jgetf_RIGHT (DirectionFactory__s_getInstance_0))) [
                     (jm_buildingRight_0 (AdvancedRTSGameLayer__uget_rtsLayer2LogHelper l_this))
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
-                    either ((either (all [((either (l_l_angle > 90.0) [1.0] [0.0]) <> 0.0) ((either (l_l_angle < 270.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                    either (all [(l_l_angle > 90.0) (l_l_angle < 270.0)]) [
                         (jm_buildingChaseDown_2__hOI (AdvancedRTSGameLayer__uget_rtsLayer2LogHelper l_this) l_this l_l_angle)
                         if (not (jexc == 0.0)) [
                             return 0.0
@@ -375,7 +375,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
                         if (not (jexc == 0.0)) [
                             return 0.0
                         ]
-                        if ((either (l_l_angle > 225.0) [1.0] [0.0]) <> 0.0) [
+                        if (l_l_angle > 225.0) [
                             return 1.0
                         ]
                     ] [
@@ -387,7 +387,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
                         if (not (jexc == 0.0)) [
                             return 0.0
                         ]
-                        if ((either (all [((either (l_l_angle < 315.0) [1.0] [0.0]) <> 0.0) ((either (l_l_angle > 180.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                        if (all [(l_l_angle < 315.0) (l_l_angle > 180.0)]) [
                             return 1.0
                         ]
                     ]
@@ -463,7 +463,7 @@ AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent: func [l_this l_p_des
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (l_l_layerInterface == l_this) [1.0] [0.0]) <> 0.0) [
+        if (l_l_layerInterface == l_this) [
             (jm_removeListener_1__hO (DestroyedEventHandler__s_getInstance_0) l_this)
             if (not (jexc == 0.0)) [
                 break

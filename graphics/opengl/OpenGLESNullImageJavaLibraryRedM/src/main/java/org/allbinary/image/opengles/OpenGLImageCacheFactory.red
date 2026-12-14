@@ -69,7 +69,7 @@ OpenGLImageCacheFactory__s_getInstance_0: func [] [
 ]
 OpenGLImageCacheFactory__s_init_0: func [] [
     (OpenGLImageCacheFactory__clinit)
-    if ((either ((OpenGLImageCacheFactory__sget_IMAGE_CACHE) == 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((OpenGLImageCacheFactory__sget_IMAGE_CACHE) == 0.0) [
     ]
     return 0.0
     0.0

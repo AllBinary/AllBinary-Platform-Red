@@ -391,13 +391,13 @@ UnitLayer__m_updateSensorGeographicMapCellPositionList_0: func [l_this /local l_
         ]
         l_l_lastColumn: (ji (l_l_column + l_l_totalCells))
         l_l_lastRow: (ji (l_l_row + l_l_totalCells))
-        if ((either (l_l_lastColumn > (jm_getColumns_0 l_l_tiledLayer)) [1.0] [0.0]) <> 0.0) [
+        if (l_l_lastColumn > (jm_getColumns_0 l_l_tiledLayer)) [
             l_l_lastColumn: (jm_getColumns_0 l_l_tiledLayer)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ]
-        if ((either (l_l_lastRow > (jm_getRows_0 l_l_tiledLayer)) [1.0] [0.0]) <> 0.0) [
+        if (l_l_lastRow > (jm_getRows_0 l_l_tiledLayer)) [
             l_l_lastRow: (jm_getRows_0 l_l_tiledLayer)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -405,10 +405,10 @@ UnitLayer__m_updateSensorGeographicMapCellPositionList_0: func [l_this /local l_
         ]
         l_l_firstColumn: (ji (l_l_column - l_l_totalCells))
         l_l_firstRow: (ji (l_l_row - l_l_totalCells))
-        if ((either (l_l_firstColumn < 0.0) [1.0] [0.0]) <> 0.0) [
+        if (l_l_firstColumn < 0.0) [
             l_l_firstColumn: 0.0
         ]
-        if ((either (l_l_firstRow < 0.0) [1.0] [0.0]) <> 0.0) [
+        if (l_l_firstRow < 0.0) [
             l_l_firstRow: 0.0
         ]
         l_l_index: (ji (l_l_lastColumn - 1.0))
@@ -418,7 +418,7 @@ UnitLayer__m_updateSensorGeographicMapCellPositionList_0: func [l_this /local l_
                 l_l_index: (ji (l_l_index - 1.0))
             ]
             l_jfirst_N106235: 0.0
-            if (not ((either (l_l_index >= l_l_firstColumn) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index >= l_l_firstColumn)) [
                 break
             ]
             l_l_index2: (ji (l_l_lastRow - 1.0))
@@ -428,7 +428,7 @@ UnitLayer__m_updateSensorGeographicMapCellPositionList_0: func [l_this /local l_
                     l_l_index2: (ji (l_l_index2 - 1.0))
                 ]
                 l_jfirst_N106243: 0.0
-                if (not ((either (l_l_index2 >= l_l_firstRow) [1.0] [0.0]) <> 0.0)) [
+                if (not (l_l_index2 >= l_l_firstRow)) [
                     break
                 ]
                 l_l_geographicMapCellPosition: (jm_getAt_2__hII l_l_geographicMapCellPositionFactory l_l_index l_l_index2)
@@ -529,7 +529,7 @@ UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList: func [l_
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N107269: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_geographicMapCellPositionBasicArrayList: (jm_get_1__hI l_l_pathsList l_l_index)
@@ -544,7 +544,7 @@ UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList: func [l_
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (l_l_currentDistance < l_l_shortestDistance) [1.0] [0.0]) <> 0.0) [
+        if (l_l_currentDistance < l_l_shortestDistance) [
             l_l_shortestDistance: l_l_currentDistance
             l_l_closestIndex: l_l_index
         ]
@@ -552,7 +552,7 @@ UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList: func [l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_closestIndex >= 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_closestIndex >= 0.0) [
         l_l_geographicMapCellPositionBasicArrayList: (jm_get_1__hI l_l_pathsList l_l_closestIndex)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -588,7 +588,7 @@ UnitLayer__m_onMovement_1__pO__xTrackingEvent: func [l_this l_p_trackingEvent /l
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (not ((jr_aget (jm_getGroupInterface_0 l_l_layerInterface) 0.0) == (jr_aget (jm_getGroupInterface_0 l_this) 0.0))) [1.0] [0.0]) <> 0.0) [
+        if (not ((jr_aget (jm_getGroupInterface_0 l_l_layerInterface) 0.0) == (jr_aget (jm_getGroupInterface_0 l_this) 0.0))) [
             (jm_add_1__hO__xAdvancedRTSGameLayer (jm_getPossibleTargetList_0 (jm_getUnitWaypointBehavior_0 l_this)) l_l_layerInterface)
             if (not (jexc == 0.0)) [
                 break
@@ -621,7 +621,7 @@ UnitLayer__m_onMovementFound_1__pO__xTrackingEvent: func [l_this l_p_trackingEve
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not ((jr_aget (jm_getGroupInterface_0 l_l_layerInterface) 0.0) == (jr_aget (jm_getGroupInterface_0 l_this) 0.0))) [1.0] [0.0]) <> 0.0) [
+    if (not ((jr_aget (jm_getGroupInterface_0 l_l_layerInterface) 0.0) == (jr_aget (jm_getGroupInterface_0 l_this) 0.0))) [
         (jm_add_1__hO__xAdvancedRTSGameLayer (jm_getPossibleTargetList_0 (jm_getUnitWaypointBehavior_0 l_this)) l_l_layerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -677,7 +677,7 @@ UnitLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager: func [l_this l_p_al
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            either ((either (l_l_currentFrame == l_l_size) [1.0] [0.0]) <> 0.0) [
+            either (l_l_currentFrame == l_l_size) [
                 if ((jnot (jm_isAlive_0 (jm_getHealthInterface_0 l_this))) <> 0.0) [
                     (jm_setDestroyed_1__hZ l_this 1.0)
                     if (not (jexc == 0.0)) [
@@ -895,7 +895,7 @@ UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager: func [l_this l_p_layerM
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N111734: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_anyType: (jm_get_1__hI l_l_list l_l_index)
@@ -966,7 +966,7 @@ UnitLayer__m_fireAll_1__pO__xAllBinaryLayerManager: func [l_this l_p_layerManage
     0.0
 ]
 UnitLayer__m_downgrade_0: func [l_this] [
-    if ((either ((jm_getLevel_0 l_this) > 1.0) [1.0] [0.0]) <> 0.0) [
+    if ((jm_getLevel_0 l_this) > 1.0) [
         (AdvancedRTSGameLayer__m_downgrade_0 l_this)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -1054,7 +1054,7 @@ UnitLayer__m_turnTo_3__pIII: func [l_this l_p_dx l_p_dy l_p_targetAngle /local l
         return 0.0
     ]
     l_l_evading: 0.0
-    if ((either ((jm_getSensorAction_0 (jm_getUnitWaypointBehavior_0 l_this)) == (jgetf_EVADE (SensorActionFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((jm_getSensorAction_0 (jm_getUnitWaypointBehavior_0 l_this)) == (jgetf_EVADE (SensorActionFactory__s_getInstance_0))) [
         (jm_evade_1__hO (UnitLayer__uget_rtsLogHelper l_this) l_this)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -1078,36 +1078,36 @@ UnitLayer__m_turnTo_3__pIII: func [l_this l_p_dx l_p_dy l_p_targetAngle /local l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (all [((either (l_l_dx == 0.0) [1.0] [0.0]) <> 0.0) ((either (l_l_dy == 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (all [(l_l_dx == 0.0) (l_l_dy == 0.0)]) [
         (jm_doneMoving_1__hO (UnitLayer__uget_rtsLogHelper l_this) l_this)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
         return 1.0
     ] [
-        either ((either ((ji (jm_getValue_0 (UnitLayer__uget_movementAngle l_this))) == l_l_angle) [1.0] [0.0]) <> 0.0) [
-            if ((either (all [((either (l_l_dx > 0.0) [1.0] [0.0]) <> 0.0) ((either ((UnitLayer__uget_movementAngle l_this) == (jgetf_LEFT (UnitLayer__uget_angleFactory l_this))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        either ((ji (jm_getValue_0 (UnitLayer__uget_movementAngle l_this))) == l_l_angle) [
+            if (all [(l_l_dx > 0.0) ((UnitLayer__uget_movementAngle l_this) == (jgetf_LEFT (UnitLayer__uget_angleFactory l_this)))]) [
                 (jm_movingLeft_1__hO (UnitLayer__uget_rtsLogHelper l_this) l_this)
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
                 return 0.0
             ]
-            if ((either (all [((either (l_l_dx < 0.0) [1.0] [0.0]) <> 0.0) ((either ((UnitLayer__uget_movementAngle l_this) == (jgetf_RIGHT (UnitLayer__uget_angleFactory l_this))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+            if (all [(l_l_dx < 0.0) ((UnitLayer__uget_movementAngle l_this) == (jgetf_RIGHT (UnitLayer__uget_angleFactory l_this)))]) [
                 (jm_movingRight_1__hO (UnitLayer__uget_rtsLogHelper l_this) l_this)
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
                 return 0.0
             ]
-            if ((either (all [((either (l_l_dy > 0.0) [1.0] [0.0]) <> 0.0) ((either ((UnitLayer__uget_movementAngle l_this) == (jgetf_UP (UnitLayer__uget_angleFactory l_this))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+            if (all [(l_l_dy > 0.0) ((UnitLayer__uget_movementAngle l_this) == (jgetf_UP (UnitLayer__uget_angleFactory l_this)))]) [
                 (jm_movingUp_1__hO (UnitLayer__uget_rtsLogHelper l_this) l_this)
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
                 return 0.0
             ]
-            if ((either (all [((either (l_l_dy < 0.0) [1.0] [0.0]) <> 0.0) ((either ((UnitLayer__uget_movementAngle l_this) == (jgetf_DOWN (UnitLayer__uget_angleFactory l_this))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+            if (all [(l_l_dy < 0.0) ((UnitLayer__uget_movementAngle l_this) == (jgetf_DOWN (UnitLayer__uget_angleFactory l_this)))]) [
                 (jm_movingDown_1__hO (UnitLayer__uget_rtsLogHelper l_this) l_this)
                 if (not (jexc == 0.0)) [
                     return 0.0
@@ -1118,13 +1118,13 @@ UnitLayer__m_turnTo_3__pIII: func [l_this l_p_dx l_p_dy l_p_targetAngle /local l
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            either ((either (any [((either ((UnitLayer__uget_movementAngle l_this) == (jgetf_LEFT (UnitLayer__uget_angleFactory l_this))) [1.0] [0.0]) <> 0.0) ((either ((UnitLayer__uget_movementAngle l_this) == (jgetf_RIGHT (UnitLayer__uget_angleFactory l_this))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+            either (any [((UnitLayer__uget_movementAngle l_this) == (jgetf_LEFT (UnitLayer__uget_angleFactory l_this))) ((UnitLayer__uget_movementAngle l_this) == (jgetf_RIGHT (UnitLayer__uget_angleFactory l_this)))]) [
                 (jm_handleDeltalY_2__hII l_this l_l_dx l_l_dy)
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
             ] [
-                if ((either (any [((either ((UnitLayer__uget_movementAngle l_this) == (jgetf_UP (UnitLayer__uget_angleFactory l_this))) [1.0] [0.0]) <> 0.0) ((either ((UnitLayer__uget_movementAngle l_this) == (jgetf_DOWN (UnitLayer__uget_angleFactory l_this))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                if (any [((UnitLayer__uget_movementAngle l_this) == (jgetf_UP (UnitLayer__uget_angleFactory l_this))) ((UnitLayer__uget_movementAngle l_this) == (jgetf_DOWN (UnitLayer__uget_angleFactory l_this)))]) [
                     (jm_handleDeltalX_2__hII l_this l_l_dx l_l_dy)
                     if (not (jexc == 0.0)) [
                         return 0.0
@@ -1133,15 +1133,15 @@ UnitLayer__m_turnTo_3__pIII: func [l_this l_p_dx l_p_dy l_p_targetAngle /local l
             ]
             return 1.0
         ] [
-            either ((either (not (l_l_nextUnvisitedPathGeographicMapCellPosition == (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION))) [1.0] [0.0]) <> 0.0) [
-                if ((either (not ((UnitLayer__uget_steeringInsideGeographicMapCellPosition l_this) == l_l_nextUnvisitedPathGeographicMapCellPosition)) [1.0] [0.0]) <> 0.0) [
-                    either ((either (all [((either ((jr_iabs l_l_dx) > (jr_iabs l_l_dy)) [1.0] [0.0]) <> 0.0) ((either (not (l_l_dy == 0.0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+            either (not (l_l_nextUnvisitedPathGeographicMapCellPosition == (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION))) [
+                if (not ((UnitLayer__uget_steeringInsideGeographicMapCellPosition l_this) == l_l_nextUnvisitedPathGeographicMapCellPosition)) [
+                    either (all [((jr_iabs l_l_dx) > (jr_iabs l_l_dy)) (not (l_l_dy == 0.0))]) [
                         (jm_handleDeltalY_2__hII l_this l_l_dx l_l_dy)
                         if (not (jexc == 0.0)) [
                             return 0.0
                         ]
                     ] [
-                        either ((either (not (l_l_dx == 0.0)) [1.0] [0.0]) <> 0.0) [
+                        either (not (l_l_dx == 0.0)) [
                             (jm_handleDeltalX_2__hII l_this l_l_dx l_l_dy)
                             if (not (jexc == 0.0)) [
                                 return 0.0
@@ -1158,7 +1158,7 @@ UnitLayer__m_turnTo_3__pIII: func [l_this l_p_dx l_p_dy l_p_targetAngle /local l
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
-                either ((either (l_l_deltaAngle2 > 0.0) [1.0] [0.0]) <> 0.0) [
+                either (l_l_deltaAngle2 > 0.0) [
                     (jm_rotateRight_1__hO (UnitLayer__uget_rtsLogHelper l_this) l_this)
                     if (not (jexc == 0.0)) [
                         return 0.0
@@ -1199,7 +1199,7 @@ UnitLayer__m_handleDeltalX_2__pII: func [l_this l_p_dx l_p_dy /local l_l_dx l_l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_dx > 0.0) [1.0] [0.0]) <> 0.0) [
+    either (l_l_dx > 0.0) [
         (UnitLayer__uset_movementAngle l_this (jgetf_LEFT (UnitLayer__uget_angleFactory l_this)))
         (UnitLayer__uset_steeringInsideGeographicMapCellPosition l_this l_l_nextUnvisitedPathGeographicMapCellPosition)
     ] [
@@ -1222,7 +1222,7 @@ UnitLayer__m_handleDeltalY_2__pII: func [l_this l_p_dx l_p_dy /local l_l_dx l_l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_dy > 0.0) [1.0] [0.0]) <> 0.0) [
+    either (l_l_dy > 0.0) [
         (UnitLayer__uset_movementAngle l_this (jgetf_UP (UnitLayer__uget_angleFactory l_this)))
         (UnitLayer__uset_steeringInsideGeographicMapCellPosition l_this l_l_nextUnvisitedPathGeographicMapCellPosition)
     ] [
@@ -1245,7 +1245,7 @@ UnitLayer__m_trackToDXYTargetAngle_3__pIII: func [l_this l_p_dx l_p_dy l_p_targe
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either ((jm_size_0 l_l_list) > 0.0) [1.0] [0.0]) <> 0.0) [
+    either ((jm_size_0 l_l_list) > 0.0) [
         l_l_index: (ji ((jm_size_0 l_l_list) - 1.0))
         l_jfirst_N116699: 1.0
         forever [
@@ -1253,7 +1253,7 @@ UnitLayer__m_trackToDXYTargetAngle_3__pIII: func [l_this l_p_dx l_p_dy l_p_targe
                 l_l_index: (ji (l_l_index - 1.0))
             ]
             l_jfirst_N116699: 0.0
-            if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index >= 0.0)) [
                 break
             ]
             l_l_steeringVisitor: (jm_get_1__hI l_l_list l_l_index)
@@ -1264,7 +1264,7 @@ UnitLayer__m_trackToDXYTargetAngle_3__pIII: func [l_this l_p_dx l_p_dy l_p_targe
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either (l_l_anyType == 0.0) [1.0] [0.0]) <> 0.0) [
+            if (l_l_anyType == 0.0) [
                 (jm_removeAt_1__hI l_l_list l_l_index)
                 if (not (jexc == 0.0)) [
                     break
@@ -1300,7 +1300,7 @@ UnitLayer__m_fireOrMove_0: func [l_this /local l_l_gameKeyEventFactory] [
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if ((either (all [((UnitLayer__uget_showMoreCaptionStates l_this) <> 0.0) ((jnot (jm_isShowing_0 (UnitLayer__uget_captionAnimationHelper l_this))) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        if (all [((UnitLayer__uget_showMoreCaptionStates l_this) <> 0.0) ((jnot (jm_isShowing_0 (UnitLayer__uget_captionAnimationHelper l_this))) <> 0.0)]) [
             (jm_update_2__hSU (UnitLayer__uget_captionAnimationHelper l_this) (UnitLayer__sget_MOVE) (jgetf_GREEN (UnitLayer__uget_basicColorFactory l_this)))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -1354,7 +1354,7 @@ UnitLayer__m_move_0: func [l_this /local l_l_velocityProperties l_l_velocityXSca
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (any [((either (not (l_l_velocityXScaled == 0.0)) [1.0] [0.0]) <> 0.0) ((either (not (l_l_velocityYScaled == 0.0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        if (any [(not (l_l_velocityXScaled == 0.0)) (not (l_l_velocityYScaled == 0.0))]) [
             (jm_setMoving_1__hZ (jm_getUnitWaypointBehavior_0 l_this) 1.0)
             if (not (jexc == 0.0)) [
                 break
@@ -1372,7 +1372,7 @@ UnitLayer__m_move_0: func [l_this /local l_l_velocityProperties l_l_velocityXSca
             if (not (jexc == 0.0)) [
                 break
             ]
-            either ((either (l_l_cellPosition == (jgetf_NONE (UnitLayer__uget_cellPositionFactory l_this))) [1.0] [0.0]) <> 0.0) [
+            either (l_l_cellPosition == (jgetf_NONE (UnitLayer__uget_cellPositionFactory l_this))) [
                 l_l_tiledLayer: (jm_getAllBinaryTiledLayer_0 l_l_geographicMapInterface)
                 if (not (jexc == 0.0)) [
                     break
@@ -1421,7 +1421,7 @@ UnitLayer__m_move_0: func [l_this /local l_l_velocityProperties l_l_velocityXSca
                 break
             ]
         ]
-        if ((either (all [((jm_isMovingFromStopped_0 (jm_getUnitWaypointBehavior_0 l_this)) <> 0.0) ((jm_isVisible_0 l_this) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        if (all [((jm_isMovingFromStopped_0 (jm_getUnitWaypointBehavior_0 l_this)) <> 0.0) ((jm_isVisible_0 l_this) <> 0.0)]) [
             (jm_add_1__hO (SecondaryPlayerQueueFactory__s_getInstance_0) (UnitLayer__uget_moveSoundInterface l_this))
             if (not (jexc == 0.0)) [
                 break
@@ -1547,7 +1547,7 @@ UnitLayer__m_damage_2__pII: func [l_this l_p_damage l_p_damageType /local l_l_da
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_damage > 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_damage > 0.0) [
         (jm_damage_1__hI (jm_getHealthInterface_0 l_this) l_l_damage)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -1592,12 +1592,12 @@ UnitLayer__m_setDestroyed_1__pZ: func [l_this l_p_destroyed /local l_l_destroyed
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            if ((either (l_l_damage > 10.0) [1.0] [0.0]) <> 0.0) [
+            if (l_l_damage > 10.0) [
                 (jm_add_1__hU__xSound (SecondaryPlayerQueueFactory__s_getInstance_0) (ExplosionBasicSound__s_getInstance_0))
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
-                either ((either (l_l_damage < 100.0) [1.0] [0.0]) <> 0.0) [
+                either (l_l_damage < 100.0) [
                     (jm_onSmallShakeEvent_0 (UnitLayer__uget_shakeListener l_this))
                     if (not (jexc == 0.0)) [
                         return 0.0
@@ -1607,7 +1607,7 @@ UnitLayer__m_setDestroyed_1__pZ: func [l_this l_p_destroyed /local l_l_destroyed
                         return 0.0
                     ]
                 ] [
-                    either ((either (l_l_damage < 1000.0) [1.0] [0.0]) <> 0.0) [
+                    either (l_l_damage < 1000.0) [
                         (jm_onMediumShakeEvent_0 (UnitLayer__uget_shakeListener l_this))
                         if (not (jexc == 0.0)) [
                             return 0.0
@@ -1617,7 +1617,7 @@ UnitLayer__m_setDestroyed_1__pZ: func [l_this l_p_destroyed /local l_l_destroyed
                             return 0.0
                         ]
                     ] [
-                        if ((either (l_l_damage < 3000.0) [1.0] [0.0]) <> 0.0) [
+                        if (l_l_damage < 3000.0) [
                             (jm_onLargeShakeEvent_0 (UnitLayer__uget_shakeListener l_this))
                             if (not (jexc == 0.0)) [
                                 return 0.0
@@ -1651,7 +1651,7 @@ UnitLayer__m_clearResourceAnimation_0: func [l_this] [
 UnitLayer__m_setLoad_1__pI: func [l_this l_p_resource /local l_l_resource] [
     l_l_resource: 0.0
     l_l_resource: l_p_resource
-    either ((either (l_l_resource > 0.0) [1.0] [0.0]) <> 0.0) [
+    either (l_l_resource > 0.0) [
         (UnitLayer__uset_resourceAnimation l_this (UnitLayer__uget_initResourceAnimation l_this))
     ] [
         (jm_clearResourceAnimation_0 l_this)
@@ -1673,7 +1673,7 @@ UnitLayer__m_addLoad_1__pI: func [l_this l_p_resource /local l_l_resource] [
 UnitLayer__m_handleCost_1__pO__xPathFindingLayerInterface: func [l_this l_p_ownerLayer /local l_l_ownerLayer] [
     l_l_ownerLayer: 0.0
     l_l_ownerLayer: l_p_ownerLayer
-    if ((either ((jm_getLoad_0 l_this) > 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((jm_getLoad_0 l_this) > 0.0) [
         (jm_setValue_1__hI (UnitLayer__uget_CAPITAL_EVENT l_this) (jm_getLoad_0 l_this))
         if (not (jexc == 0.0)) [
             return 0.0

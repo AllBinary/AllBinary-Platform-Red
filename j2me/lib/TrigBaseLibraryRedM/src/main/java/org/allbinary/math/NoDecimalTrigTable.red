@@ -4447,17 +4447,17 @@ NoDecimalTrigTable__m_antiTan_2__pII: func [l_this l_p_dx l_p_dy /local l_l_dx l
     l_l_MAX_VALUE: (Integer__sget_MAX_VALUE)
     l_l_MIN_VALUE: (Integer__sget_MIN_VALUE)
     l_l_ratio: (jlsub l_l_MAX_VALUE 1.0)
-    if ((either (not (l_l_dy == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_dy == 0.0)) [
         l_l_dxl: l_l_dx
         l_l_ratio: (jldiv (jlmul (NoDecimalTrigTable__uget_SCALE l_this) l_l_dxl) l_l_dy)
-        if ((either (all [((either (l_l_dx <= 0.0) [1.0] [0.0]) <> 0.0) ((either (l_l_dy < 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        if (all [(l_l_dx <= 0.0) (l_l_dy < 0.0)]) [
             l_l_ratio: (jm_abslong_1__hL (NoDecimalTrigTable__uget_mathUtil l_this) l_l_ratio)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ]
     ]
-    either ((either (all [((either (l_l_dx >= 0.0) [1.0] [0.0]) <> 0.0) ((either (l_l_dy < 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (all [(l_l_dx >= 0.0) (l_l_dy < 0.0)]) [
         l_l_index: 180.0
         l_jfirst_N106635: 1.0
         forever [
@@ -4465,14 +4465,14 @@ NoDecimalTrigTable__m_antiTan_2__pII: func [l_this l_p_dx l_p_dy /local l_l_dx l
                 l_l_index: (ji (l_l_index - 1.0))
             ]
             l_jfirst_N106635: 0.0
-            if (not ((either (l_l_index > 90.0) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index > 90.0)) [
                 break
             ]
-            if ((either (l_l_ratio <= (jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) l_l_index)) [1.0] [0.0]) <> 0.0) [
-                either ((either (l_l_ratio > (jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) (ji (l_l_index - 1.0)))) [1.0] [0.0]) <> 0.0) [
+            if (l_l_ratio <= (jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) l_l_index)) [
+                either (l_l_ratio > (jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) (ji (l_l_index - 1.0)))) [
                     return (jr_i16 l_l_index)
                 ] [
-                    if ((either (all [((either ((jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) (ji (l_l_index - 1.0))) == l_l_MAX_VALUE) [1.0] [0.0]) <> 0.0) ((either (l_l_ratio > l_l_MIN_VALUE) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                    if (all [((jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) (ji (l_l_index - 1.0))) == l_l_MAX_VALUE) (l_l_ratio > l_l_MIN_VALUE)]) [
                         return (jr_i16 l_l_index)
                     ]
                 ]
@@ -4482,7 +4482,7 @@ NoDecimalTrigTable__m_antiTan_2__pII: func [l_this l_p_dx l_p_dy /local l_l_dx l
             return 0.0
         ]
     ] [
-        either ((either (all [((either (l_l_dx < 0.0) [1.0] [0.0]) <> 0.0) ((either (l_l_dy <= 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        either (all [(l_l_dx < 0.0) (l_l_dy <= 0.0)]) [
             l_l_index: 270.0
             l_jfirst_N106432: 1.0
             forever [
@@ -4490,10 +4490,10 @@ NoDecimalTrigTable__m_antiTan_2__pII: func [l_this l_p_dx l_p_dy /local l_l_dx l
                     l_l_index: (ji (l_l_index - 1.0))
                 ]
                 l_jfirst_N106432: 0.0
-                if (not ((either (l_l_index > 180.0) [1.0] [0.0]) <> 0.0)) [
+                if (not (l_l_index > 180.0)) [
                     break
                 ]
-                if ((either (all [((either (l_l_ratio < (jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) l_l_index)) [1.0] [0.0]) <> 0.0) ((either (l_l_ratio >= (jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) (ji (l_l_index - 1.0)))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                if (all [(l_l_ratio < (jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) l_l_index)) (l_l_ratio >= (jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) (ji (l_l_index - 1.0))))]) [
                     return (jr_i16 l_l_index)
                 ]
             ]
@@ -4501,7 +4501,7 @@ NoDecimalTrigTable__m_antiTan_2__pII: func [l_this l_p_dx l_p_dy /local l_l_dx l
                 return 0.0
             ]
         ] [
-            either ((either (all [((either (l_l_dx < 0.0) [1.0] [0.0]) <> 0.0) ((either (l_l_dy > 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+            either (all [(l_l_dx < 0.0) (l_l_dy > 0.0)]) [
                 l_l_index: (ji ((jr_alen (NoDecimalTrigTable__uget_noDecimalTan l_this)) - 1.0))
                 l_jfirst_N106089: 1.0
                 forever [
@@ -4509,14 +4509,14 @@ NoDecimalTrigTable__m_antiTan_2__pII: func [l_this l_p_dx l_p_dy /local l_l_dx l
                         l_l_index: (ji (l_l_index - 1.0))
                     ]
                     l_jfirst_N106089: 0.0
-                    if (not ((either (l_l_index > 270.0) [1.0] [0.0]) <> 0.0)) [
+                    if (not (l_l_index > 270.0)) [
                         break
                     ]
-                    if ((either (l_l_ratio < (jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) l_l_index)) [1.0] [0.0]) <> 0.0) [
-                        either ((either (l_l_ratio >= (jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) (ji (l_l_index - 1.0)))) [1.0] [0.0]) <> 0.0) [
+                    if (l_l_ratio < (jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) l_l_index)) [
+                        either (l_l_ratio >= (jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) (ji (l_l_index - 1.0)))) [
                             return (jr_i16 l_l_index)
                         ] [
-                            if ((either (all [((either ((jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) (ji (l_l_index - 1.0))) == l_l_MAX_VALUE) [1.0] [0.0]) <> 0.0) ((either (l_l_ratio >= l_l_MIN_VALUE) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                            if (all [((jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) (ji (l_l_index - 1.0))) == l_l_MAX_VALUE) (l_l_ratio >= l_l_MIN_VALUE)]) [
                                 return (jr_i16 l_l_index)
                             ]
                         ]
@@ -4526,7 +4526,7 @@ NoDecimalTrigTable__m_antiTan_2__pII: func [l_this l_p_dx l_p_dy /local l_l_dx l
                     return 0.0
                 ]
             ] [
-                if ((either (all [((either (l_l_dx >= 0.0) [1.0] [0.0]) <> 0.0) ((either (l_l_dy >= 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                if (all [(l_l_dx >= 0.0) (l_l_dy >= 0.0)]) [
                     l_l_index: 90.0
                     l_jfirst_N105886: 1.0
                     forever [
@@ -4534,10 +4534,10 @@ NoDecimalTrigTable__m_antiTan_2__pII: func [l_this l_p_dx l_p_dy /local l_l_dx l
                             l_l_index: (ji (l_l_index - 1.0))
                         ]
                         l_jfirst_N105886: 0.0
-                        if (not ((either (l_l_index > 0.0) [1.0] [0.0]) <> 0.0)) [
+                        if (not (l_l_index > 0.0)) [
                             break
                         ]
-                        if ((either (all [((either (l_l_ratio < (jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) l_l_index)) [1.0] [0.0]) <> 0.0) ((either (l_l_ratio >= (jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) (ji (l_l_index - 1.0)))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                        if (all [(l_l_ratio < (jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) l_l_index)) (l_l_ratio >= (jr_aget (NoDecimalTrigTable__uget_noDecimalTan l_this) (ji (l_l_index - 1.0))))]) [
                             return (jr_i16 l_l_index)
                         ]
                     ]
@@ -4664,7 +4664,7 @@ NoDecimalTrigTable__m_antiTanDebug_4__pIIII: func [l_this l_p_screenX l_p_screen
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N108493: 0.0
-        if (not ((either (l_l_index < (jr_alen l_l_dx)) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < (jr_alen l_l_dx))) [
             break
         ]
         l_l_index2: 0.0
@@ -4674,7 +4674,7 @@ NoDecimalTrigTable__m_antiTanDebug_4__pIIII: func [l_this l_p_screenX l_p_screen
                 l_l_index2: (ji (l_l_index2 + 1.0))
             ]
             l_jfirst_N108501: 0.0
-            if (not ((either (l_l_index2 < (jr_alen l_l_dy)) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index2 < (jr_alen l_l_dy))) [
                 break
             ]
             l_l_angleOfTarget: (jm_antiTan_2__hII l_this (jr_aget l_l_dx l_l_index) (jr_aget l_l_dy l_l_index2))

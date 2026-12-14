@@ -85,7 +85,7 @@ AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_
     l_jfirst_N71238: 1.0
     forever [
         l_jfirst_N71238: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_randomColumn: (jm_getAbsoluteNextInt_1__hI l_l_randomFactory (jm_getColumns_0 l_l_tiledLayer))

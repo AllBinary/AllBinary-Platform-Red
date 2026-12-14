@@ -63,7 +63,7 @@ LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int: func [l_this l_p_gra
     l_l_currentIndex: l_p_currentIndex
     l_l_x: l_p_x
     l_l_y: l_p_y
-    if ((either (all [((jm_isLocked_0 (LockedUtil__s_getInstance_0)) <> 0.0) ((either (l_l_currentIndex >= (jm_getLockedIndex_0 l_this)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (all [((jm_isLocked_0 (LockedUtil__s_getInstance_0)) <> 0.0) (l_l_currentIndex >= (jm_getLockedIndex_0 l_this))]) [
         (jm_paintXY_3__hOII__xGraphics_int_int (jm_getAnimation_0 l_this) l_l_graphics l_l_x l_l_y)
         if (not (jexc == 0.0)) [
             return 0.0

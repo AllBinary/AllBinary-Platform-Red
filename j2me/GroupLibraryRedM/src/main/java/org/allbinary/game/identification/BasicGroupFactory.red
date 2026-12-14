@@ -104,7 +104,7 @@ BasicGroupFactory__new_0: func [/local l_this] [
 ]
 BasicGroupFactory__s_getInstance_0: func [] [
     (BasicGroupFactory__clinit)
-    if ((either ((BasicGroupFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((BasicGroupFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (BasicGroupFactory__sset_instance (BasicGroupFactory__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

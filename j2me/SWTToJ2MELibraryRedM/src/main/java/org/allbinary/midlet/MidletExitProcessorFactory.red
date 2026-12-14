@@ -70,7 +70,7 @@ MidletExitProcessorFactory__s_getInstance_0: func [] [
 MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet: func [l_this l_p_midlet /local l_l_midlet] [
     l_l_midlet: 0.0
     l_l_midlet: l_p_midlet
-    either ((either (any [((AppletUtil__s_isAppletLoader_1__hO__xMIDlet l_l_midlet) <> 0.0) ((J2MEUtil__s_isJ2ME_0) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [((AppletUtil__s_isAppletLoader_1__hO__xMIDlet l_l_midlet) <> 0.0) ((J2MEUtil__s_isJ2ME_0) <> 0.0)]) [
         return (Processor__s_getInstance_0)
     ] [
         return (MidletExitProcessor__new_1 l_l_midlet)

@@ -139,7 +139,7 @@ VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this 
         ]
         l_l_size: (jr_alen l_l_currentPointsFrame)
         l_l_index: (ji (l_l_size - 2.0))
-        while [((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)] [
+        while [((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)] [
             l_l_nextPoint: (jr_aget l_l_currentPointsFrame l_l_index)
             if (not (jexc == 0.0)) [
                 break
@@ -156,7 +156,7 @@ VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this 
             if (not (jexc == 0.0)) [
                 break
             ]
-            either ((either (not (l_l_nextPointX == 1000.0)) [1.0] [0.0]) <> 0.0) [
+            either (not (l_l_nextPointX == 1000.0)) [
                 (jm_drawLine_4__hIIII l_l_graphics (ji ((jr_aget l_l_point 0.0) + l_l_x)) (ji ((jr_aget l_l_point 1.0) + l_l_y)) (ji (l_l_nextPointX + l_l_x)) (ji (l_l_nextPointY + l_l_y)))
                 if (not (jexc == 0.0)) [
                     break

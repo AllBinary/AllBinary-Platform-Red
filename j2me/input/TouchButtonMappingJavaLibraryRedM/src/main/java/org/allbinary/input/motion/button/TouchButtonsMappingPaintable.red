@@ -128,7 +128,7 @@ TouchButtonsMappingPaintable__m_createPaintableTable_0: func [l_this /local l_l_
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N70404: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_rowIndex: (ji (l_l_totalRows - 1.0))
@@ -138,7 +138,7 @@ TouchButtonsMappingPaintable__m_createPaintableTable_0: func [l_this /local l_l_
                 l_l_rowIndex: (ji (l_l_rowIndex - 1.0))
             ]
             l_jfirst_N70412: 0.0
-            if (not ((either (l_l_rowIndex >= 0.0) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_rowIndex >= 0.0)) [
                 break
             ]
             (jr_aset (jr_aget (TouchButtonsMappingPaintable__uget_paintableTable l_this) l_l_index) l_l_rowIndex (TouchButton__s_createButton_6__hUUUUII (jgetf_NONE (BasicTouchInputFactory__s_getInstance_0)) (TouchButtonBlankResource__s_getInstance_0) (jgetf_NORMAL_BUTTON l_l_commonButtons) (jm_getInstanceColRow_2__hII l_l_cellPositionFactory l_l_index l_l_rowIndex) (jm_getColumnsRemainderHalf_0 (TouchButtonsMappingPaintable__uget_touchButtonLocationHelper l_this)) (jm_getRowsRemainderHalf_0 (TouchButtonsMappingPaintable__uget_touchButtonLocationHelper l_this))))
@@ -175,7 +175,7 @@ TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphic
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N70909: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_rowIndex: (ji (l_l_totalRows - 1.0))
@@ -185,7 +185,7 @@ TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphic
                 l_l_rowIndex: (ji (l_l_rowIndex - 1.0))
             ]
             l_jfirst_N70917: 0.0
-            if (not ((either (l_l_rowIndex >= 0.0) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_rowIndex >= 0.0)) [
                 break
             ]
             (jm_paint_1__hO__xGraphics (jr_aget (jr_aget (TouchButtonsMappingPaintable__uget_paintableTable l_this) l_l_index) l_l_rowIndex) l_l_graphics)

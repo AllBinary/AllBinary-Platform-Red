@@ -184,7 +184,7 @@ BuildingRTSFormInput__m_isDemoLocked_1__pO__xABCustomItem: func [l_this l_p_item
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (all [((jm_isLocked_0 (LockedUtil__s_getInstance_0)) <> 0.0) ((jm_isDemoLocked_0 l_l_layerInterfaceFactoryInterface) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (all [((jm_isLocked_0 (LockedUtil__s_getInstance_0)) <> 0.0) ((jm_isDemoLocked_0 l_l_layerInterfaceFactoryInterface) <> 0.0)]) [
         return 1.0
     ] [
         return 0.0
@@ -206,7 +206,7 @@ BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI__xRTSPlayerLayerInterface_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_layerManager == 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_layerManager == 0.0) [
         (jthrow (RuntimeException__new_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -232,7 +232,7 @@ BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI__xRTSPlayerLayerInterface_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (not (l_l_geographicMapCellPosition == (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION))) [1.0] [0.0]) <> 0.0) [
+    either (not (l_l_geographicMapCellPosition == (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION))) [
         either ((jnot (jm_isPositionBlocked_0 l_this)) <> 0.0) [
             l_l_geographicMapCellType: (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition l_l_geographicMapInterface l_l_geographicMapCellPosition)
             if (not (jexc == 0.0)) [
@@ -243,7 +243,7 @@ BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI__xRTSPlayerLayerInterface_
                 return 0.0
             ]
             either ((jnot (jm_isPath_1__hO__xGeographicMapCellType l_l_raceTrackGeographicMapCellTypeFactory l_l_geographicMapCellType)) <> 0.0) [
-                either ((either ((jr_aget (BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_this) l_l_itemIndex) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0)) [1.0] [0.0]) <> 0.0) [
+                either ((jr_aget (BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_this) l_l_itemIndex) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0)) [
                     (jr_aset (BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_this) l_l_itemIndex (jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition l_this l_l_layerManager l_l_item l_l_geographicMapCellPosition))
                     if (not (jexc == 0.0)) [
                         return 0.0
@@ -339,7 +339,7 @@ BuildingRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinar
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N93322: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_geographicMapCompositeInterface: l_l_layerManager
@@ -412,7 +412,7 @@ BuildingRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinar
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_cost <= (jm_getTotalMoney_0 l_l_capital)) [1.0] [0.0]) <> 0.0) [
+    either (l_l_cost <= (jm_getTotalMoney_0 l_l_capital)) [
         (jm_construct_1__hO__xRTSPlayerLayerInterface l_l_layerInterface l_l_rtsPlayerLayerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -468,7 +468,7 @@ BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTS
         ]
         return 0.0
     ]
-    either ((either (all [((BuildingRTSFormInput__uget_isUnitProducer l_this) <> 0.0) ((jm_anyCellPositionWithDrop_1__hU__xBasicArrayList (BuildingRTSFormInput__uget_dropCellPositionHistory l_this) (jm_getSurroundingGeographicMapCellPositionList_0 l_l_geographicMapCellPositionArea)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (all [((BuildingRTSFormInput__uget_isUnitProducer l_this) <> 0.0) ((jm_anyCellPositionWithDrop_1__hU__xBasicArrayList (BuildingRTSFormInput__uget_dropCellPositionHistory l_this) (jm_getSurroundingGeographicMapCellPositionList_0 l_l_geographicMapCellPositionArea)) <> 0.0)]) [
         (jm_add_1__hU__xSound l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -591,14 +591,14 @@ BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO__xRTSLayer: func [l_this 
         return 0.0
     ]
     l_l_isSurroundOffMap: 0.0
-    either ((either (all [((either (l_l_occupySize == 1.0) [1.0] [0.0]) <> 0.0) ((either (not (l_l_surroundSize == 8.0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (all [(l_l_occupySize == 1.0) (not (l_l_surroundSize == 8.0))]) [
         l_l_isSurroundOffMap: 1.0
     ] [
-        if ((either (all [((either (l_l_occupySize == 4.0) [1.0] [0.0]) <> 0.0) ((either (not (l_l_surroundSize == 12.0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        if (all [(l_l_occupySize == 4.0) (not (l_l_surroundSize == 12.0))]) [
             l_l_isSurroundOffMap: 1.0
         ]
     ]
-    either ((either (any [((either (l_l_occupySize == 0.0) [1.0] [0.0]) <> 0.0) (l_l_isSurroundOffMap <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [(l_l_occupySize == 0.0) (l_l_isSurroundOffMap <> 0.0)]) [
         return 1.0
     ] [
         return 0.0

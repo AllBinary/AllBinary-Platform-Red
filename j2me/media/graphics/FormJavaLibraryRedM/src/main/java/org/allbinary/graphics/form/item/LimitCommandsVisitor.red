@@ -41,7 +41,7 @@ LimitCommandsVisitor__init_0: func [l_this /local l_l_displayInfo] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (LimitCommandsVisitor__uset_isNotSmallDisplay l_this (either (any [((either (all [((jm_isPortrait_0 l_l_displayInfo) <> 0.0) ((either ((jm_getLastHeight_0 l_l_displayInfo) > (jgetf_SMALL_WIDTH (ScreenInfo__s_getInstance_0))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (all [((jnot (jm_isPortrait_0 l_l_displayInfo)) <> 0.0) ((either ((jm_getLastHeight_0 l_l_displayInfo) > (jgetf_SMALL_HEIGHT (ScreenInfo__s_getInstance_0))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]))
+    (LimitCommandsVisitor__uset_isNotSmallDisplay l_this (either (any [(all [((jm_isPortrait_0 l_l_displayInfo) <> 0.0) ((jm_getLastHeight_0 l_l_displayInfo) > (jgetf_SMALL_WIDTH (ScreenInfo__s_getInstance_0)))]) (all [((jnot (jm_isPortrait_0 l_l_displayInfo)) <> 0.0) ((jm_getLastHeight_0 l_l_displayInfo) > (jgetf_SMALL_HEIGHT (ScreenInfo__s_getInstance_0)))])]) [1.0] [0.0]))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -67,7 +67,7 @@ LimitCommandsVisitor__m_visit_1__pO__xAny: func [l_this l_p_anyType /local l_l_a
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (any [((either (any [((either (any [((LimitCommandsVisitor__uget_isNotSmallDisplay l_this) <> 0.0) ((either ((jm_getPriority_0 l_l_command) == 1.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_command == (jgetf_EXIT_COMMAND (GameCommandsFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_command == (jgetf_EXIT_WITHOUT_PROGRESS_COMMAND (GameCommandsFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [((LimitCommandsVisitor__uget_isNotSmallDisplay l_this) <> 0.0) ((jm_getPriority_0 l_l_command) == 1.0) (l_l_command == (jgetf_EXIT_COMMAND (GameCommandsFactory__s_getInstance_0))) (l_l_command == (jgetf_EXIT_WITHOUT_PROGRESS_COMMAND (GameCommandsFactory__s_getInstance_0)))]) [
         return (jgetf_TRUE l_l_booleanFactory)
     ] [
         return (jgetf_FALSE l_l_booleanFactory)

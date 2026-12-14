@@ -79,7 +79,7 @@ Advertisements__m_startRandomPage_0: func [l_this /local l_l_size l_l_random l_l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_size > 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_size > 0.0) [
         l_l_random: (jm_getAbsoluteNextInt_1__hI (Advertisements__uget_myRandomFactory l_this) l_l_size)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -103,7 +103,7 @@ Advertisements__m_processRandomPage_0: func [l_this /local l_l_size l_l_random l
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if ((either (l_l_size > 0.0) [1.0] [0.0]) <> 0.0) [
+        if (l_l_size > 0.0) [
             l_l_random: (jm_getAbsoluteNextInt_1__hI (Advertisements__uget_myRandomFactory l_this) l_l_size)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -127,7 +127,7 @@ Advertisements__m_stopAllPage_0: func [l_this /local l_l_index l_jfirst_N67521 l
     l_jfirst_N67521: 1.0
     forever [
         l_jfirst_N67521: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_advertisementProcessorInterface: (jr_aget (jgetf_objectArray (Advertisements__uget_pageList l_this)) l_l_index)
@@ -163,7 +163,7 @@ Advertisements__m_startAll_0: func [l_this /local l_l_index l_jfirst_N67835 l_l_
     l_jfirst_N67835: 1.0
     forever [
         l_jfirst_N67835: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_advertisementProcessorInterface: (jr_aget (jgetf_objectArray (Advertisements__uget_bannerList l_this)) l_l_index)
@@ -187,7 +187,7 @@ Advertisements__m_stopAllBanner_0: func [l_this /local l_l_index l_jfirst_N68024
     l_jfirst_N68024: 1.0
     forever [
         l_jfirst_N68024: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_advertisementProcessorInterface: (jr_aget (jgetf_objectArray (Advertisements__uget_bannerList l_this)) l_l_index)

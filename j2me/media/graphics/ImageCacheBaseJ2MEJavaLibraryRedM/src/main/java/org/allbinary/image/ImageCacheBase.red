@@ -84,7 +84,7 @@ ImageCacheBase__init_0: func [l_this /local l_l_index l_jfirst_N74894 l_jfirst_N
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N74894: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         (jr_aset (ImageCacheBase__uget_listOfList l_this) l_l_index (BasicArrayListD__new_0))
@@ -102,7 +102,7 @@ ImageCacheBase__init_0: func [l_this /local l_l_index l_jfirst_N74894 l_jfirst_N
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N75036: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         (jr_aset (ImageCacheBase__uget_availableListOfList l_this) l_l_index (BasicArrayListD__new_0))
@@ -134,7 +134,7 @@ ImageCacheBase__m_getImage_1__pO__xAny: func [l_this l_p_resourceId /local l_l_r
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_imageCanBeNull == 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_imageCanBeNull == 0.0) [
         return (NullImage__sget_NULL_IMAGE)
     ]
     return l_l_imageCanBeNull
@@ -150,7 +150,7 @@ ImageCacheBase__m_releaseAll_0: func [l_this /local l_l_index l_jfirst_N75392] [
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N75392: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         (jm_clear_0 (jr_aget (ImageCacheBase__uget_availableListOfList l_this) l_l_index))
@@ -185,10 +185,10 @@ ImageCacheBase__m_getIndexWH_2__pII: func [l_this l_p_width l_p_height /local l_
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N75771: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
-        if ((either (all [((either ((jr_aget (ImageCacheBase__uget_widths l_this) l_l_index) == l_l_width) [1.0] [0.0]) <> 0.0) ((either ((jr_aget (ImageCacheBase__uget_heights l_this) l_l_index) == l_l_height) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        if (all [((jr_aget (ImageCacheBase__uget_widths l_this) l_l_index) == l_l_width) ((jr_aget (ImageCacheBase__uget_heights l_this) l_l_index) == l_l_height)]) [
             l_l_foundIndex: l_l_index
             return l_l_foundIndex
         ]
@@ -205,8 +205,8 @@ ImageCacheBase__m_getFromAvailable_3__pIII: func [l_this l_p_foundIndex l_p_widt
     l_l_foundIndex: l_p_foundIndex
     l_l_width: l_p_width
     l_l_height: l_p_height
-    if ((either (not (l_l_foundIndex == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0) [
-        if ((either ((jm_size_0 (jr_aget (ImageCacheBase__uget_availableListOfList l_this) l_l_foundIndex)) > 0.0) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_foundIndex == (0.0 - 1.0))) [
+        if ((jm_size_0 (jr_aget (ImageCacheBase__uget_availableListOfList l_this) l_l_foundIndex)) > 0.0) [
             l_l_list: (jr_aget (ImageCacheBase__uget_availableListOfList l_this) l_l_foundIndex)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -270,7 +270,7 @@ ImageCacheBase__m_toString_0: func [l_this /local l_l_stringBuffer l_l_index l_j
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N76912: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_width: (jr_aget (ImageCacheBase__uget_widths l_this) l_l_index)

@@ -63,7 +63,7 @@ ProgressCanvasFactory__new_0: func [/local l_this] [
 ]
 ProgressCanvasFactory__s_getInstance_0: func [] [
     (ProgressCanvasFactory__clinit)
-    if ((either ((ProgressCanvasFactory__sget_PROGRESS_FORM_SCREEN) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((ProgressCanvasFactory__sget_PROGRESS_FORM_SCREEN) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (ProgressCanvasFactory__sset_PROGRESS_FORM_SCREEN (ProgressCanvas__new_3 (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) (jgetf_BLACK (BasicColorFactory__s_getInstance_0)) (jgetf_WHITE (BasicColorFactory__s_getInstance_0))))
         if (not (jexc == 0.0)) [
             return 0.0

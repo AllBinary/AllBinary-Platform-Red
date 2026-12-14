@@ -104,7 +104,7 @@ CustomTextAnimationFactory__m_getInstance_1__pI: func [l_this l_p_instanceId /lo
     l_l_instanceId: 0.0 l_l_customTextAnimation: 0.0
     l_l_instanceId: l_p_instanceId
     l_l_customTextAnimation: 0.0
-    either ((either (any [((either (not ((CustomTextAnimationFactory__uget_dx l_this) == 0.0)) [1.0] [0.0]) <> 0.0) ((either (not ((CustomTextAnimationFactory__uget_dy l_this) == 0.0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [(not ((CustomTextAnimationFactory__uget_dx l_this) == 0.0)) (not ((CustomTextAnimationFactory__uget_dy l_this) == 0.0))]) [
         l_l_customTextAnimation: (AdjustCustomTextAnimation__new_5 (CustomTextAnimationFactory__uget_text l_this) (jgetf_scaleHeight (CustomTextAnimationFactory__uget_scaleProperties l_this)) (CustomTextAnimationFactory__uget_dx l_this) (CustomTextAnimationFactory__uget_dy l_this) (jm_getOrCreateInstance_0 (CustomTextAnimationFactory__uget_animationBehaviorFactory l_this)))
         if (not (jexc == 0.0)) [
             return 0.0

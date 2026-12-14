@@ -115,19 +115,19 @@ TrueTypeFontUtilBase__new_1: func [l_p_scale /local l_this] [
 TrueTypeFontUtilBase__m_getAsTextureSize_1__pI: func [l_this l_p_textureSize /local l_l_textureSize] [
     l_l_textureSize: 0.0
     l_l_textureSize: l_p_textureSize
-    either ((either (l_l_textureSize <= 64.0) [1.0] [0.0]) <> 0.0) [
+    either (l_l_textureSize <= 64.0) [
         l_l_textureSize: 64.0
     ] [
-        either ((either (l_l_textureSize <= 128.0) [1.0] [0.0]) <> 0.0) [
+        either (l_l_textureSize <= 128.0) [
             l_l_textureSize: 128.0
         ] [
-            either ((either (l_l_textureSize <= 256.0) [1.0] [0.0]) <> 0.0) [
+            either (l_l_textureSize <= 256.0) [
                 l_l_textureSize: 256.0
             ] [
-                either ((either (l_l_textureSize <= 512.0) [1.0] [0.0]) <> 0.0) [
+                either (l_l_textureSize <= 512.0) [
                     l_l_textureSize: 512.0
                 ] [
-                    if ((either (l_l_textureSize <= 1024.0) [1.0] [0.0]) <> 0.0) [
+                    if (l_l_textureSize <= 1024.0) [
                         l_l_textureSize: 1024.0
                     ]
                 ]
@@ -141,19 +141,19 @@ TrueTypeFontUtilBase__m_getAsTextureSize_1__pI: func [l_this l_p_textureSize /lo
 TrueTypeFontUtilBase__m_getCellSize_1__pI: func [l_this l_p_cellSize /local l_l_cellSize] [
     l_l_cellSize: 0.0
     l_l_cellSize: l_p_cellSize
-    either ((either (l_l_cellSize <= 16.0) [1.0] [0.0]) <> 0.0) [
+    either (l_l_cellSize <= 16.0) [
         l_l_cellSize: 16.0
     ] [
-        either ((either (l_l_cellSize <= 32.0) [1.0] [0.0]) <> 0.0) [
+        either (l_l_cellSize <= 32.0) [
             l_l_cellSize: 32.0
         ] [
-            either ((either (l_l_cellSize <= 64.0) [1.0] [0.0]) <> 0.0) [
+            either (l_l_cellSize <= 64.0) [
                 l_l_cellSize: 64.0
             ] [
-                either ((either (l_l_cellSize <= 128.0) [1.0] [0.0]) <> 0.0) [
+                either (l_l_cellSize <= 128.0) [
                     l_l_cellSize: 128.0
                 ] [
-                    if ((either (l_l_cellSize <= 256.0) [1.0] [0.0]) <> 0.0) [
+                    if (l_l_cellSize <= 256.0) [
                         l_l_cellSize: 256.0
                     ]
                 ]

@@ -143,7 +143,7 @@ TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII: func [l_this l_p_x l_p
                 l_l_index: (ji (l_l_index - 1.0))
             ]
             l_jfirst_N70825: 0.0
-            if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index >= 0.0)) [
                 break
             ]
             l_l_touchButton: (jr_aget (jgetf_objectArray l_l_list) l_l_index)
@@ -199,7 +199,7 @@ TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII: func [l_this l_p_x l_p_y
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N71623: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_touchButton: (jr_aget (jgetf_objectArray l_l_list) l_l_index)

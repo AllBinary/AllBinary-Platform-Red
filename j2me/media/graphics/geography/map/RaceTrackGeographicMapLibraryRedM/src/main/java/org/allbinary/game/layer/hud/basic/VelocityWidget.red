@@ -133,10 +133,10 @@ VelocityWidget__m_set_1__pI: func [l_this l_p_value /local l_l_value l_l_lastVel
     l_l_value: l_p_value
     l_l_lastVelocity: (VelocityWidget__uget_velocity l_this)
     (VelocityWidget__uset_velocity l_this l_l_value)
-    if ((either ((VelocityWidget__uget_velocity l_this) > (VelocityWidget__uget_maxVelocity l_this)) [1.0] [0.0]) <> 0.0) [
+    if ((VelocityWidget__uget_velocity l_this) > (VelocityWidget__uget_maxVelocity l_this)) [
         (VelocityWidget__uset_velocity l_this 0.0)
     ]
-    if ((either (not (l_l_lastVelocity == (VelocityWidget__uget_velocity l_this))) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_lastVelocity == (VelocityWidget__uget_velocity l_this))) [
         (VelocityWidget__uset_string l_this (jm_getCharArray_1__hI (VelocityWidget__uget_primitiveLongUtil l_this) (ji (jr_imul (VelocityWidget__uget_velocity l_this) 18.0))))
         if (not (jexc == 0.0)) [
             return 0.0

@@ -54,19 +54,19 @@ TopULayerBounds__new_1: func [l_p_rectangle /local l_this] [
 TopULayerBounds__m_visit_1__pO__xBoundsVisitorInterface: func [l_this l_p_boundsVisitorInterface /local l_l_boundsVisitorInterface] [
     l_l_boundsVisitorInterface: 0.0
     l_l_boundsVisitorInterface: l_p_boundsVisitorInterface
-    if ((either ((jm_getX_0 l_l_boundsVisitorInterface) > (jm_getMaxX_0 (TopULayerBounds__uget_rectangle l_this))) [1.0] [0.0]) <> 0.0) [
+    if ((jm_getX_0 l_l_boundsVisitorInterface) > (jm_getMaxX_0 (TopULayerBounds__uget_rectangle l_this))) [
         (jm_maxX_0 l_l_boundsVisitorInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ]
-    if ((either ((jm_getX_0 l_l_boundsVisitorInterface) < (jm_getX_0 (jm_getPoint_0 (TopULayerBounds__uget_rectangle l_this)))) [1.0] [0.0]) <> 0.0) [
+    if ((jm_getX_0 l_l_boundsVisitorInterface) < (jm_getX_0 (jm_getPoint_0 (TopULayerBounds__uget_rectangle l_this)))) [
         (jm_minX_0 l_l_boundsVisitorInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ]
-    if ((either ((jm_getY_0 l_l_boundsVisitorInterface) < (jm_getY_0 (jm_getPoint_0 (TopULayerBounds__uget_rectangle l_this)))) [1.0] [0.0]) <> 0.0) [
+    if ((jm_getY_0 l_l_boundsVisitorInterface) < (jm_getY_0 (jm_getPoint_0 (TopULayerBounds__uget_rectangle l_this)))) [
         (jm_minY_0 l_l_boundsVisitorInterface)
         if (not (jexc == 0.0)) [
             return 0.0

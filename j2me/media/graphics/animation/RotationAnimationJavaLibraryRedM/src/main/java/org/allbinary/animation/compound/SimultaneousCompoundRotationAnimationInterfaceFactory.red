@@ -38,7 +38,7 @@ SimultaneousCompoundRotationAnimationInterfaceFactory__init_2: func [l_this l_p_
         return 0.0
     ]
     (SimultaneousCompoundRotationAnimationInterfaceFactory__initFields l_this)
-    if ((either (l_l_animationBehaviorFactory == (AnimationBehaviorFactory__s_getInstance_0)) [1.0] [0.0]) <> 0.0) [
+    if (l_l_animationBehaviorFactory == (AnimationBehaviorFactory__s_getInstance_0)) [
         (ForcedLogUtil__s_log_2__hSO (jr_str (jr_lit "jls_1fe83860bc76887c")) l_this)
         if (not (jexc == 0.0)) [
             return 0.0

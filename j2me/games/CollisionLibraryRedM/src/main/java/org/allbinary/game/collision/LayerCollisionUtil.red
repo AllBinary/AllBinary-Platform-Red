@@ -64,7 +64,7 @@ LayerCollisionUtil__init_0: func [l_this /local l_l_features l_l_gameFeatureFact
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (all [((jm_isAnyThreed_0 (OpenGLFeatureUtil__s_getInstance_0)) <> 0.0) ((jnot (jm_isFeature_1__hU l_l_features (jgetf_COLLISIONS_FORCED_TWO_DIMENSIONAL l_l_gameFeatureFactory))) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (all [((jm_isAnyThreed_0 (OpenGLFeatureUtil__s_getInstance_0)) <> 0.0) ((jnot (jm_isFeature_1__hU l_l_features (jgetf_COLLISIONS_FORCED_TWO_DIMENSIONAL l_l_gameFeatureFactory))) <> 0.0)]) [
         (LayerCollisionUtil__uset_collisionProcessor l_this (CollisionThreedProcessor__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

@@ -65,7 +65,7 @@ GameStateFactory__initFields: func [l_this] [
 ]
 GameStateFactory__s_getInstance_0: func [] [
     (GameStateFactory__clinit)
-    if ((either ((GameStateFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((GameStateFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (GameStateFactory__sset_instance (GameStateFactory__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

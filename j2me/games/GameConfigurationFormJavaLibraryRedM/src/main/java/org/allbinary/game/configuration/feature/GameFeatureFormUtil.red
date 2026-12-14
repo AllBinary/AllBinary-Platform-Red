@@ -110,7 +110,7 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int: func [l_
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N81198: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_gameFeature: (jr_aget (jgetf_objectArray l_l_list) l_l_index)
@@ -170,7 +170,7 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int: fun
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N82015: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_name: (jr_aget l_l_objectArray l_l_index)
@@ -210,7 +210,7 @@ GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm: func [l_this l_p_form /lo
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N82505: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_item: (jm_get_1__hI l_l_form l_l_index)

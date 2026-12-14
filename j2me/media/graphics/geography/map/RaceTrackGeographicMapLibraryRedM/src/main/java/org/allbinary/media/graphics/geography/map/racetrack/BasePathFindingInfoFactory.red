@@ -178,14 +178,14 @@ RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinary
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (l_l_geographicCellType == (RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_startLineId l_this)) [1.0] [0.0]) <> 0.0) [
+        if (l_l_geographicCellType == (RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_startLineId l_this)) [
             (jm_addStartPathFindingNode_2__hOO (RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory l_this) (RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfo l_this) l_l_cellPosition)
             if (not (jexc == 0.0)) [
                 break
             ]
         ]
-        if ((either (l_l_geographicCellType == (RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_finishLineId l_this)) [1.0] [0.0]) <> 0.0) [
-            either ((either (l_l_geographicCellType == (RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_startLineId l_this)) [1.0] [0.0]) <> 0.0) [
+        if (l_l_geographicCellType == (RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_finishLineId l_this)) [
+            either (l_l_geographicCellType == (RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_startLineId l_this)) [
                 (jm_addEndPathFindingNode_2__hOU (RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory l_this) (RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfo l_this) (jm_getInstance_7__hOIIIIII (jm_getGeographicMapCellPositionFactoryInterface_0 (RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface l_this)) (RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface l_this) (jm_getColumn_0 l_l_cellPosition) (jm_getRow_0 l_l_cellPosition) (jm_getColumns_0 l_l_tiledLayer) (jm_getRows_0 l_l_tiledLayer) (jm_getCellWidth_0 l_l_tiledLayer) (jm_getCellHeight_0 l_l_tiledLayer)))
                 if (not (jexc == 0.0)) [
                     break

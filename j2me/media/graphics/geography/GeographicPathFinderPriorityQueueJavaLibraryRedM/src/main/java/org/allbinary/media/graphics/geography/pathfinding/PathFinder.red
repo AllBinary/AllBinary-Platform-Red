@@ -106,7 +106,7 @@ PathFinder__m_init_1__pO__xBasicGeographicMap: func [l_this l_p_geographicMapInt
             l_l_column: (ji (l_l_column + 1.0))
         ]
         l_jfirst_N71817: 0.0
-        if (not ((either (l_l_column < l_l_sizeX) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_column < l_l_sizeX)) [
             break
         ]
         l_l_row: 0.0
@@ -116,7 +116,7 @@ PathFinder__m_init_1__pO__xBasicGeographicMap: func [l_this l_p_geographicMapInt
                 l_l_row: (ji (l_l_row + 1.0))
             ]
             l_jfirst_N71825: 0.0
-            if (not ((either (l_l_row < l_l_sizeY) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_row < l_l_sizeY)) [
                 break
             ]
             l_l_geographicMapCellType: (jm_getCellTypeAt_1__hU__xGeographicMapCellPosition l_l_geographicMapInterface (jm_getAt_2__hII l_l_basicGeographicMapCellPositionFactory l_l_column l_l_row))
@@ -177,16 +177,16 @@ PathFinder__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_Mult
     l_l_endPathFindingNodeList: l_p_endPathFindingNodeList
     l_l_totalPaths: l_p_totalPaths
     l_l_multipassState: l_p_multipassState
-    either ((either ((jgetf_step l_l_multipassState) == 0.0) [1.0] [0.0]) <> 0.0) [
+    either ((jgetf_step l_l_multipassState) == 0.0) [
         (jsetf_step l_l_multipassState (ji ((jgetf_step l_l_multipassState) + 1.0)))
     ] [
-        either ((either ((jgetf_step l_l_multipassState) == 1.0) [1.0] [0.0]) <> 0.0) [
+        either ((jgetf_step l_l_multipassState) == 1.0) [
             (jm_searchStart_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState l_this (jm_get_1__hI l_l_startPathFindingNodeList 0.0) (jm_get_1__hI l_l_endPathFindingNodeList 0.0) l_l_multipassState)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
-            if ((either ((jgetf_step l_l_multipassState) == 2.0) [1.0] [0.0]) <> 0.0) [
+            if ((jgetf_step l_l_multipassState) == 2.0) [
                 return (jm_searchN_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState l_this (jm_get_1__hI l_l_startPathFindingNodeList 0.0) (jm_get_1__hI l_l_endPathFindingNodeList 0.0) l_l_multipassState)
             ]
         ]
@@ -236,7 +236,7 @@ PathFinder__m_searchN_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState: 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_list == 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_list == 0.0) [
         return (jm_getImmutableInstance_0 (PathFinder__uget_basicArrayListUtil l_this))
     ]
     l_l_pathList: (BasicArrayListD__new_0)
@@ -287,7 +287,7 @@ PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosit
             l_l_column: (ji (l_l_column + 1.0))
         ]
         l_jfirst_N74381: 0.0
-        if (not ((either (l_l_column < l_l_sizeX) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_column < l_l_sizeX)) [
             break
         ]
         l_l_row: 0.0
@@ -297,7 +297,7 @@ PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosit
                 l_l_row: (ji (l_l_row + 1.0))
             ]
             l_jfirst_N74389: 0.0
-            if (not ((either (l_l_row < l_l_sizeY) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_row < l_l_sizeY)) [
                 break
             ]
             l_l_discoveryCalculation: (jladd (jm_abs_1__hI (PathFinder__uget_mathUtil l_this) (ji (l_l_column - l_l_targetColumn))) (jm_abs_1__hI (PathFinder__uget_mathUtil l_this) (ji (l_l_row - l_l_targetRow))))
@@ -367,7 +367,7 @@ PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosit
                 l_l_column: (ji (l_l_column + 1.0))
             ]
             l_jfirst_N75390: 0.0
-            if (not ((either (l_l_column < (ji ((jm_getColumn_0 (jgetf_geographicMapCellPosition l_l_current)) + 2.0))) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_column < (ji ((jm_getColumn_0 (jgetf_geographicMapCellPosition l_l_current)) + 2.0)))) [
                 break
             ]
             l_l_row: (ji ((jm_getRow_0 (jgetf_geographicMapCellPosition l_l_current)) - 1.0))
@@ -377,10 +377,10 @@ PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosit
                     l_l_row: (ji (l_l_row + 1.0))
                 ]
                 l_jfirst_N75398: 0.0
-                if (not ((either (l_l_row < (ji ((jm_getRow_0 (jgetf_geographicMapCellPosition l_l_current)) + 2.0))) [1.0] [0.0]) <> 0.0)) [
+                if (not (l_l_row < (ji ((jm_getRow_0 (jgetf_geographicMapCellPosition l_l_current)) + 2.0)))) [
                     break
                 ]
-                if ((either (all [((either (all [((either (all [((either (all [((either (l_l_column > 0.0) [1.0] [0.0]) <> 0.0) ((either (l_l_row > 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_column < (jm_getColumns_0 l_l_allBinaryTiledLayer)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_row < (jm_getRows_0 l_l_allBinaryTiledLayer)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((jm_isOnMap_1__hU__xGeographicMapCellPosition l_l_geographicMapInterface (jm_getAt_2__hII l_l_basicGeographicMapCellPositionFactory l_l_column l_l_row)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                if (all [(l_l_column > 0.0) (l_l_row > 0.0) (l_l_column < (jm_getColumns_0 l_l_allBinaryTiledLayer)) (l_l_row < (jm_getRows_0 l_l_allBinaryTiledLayer)) ((jm_isOnMap_1__hU__xGeographicMapCellPosition l_l_geographicMapInterface (jm_getAt_2__hII l_l_basicGeographicMapCellPositionFactory l_l_column l_l_row)) <> 0.0)]) [
                     l_l_neighbor: (jr_aget (jr_aget (PathFinder__uget_costArray l_this) l_l_column) l_l_row)
                     if (not (jexc == 0.0)) [
                         break
@@ -390,7 +390,7 @@ PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosit
                     ]
                     l_l_neighborInfo: (jgetf_pathFindingNodeCostInfoP l_l_neighbor)
                     l_l_calculatedCost: (jladd (jladd (jgetf_costToEndP l_l_neighborInfo) (jgetf_costFromStartP l_l_neighborInfo)) (jgetf_totalCostP (jgetf_pathFindingNodeCostInfoP l_l_current)))
-                    if ((either (any [((either (l_l_calculatedCost < (jgetf_totalCostP l_l_neighborInfo)) [1.0] [0.0]) <> 0.0) ((jnot (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue l_this) l_l_neighbor)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                    if (any [(l_l_calculatedCost < (jgetf_totalCostP l_l_neighborInfo)) ((jnot (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue l_this) l_l_neighbor)) <> 0.0)]) [
                         (jsetf_totalCostP l_l_neighborInfo l_l_calculatedCost)
                         (jsetf_parent l_l_neighbor l_l_current)
                         if ((jnot (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue l_this) l_l_neighbor)) <> 0.0) [
@@ -457,7 +457,7 @@ PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCel
             l_l_column: (ji (l_l_column + 1.0))
         ]
         l_jfirst_N76756: 0.0
-        if (not ((either (l_l_column < l_l_sizeX) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_column < l_l_sizeX)) [
             break
         ]
         l_l_row: 0.0
@@ -467,7 +467,7 @@ PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCel
                 l_l_row: (ji (l_l_row + 1.0))
             ]
             l_jfirst_N76764: 0.0
-            if (not ((either (l_l_row < l_l_sizeY) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_row < l_l_sizeY)) [
                 break
             ]
             l_l_discoveryCalculation: (jladd (jm_abs_1__hI (PathFinder__uget_mathUtil l_this) (ji (l_l_column - l_l_targetColumn))) (jm_abs_1__hI (PathFinder__uget_mathUtil l_this) (ji (l_l_row - l_l_targetRow))))
@@ -547,7 +547,7 @@ PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellP
                 l_l_column: (ji (l_l_column + 1.0))
             ]
             l_jfirst_N77936: 0.0
-            if (not ((either (l_l_column < (ji ((jm_getColumn_0 (jgetf_geographicMapCellPosition l_l_current)) + 2.0))) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_column < (ji ((jm_getColumn_0 (jgetf_geographicMapCellPosition l_l_current)) + 2.0)))) [
                 break
             ]
             l_l_row: (ji ((jm_getRow_0 (jgetf_geographicMapCellPosition l_l_current)) - 1.0))
@@ -557,10 +557,10 @@ PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellP
                     l_l_row: (ji (l_l_row + 1.0))
                 ]
                 l_jfirst_N77944: 0.0
-                if (not ((either (l_l_row < (ji ((jm_getRow_0 (jgetf_geographicMapCellPosition l_l_current)) + 2.0))) [1.0] [0.0]) <> 0.0)) [
+                if (not (l_l_row < (ji ((jm_getRow_0 (jgetf_geographicMapCellPosition l_l_current)) + 2.0)))) [
                     break
                 ]
-                if ((either (all [((either (all [((either (all [((either (all [((either (l_l_column > 0.0) [1.0] [0.0]) <> 0.0) ((either (l_l_row > 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_column < (jm_getColumns_0 l_l_allBinaryTiledLayer)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_row < (jm_getRows_0 l_l_allBinaryTiledLayer)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((jm_isOnMap_1__hU__xGeographicMapCellPosition l_l_geographicMapInterface (jm_getAt_2__hII l_l_basicGeographicMapCellPositionFactory l_l_column l_l_row)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                if (all [(l_l_column > 0.0) (l_l_row > 0.0) (l_l_column < (jm_getColumns_0 l_l_allBinaryTiledLayer)) (l_l_row < (jm_getRows_0 l_l_allBinaryTiledLayer)) ((jm_isOnMap_1__hU__xGeographicMapCellPosition l_l_geographicMapInterface (jm_getAt_2__hII l_l_basicGeographicMapCellPositionFactory l_l_column l_l_row)) <> 0.0)]) [
                     l_l_neighbor: (jr_aget (jr_aget (PathFinder__uget_costArray l_this) l_l_column) l_l_row)
                     if (not (jexc == 0.0)) [
                         break
@@ -570,7 +570,7 @@ PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellP
                     ]
                     l_l_neighborInfo: (jgetf_pathFindingNodeCostInfoP l_l_neighbor)
                     l_l_calculatedCost: (jladd (jladd (jgetf_costToEndP l_l_neighborInfo) (jgetf_costFromStartP l_l_neighborInfo)) (jgetf_totalCostP (jgetf_pathFindingNodeCostInfoP l_l_current)))
-                    if ((either (any [((either (l_l_calculatedCost < (jgetf_totalCostP l_l_neighborInfo)) [1.0] [0.0]) <> 0.0) ((jnot (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue l_this) l_l_neighbor)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                    if (any [(l_l_calculatedCost < (jgetf_totalCostP l_l_neighborInfo)) ((jnot (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue l_this) l_l_neighbor)) <> 0.0)]) [
                         (jsetf_totalCostP l_l_neighborInfo l_l_calculatedCost)
                         (jsetf_parent l_l_neighbor l_l_current)
                         if ((jnot (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue l_this) l_l_neighbor)) <> 0.0) [
@@ -592,7 +592,7 @@ PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellP
             break
         ]
         l_l_total: (ji (l_l_total + 1.0))
-        if ((either (l_l_total > 10.0) [1.0] [0.0]) <> 0.0) [
+        if (l_l_total > 10.0) [
             return (jm_getImmutableInstance_0 (PathFinder__uget_basicArrayListUtil l_this))
         ]
     ]
@@ -614,7 +614,7 @@ PathFinder__m_extractPath_2__pOO__xGeographicMapCellPosition_PathFindingNodeCost
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    while [((either (not ((jgetf_parent l_l_current) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0)))) [1.0] [0.0]) <> 0.0)] [
+    while [(not ((jgetf_parent l_l_current) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))))] [
         (jm_add_1__hU l_l_path (jgetf_geographicMapCellPosition l_l_current))
         if (not (jexc == 0.0)) [
             break

@@ -236,7 +236,7 @@ GameMidlet__m_pauseAppBackground_1__pZ: func [l_this l_p_background /local l_l_b
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (not ((GameMidlet__uget_allbinaryGameCanvasRunnableInterface l_this) == (NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE))) [1.0] [0.0]) <> 0.0) [
+    either (not ((GameMidlet__uget_allbinaryGameCanvasRunnableInterface l_this) == (NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE))) [
         (jm_pause_0 (GameMidlet__uget_allbinaryGameCanvasRunnableInterface l_this))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -283,7 +283,7 @@ GameMidlet__m_unPauseAppBackground_1__pZ: func [l_this l_p_background /local l_l
         return 0.0
     ]
     l_l_gameCanvasRunnableInterface: (GameMidlet__uget_allbinaryGameCanvasRunnableInterface l_this)
-    either ((either (not (l_l_gameCanvasRunnableInterface == (NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE))) [1.0] [0.0]) <> 0.0) [
+    either (not (l_l_gameCanvasRunnableInterface == (NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE))) [
         (jm_unPause_0 l_l_gameCanvasRunnableInterface)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -409,7 +409,7 @@ GameMidlet__m_startApp_0: func [l_this /local l_l_gameAdState l_l_START_APP l_l_
             break
         ]
         l_l_gameCanvasRunnableInterface: (GameMidlet__uget_allbinaryGameCanvasRunnableInterface l_this)
-        either ((either (l_l_gameCanvasRunnableInterface == (NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE)) [1.0] [0.0]) <> 0.0) [
+        either (l_l_gameCanvasRunnableInterface == (NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE)) [
             (jm_setCurrentGameState_1__hU (GameMidlet__uget_gameMidletStateFactory l_this) (jgetf_NO_GAME_STATE (GameMidlet__uget_gameStateFactory l_this)))
             if (not (jexc == 0.0)) [
                 break
@@ -423,7 +423,7 @@ GameMidlet__m_startApp_0: func [l_this /local l_l_gameAdState l_l_START_APP l_l_
             if (not (jexc == 0.0)) [
                 break
             ]
-            either ((either (l_l_gameCanvasRunnableInterface == (jm_getCurrentDisplayable_0 l_this)) [1.0] [0.0]) <> 0.0) [
+            either (l_l_gameCanvasRunnableInterface == (jm_getCurrentDisplayable_0 l_this)) [
                 (jm_unPauseAppBackground_1__hZ l_this 0.0)
                 if (not (jexc == 0.0)) [
                     break
@@ -465,14 +465,14 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
     l_l_displayable: l_p_displayable
     forever [
         l_l_displayableAsString: (GameMidlet__uget_NO_DISPLAYABLE l_this)
-        if ((either (not (l_l_displayable == 0.0)) [1.0] [0.0]) <> 0.0) [
+        if (not (l_l_displayable == 0.0)) [
             l_l_displayableAsString: (jm_toString_0 l_l_displayable)
             if (not (jexc == 0.0)) [
                 break
             ]
         ]
         l_l_label: (GameMidlet__uget_NO_COMMAND l_this)
-        if ((either (not (l_l_command == 0.0)) [1.0] [0.0]) <> 0.0) [
+        if (not (l_l_command == 0.0)) [
             l_l_label: (jm_getLabel_0 l_l_command)
             if (not (jexc == 0.0)) [
                 break
@@ -488,8 +488,8 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
         ]
         l_l_allbinaryGameCanvasRunnableInterface: (GameMidlet__uget_allbinaryGameCanvasRunnableInterface l_this)
         l_l_gameCanvasRunnableInterface: l_l_allbinaryGameCanvasRunnableInterface
-        either ((either (l_l_command == (jgetf_SHOW_GAME_CANVAS l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
-            if ((either (all [((either (not ((jm_getCurrent_0 (jm_getDisplay_0 l_this)) == l_l_gameCanvasRunnableInterface)) [1.0] [0.0]) <> 0.0) ((either (not ((jm_getType_0 l_l_allbinaryGameCanvasRunnableInterface) == (jm_getType_0 (NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE)))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        either (l_l_command == (jgetf_SHOW_GAME_CANVAS l_l_gameCommandsFactory)) [
+            if (all [(not ((jm_getCurrent_0 (jm_getDisplay_0 l_this)) == l_l_gameCanvasRunnableInterface)) (not ((jm_getType_0 l_l_allbinaryGameCanvasRunnableInterface) == (jm_getType_0 (NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE))))]) [
                 (jm_setDisplay_1__hO__xDisplayable l_this l_l_gameCanvasRunnableInterface)
                 if (not (jexc == 0.0)) [
                     break
@@ -500,7 +500,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                 break
             ]
         ] [
-            either ((either (l_l_command == (jgetf_CLOSE_AND_SHOW_GAME_CANVAS l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
+            either (l_l_command == (jgetf_CLOSE_AND_SHOW_GAME_CANVAS l_l_gameCommandsFactory)) [
                 l_l_menuListener: l_l_displayable
                 (jm_close_0 l_l_menuListener)
                 if (not (jexc == 0.0)) [
@@ -515,8 +515,8 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                     break
                 ]
             ] [
-                either ((either (l_l_command == (jgetf_EXIT_COMMAND l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
-                    if ((either ((jm_size_0 (jm_getEventListenerInterfaceListP_0 (GameMidletEventHandler__s_getInstance_0))) == 0.0) [1.0] [0.0]) <> 0.0) [
+                either (l_l_command == (jgetf_EXIT_COMMAND l_l_gameCommandsFactory)) [
+                    if ((jm_size_0 (jm_getEventListenerInterfaceListP_0 (GameMidletEventHandler__s_getInstance_0))) == 0.0) [
                         (jm_exitProgress_1__hZ l_this 1.0)
                         if (not (jexc == 0.0)) [
                             break
@@ -527,16 +527,16 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                         break
                     ]
                 ] [
-                    either ((either (l_l_command == (jgetf_EXIT_WITHOUT_PROGRESS_COMMAND l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
+                    either (l_l_command == (jgetf_EXIT_WITHOUT_PROGRESS_COMMAND l_l_gameCommandsFactory)) [
                         (jm_exitProgress_1__hZ l_this 0.0)
                         if (not (jexc == 0.0)) [
                             break
                         ]
                     ] [
-                        either ((either (any [((either (any [((either (l_l_command == (jgetf_START_COMMAND l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) ((either (l_l_command == (jgetf_RESTART_COMMAND l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_command == (jgetf_CONTINUE_COMMAND l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-                            either ((either (any [((either (not ((jm_getCurrentGameState_0 (GameMidlet__uget_gameMidletStateFactory l_this)) == (jgetf_PLAYING_GAME_STATE (GameMidlet__uget_gameStateFactory l_this)))) [1.0] [0.0]) <> 0.0) ((either (l_l_command == (jgetf_RESTART_COMMAND l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                        either (any [(l_l_command == (jgetf_START_COMMAND l_l_gameCommandsFactory)) (l_l_command == (jgetf_RESTART_COMMAND l_l_gameCommandsFactory)) (l_l_command == (jgetf_CONTINUE_COMMAND l_l_gameCommandsFactory))]) [
+                            either (any [(not ((jm_getCurrentGameState_0 (GameMidlet__uget_gameMidletStateFactory l_this)) == (jgetf_PLAYING_GAME_STATE (GameMidlet__uget_gameStateFactory l_this)))) (l_l_command == (jgetf_RESTART_COMMAND l_l_gameCommandsFactory))]) [
                                 either ((jm_isTimeTNT_0 (GameMidlet__uget_gameStartTimeHelper l_this)) <> 0.0) [
-                                    either ((either (all [((either (l_l_command == (jgetf_START_COMMAND l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) ((jm_isDemoLoading_0 l_this) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                                    either (all [(l_l_command == (jgetf_START_COMMAND l_l_gameCommandsFactory)) ((jm_isDemoLoading_0 l_this) <> 0.0)]) [
                                         (jm_putF_3__hSOS (GameMidlet__uget_logUtil l_this) (jr_str (jr_lit "jls_83074090e37a23b5")) l_this (jgetf_COMMAND_ACTION (GameMidlet__uget_midletStrings l_this)))
                                         if (not (jexc == 0.0)) [
                                             break
@@ -565,7 +565,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                 ]
                             ]
                         ] [
-                            either ((either (l_l_command == (jgetf_BUY_COMMAND l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
+                            either (l_l_command == (jgetf_BUY_COMMAND l_l_gameCommandsFactory)) [
                                 l_l_inApplicationPurchaseFactory: (InApplicationPurchaseFactory__s_getInstance_0)
                                 if (not (jexc == 0.0)) [
                                     break
@@ -578,7 +578,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                 if (not (jexc == 0.0)) [
                                     break
                                 ]
-                                either ((either (all [((either ((jm_size_0 l_l_list) > 0.0) [1.0] [0.0]) <> 0.0) ((jnot (jm_isPurchased_1__hO__xLockableFeature l_l_inApplicationPurchaseFactory l_l_lockableFeature)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                                either (all [((jm_size_0 l_l_list) > 0.0) ((jnot (jm_isPurchased_1__hO__xLockableFeature l_l_inApplicationPurchaseFactory l_l_lockableFeature)) <> 0.0)]) [
                                     (jm_purchase_1__hO__xLockableFeature l_l_inApplicationPurchaseFactory l_l_lockableFeature)
                                     if (not (jexc == 0.0)) [
                                         break
@@ -590,7 +590,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                     ]
                                 ]
                             ] [
-                                either ((either (l_l_command == (jgetf_QUIT_COMMAND l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
+                                either (l_l_command == (jgetf_QUIT_COMMAND l_l_gameCommandsFactory)) [
                                     if ((jm_isTimeTNT_0 (GameMidlet__uget_gameStartTimeHelper l_this)) <> 0.0) [
                                         if ((jisa (jclass l_l_displayable) jcid_HighScoreTextBox) <> 0.0) [
                                             l_l_menuListener: l_l_displayable
@@ -613,19 +613,19 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                         ]
                                     ]
                                 ] [
-                                    either ((either (l_l_command == (jgetf_RESUME_COMMAND (GameMidlet__uget_myCommandsFactory l_this))) [1.0] [0.0]) <> 0.0) [
+                                    either (l_l_command == (jgetf_RESUME_COMMAND (GameMidlet__uget_myCommandsFactory l_this))) [
                                         (jm_unPauseAppBackground_1__hZ l_this 0.0)
                                         if (not (jexc == 0.0)) [
                                             break
                                         ]
                                     ] [
-                                        either ((either (l_l_command == (jgetf_PAUSE_COMMAND (GameMidlet__uget_myCommandsFactory l_this))) [1.0] [0.0]) <> 0.0) [
+                                        either (l_l_command == (jgetf_PAUSE_COMMAND (GameMidlet__uget_myCommandsFactory l_this))) [
                                             (jm_pauseAppBackground_1__hZ l_this 0.0)
                                             if (not (jexc == 0.0)) [
                                                 break
                                             ]
                                         ] [
-                                            either ((either (l_l_command == (jgetf_SET_DISPLAYABLE (GameMidlet__uget_myCommandsFactory l_this))) [1.0] [0.0]) <> 0.0) [
+                                            either (l_l_command == (jgetf_SET_DISPLAYABLE (GameMidlet__uget_myCommandsFactory l_this))) [
                                                 (jm_pauseAppBackground_1__hZ l_this 0.0)
                                                 if (not (jexc == 0.0)) [
                                                     break
@@ -635,7 +635,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                     break
                                                 ]
                                             ] [
-                                                either ((either (l_l_command == (jgetf_SET_MENU_DISPLAYABLE l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
+                                                either (l_l_command == (jgetf_SET_MENU_DISPLAYABLE l_l_gameCommandsFactory)) [
                                                     (jm_pauseAppBackground_1__hZ l_this 0.0)
                                                     if (not (jexc == 0.0)) [
                                                         break
@@ -650,7 +650,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                         break
                                                     ]
                                                 ] [
-                                                    either ((either (l_l_command == (jgetf_START_TRACE l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
+                                                    either (l_l_command == (jgetf_START_TRACE l_l_gameCommandsFactory)) [
                                                         (jm_start_0 (GameMidlet__uget_debugInterface l_this))
                                                         if (not (jexc == 0.0)) [
                                                             break
@@ -665,7 +665,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                             break
                                                         ]
                                                     ] [
-                                                        either ((either (l_l_command == (jgetf_STOP_TRACE l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
+                                                        either (l_l_command == (jgetf_STOP_TRACE l_l_gameCommandsFactory)) [
                                                             (jm_pauseAppBackground_1__hZ l_this 0.0)
                                                             if (not (jexc == 0.0)) [
                                                                 break
@@ -688,7 +688,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                 break
                                                             ]
                                                         ] [
-                                                            either ((either (l_l_command == (jgetf_DEFAULT_OPTIONS l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
+                                                            either (l_l_command == (jgetf_DEFAULT_OPTIONS l_l_gameCommandsFactory)) [
                                                                 l_l_tempDisplayable: l_l_displayable
                                                                 if ((jisa (jclass l_l_tempDisplayable) jcid_GameOptionsForm) <> 0.0) [
                                                                     (jm_setDefault_1__hO__xCommandForm (GameFeatureFormUtil__s_getInstance_0) l_l_tempDisplayable)
@@ -697,7 +697,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                     ]
                                                                 ]
                                                             ] [
-                                                                either ((either (l_l_command == (GameInputMappingInstructionsCanvas__sget_DISPLAY)) [1.0] [0.0]) <> 0.0) [
+                                                                either (l_l_command == (GameInputMappingInstructionsCanvas__sget_DISPLAY)) [
                                                                     l_l_tempDisplayable: l_l_displayable
                                                                     if ((jisa (jclass l_l_tempDisplayable) jcid_GameInputMappingCanvas) <> 0.0) [
                                                                         l_l_gameInputMappingCanvas: l_l_tempDisplayable
@@ -721,13 +721,13 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                             ]
                                                                         ]
                                                                     ] [
-                                                                        either ((either (l_l_command == (jgetf_DISPLAY (HighScoreCommands__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+                                                                        either (l_l_command == (jgetf_DISPLAY (HighScoreCommands__s_getInstance_0))) [
                                                                             (jm_commandAction_2__hUO l_this (jgetf_SET_MENU_DISPLAYABLE l_l_gameCommandsFactory) (jm_createHighScoresCanvas_0 l_this))
                                                                             if (not (jexc == 0.0)) [
                                                                                 break
                                                                             ]
                                                                         ] [
-                                                                            either ((either (l_l_command == (GameInputMappingInstructionsCanvas__sget_CLOSE)) [1.0] [0.0]) <> 0.0) [
+                                                                            either (l_l_command == (GameInputMappingInstructionsCanvas__sget_CLOSE)) [
                                                                                 l_l_menuListener: l_l_displayable
                                                                                 (jm_close_0 l_l_menuListener)
                                                                                 if (not (jexc == 0.0)) [
@@ -738,7 +738,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                                     break
                                                                                 ]
                                                                             ] [
-                                                                                either ((either (l_l_command == (GameInputMappingCanvas__sget_DISPLAY)) [1.0] [0.0]) <> 0.0) [
+                                                                                either (l_l_command == (GameInputMappingCanvas__sget_DISPLAY)) [
                                                                                     if ((J2MEUtil__s_isHTML_0) <> 0.0) [
                                                                                         (jm_pauseAppBackground_1__hZ l_this 0.0)
                                                                                         if (not (jexc == 0.0)) [
@@ -750,7 +750,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                                         break
                                                                                     ]
                                                                                 ] [
-                                                                                    either ((either (l_l_command == (GameInputMappingCanvas__sget_DEFAULT)) [1.0] [0.0]) <> 0.0) [
+                                                                                    either (l_l_command == (GameInputMappingCanvas__sget_DEFAULT)) [
                                                                                         l_l_tempDisplayable: l_l_displayable
                                                                                         if ((jisa (jclass l_l_tempDisplayable) jcid_GameInputMappingCanvas) <> 0.0) [
                                                                                             l_l_gameInputMappingCanvas: l_l_tempDisplayable
@@ -760,7 +760,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                                             ]
                                                                                         ]
                                                                                     ] [
-                                                                                        either ((either (l_l_command == (InGameOptionsForm__sget_DISPLAY)) [1.0] [0.0]) <> 0.0) [
+                                                                                        either (l_l_command == (InGameOptionsForm__sget_DISPLAY)) [
                                                                                             (jm_pauseAppBackground_1__hZ l_this 0.0)
                                                                                             if (not (jexc == 0.0)) [
                                                                                                 break
@@ -798,7 +798,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                                                 break
                                                                                             ]
                                                                                         ] [
-                                                                                            either ((either (l_l_command == (InGameOptionsForm__sget_DEFAULT)) [1.0] [0.0]) <> 0.0) [
+                                                                                            either (l_l_command == (InGameOptionsForm__sget_DEFAULT)) [
                                                                                                 l_l_inGameOptionsForm: (jm_get_0 (InGameOptionsFormFactory__s_getInstance_0))
                                                                                                 if (not (jexc == 0.0)) [
                                                                                                     break
@@ -808,7 +808,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                                                     break
                                                                                                 ]
                                                                                             ] [
-                                                                                                either ((either (l_l_command == (jgetf_DISPLAY_OPTIONS l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
+                                                                                                either (l_l_command == (jgetf_DISPLAY_OPTIONS l_l_gameCommandsFactory)) [
                                                                                                     (AllBinaryMediaManager__s_setMuted_1__hZ 1.0)
                                                                                                     if (not (jexc == 0.0)) [
                                                                                                         break
@@ -838,7 +838,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                                                         break
                                                                                                     ]
                                                                                                 ] [
-                                                                                                    either ((either (l_l_command == (jgetf_CLOSE_OPTIONS l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
+                                                                                                    either (l_l_command == (jgetf_CLOSE_OPTIONS l_l_gameCommandsFactory)) [
                                                                                                         (jm_fireEvent_1__hZ (ResizableListenerHandler__s_getInstance_0) 0.0)
                                                                                                         if (not (jexc == 0.0)) [
                                                                                                             break
@@ -875,7 +875,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                                                         if (not (jexc == 0.0)) [
                                                                                                             break
                                                                                                         ]
-                                                                                                        if ((either (any [((jm_isResized_0 l_this) <> 0.0) ((jm_isScreenChange_1__hZ (GameMidlet__uget_fullScreenUtil l_this) (GameMidlet__uget_isFullScreen l_this)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                                                                                                        if (any [((jm_isResized_0 l_this) <> 0.0) ((jm_isScreenChange_1__hZ (GameMidlet__uget_fullScreenUtil l_this) (GameMidlet__uget_isFullScreen l_this)) <> 0.0)]) [
                                                                                                             (jm_updateFullScreen_0 l_this)
                                                                                                             if (not (jexc == 0.0)) [
                                                                                                                 break
@@ -886,7 +886,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                                                             break
                                                                                                         ]
                                                                                                     ] [
-                                                                                                        either ((either (l_l_command == (jgetf_DISPLAY_LOAD_FORM l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
+                                                                                                        either (l_l_command == (jgetf_DISPLAY_LOAD_FORM l_l_gameCommandsFactory)) [
                                                                                                             (jm_pauseAppBackground_1__hZ l_this 0.0)
                                                                                                             if (not (jexc == 0.0)) [
                                                                                                                 break
@@ -903,7 +903,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                                                             if (not (jexc == 0.0)) [
                                                                                                                 break
                                                                                                             ]
-                                                                                                            either ((either ((jm_getLoadGameForm_0 l_this) == (CommandForm__s_getNullCommandForm_0)) [1.0] [0.0]) <> 0.0) [
+                                                                                                            either ((jm_getLoadGameForm_0 l_this) == (CommandForm__s_getNullCommandForm_0)) [
                                                                                                                 l_l_layerManager: (jm_createGameLayerManager_0 l_this)
                                                                                                                 if (not (jexc == 0.0)) [
                                                                                                                     break
@@ -923,7 +923,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                                                                 break
                                                                                                             ]
                                                                                                         ] [
-                                                                                                            either ((either (l_l_command == (jgetf_LOAD_FILE l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
+                                                                                                            either (l_l_command == (jgetf_LOAD_FILE l_l_gameCommandsFactory)) [
                                                                                                                 l_l_loadGameForm: (jm_getLoadGameForm_0 l_this)
                                                                                                                 if (not (jexc == 0.0)) [
                                                                                                                     break
@@ -932,7 +932,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                                                                 if (not (jexc == 0.0)) [
                                                                                                                     break
                                                                                                                 ]
-                                                                                                                if ((either (not (l_l_index == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0) [
+                                                                                                                if (not (l_l_index == (0.0 - 1.0))) [
                                                                                                                     l_l_keyValuePersistance: (GamePersistanceSingleton__s_getInstance_0)
                                                                                                                     if (not (jexc == 0.0)) [
                                                                                                                         break
@@ -963,7 +963,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                                                                     ]
                                                                                                                 ]
                                                                                                             ] [
-                                                                                                                either ((either (l_l_command == (jgetf_DELETE_FILE l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
+                                                                                                                either (l_l_command == (jgetf_DELETE_FILE l_l_gameCommandsFactory)) [
                                                                                                                     l_l_loadGameForm: (jm_getLoadGameForm_0 l_this)
                                                                                                                     if (not (jexc == 0.0)) [
                                                                                                                         break
@@ -972,7 +972,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                                                                     if (not (jexc == 0.0)) [
                                                                                                                         break
                                                                                                                     ]
-                                                                                                                    if ((either (not (l_l_index == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0) [
+                                                                                                                    if (not (l_l_index == (0.0 - 1.0))) [
                                                                                                                         l_l_keyValuePersistance: (GamePersistanceSingleton__s_getInstance_0)
                                                                                                                         if (not (jexc == 0.0)) [
                                                                                                                             break
@@ -995,7 +995,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                                                                         ]
                                                                                                                     ]
                                                                                                                 ] [
-                                                                                                                    either ((either (l_l_command == (jgetf_SAVE l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
+                                                                                                                    either (l_l_command == (jgetf_SAVE l_l_gameCommandsFactory)) [
                                                                                                                         l_l_keyValuePersistance: (GamePersistanceSingleton__s_getInstance_0)
                                                                                                                         if (not (jexc == 0.0)) [
                                                                                                                             break
@@ -1013,7 +1013,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                                                                             break
                                                                                                                         ]
                                                                                                                     ] [
-                                                                                                                        either ((either (l_l_command == (HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND)) [1.0] [0.0]) <> 0.0) [
+                                                                                                                        either (l_l_command == (HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND)) [
                                                                                                                             (jm_putF_3__hSOS (GameMidlet__uget_logUtil l_this) (jr_str (jr_lit "jls_23f29f49be069ae7")) l_this (GameMidlet__uget_COMMAND_ACTION l_this))
                                                                                                                             if (not (jexc == 0.0)) [
                                                                                                                                 break
@@ -1031,19 +1031,19 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                                                                                 break
                                                                                                                             ]
                                                                                                                         ] [
-                                                                                                                            either ((either (l_l_command == (jgetf_DISPLAY_ABOUT l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
+                                                                                                                            either (l_l_command == (jgetf_DISPLAY_ABOUT l_l_gameCommandsFactory)) [
                                                                                                                                 (jm_process_3__hOUO (GameMidlet__uget_aboutCommandProcessor l_this) l_this (jgetf_SET_MENU_DISPLAYABLE l_l_gameCommandsFactory) (jm_getAboutCanvas_0 l_this))
                                                                                                                                 if (not (jexc == 0.0)) [
                                                                                                                                     break
                                                                                                                                 ]
                                                                                                                             ] [
-                                                                                                                                either ((either (l_l_command == (jgetf_OPEN_WEB_URL l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
+                                                                                                                                either (l_l_command == (jgetf_OPEN_WEB_URL l_l_gameCommandsFactory)) [
                                                                                                                                     (jm_process_3__hOUU (GameMidlet__uget_webCommandProcessor l_this) l_this (jgetf_OPEN_WEB_URL l_l_gameCommandsFactory) (NullCanvas__sget_NULL_CANVAS))
                                                                                                                                     if (not (jexc == 0.0)) [
                                                                                                                                         break
                                                                                                                                     ]
                                                                                                                                 ] [
-                                                                                                                                    either ((either (l_l_command == (jgetf_TOGGLE_KEYBOARD l_l_gameCommandsFactory)) [1.0] [0.0]) <> 0.0) [
+                                                                                                                                    either (l_l_command == (jgetf_TOGGLE_KEYBOARD l_l_gameCommandsFactory)) [
                                                                                                                                         l_l_virtualKeyboardEventHandler: (VirtualKeyboardEventHandler__s_getInstance_0)
                                                                                                                                         if (not (jexc == 0.0)) [
                                                                                                                                             break
@@ -1053,7 +1053,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
                                                                                                                                             break
                                                                                                                                         ]
                                                                                                                                     ] [
-                                                                                                                                        if ((either ((jm_compareTo_2__hSS (GameMidlet__uget_tsUtil l_this) (jm_getLabel_0 l_l_command) (jm_getLabel_0 (jgetf_TOGGLE_FULLSCREEN l_l_gameCommandsFactory))) == 0.0) [1.0] [0.0]) <> 0.0) [
+                                                                                                                                        if ((jm_compareTo_2__hSS (GameMidlet__uget_tsUtil l_this) (jm_getLabel_0 l_l_command) (jm_getLabel_0 (jgetf_TOGGLE_FULLSCREEN l_l_gameCommandsFactory))) == 0.0) [
                                                                                                                                             l_l_mainFeatureFactory: (MainFeatureFactory__s_getInstance_0)
                                                                                                                                             if (not (jexc == 0.0)) [
                                                                                                                                                 break
@@ -1119,7 +1119,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: func [l_this l_p_comma
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if ((either (not (l_l_command == (jgetf_EXIT_COMMAND (GameCommandsFactory__s_getInstance_0)))) [1.0] [0.0]) <> 0.0) [
+        if (not (l_l_command == (jgetf_EXIT_COMMAND (GameCommandsFactory__s_getInstance_0)))) [
             (jm_exitProgress_1__hZ l_this 0.0)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -1241,7 +1241,7 @@ GameMidlet__m_stopGameCanvasRunnableInterface_0: func [l_this /local l_l_gameCan
         return 0.0
     ]
     l_l_gameCanvasRunnableInterface: (GameMidlet__uget_allbinaryGameCanvasRunnableInterface l_this)
-    either ((either (not (l_l_gameCanvasRunnableInterface == (NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE))) [1.0] [0.0]) <> 0.0) [
+    either (not (l_l_gameCanvasRunnableInterface == (NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE))) [
         (jm_putF_3__hSOS (GameMidlet__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_cbb89690f0e74fed"))) (jm_toString_0 l_l_gameCanvasRunnableInterface))) l_this (jgetf_STOP_GAME_CANVAS_RUNNABLE_INTERFACE (GameMidlet__uget_gameStrings l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -1341,7 +1341,7 @@ GameMidlet__m_getCurrentStateHashtable_0: func [l_this /local l_l_hashtable l_l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not ((GameMidlet__uget_allbinaryGameCanvasRunnableInterface l_this) == (NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE))) [1.0] [0.0]) <> 0.0) [
+    if (not ((GameMidlet__uget_allbinaryGameCanvasRunnableInterface l_this) == (NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE))) [
         l_l_currentHashtable: (jm_getCurrentStateHashtable_0 (GameMidlet__uget_allbinaryGameCanvasRunnableInterface l_this))
         if (not (jexc == 0.0)) [
             return 0.0

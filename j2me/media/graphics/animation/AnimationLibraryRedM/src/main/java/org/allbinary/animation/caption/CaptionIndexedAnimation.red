@@ -101,7 +101,7 @@ CaptionIndexedAnimation__m_nextFrame_0: func [l_this] [
     0.0
 ]
 CaptionIndexedAnimation__m_isLastFrame_0: func [l_this] [
-    either ((either ((jm_getFrame_0 (CaptionIndexedAnimation__uget_movieIndexedAnimationInterface l_this)) == (ji ((jm_getSize_0 l_this) - 1.0))) [1.0] [0.0]) <> 0.0) [
+    either ((jm_getFrame_0 (CaptionIndexedAnimation__uget_movieIndexedAnimationInterface l_this)) == (ji ((jm_getSize_0 l_this) - 1.0))) [
         return 1.0
     ] [
         return 0.0

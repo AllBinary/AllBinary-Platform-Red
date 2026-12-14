@@ -99,7 +99,7 @@ GameKeyCompleteMotionGestureInputEventFactory__m_updateAll_0: func [l_this /loca
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N68532: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_gameKeyCompleteMotionGestureInputEvent: (jr_aget (jgetf_objectArray (GameKeyCompleteMotionGestureInputEventFactory__uget_eventList l_this)) l_l_index)

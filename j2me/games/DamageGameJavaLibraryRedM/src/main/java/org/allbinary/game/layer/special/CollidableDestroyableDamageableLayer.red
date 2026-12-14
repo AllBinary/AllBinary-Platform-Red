@@ -78,7 +78,7 @@ CollidableDestroyableDamageableLayer__initFields: func [l_this] [
 ]
 CollidableDestroyableDamageableLayer__s_getNullInstance_0: func [] [
     (CollidableDestroyableDamageableLayer__clinit)
-    if ((either ((CollidableDestroyableDamageableLayer__sget_NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((CollidableDestroyableDamageableLayer__sget_NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (CollidableDestroyableDamageableLayer__sset_NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER (CollidableDestroyableDamageableLayer__new_4 (jgetf_NONE_ARRAY (BasicGroupFactory__s_getInstance_0)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) (RectangleFactory__sget_SINGLETON) (ViewPositionBase__sget_NULL_VIEW_POSITION)))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -200,7 +200,7 @@ CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAll
     l_l_allBinaryGameLayerManager: 0.0
     l_l_allBinaryGameLayerManager: l_p_allBinaryGameLayerManager
     (CollidableDestroyableDamageableLayer__uset_allBinaryGameLayerManagerP l_this l_l_allBinaryGameLayerManager)
-    if ((either ((CollidableDestroyableDamageableLayer__uget_allBinaryGameLayerManagerP l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((CollidableDestroyableDamageableLayer__uget_allBinaryGameLayerManagerP l_this) == 0.0) [
         (jthrow (RuntimeException__new_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -414,7 +414,7 @@ CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker: func
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N82082: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         (jm_append_1__hS l_l_stringBuffer (jm_toString_0 (jr_aget l_l_groupInterfaceArray l_l_index)))
@@ -433,7 +433,7 @@ CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker: func
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not (l_l_pickupBehavior == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_pickupBehavior == 0.0)) [
         (jm_append_1__hS l_l_stringBuffer (jgetf_NEW_LINE l_l_commonSeps))
         if (not (jexc == 0.0)) [
             return 0.0

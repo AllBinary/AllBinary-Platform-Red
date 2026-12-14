@@ -117,7 +117,7 @@ GeographicMapEventHandler__m_fireEvent_0: func [l_this /local l_l_index l_jfirst
     l_jfirst_N69976: 1.0
     forever [
         l_jfirst_N69976: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         forever [

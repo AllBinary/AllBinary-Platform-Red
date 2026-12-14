@@ -63,12 +63,12 @@ CollidableRTSBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_Collidabl
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_collisionType == (jgetf_PICKUP l_l_collisionTypeFactory)) [1.0] [0.0]) <> 0.0) [
+    either (l_l_collisionType == (jgetf_PICKUP l_l_collisionTypeFactory)) [
     ] [
-        either ((either (l_l_collisionType == (jgetf_COLLISION l_l_collisionTypeFactory)) [1.0] [0.0]) <> 0.0) [
+        either (l_l_collisionType == (jgetf_COLLISION l_l_collisionTypeFactory)) [
             return (CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface)
         ] [
-            either ((either (any [((either (any [((either (any [((either ((jm_getX2_0 l_l_collidableInterfaceCompositeInterface) <= (jm_getXP_0 l_l_ownerLayer)) [1.0] [0.0]) <> 0.0) ((either ((jm_getY2_0 l_l_collidableInterfaceCompositeInterface) <= (jm_getYP_0 l_l_ownerLayer)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either ((jm_getYP_0 l_l_collidableInterfaceCompositeInterface) >= (jm_getY2_0 l_l_ownerLayer)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either ((jm_getXP_0 l_l_collidableInterfaceCompositeInterface) >= (jm_getX2_0 l_l_ownerLayer)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+            either (any [((jm_getX2_0 l_l_collidableInterfaceCompositeInterface) <= (jm_getXP_0 l_l_ownerLayer)) ((jm_getY2_0 l_l_collidableInterfaceCompositeInterface) <= (jm_getYP_0 l_l_ownerLayer)) ((jm_getYP_0 l_l_collidableInterfaceCompositeInterface) >= (jm_getY2_0 l_l_ownerLayer)) ((jm_getXP_0 l_l_collidableInterfaceCompositeInterface) >= (jm_getX2_0 l_l_ownerLayer))]) [
                 return 0.0
             ] [
                 return 1.0
@@ -91,9 +91,9 @@ CollidableRTSBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCom
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_collisionType == (jgetf_PICKUP l_l_collisionTypeFactory)) [1.0] [0.0]) <> 0.0) [
+    either (l_l_collisionType == (jgetf_PICKUP l_l_collisionTypeFactory)) [
     ] [
-        either ((either (l_l_collisionType == (jgetf_COLLISION l_l_collisionTypeFactory)) [1.0] [0.0]) <> 0.0) [
+        either (l_l_collisionType == (jgetf_COLLISION l_l_collisionTypeFactory)) [
             (CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface)
             if (not (jexc == 0.0)) [
                 return 0.0

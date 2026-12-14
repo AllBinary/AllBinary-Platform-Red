@@ -261,7 +261,7 @@ StartCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent: func [l_this l_p
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (not (l_l_scrollSelectionForm == 0.0)) [1.0] [0.0]) <> 0.0) [
+        if (not (l_l_scrollSelectionForm == 0.0)) [
             l_l_formType: (jm_getFormType_0 (FormTypeFactory__s_getInstance_0))
             if (not (jexc == 0.0)) [
                 break
@@ -325,7 +325,7 @@ StartCanvas__m_getCustomCommands_0: func [l_this /local l_l_gameCommandsFactory 
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            if ((either (all [((either ((jm_size_0 l_l_list) > 0.0) [1.0] [0.0]) <> 0.0) ((jnot (jm_isPurchased_1__hO__xLockableFeature l_l_inApplicationPurchaseFactory (jm_get_1__hI l_l_list 0.0))) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+            if (all [((jm_size_0 l_l_list) > 0.0) ((jnot (jm_isPurchased_1__hO__xLockableFeature l_l_inApplicationPurchaseFactory (jm_get_1__hI l_l_list 0.0))) <> 0.0)]) [
                 (jm_add_1__hU l_l_commandList (jgetf_BUY_COMMAND l_l_gameCommandsFactory))
                 if (not (jexc == 0.0)) [
                     return 0.0
@@ -403,7 +403,7 @@ StartCanvas__m_initCommands_1__pO__xCommandListener: func [l_this l_p_cmdListene
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N100746: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         (jm_addCommand_1__hO__xCommand l_this (jr_aget l_l_commandArray l_l_index))
@@ -562,7 +562,7 @@ StartCanvas__m_addGameKeyEvent_2__pIZ: func [l_this l_p_keyCode l_p_repeated /lo
         if (not (jexc == 0.0)) [
             break
         ]
-        either ((either (not (l_l_gameKey == (StartCanvas__uget_NONE l_this))) [1.0] [0.0]) <> 0.0) [
+        either (not (l_l_gameKey == (StartCanvas__uget_NONE l_this))) [
             l_l_gameKeyEvent: (jm_getInstanceForInput_2__hOO (StartCanvas__uget_gameKeyEventFactory l_this) l_this l_l_gameKey)
             if (not (jexc == 0.0)) [
                 break
@@ -602,7 +602,7 @@ StartCanvas__m_removeGameKeyEvent_2__pIZ: func [l_this l_p_keyCode l_p_repeated 
         if (not (jexc == 0.0)) [
             break
         ]
-        either ((either (not (l_l_gameKey == (StartCanvas__uget_NONE l_this))) [1.0] [0.0]) <> 0.0) [
+        either (not (l_l_gameKey == (StartCanvas__uget_NONE l_this))) [
             l_l_gameKeyEvent: (jm_getInstanceForInput_2__hOO (StartCanvas__uget_gameKeyEventFactory l_this) l_this l_l_gameKey)
             if (not (jexc == 0.0)) [
                 break
@@ -658,7 +658,7 @@ StartCanvas__m_unPause_0: func [l_this] [
     0.0
 ]
 StartCanvas__m_isPausable_0: func [l_this] [
-    either ((either ((jm_getUsedRunnable_0 (CurrentDisplayableFactory__s_getInstance_0)) == (NullWaitGameRunnable__s_getInstance_0)) [1.0] [0.0]) <> 0.0) [
+    either ((jm_getUsedRunnable_0 (CurrentDisplayableFactory__s_getInstance_0)) == (NullWaitGameRunnable__s_getInstance_0)) [
         return 1.0
     ] [
         return 0.0
@@ -764,10 +764,10 @@ StartCanvas__m_processGameOver_0: func [l_this] [
 StartCanvas__m_demoStateChange_0: func [l_this /local l_l_newState l_l_highScores] [
     l_l_newState: 0.0 l_l_highScores: 0.0
     l_l_newState: (ji ((StartCanvas__uget_state l_this) + 1.0))
-    either ((either (l_l_newState > 2.0) [1.0] [0.0]) <> 0.0) [
+    either (l_l_newState > 2.0) [
         l_l_newState: 0.0
     ] [
-        if ((either (l_l_newState == 2.0) [1.0] [0.0]) <> 0.0) [
+        if (l_l_newState == 2.0) [
             either ((jnot (jm_isAnyHighScores_0 (StartCanvas__uget_highScoresHelper l_this))) <> 0.0) [
                 l_l_newState: 0.0
             ] [
@@ -775,7 +775,7 @@ StartCanvas__m_demoStateChange_0: func [l_this /local l_l_newState l_l_highScore
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
-                either ((either (l_l_highScores == (NullHighScoresSingletonFactory__s_getInstance_0)) [1.0] [0.0]) <> 0.0) [
+                either (l_l_highScores == (NullHighScoresSingletonFactory__s_getInstance_0)) [
                     l_l_newState: 0.0
                 ] [
                     (jm_setHighScores_1__hO__xHighScores (jm_getRealHighScoresPaintable_0 l_this) l_l_highScores)
@@ -807,7 +807,7 @@ StartCanvas__m_updateDemoState_0: func [l_this /local l_l_gameAdState] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either ((StartCanvas__uget_state l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
+    either ((StartCanvas__uget_state l_this) == 0.0) [
         (StartCanvas__uset_highScoresPaintable l_this (NullPaintable__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -821,13 +821,13 @@ StartCanvas__m_updateDemoState_0: func [l_this /local l_l_gameAdState] [
             return 0.0
         ]
     ] [
-        either ((either ((StartCanvas__uget_state l_this) == 1.0) [1.0] [0.0]) <> 0.0) [
+        either ((StartCanvas__uget_state l_this) == 1.0) [
             (StartCanvas__uset_paintedSpecialAnimationInterface l_this (SpecialAnimation__s_getInstance_0))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
-            if ((either ((StartCanvas__uget_state l_this) == 2.0) [1.0] [0.0]) <> 0.0) [
+            if ((StartCanvas__uget_state l_this) == 2.0) [
                 (StartCanvas__uset_highScoresPaintable l_this (jm_getRealHighScoresPaintable_0 l_this))
                 if (not (jexc == 0.0)) [
                     return 0.0
@@ -909,12 +909,12 @@ StartCanvas__m_process_0: func [l_this /local l_l_indexedAnimationBehavior l_l_d
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((StartCanvas__uget_state l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((StartCanvas__uget_state l_this) == 0.0) [
         l_l_indexedAnimationBehavior: (jm_getAnimationBehavior_0 (jm_getSpecialAnimationInterface_0 l_this))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if ((either ((jgetf_loopIndex l_l_indexedAnimationBehavior) < 1.0) [1.0] [0.0]) <> 0.0) [
+        if ((jgetf_loopIndex l_l_indexedAnimationBehavior) < 1.0) [
             (jm_setStartTimeTNT_0 (StartCanvas__uget_timeDelayHelper l_this))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -1004,7 +1004,7 @@ StartCanvas__m_run_0: func [l_this /local l_l_progressCanvas l_l_e] [
                 break
             ]
         ]
-        either ((either (any [((jm_isDefault_1__hU (StartCanvas__uget_features l_this) (jgetf_OPENGL_AS_GAME_THREAD (StartCanvas__uget_openGLFeatureFactory l_this))) <> 0.0) ((J2MEUtil__s_isHTML_0) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        either (any [((jm_isDefault_1__hU (StartCanvas__uget_features l_this) (jgetf_OPENGL_AS_GAME_THREAD (StartCanvas__uget_openGLFeatureFactory l_this))) <> 0.0) ((J2MEUtil__s_isHTML_0) <> 0.0)]) [
         ] [
             while [((jm_isRunning_0 l_this) <> 0.0)] [
                 (jm_setStartTimeTNT_0 (StartCanvas__uget_loopTimeHelper l_this))
@@ -1056,7 +1056,7 @@ StartCanvas__m_setRunning_1__pZ: func [l_this l_p_running /local l_l_running l_l
         return 0.0
     ]
     forever [
-        if ((either (all [((either (any [((jm_isDefault_1__hU (StartCanvas__uget_features l_this) (jgetf_OPENGL (StartCanvas__uget_openGLFeatureFactory l_this))) <> 0.0) ((J2MEUtil__s_isHTML_0) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((jnot l_l_running) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        if (all [(any [((jm_isDefault_1__hU (StartCanvas__uget_features l_this) (jgetf_OPENGL (StartCanvas__uget_openGLFeatureFactory l_this))) <> 0.0) ((J2MEUtil__s_isHTML_0) <> 0.0)]) ((jnot l_l_running) <> 0.0)]) [
             l_l_currentDisplayableFactory: (CurrentDisplayableFactory__s_getInstance_0)
             if (not (jexc == 0.0)) [
                 break

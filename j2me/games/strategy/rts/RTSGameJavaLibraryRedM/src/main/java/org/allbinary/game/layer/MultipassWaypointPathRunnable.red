@@ -194,7 +194,7 @@ MultipassWaypointPathRunnable__m_processFirstRunnable_0: func [l_this /local l_l
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (l_l_geographicMapCellPosition == 0.0) [1.0] [0.0]) <> 0.0) [
+        if (l_l_geographicMapCellPosition == 0.0) [
             (jthrow (Exception__new_1 (jr_str (jr_lit "jls_5d78374f51a35866"))))
             if (not (jexc == 0.0)) [
                 break
@@ -209,7 +209,7 @@ MultipassWaypointPathRunnable__m_processFirstRunnable_0: func [l_this /local l_l
         if (not (jexc == 0.0)) [
             break
         ]
-        either ((either (not ((MultipassWaypointPathRunnable__uget_list l_this) == (jm_getImmutableInstance_0 (MultipassWaypointPathRunnable__uget_basicArrayListUtil l_this)))) [1.0] [0.0]) <> 0.0) [
+        either (not ((MultipassWaypointPathRunnable__uget_list l_this) == (jm_getImmutableInstance_0 (MultipassWaypointPathRunnable__uget_basicArrayListUtil l_this)))) [
             (jm_run_0 (MultipassWaypointPathRunnable__uget_END_RUNNABLE l_this))
             if (not (jexc == 0.0)) [
                 break
@@ -257,7 +257,7 @@ MultipassWaypointPathRunnable__m_processSecondRunnable_0: func [l_this /local l_
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (not ((MultipassWaypointPathRunnable__uget_list l_this) == (jm_getImmutableInstance_0 (MultipassWaypointPathRunnable__uget_basicArrayListUtil l_this)))) [1.0] [0.0]) <> 0.0) [
+        if (not ((MultipassWaypointPathRunnable__uget_list l_this) == (jm_getImmutableInstance_0 (MultipassWaypointPathRunnable__uget_basicArrayListUtil l_this)))) [
             (jm_run_0 (MultipassWaypointPathRunnable__uget_END_RUNNABLE l_this))
             if (not (jexc == 0.0)) [
                 break

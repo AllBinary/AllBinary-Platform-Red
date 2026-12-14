@@ -94,7 +94,7 @@ ChoiceGroupImageUtil__m_init_0: func [l_this /local l_l_features l_l_choiceGroup
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N71903: 0.0
-            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index < l_l_size)) [
                 break
             ]
             (jr_aset l_l_imageArray l_l_index (jm_encapsulate_1__hO l_l_preResourceImageUtil (jr_aget l_l_imageArray l_l_index)))
@@ -141,7 +141,7 @@ ChoiceGroupImageUtil__m_update_1__pO__xGL: func [l_this l_p_gl /local l_l_gl l_l
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N72406: 0.0
-            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index < l_l_size)) [
                 break
             ]
             (jm_updateGL_2__hOO l_l_preResourceImageUtil l_l_gl (jr_aget l_l_imageArray l_l_index))
@@ -188,7 +188,7 @@ ChoiceGroupImageUtil__m_update_1__pO__xGraphics: func [l_this l_p_graphics /loca
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N72912: 0.0
-            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index < l_l_size)) [
                 break
             ]
             (jm_update_2__hOO l_l_preResourceImageUtil l_l_graphics (jr_aget l_l_imageArray l_l_index))

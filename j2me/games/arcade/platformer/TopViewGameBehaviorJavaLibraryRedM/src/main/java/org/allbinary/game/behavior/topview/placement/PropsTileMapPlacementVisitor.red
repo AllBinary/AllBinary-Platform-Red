@@ -82,7 +82,7 @@ PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA: func [l_this l_p_
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N70367: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_index2: 0.0
@@ -92,35 +92,35 @@ PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA: func [l_this l_p_
                 l_l_index2: (ji (l_l_index2 + 1.0))
             ]
             l_jfirst_N70375: 0.0
-            if (not ((either (l_l_index2 < l_l_size2) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index2 < l_l_size2)) [
                 break
             ]
-            either ((either ((jr_aget (jr_aget l_l_mapArray l_l_index) l_l_index2) == 14.0) [1.0] [0.0]) <> 0.0) [
+            either ((jr_aget (jr_aget l_l_mapArray l_l_index) l_l_index2) == 14.0) [
             ] [
                 (jm_visit2_4__hAAII__xintAA_intAA_int_int l_this l_l_mapArray l_l_mapData l_l_index l_l_index2)
                 if (not (jexc == 0.0)) [
                     break
                 ]
             ]
-            if ((either ((jirem l_l_index 7.0) == 0.0) [1.0] [0.0]) <> 0.0) [
-                either ((either ((jr_aget (jr_aget l_l_mapArray l_l_index) l_l_index2) == 19.0) [1.0] [0.0]) <> 0.0) [
+            if ((jirem l_l_index 7.0) == 0.0) [
+                either ((jr_aget (jr_aget l_l_mapArray l_l_index) l_l_index2) == 19.0) [
                     l_l_randomInt: (jm_getAbsoluteNextIntAllowZero_1__hI (PropsTileMapPlacementVisitor__uget_randomFactory l_this) 3.0)
                     if (not (jexc == 0.0)) [
                         break
                     ]
-                    either ((either (l_l_randomInt == 0.0) [1.0] [0.0]) <> 0.0) [
+                    either (l_l_randomInt == 0.0) [
                         (jr_aset (jr_aget l_l_mapData l_l_index) l_l_index2 1.0)
                         if (not (jexc == 0.0)) [
                             break
                         ]
                     ] [
-                        either ((either (l_l_randomInt == 1.0) [1.0] [0.0]) <> 0.0) [
+                        either (l_l_randomInt == 1.0) [
                             (jr_aset (jr_aget l_l_mapData l_l_index) l_l_index2 81.0)
                             if (not (jexc == 0.0)) [
                                 break
                             ]
                         ] [
-                            if ((either (l_l_randomInt == 2.0) [1.0] [0.0]) <> 0.0) [
+                            if (l_l_randomInt == 2.0) [
                                 (jr_aset (jr_aget l_l_mapData l_l_index) l_l_index2 97.0)
                                 if (not (jexc == 0.0)) [
                                     break
@@ -129,24 +129,24 @@ PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA: func [l_this l_p_
                         ]
                     ]
                 ] [
-                    if ((either ((jr_aget (jr_aget l_l_mapArray l_l_index) l_l_index2) == 17.0) [1.0] [0.0]) <> 0.0) [
+                    if ((jr_aget (jr_aget l_l_mapArray l_l_index) l_l_index2) == 17.0) [
                         l_l_randomInt: (jm_getAbsoluteNextIntAllowZero_1__hI (PropsTileMapPlacementVisitor__uget_randomFactory l_this) 3.0)
                         if (not (jexc == 0.0)) [
                             break
                         ]
-                        either ((either (l_l_randomInt == 0.0) [1.0] [0.0]) <> 0.0) [
+                        either (l_l_randomInt == 0.0) [
                             (jr_aset (jr_aget l_l_mapData l_l_index) l_l_index2 17.0)
                             if (not (jexc == 0.0)) [
                                 break
                             ]
                         ] [
-                            either ((either (l_l_randomInt == 1.0) [1.0] [0.0]) <> 0.0) [
+                            either (l_l_randomInt == 1.0) [
                                 (jr_aset (jr_aget l_l_mapData l_l_index) l_l_index2 81.0)
                                 if (not (jexc == 0.0)) [
                                     break
                                 ]
                             ] [
-                                if ((either (l_l_randomInt == 2.0) [1.0] [0.0]) <> 0.0) [
+                                if (l_l_randomInt == 2.0) [
                                     (jr_aset (jr_aget l_l_mapData l_l_index) l_l_index2 97.0)
                                     if (not (jexc == 0.0)) [
                                         break
@@ -157,31 +157,31 @@ PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA: func [l_this l_p_
                     ]
                 ]
             ]
-            if ((either ((jirem l_l_index2 7.0) == 0.0) [1.0] [0.0]) <> 0.0) [
-                if ((either ((jr_aget (jr_aget l_l_mapArray l_l_index) l_l_index2) == 34.0) [1.0] [0.0]) <> 0.0) [
+            if ((jirem l_l_index2 7.0) == 0.0) [
+                if ((jr_aget (jr_aget l_l_mapArray l_l_index) l_l_index2) == 34.0) [
                     l_l_randomInt: (jm_getAbsoluteNextIntAllowZero_1__hI (PropsTileMapPlacementVisitor__uget_randomFactory l_this) 4.0)
                     if (not (jexc == 0.0)) [
                         break
                     ]
-                    either ((either (l_l_randomInt == 0.0) [1.0] [0.0]) <> 0.0) [
+                    either (l_l_randomInt == 0.0) [
                         (jr_aset (jr_aget l_l_mapData l_l_index) l_l_index2 33.0)
                         if (not (jexc == 0.0)) [
                             break
                         ]
                     ] [
-                        either ((either (l_l_randomInt == 1.0) [1.0] [0.0]) <> 0.0) [
+                        either (l_l_randomInt == 1.0) [
                             (jr_aset (jr_aget l_l_mapData l_l_index) l_l_index2 65.0)
                             if (not (jexc == 0.0)) [
                                 break
                             ]
                         ] [
-                            either ((either (l_l_randomInt == 2.0) [1.0] [0.0]) <> 0.0) [
+                            either (l_l_randomInt == 2.0) [
                                 (jr_aset (jr_aget l_l_mapData l_l_index) l_l_index2 81.0)
                                 if (not (jexc == 0.0)) [
                                     break
                                 ]
                             ] [
-                                if ((either (l_l_randomInt == 3.0) [1.0] [0.0]) <> 0.0) [
+                                if (l_l_randomInt == 3.0) [
                                     (jr_aset (jr_aget l_l_mapData l_l_index) l_l_index2 97.0)
                                     if (not (jexc == 0.0)) [
                                         break
@@ -223,15 +223,15 @@ PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int: func [l_t
             l_l_index4: (ji (l_l_index4 - 1.0))
         ]
         l_jfirst_N71989: 0.0
-        if (not ((either (l_l_index4 > 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index4 > 0.0)) [
             break
         ]
         l_l_index3: (ji (l_l_index3 - 1.0))
-        if ((either (any [((either (l_l_index3 < 0.0) [1.0] [0.0]) <> 0.0) ((either (l_l_index4 < 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        if (any [(l_l_index3 < 0.0) (l_l_index4 < 0.0)]) [
             return 0.0
         ]
-        if ((either (any [((either (not ((jr_aget (jr_aget l_l_mapArray l_l_index3) l_l_index4) == 14.0)) [1.0] [0.0]) <> 0.0) ((either (not ((jr_aget (jr_aget l_l_mapData l_l_index3) l_l_index4) == 0.0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
-            if ((either (all [((either (l_l_countX > 10.0) [1.0] [0.0]) <> 0.0) ((either (l_l_countY > 10.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        if (any [(not ((jr_aget (jr_aget l_l_mapArray l_l_index3) l_l_index4) == 14.0)) (not ((jr_aget (jr_aget l_l_mapData l_l_index3) l_l_index4) == 0.0))]) [
+            if (all [(l_l_countX > 10.0) (l_l_countY > 10.0)]) [
                 l_l_index5: (ji (l_l_index3 + 1.0))
                 l_jfirst_N72209: 1.0
                 forever [
@@ -239,7 +239,7 @@ PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int: func [l_t
                         l_l_index5: (ji (l_l_index5 + 1.0))
                     ]
                     l_jfirst_N72209: 0.0
-                    if (not ((either (l_l_index5 < (ji (l_l_index - 1.0))) [1.0] [0.0]) <> 0.0)) [
+                    if (not (l_l_index5 < (ji (l_l_index - 1.0)))) [
                         break
                     ]
                     l_l_index6: (ji (l_l_index4 + 1.0))
@@ -249,10 +249,10 @@ PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int: func [l_t
                             l_l_index6: (ji (l_l_index6 + 1.0))
                         ]
                         l_jfirst_N72217: 0.0
-                        if (not ((either (l_l_index6 < (ji (l_l_index2 - 1.0))) [1.0] [0.0]) <> 0.0)) [
+                        if (not (l_l_index6 < (ji (l_l_index2 - 1.0)))) [
                             break
                         ]
-                        if ((either (any [((either (not ((jr_aget (jr_aget l_l_mapArray l_l_index5) l_l_index6) == 14.0)) [1.0] [0.0]) <> 0.0) ((either (not ((jr_aget (jr_aget l_l_mapData l_l_index5) l_l_index6) == 0.0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                        if (any [(not ((jr_aget (jr_aget l_l_mapArray l_l_index5) l_l_index6) == 14.0)) (not ((jr_aget (jr_aget l_l_mapData l_l_index5) l_l_index6) == 0.0))]) [
                             return 0.0
                         ]
                     ]
@@ -265,7 +265,7 @@ PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int: func [l_t
                 ]
                 l_l_x: (ji (l_l_index - (jidiv l_l_countX 2.0)))
                 l_l_y: (ji (l_l_index2 - (jidiv l_l_countY 2.0)))
-                if ((either (all [((either (all [((either (all [((either (l_l_x >= 0.0) [1.0] [0.0]) <> 0.0) ((either (l_l_y >= 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_x < (jr_alen l_l_mapData)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_y < (jr_alen (jr_aget l_l_mapData 0.0))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                if (all [(l_l_x >= 0.0) (l_l_y >= 0.0) (l_l_x < (jr_alen l_l_mapData)) (l_l_y < (jr_alen (jr_aget l_l_mapData 0.0)))]) [
                 ]
             ]
             return 0.0

@@ -78,7 +78,7 @@ HighScoresHelper__m_getNextHighScores_0: func [l_this /local l_l_highScores l_l_
         return 0.0
     ]
     l_l_index: 0.0
-    while [((either (all [((either (any [((either ((jm_getTotal_0 l_l_highScores) < 1.0) [1.0] [0.0]) <> 0.0) ((either ((HighScoresHelper__uget_lastIndex l_this) == (jm_getIndex_0 (HighScoresHelper__uget_circularIndexUtil l_this))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_index < (jr_alen (HighScoresHelper__uget_highScoresArrayP l_this))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0)] [
+    while [(all [(any [((jm_getTotal_0 l_l_highScores) < 1.0) ((HighScoresHelper__uget_lastIndex l_this) == (jm_getIndex_0 (HighScoresHelper__uget_circularIndexUtil l_this)))]) (l_l_index < (jr_alen (HighScoresHelper__uget_highScoresArrayP l_this)))])] [
         (jm_next_0 (HighScoresHelper__uget_circularIndexUtil l_this))
         if (not (jexc == 0.0)) [
             break
@@ -102,7 +102,7 @@ HighScoresHelper__m_getNextHighScores_0: func [l_this /local l_l_highScores l_l_
 ]
 HighScoresHelper__m_isAnyHighScores_0: func [l_this /local l_l_anyScores l_l_highScores l_l_index l_jfirst_N67266] [
     l_l_anyScores: 0.0 l_l_highScores: 0.0 l_l_index: 0.0 l_jfirst_N67266: 0.0
-    if ((either ((jr_alen (HighScoresHelper__uget_highScoresArrayP l_this)) < 1.0) [1.0] [0.0]) <> 0.0) [
+    if ((jr_alen (HighScoresHelper__uget_highScoresArrayP l_this)) < 1.0) [
         return 0.0
     ]
     l_l_anyScores: 0.0
@@ -114,14 +114,14 @@ HighScoresHelper__m_isAnyHighScores_0: func [l_this /local l_l_anyScores l_l_hig
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N67266: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_highScores: (jr_aget (HighScoresHelper__uget_highScoresArrayP l_this) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either ((jm_getTotal_0 l_l_highScores) > 0.0) [1.0] [0.0]) <> 0.0) [
+        if ((jm_getTotal_0 l_l_highScores) > 0.0) [
             l_l_anyScores: 1.0
         ]
     ]

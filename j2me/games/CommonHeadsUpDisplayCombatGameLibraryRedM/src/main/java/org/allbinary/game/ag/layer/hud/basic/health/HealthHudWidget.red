@@ -104,7 +104,7 @@ HealthHudWidget__new_4: func [l_p_animationInterface l_p_healthInterface l_p_loc
 ]
 HealthHudWidget__m_update_0: func [l_this /local l_l_index l_jfirst_N70183] [
     l_l_index: 0.0 l_jfirst_N70183: 0.0
-    if ((either (not ((HealthHudWidget__uget_xArray l_this) == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not ((HealthHudWidget__uget_xArray l_this) == 0.0)) [
         l_l_index: 0.0
         l_jfirst_N70183: 1.0
         forever [
@@ -112,7 +112,7 @@ HealthHudWidget__m_update_0: func [l_this /local l_l_index l_jfirst_N70183] [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N70183: 0.0
-            if (not ((either (l_l_index < (jr_alen (HealthHudWidget__uget_xArray l_this))) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index < (jr_alen (HealthHudWidget__uget_xArray l_this)))) [
                 break
             ]
             (jr_aset (HealthHudWidget__uget_xArray l_this) l_l_index (ji ((jm_getX_0 l_this) + (ji (jr_imul l_l_index 16.0)))))
@@ -147,12 +147,12 @@ HealthHudWidget__m_onHealthChange_0: func [l_this] [
         return 0.0
     ]
     (HealthHudWidget__uset_timeDelayHelper l_this (NoTimeDelayHelper__sget_SINGLETON))
-    if ((either (all [((either ((HealthHudWidget__uget_max l_this) <= 1.0) [1.0] [0.0]) <> 0.0) ((jm_isAlive_0 (HealthHudWidget__uget_healthInterface l_this)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (all [((HealthHudWidget__uget_max l_this) <= 1.0) ((jm_isAlive_0 (HealthHudWidget__uget_healthInterface l_this)) <> 0.0)]) [
         (HealthHudWidget__uset_max l_this 1.0)
-        either ((either ((ji ((HealthHudWidget__uget_healthScale l_this) - (jm_getHealth_0 (HealthHudWidget__uget_healthInterface l_this)))) > (jidiv (ji (jr_imul (HealthHudWidget__uget_healthScale l_this) 2.0)) 3.0)) [1.0] [0.0]) <> 0.0) [
+        either ((ji ((HealthHudWidget__uget_healthScale l_this) - (jm_getHealth_0 (HealthHudWidget__uget_healthInterface l_this)))) > (jidiv (ji (jr_imul (HealthHudWidget__uget_healthScale l_this) 2.0)) 3.0)) [
             (HealthHudWidget__uset_timeDelayHelper l_this (HealthHudWidget__uget_slowBeatTimeDelayHelper l_this))
         ] [
-            either ((either ((ji ((HealthHudWidget__uget_healthScale l_this) - (jm_getHealth_0 (HealthHudWidget__uget_healthInterface l_this)))) > (jidiv (HealthHudWidget__uget_healthScale l_this) 3.0)) [1.0] [0.0]) <> 0.0) [
+            either ((ji ((HealthHudWidget__uget_healthScale l_this) - (jm_getHealth_0 (HealthHudWidget__uget_healthInterface l_this)))) > (jidiv (HealthHudWidget__uget_healthScale l_this) 3.0)) [
                 (HealthHudWidget__uset_timeDelayHelper l_this (HealthHudWidget__uget_mediumBeatTimeDelayHelper l_this))
             ] [
                 (HealthHudWidget__uset_timeDelayHelper l_this (HealthHudWidget__uget_fastBeatTimeDelayHelper l_this))
@@ -176,7 +176,7 @@ HealthHudWidget__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N71174: 0.0
-        if (not ((either (l_l_index < (HealthHudWidget__uget_max l_this)) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < (HealthHudWidget__uget_max l_this))) [
             break
         ]
         if ((jm_isTime_1__hL (HealthHudWidget__uget_timeDelayHelper l_this) (jgetf_startTime (HealthHudWidget__uget_gameTickTimeDelayHelper l_this))) <> 0.0) [

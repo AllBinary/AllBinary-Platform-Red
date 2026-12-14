@@ -45,7 +45,7 @@ LeftToRightImageAnimation__init_3: func [l_this l_p_image l_p_sequenceArray l_p_
     ]
     (LeftToRightImageAnimation__initFields l_this)
     (LeftToRightImageAnimation__uset_currentWidth l_this 0.0)
-    if ((either ((jr_aget (jm_getSequence_0 l_this) 0.0) == (0.0 - 1.0)) [1.0] [0.0]) <> 0.0) [
+    if ((jr_aget (jm_getSequence_0 l_this) 0.0) == (0.0 - 1.0)) [
         (jm_setFrame_1__hI l_this (ji ((jm_getSize_0 l_this) - 1.0)))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -66,7 +66,7 @@ LeftToRightImageAnimation__new_3: func [l_p_image l_p_sequenceArray l_p_animatio
     0.0
 ]
 LeftToRightImageAnimation__m_nextFrame_0: func [l_this] [
-    either ((either ((jr_aget (jm_getSequence_0 l_this) 0.0) == (0.0 - 1.0)) [1.0] [0.0]) <> 0.0) [
+    either ((jr_aget (jm_getSequence_0 l_this) 0.0) == (0.0 - 1.0)) [
         (ImageSegmentAnimation__m_previousFrame_0 l_this)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -85,7 +85,7 @@ LeftToRightImageAnimation__m_nextFrame_0: func [l_this] [
     0.0
 ]
 LeftToRightImageAnimation__m_previousFrame_0: func [l_this] [
-    either ((either ((jr_aget (jm_getSequence_0 l_this) 0.0) == (0.0 - 1.0)) [1.0] [0.0]) <> 0.0) [
+    either ((jr_aget (jm_getSequence_0 l_this) 0.0) == (0.0 - 1.0)) [
         (ImageSegmentAnimation__m_nextFrame_0 l_this)
         if (not (jexc == 0.0)) [
             return 0.0

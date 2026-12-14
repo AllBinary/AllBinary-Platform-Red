@@ -120,7 +120,8 @@ short_tree="$(mktemp -d /tmp/redXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-java "$generator" . jprogram.red < /dev/null > generator.raw 2>&1
+# Red integration s1: the generator JVM stays under the 4 GB per process limit (SWT: 2.3 GB)
+java -Xmx3g "$generator" . jprogram.red < /dev/null > generator.raw 2>&1
 generator_status=$?
 tr -d '\r' < generator.raw > generator.out
 cat generator.out

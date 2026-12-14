@@ -92,7 +92,7 @@ FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pS
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69859: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_featureInterface: (jr_aget (jgetf_objectArray l_l_featureReleaseList) l_l_index)
@@ -104,7 +104,7 @@ FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pS
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either (not (l_l_list == (jm_getImmutableInstance_0 (FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil l_this)))) [1.0] [0.0]) <> 0.0) [
+            if (not (l_l_list == (jm_getImmutableInstance_0 (FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil l_this)))) [
                 return (jm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer l_this l_l_list l_l_layer)
             ]
         ]
@@ -142,7 +142,7 @@ FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N70451: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_relativeRelationship: (jr_aget (jgetf_objectArray l_l_list) l_l_index)

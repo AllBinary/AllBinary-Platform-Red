@@ -121,10 +121,10 @@ StringUtil__m_count_2__pSC: func [l_this l_p_string l_p_aChar /local l_l_string 
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N66891: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
-        if ((either ((jm_charAt_1__hI l_l_string l_l_index) == l_l_aChar) [1.0] [0.0]) <> 0.0) [
+        if ((jm_charAt_1__hI l_l_string l_l_index) == l_l_aChar) [
             l_l_count: (ji (l_l_count + 1.0))
         ]
     ]
@@ -138,7 +138,7 @@ StringUtil__m_count_2__pSC: func [l_this l_p_string l_p_aChar /local l_l_string 
 StringUtil__m_toString_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
-    either ((either (not (l_l_anyType == 0.0)) [1.0] [0.0]) <> 0.0) [
+    either (not (l_l_anyType == 0.0)) [
         return (jm_toString_0 l_l_anyType)
     ] [
         return (StringUtil__uget_NULL_STRING l_this)

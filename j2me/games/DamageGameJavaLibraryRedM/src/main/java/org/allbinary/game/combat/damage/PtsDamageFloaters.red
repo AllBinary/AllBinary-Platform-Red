@@ -91,7 +91,7 @@ PtsDamageFloaters__init_1: func [l_this l_p_layerInterface /local l_l_layerInter
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N70671: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         (jr_aset (PtsDamageFloaters__uget_lastDamageString l_this) l_l_index l_l_CHAR_ARRAY)
@@ -164,10 +164,10 @@ PtsDamageFloaters__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N71331: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
-        if ((either (not ((jr_aget (PtsDamageFloaters__uget_lastDamage l_this) l_l_index) == 0.0)) [1.0] [0.0]) <> 0.0) [
+        if (not ((jr_aget (PtsDamageFloaters__uget_lastDamage l_this) l_l_index) == 0.0)) [
             l_l_delta: (ji (jr_imul 10.0 (ji (l_l_index + 2.0))))
             (jm_setBasicColorP_2__hOU (PtsDamageFloaters__uget_basicSetColorUtil l_this) l_l_graphics (jm_get_0 (PtsDamageFloaters__sget_basicColorArrayIndexer)))
             if (not (jexc == 0.0)) [

@@ -83,7 +83,7 @@ SmallIntegerSingletonFactory__m_getMin_0: func [l_this /local l_l_minAllowed l_l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((SmallIntegerSingletonFactory__uget_MIN l_this) <= l_l_minAllowed) [1.0] [0.0]) <> 0.0) [
+    if ((SmallIntegerSingletonFactory__uget_MIN l_this) <= l_l_minAllowed) [
         either ((J2MEUtil__s_isJ2ME_0) <> 0.0) [
         ] [
             either ((AndroidUtil__s_isAndroid_0) <> 0.0) [
@@ -115,7 +115,7 @@ SmallIntegerSingletonFactory__m_getMin_0: func [l_this /local l_l_minAllowed l_l
             ]
         ]
     ]
-    if ((either ((SmallIntegerSingletonFactory__uget_MIN l_this) <= l_l_minAllowed) [1.0] [0.0]) <> 0.0) [
+    if ((SmallIntegerSingletonFactory__uget_MIN l_this) <= l_l_minAllowed) [
         l_l_logUtil: (LogUtil__s_getInstance_0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -153,7 +153,7 @@ SmallIntegerSingletonFactory__m_initWithRange_2__pII: func [l_this l_p_value l_p
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N68466: 0.0
-        if (not ((either (l_l_index >= (SmallIntegerSingletonFactory__uget_lastMin l_this)) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= (SmallIntegerSingletonFactory__uget_lastMin l_this))) [
             break
         ]
         (jr_aset (SmallIntegerSingletonFactory__uget_INTEGER_ARRAY l_this) (ji (l_l_index + (SmallIntegerSingletonFactory__uget_NEGATIVE_MAX l_this))) (Integer__new_1 l_l_index))
@@ -171,7 +171,7 @@ SmallIntegerSingletonFactory__m_initWithRange_2__pII: func [l_this l_p_value l_p
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N68627: 0.0
-        if (not ((either (l_l_index >= (SmallIntegerSingletonFactory__uget_lastNegativeMin l_this)) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= (SmallIntegerSingletonFactory__uget_lastNegativeMin l_this))) [
             break
         ]
         (jr_aset (SmallIntegerSingletonFactory__uget_INTEGER_ARRAY l_this) l_l_index (Integer__new_1 (ji (0.0 - l_l_index))))
@@ -182,11 +182,11 @@ SmallIntegerSingletonFactory__m_initWithRange_2__pII: func [l_this l_p_value l_p
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((SmallIntegerSingletonFactory__uget_lastMin l_this) < l_l_value) [1.0] [0.0]) <> 0.0) [
+    if ((SmallIntegerSingletonFactory__uget_lastMin l_this) < l_l_value) [
         (SmallIntegerSingletonFactory__uset_lastMin l_this l_l_value)
         (SmallIntegerSingletonFactory__uset_MIN l_this l_l_value)
     ]
-    if ((either ((SmallIntegerSingletonFactory__uget_lastNegativeMin l_this) < l_l_negativeValue) [1.0] [0.0]) <> 0.0) [
+    if ((SmallIntegerSingletonFactory__uget_lastNegativeMin l_this) < l_l_negativeValue) [
         (SmallIntegerSingletonFactory__uset_lastNegativeMin l_this l_l_negativeValue)
     ]
     return 0.0
@@ -194,7 +194,7 @@ SmallIntegerSingletonFactory__m_initWithRange_2__pII: func [l_this l_p_value l_p
 ]
 SmallIntegerSingletonFactory__m_init_0: func [l_this /local l_l_index l_jfirst_N69052 l_jfirst_N69216] [
     l_l_index: 0.0 l_jfirst_N69052: 0.0 l_jfirst_N69216: 0.0
-    if ((either (any [((either ((SmallIntegerSingletonFactory__uget_lastMin l_this) < (SmallIntegerSingletonFactory__uget_POSITIVE_MAX l_this)) [1.0] [0.0]) <> 0.0) ((either ((SmallIntegerSingletonFactory__uget_lastNegativeMin l_this) < (SmallIntegerSingletonFactory__uget_NEGATIVE_MAX l_this)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (any [((SmallIntegerSingletonFactory__uget_lastMin l_this) < (SmallIntegerSingletonFactory__uget_POSITIVE_MAX l_this)) ((SmallIntegerSingletonFactory__uget_lastNegativeMin l_this) < (SmallIntegerSingletonFactory__uget_NEGATIVE_MAX l_this))]) [
         l_l_index: (ji ((SmallIntegerSingletonFactory__uget_POSITIVE_MAX l_this) - 1.0))
         l_jfirst_N69052: 1.0
         forever [
@@ -202,7 +202,7 @@ SmallIntegerSingletonFactory__m_init_0: func [l_this /local l_l_index l_jfirst_N
                 l_l_index: (ji (l_l_index - 1.0))
             ]
             l_jfirst_N69052: 0.0
-            if (not ((either (l_l_index >= (SmallIntegerSingletonFactory__uget_lastMin l_this)) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index >= (SmallIntegerSingletonFactory__uget_lastMin l_this))) [
                 break
             ]
             (jr_aset (SmallIntegerSingletonFactory__uget_INTEGER_ARRAY l_this) (ji (l_l_index + (SmallIntegerSingletonFactory__uget_NEGATIVE_MAX l_this))) (Integer__new_1 l_l_index))
@@ -220,7 +220,7 @@ SmallIntegerSingletonFactory__m_init_0: func [l_this /local l_l_index l_jfirst_N
                 l_l_index: (ji (l_l_index - 1.0))
             ]
             l_jfirst_N69216: 0.0
-            if (not ((either (l_l_index >= (SmallIntegerSingletonFactory__uget_lastNegativeMin l_this)) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index >= (SmallIntegerSingletonFactory__uget_lastNegativeMin l_this))) [
                 break
             ]
             (jr_aset (SmallIntegerSingletonFactory__uget_INTEGER_ARRAY l_this) l_l_index (Integer__new_1 (ji (0.0 - l_l_index))))
@@ -272,7 +272,7 @@ SmallIntegerSingletonFactory__m_getAt_1__pI: func [l_this l_p_index /local l_l_i
 SmallIntegerSingletonFactory__m_getAtNoThrow_1__pI: func [l_this l_p_index /local l_l_index] [
     l_l_index: 0.0
     l_l_index: l_p_index
-    if ((either ((ji (l_l_index + (SmallIntegerSingletonFactory__uget_NEGATIVE_MAX l_this))) > (ji ((jr_alen (SmallIntegerSingletonFactory__uget_INTEGER_ARRAY l_this)) - 1.0))) [1.0] [0.0]) <> 0.0) [
+    if ((ji (l_l_index + (SmallIntegerSingletonFactory__uget_NEGATIVE_MAX l_this))) > (ji ((jr_alen (SmallIntegerSingletonFactory__uget_INTEGER_ARRAY l_this)) - 1.0))) [
         return (jr_aget (SmallIntegerSingletonFactory__uget_INTEGER_ARRAY l_this) (ji ((0.0 - 1.0) + (SmallIntegerSingletonFactory__uget_NEGATIVE_MAX l_this))))
     ]
     return (jr_aget (SmallIntegerSingletonFactory__uget_INTEGER_ARRAY l_this) (ji (l_l_index + (SmallIntegerSingletonFactory__uget_NEGATIVE_MAX l_this))))
@@ -286,7 +286,7 @@ SmallIntegerSingletonFactory__m_createInstance_1__pI: func [l_this l_p_index /lo
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_integer == 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_integer == 0.0) [
         l_l_integer: (Integer__new_1 l_l_index)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -300,7 +300,7 @@ SmallIntegerSingletonFactory__m_getString_1__pI: func [l_this l_p_index /local l
     l_l_index: 0.0 l_l_i: 0.0
     l_l_index: l_p_index
     l_l_i: (ji (l_l_index + (SmallIntegerSingletonFactory__uget_NEGATIVE_MAX l_this)))
-    if ((either ((jr_aget (SmallIntegerSingletonFactory__uget_STRING_ARRAY l_this) l_l_i) == 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((jr_aget (SmallIntegerSingletonFactory__uget_STRING_ARRAY l_this) l_l_i) == 0.0) [
         (jr_aset (SmallIntegerSingletonFactory__uget_STRING_ARRAY l_this) l_l_i (jm_toString_0 (jr_aget (SmallIntegerSingletonFactory__uget_INTEGER_ARRAY l_this) l_l_i)))
         if (not (jexc == 0.0)) [
             return 0.0

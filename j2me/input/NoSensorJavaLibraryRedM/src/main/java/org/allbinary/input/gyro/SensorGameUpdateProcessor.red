@@ -78,7 +78,7 @@ SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny: func [l_this l_p_any
     0.0
 ]
 SensorGameUpdateProcessor__m_isAnySensor_0: func [l_this] [
-    either ((either ((SensorGameUpdateProcessor__uget_inputSensor l_this) == (NoAllBinarySensor__s_getInstance_0)) [1.0] [0.0]) <> 0.0) [
+    either ((SensorGameUpdateProcessor__uget_inputSensor l_this) == (NoAllBinarySensor__s_getInstance_0)) [
         return 0.0
     ] [
         return 1.0

@@ -72,7 +72,7 @@ InGameOptionsFormFactory__new_0: func [/local l_this] [
 ]
 InGameOptionsFormFactory__s_getInstance_0: func [] [
     (InGameOptionsFormFactory__clinit)
-    if ((either ((InGameOptionsFormFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((InGameOptionsFormFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (InGameOptionsFormFactory__sset_instance (InGameOptionsFormFactory__new_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -90,7 +90,7 @@ InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicCo
     l_l_backgrounBasicColor: l_p_backgrounBasicColor
     l_l_foregroundBasicColor: l_p_foregroundBasicColor
     forever [
-        if ((either ((InGameOptionsFormFactory__uget_SINGLETON l_this) == (CommandForm__s_getNullCommandForm_0)) [1.0] [0.0]) <> 0.0) [
+        if ((InGameOptionsFormFactory__uget_SINGLETON l_this) == (CommandForm__s_getNullCommandForm_0)) [
             (jm_init_0 l_l_initInterface)
             if (not (jexc == 0.0)) [
                 break

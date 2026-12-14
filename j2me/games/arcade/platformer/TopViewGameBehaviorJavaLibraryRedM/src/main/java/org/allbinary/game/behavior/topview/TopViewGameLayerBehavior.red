@@ -70,7 +70,7 @@ TopViewGameLayerBehavior__new_1: func [l_p_maxGravityActionIndex /local l_this] 
     0.0
 ]
 TopViewGameLayerBehavior__m_gravity_0: func [l_this] [
-    if ((either ((TopViewGameLayerBehavior__uget_gravityActionIndex l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((TopViewGameLayerBehavior__uget_gravityActionIndex l_this) == 0.0) [
         (TopViewGameLayerBehavior__uset_gravityActionIndex l_this (ji ((TopViewGameLayerBehavior__uget_gravityActionIndex l_this) + 1.0)))
         (TopViewGameLayerBehavior__uset_isFallingWithoutJumpAttempt l_this 1.0)
     ]
@@ -106,7 +106,7 @@ TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationPr
     l_l_jumpBehavior: l_p_jumpBehavior
     l_l_accelerationMultiplier: l_p_accelerationMultiplier
     either ((jnot (TopViewGameLayerBehavior__uget_isJumpOver l_this)) <> 0.0) [
-        either ((either ((TopViewGameLayerBehavior__uget_gravityActionIndex l_this) < (TopViewGameLayerBehavior__uget_maxGravityActionIndex l_this)) [1.0] [0.0]) <> 0.0) [
+        either ((TopViewGameLayerBehavior__uget_gravityActionIndex l_this) < (TopViewGameLayerBehavior__uget_maxGravityActionIndex l_this)) [
             l_l_acceleration2: (ji (jr_imul (ji (0.0 - (jm_getForward_0 l_l_acceleration))) l_l_accelerationMultiplier))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -137,7 +137,7 @@ TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationPr
 TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties: func [l_this l_p_velocityProperties /local l_l_velocityProperties] [
     l_l_velocityProperties: 0.0
     l_l_velocityProperties: l_p_velocityProperties
-    if ((either (all [((either ((TopViewGameLayerBehavior__uget_gravityActionIndex l_this) > 0.0) [1.0] [0.0]) <> 0.0) ((either ((jm_getUnscaled_0 (jm_getVelocityYBasicDecimalP_0 l_l_velocityProperties)) > 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (all [((TopViewGameLayerBehavior__uget_gravityActionIndex l_this) > 0.0) ((jm_getUnscaled_0 (jm_getVelocityYBasicDecimalP_0 l_l_velocityProperties)) > 0.0)]) [
         (TopViewGameLayerBehavior__uset_isJumpOver l_this 1.0)
     ]
     return 0.0

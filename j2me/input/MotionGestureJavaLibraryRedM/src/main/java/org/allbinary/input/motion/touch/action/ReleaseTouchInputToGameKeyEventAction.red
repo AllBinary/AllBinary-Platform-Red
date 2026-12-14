@@ -49,7 +49,7 @@ ReleaseTouchInputToGameKeyEventAction__initFields: func [l_this] [
 ]
 ReleaseTouchInputToGameKeyEventAction__s_getInstance_0: func [] [
     (ReleaseTouchInputToGameKeyEventAction__clinit)
-    if ((either ((ReleaseTouchInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((ReleaseTouchInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (ReleaseTouchInputToGameKeyEventAction__sset_instance (ReleaseTouchInputToGameKeyEventAction__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

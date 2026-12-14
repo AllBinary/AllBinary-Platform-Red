@@ -97,7 +97,7 @@ CommandCurrentSelectionForm__m_initAnimations_0: func [l_this /local l_l_nullAni
     l_jfirst_N75437: 1.0
     forever [
         l_jfirst_N75437: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jr_aset (CommandCurrentSelectionForm__uget_selectedAnimationArray l_this) l_l_index l_l_nullAnimation)
@@ -112,7 +112,7 @@ CommandCurrentSelectionForm__m_initAnimations_0: func [l_this /local l_l_nullAni
     l_jfirst_N75551: 1.0
     forever [
         l_jfirst_N75551: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jr_aset (CommandCurrentSelectionForm__uget_unSelectedAnimationArray l_this) l_l_index l_l_nullAnimation)
@@ -133,7 +133,7 @@ CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA: func [l_this l_p_it
     l_jfirst_N75690: 1.0
     forever [
         l_jfirst_N75690: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jm_addAt_2__hIO l_this l_l_index (jr_aget l_l_items l_l_index))
@@ -169,7 +169,7 @@ CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem: func [l_this l_p
     l_l_offset: (ji (0.0 - (ji ((CommandCurrentSelectionForm__uget_halfBorder l_this) + l_l_adjustedBorder))))
     l_l_rectWidth: (ji ((ji (l_l_width + (CommandCurrentSelectionForm__uget_border l_this))) - l_l_adjustedBorder))
     l_l_rectHeight: (ji ((ji (l_l_height + (CommandCurrentSelectionForm__uget_border l_this))) - l_l_adjustedBorder))
-    either ((either (any [((J2MEUtil__s_isJ2ME_0) <> 0.0) ((J2MEUtil__s_isHTML_0) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [((J2MEUtil__s_isJ2ME_0) <> 0.0) ((J2MEUtil__s_isHTML_0) <> 0.0)]) [
         (jr_aset (CommandCurrentSelectionForm__uget_selectedAnimationArray l_this) l_l_index (RectangleAdjustedAnimation__new_5 l_l_rectWidth l_l_rectHeight l_l_offset l_l_offset l_l_selectedButtonColor))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -181,7 +181,7 @@ CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem: func [l_this l_p
         ]
     ]
     l_l_adjustedBorder: 4.0
-    either ((either (any [((J2MEUtil__s_isJ2ME_0) <> 0.0) ((J2MEUtil__s_isHTML_0) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [((J2MEUtil__s_isJ2ME_0) <> 0.0) ((J2MEUtil__s_isHTML_0) <> 0.0)]) [
         (jr_aset (CommandCurrentSelectionForm__uget_unSelectedAnimationArray l_this) l_l_index (RectangleAdjustedAnimation__new_5 l_l_rectWidth l_l_rectHeight l_l_offset l_l_offset l_l_buttonColor))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -203,7 +203,7 @@ CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA: func [
     l_jfirst_N76875: 1.0
     forever [
         l_jfirst_N76875: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jm_preMeasurement_1__hO__xGraphics (jr_aget l_l_items l_l_index) l_l_graphics)
@@ -243,7 +243,7 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem: func [l_this 
     l_l_offset: (ji (0.0 - (ji ((CommandCurrentSelectionForm__uget_halfBorder l_this) + l_l_adjustedBorder))))
     l_l_rectWidth: (ji ((ji (l_l_width + (CommandCurrentSelectionForm__uget_border l_this))) - l_l_adjustedBorder))
     l_l_rectHeight: (ji ((ji (l_l_height + (CommandCurrentSelectionForm__uget_border l_this))) - l_l_adjustedBorder))
-    either ((either (any [((J2MEUtil__s_isJ2ME_0) <> 0.0) ((J2MEUtil__s_isHTML_0) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [((J2MEUtil__s_isJ2ME_0) <> 0.0) ((J2MEUtil__s_isHTML_0) <> 0.0)]) [
         l_l_rectangleAdjustedAnimation: (jr_aget (CommandCurrentSelectionForm__uget_selectedAnimationArray l_this) l_l_index)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -295,7 +295,7 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem: func [l_this 
         ]
     ]
     l_l_adjustedBorder: 4.0
-    either ((either (any [((J2MEUtil__s_isJ2ME_0) <> 0.0) ((J2MEUtil__s_isHTML_0) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [((J2MEUtil__s_isJ2ME_0) <> 0.0) ((J2MEUtil__s_isHTML_0) <> 0.0)]) [
         l_l_rectangleAdjustedAnimation: (jr_aget (CommandCurrentSelectionForm__uget_unSelectedAnimationArray l_this) l_l_index)
         if (not (jexc == 0.0)) [
             return 0.0

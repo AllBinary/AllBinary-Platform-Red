@@ -180,7 +180,7 @@ Layer__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_graphics l
 Layer__m_setLayerWidth_1__pI: func [l_this l_p_width /local l_l_width] [
     l_l_width: 0.0
     l_l_width: l_p_width
-    if ((either (l_l_width < 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_width < 0.0) [
         (jthrow (IllegalArgumentException__new_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -193,7 +193,7 @@ Layer__m_setLayerWidth_1__pI: func [l_this l_p_width /local l_l_width] [
 Layer__m_setLayerHeight_1__pI: func [l_this l_p_height /local l_l_height] [
     l_l_height: 0.0
     l_l_height: l_p_height
-    if ((either (l_l_height < 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_height < 0.0) [
         (jthrow (IllegalArgumentException__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

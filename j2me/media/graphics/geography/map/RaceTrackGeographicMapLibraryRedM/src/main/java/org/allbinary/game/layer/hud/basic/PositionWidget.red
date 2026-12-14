@@ -99,19 +99,19 @@ PositionWidget__s_toString_1__pI: func [l_p_position /local l_l_position l_l_str
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_position == 1.0) [1.0] [0.0]) <> 0.0) [
+    either (l_l_position == 1.0) [
         (jm_append_1__hS l_l_stringBuffer (jr_str (jr_lit "jls_d6df18218b8784da")))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
-        either ((either (l_l_position == 2.0) [1.0] [0.0]) <> 0.0) [
+        either (l_l_position == 2.0) [
             (jm_append_1__hS l_l_stringBuffer (jr_str (jr_lit "jls_1e08ea7f2288a1f3")))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
-            either ((either (l_l_position == 3.0) [1.0] [0.0]) <> 0.0) [
+            either (l_l_position == 3.0) [
                 (jm_append_1__hS l_l_stringBuffer (jr_str (jr_lit "jls_6798f1b9d2bee51d")))
                 if (not (jexc == 0.0)) [
                     return 0.0

@@ -347,7 +347,7 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_level == (jm_getLevel_0 (jgetf_LOAD_TOUCH l_l_resourceLoadingLevelFactory))) [1.0] [0.0]) <> 0.0) [
+    either (l_l_level == (jm_getLevel_0 (jgetf_LOAD_TOUCH l_l_resourceLoadingLevelFactory))) [
         return 1.0
     ] [
         return (BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__hI l_this l_l_level)

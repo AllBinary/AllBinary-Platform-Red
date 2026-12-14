@@ -118,7 +118,7 @@ DestroyedEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject: func [l_this l_
     l_jfirst_N74345: 1.0
     forever [
         l_jfirst_N74345: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         forever [

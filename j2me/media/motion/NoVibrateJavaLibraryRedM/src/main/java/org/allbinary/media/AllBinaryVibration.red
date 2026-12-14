@@ -70,7 +70,7 @@ AllBinaryVibration__s_getInstance_0: func [] [
 ]
 AllBinaryVibration__s_init_0: func [] [
     (AllBinaryVibration__clinit)
-    either ((either ((jm_intValue_0 (jm_getValue_0 (jgetf_VIBRATION (GameConfigurationCentral__s_getInstance_0)))) == 0.0) [1.0] [0.0]) <> 0.0) [
+    either ((jm_intValue_0 (jm_getValue_0 (jgetf_VIBRATION (GameConfigurationCentral__s_getInstance_0)))) == 0.0) [
         (AllBinaryVibration__sset_VIBRATION (AllBinaryNoVibration__sget_NO_VIBRATION))
     ] [
         (AllBinaryVibration__sset_VIBRATION (AllBinaryVibration__new_0))

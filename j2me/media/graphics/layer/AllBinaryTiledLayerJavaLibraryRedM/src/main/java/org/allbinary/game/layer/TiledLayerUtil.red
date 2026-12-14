@@ -78,10 +78,10 @@ TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int: 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((ji (l_l_x + l_l_width)) > l_l_maxRight) [1.0] [0.0]) <> 0.0) [
+    if ((ji (l_l_x + l_l_width)) > l_l_maxRight) [
         l_l_newX: l_l_maxRight
     ]
-    if ((either (l_l_x < l_l_mapBorderBufferWidth) [1.0] [0.0]) <> 0.0) [
+    if (l_l_x < l_l_mapBorderBufferWidth) [
         l_l_newX: l_l_mapBorderBufferWidth
     ]
     return l_l_newX
@@ -99,10 +99,10 @@ TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int: 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((ji (l_l_y + l_l_height)) > l_l_maxBottom) [1.0] [0.0]) <> 0.0) [
+    if ((ji (l_l_y + l_l_height)) > l_l_maxBottom) [
         l_l_newY: l_l_maxBottom
     ]
-    if ((either (l_l_y < l_l_mapBorderBufferHeight) [1.0] [0.0]) <> 0.0) [
+    if (l_l_y < l_l_mapBorderBufferHeight) [
         l_l_newY: l_l_mapBorderBufferHeight
     ]
     return l_l_newY
@@ -119,10 +119,10 @@ TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int: func [l_this
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_x >= l_l_maxRight) [1.0] [0.0]) <> 0.0) [
+    if (l_l_x >= l_l_maxRight) [
         l_l_newX: l_l_maxRight
     ]
-    if ((either (l_l_x < 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_x < 0.0) [
         l_l_newX: 0.0
     ]
     return l_l_newX
@@ -139,10 +139,10 @@ TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int: func [l_this
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_y >= l_l_maxBottom) [1.0] [0.0]) <> 0.0) [
+    if (l_l_y >= l_l_maxBottom) [
         l_l_newY: l_l_maxBottom
     ]
-    if ((either (l_l_y < 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_y < 0.0) [
         l_l_newY: 0.0
     ]
     return l_l_newY

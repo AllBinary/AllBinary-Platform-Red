@@ -88,7 +88,7 @@ AllBinaryLayerManager__m_log_0: func [l_this /local l_l_size l_l_index l_jfirst_
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N70023: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_layerProcessorInterface: (jr_aget (AllBinaryLayerManager__uget_basicLayerProcessorArray l_this) l_l_index)
@@ -151,7 +151,7 @@ AllBinaryLayerManager__m_appendProcessors_1__pO__xAllBinaryLayer: func [l_this l
     l_jfirst_N70634: 1.0
     forever [
         l_jfirst_N70634: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_layerProcessorInterface: (jr_aget (AllBinaryLayerManager__uget_basicLayerProcessorArray l_this) l_l_index)
@@ -187,7 +187,7 @@ AllBinaryLayerManager__m_remove_1__pO__xAllBinaryLayer: func [l_this l_p_layerIn
     l_jfirst_N71002: 1.0
     forever [
         l_jfirst_N71002: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_layerProcessorInterface: (jr_aget (AllBinaryLayerManager__uget_basicLayerProcessorArray l_this) l_l_index)
@@ -220,7 +220,7 @@ AllBinaryLayerManager__m_process_0: func [l_this /local l_l_layerProcessorInterf
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N71332: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_layerProcessorInterface: (jr_aget (AllBinaryLayerManager__uget_basicLayerProcessorArray l_this) l_l_index)
@@ -249,7 +249,7 @@ AllBinaryLayerManager__m_cleanup_0: func [l_this /local l_l_layerProcessorInterf
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N71589: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_layerProcessorInterface: (jr_aget (AllBinaryLayerManager__uget_basicLayerProcessorArray l_this) l_l_index)

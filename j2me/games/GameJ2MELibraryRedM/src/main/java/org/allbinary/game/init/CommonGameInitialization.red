@@ -70,7 +70,7 @@ CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_Command
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (all [((jnot (jm_isGameInitialized_0 l_this)) <> 0.0) ((either (l_l_level == (jm_getLevel_0 (jgetf_LOAD_ALL l_l_resourceLoadingLevelFactory))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (all [((jnot (jm_isGameInitialized_0 l_this)) <> 0.0) (l_l_level == (jm_getLevel_0 (jgetf_LOAD_ALL l_l_resourceLoadingLevelFactory)))]) [
         (jm_setGameInitialized_1__hZ l_this 1.0)
         if (not (jexc == 0.0)) [
             return 0.0

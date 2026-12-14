@@ -102,7 +102,7 @@ LayerProcessor__m_process_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBin
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69940: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         (jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int l_this l_l_allBinaryLayerManager (jm_getLayerAt_1__hI l_l_layerManager l_l_index) l_l_index)

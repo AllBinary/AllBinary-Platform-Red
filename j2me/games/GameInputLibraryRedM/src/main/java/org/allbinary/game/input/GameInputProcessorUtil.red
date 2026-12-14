@@ -67,14 +67,14 @@ GameInputProcessorUtil__s_init_1__pA: func [l_p_inputProcessorArray /local l_l_i
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N66597: 0.0
-        if (not ((either (l_l_index < l_l_total) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_total)) [
             break
         ]
         l_l_inputProcessorCanBeNull: (jr_aget l_l_inputProcessorArray l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (l_l_inputProcessorCanBeNull == 0.0) [1.0] [0.0]) <> 0.0) [
+        if (l_l_inputProcessorCanBeNull == 0.0) [
             (jr_aset l_l_inputProcessorArray l_l_index l_l_noInputProcessor)
             if (not (jexc == 0.0)) [
                 break

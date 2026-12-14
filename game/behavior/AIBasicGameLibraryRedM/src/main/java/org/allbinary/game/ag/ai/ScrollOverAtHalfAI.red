@@ -79,25 +79,25 @@ ScrollOverAtHalfAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_x > (ji ((jm_getLastWidth_0 l_l_displayInfo) - l_l_halfWidth))) [1.0] [0.0]) <> 0.0) [
+    if (l_l_x > (ji ((jm_getLastWidth_0 l_l_displayInfo) - l_l_halfWidth))) [
         (jm_setPosition_3__hIII l_l_ownerLayerInterface (ji (l_l_halfWidth + 1.0)) l_l_y (jm_getZP_0 l_l_ownerLayerInterface))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ]
-    if ((either (l_l_y > (ji ((jm_getLastHeight_0 l_l_displayInfo) - l_l_halfHeight))) [1.0] [0.0]) <> 0.0) [
+    if (l_l_y > (ji ((jm_getLastHeight_0 l_l_displayInfo) - l_l_halfHeight))) [
         (jm_setPosition_3__hIII l_l_ownerLayerInterface l_l_x (ji (l_l_halfHeight + 1.0)) (jm_getZP_0 l_l_ownerLayerInterface))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ]
-    if ((either (l_l_x < (ji (0.0 - l_l_halfWidth))) [1.0] [0.0]) <> 0.0) [
+    if (l_l_x < (ji (0.0 - l_l_halfWidth))) [
         (jm_setPosition_3__hIII l_l_ownerLayerInterface (ji ((jm_getLastWidth_0 l_l_displayInfo) - l_l_halfWidth)) l_l_y (jm_getZP_0 l_l_ownerLayerInterface))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ]
-    if ((either (l_l_y < (ji (0.0 - l_l_halfHeight))) [1.0] [0.0]) <> 0.0) [
+    if (l_l_y < (ji (0.0 - l_l_halfHeight))) [
         (jm_setPosition_3__hIII l_l_ownerLayerInterface l_l_x (ji ((jm_getLastHeight_0 l_l_displayInfo) - l_l_halfHeight)) (jm_getZP_0 l_l_ownerLayerInterface))
         if (not (jexc == 0.0)) [
             return 0.0

@@ -89,10 +89,10 @@ RTSLayerUtil__m_createWeaponProperties_3__pOII__xWeaponProperties_int_int: func 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_lastLevel > l_l_currentLevel) [1.0] [0.0]) <> 0.0) [
+    either (l_l_lastLevel > l_l_currentLevel) [
         l_l_reloadTime: (jladd l_l_reloadTime 50.0)
     ] [
-        if ((either (l_l_lastLevel < l_l_currentLevel) [1.0] [0.0]) <> 0.0) [
+        if (l_l_lastLevel < l_l_currentLevel) [
             l_l_reloadTime: (jlsub l_l_reloadTime 50.0)
         ]
     ]
@@ -121,7 +121,7 @@ RTSLayerUtil__m_downgrade_1__pO__xRTSLayer: func [l_this l_p_rtsLayer /local l_l
     l_jfirst_N80816: 1.0
     forever [
         l_jfirst_N80816: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_partInterface: (jr_aget l_l_partInterfaceArray l_l_index)
@@ -160,7 +160,7 @@ RTSLayerUtil__m_upgrade_1__pO__xRTSLayer: func [l_this l_p_rtsLayer /local l_l_r
     l_jfirst_N81270: 1.0
     forever [
         l_jfirst_N81270: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_partInterface: (jr_aget l_l_partInterfaceArray l_l_index)
@@ -222,7 +222,7 @@ RTSLayerUtil__m_getCost_1__pO__xRTSLayer: func [l_this l_p_rtsLayer /local l_l_r
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N82160: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_partInterface: (jr_aget l_l_partInterfaceArray l_l_index)
@@ -265,7 +265,7 @@ RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer: func [l_this l_p_rtsLayer /lo
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N82650: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_partInterface: (jr_aget l_l_partInterfaceArray l_l_index)
@@ -318,7 +318,7 @@ RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer: func [l_this l_p_rtsLayer /loca
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N83413: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_partInterface: (jr_aget l_l_partInterfaceArray l_l_index)
@@ -361,7 +361,7 @@ RTSLayerUtil__m_destroyAndClear_1__pO__xBasicArrayList: func [l_this l_p_list /l
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N83932: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_rtsLayer: (jm_get_1__hI l_l_list l_l_index)

@@ -224,7 +224,7 @@ ArrayUtil__m_reverse_1__pA__xintA: func [l_this l_p_intArray /local l_l_intArray
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N70021: 0.0
-        if (not ((either (l_l_index <= l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index <= l_l_size)) [
             break
         ]
         l_l_temp: (jr_aget l_l_intArray l_l_index)
@@ -262,7 +262,7 @@ ArrayUtil__m_flip_3__pAII__xintA_int_int: func [l_this l_p_intArray l_p_width l_
             l_l_y: (ji (l_l_y + 1.0))
         ]
         l_jfirst_N70424: 0.0
-        if (not ((either (l_l_y <= (jidiv l_l_length 2.0)) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_y <= (jidiv l_l_length 2.0))) [
             break
         ]
         l_l_x: 0.0
@@ -272,7 +272,7 @@ ArrayUtil__m_flip_3__pAII__xintA_int_int: func [l_this l_p_intArray l_p_width l_
                 l_l_x: (ji (l_l_x + 1.0))
             ]
             l_jfirst_N70432: 0.0
-            if (not ((either (l_l_x < l_l_width) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_x < l_l_width)) [
                 break
             ]
             l_l_rowIndex: (ji (jr_imul (ji (l_l_length - l_l_y)) l_l_width))
@@ -323,7 +323,7 @@ ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA: func [l_this l_p_twoD
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N71144: 0.0
-        if (not ((either (l_l_index < l_l_endIndex) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_endIndex)) [
             break
         ]
         (jm_append_1__hS l_l_stringBuffer (jgetf_BRACE_OPEN l_l_commonSeps))
@@ -337,7 +337,7 @@ ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA: func [l_this l_p_twoD
                 l_l_index2: (ji (l_l_index2 + 1.0))
             ]
             l_jfirst_N71191: 0.0
-            if (not ((either (l_l_index2 < l_l_endIndex2) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index2 < l_l_endIndex2)) [
                 break
             ]
             (jm_appendint_1__hU l_l_stringBuffer (ji (jr_aget (jr_aget l_l_twoDimensionalIntArray l_l_index) l_l_index2)))
@@ -386,7 +386,7 @@ ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA: func [l_this l_p_objectArray 
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N71693: 0.0
-        if (not ((either (l_l_index < (jr_alen l_l_objectArray)) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < (jr_alen l_l_objectArray))) [
             break
         ]
         (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO (StringUtil__s_getInstance_0) (jr_aget l_l_objectArray l_l_index)))
@@ -423,7 +423,7 @@ ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA: func [l_this l_p_byteArray /lo
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N72073: 0.0
-        if (not ((either (l_l_index < (jr_alen l_l_byteArray)) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < (jr_alen l_l_byteArray))) [
             break
         ]
         (jm_appendbyte_1__hI l_l_stringBuffer (jr_aget l_l_byteArray l_l_index))

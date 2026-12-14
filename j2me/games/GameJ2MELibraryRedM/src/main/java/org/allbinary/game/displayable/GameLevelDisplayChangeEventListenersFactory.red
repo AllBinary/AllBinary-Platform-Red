@@ -97,7 +97,7 @@ GameLevelDisplayChangeEventListenersFactory__m_clear_0: func [l_this /local l_l_
     l_jfirst_N67390: 1.0
     forever [
         l_jfirst_N67390: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_displayChangeEventListener: (jr_aget (jgetf_objectArray (GameLevelDisplayChangeEventListenersFactory__uget_list l_this)) l_l_index)

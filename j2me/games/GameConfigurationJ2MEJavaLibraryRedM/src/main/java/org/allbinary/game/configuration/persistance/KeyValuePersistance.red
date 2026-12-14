@@ -111,7 +111,7 @@ KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int: f
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either (not (l_l_recordAsBytes == 0.0)) [1.0] [0.0]) <> 0.0) [
+            if (not (l_l_recordAsBytes == 0.0)) [
                 l_l_byteArrayInputStream: (ByteArrayInputStream__new_1 l_l_recordAsBytes)
                 if (not (jexc == 0.0)) [
                     break
@@ -131,7 +131,7 @@ KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int: f
                         l_l_index: (ji (l_l_index + 1.0))
                     ]
                     l_jfirst_N72872: 0.0
-                    if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+                    if (not (l_l_index < l_l_size)) [
                         break
                     ]
                     l_l_name: (jm_readUTF_0 l_l_inputStream)
@@ -179,7 +179,7 @@ KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int: f
     ]
     l_jsave_N71900: jexc
     jexc: 0.0
-    if ((either (not (l_l_recordStore == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_recordStore == 0.0)) [
         (PreLogUtil__s_put_3__hSOS (jgetf_CLOSING_RECORDSTORE (KeyValuePersistance__uget_persistanceStrings l_this)) l_this (jgetf_LOAD_ALL (KeyValuePersistance__uget_persistanceStrings l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -238,7 +238,7 @@ KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable: 
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N74004: 0.0
-            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index < l_l_size)) [
                 break
             ]
             (jm_writeUTF_1__hO__xString l_l_outputStream (jr_aget l_l_objectArray l_l_index))
@@ -289,7 +289,7 @@ KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable: 
     ]
     l_jsave_N73345: jexc
     jexc: 0.0
-    if ((either (not (l_l_recordStore == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_recordStore == 0.0)) [
         (PreLogUtil__s_put_3__hSOS (jgetf_CLOSING_RECORDSTORE (KeyValuePersistance__uget_persistanceStrings l_this)) l_this (jgetf_SAVE (KeyValuePersistance__uget_commonStrings l_this)))
         if (not (jexc == 0.0)) [
             return 0.0

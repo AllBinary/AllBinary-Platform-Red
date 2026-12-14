@@ -154,10 +154,10 @@ ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean: func [l_this l_
         return 0.0
     ]
     if (l_l_resize <> 0.0) [
-        if ((either (l_l_newWidth < l_l_newHeight) [1.0] [0.0]) <> 0.0) [
+        if (l_l_newWidth < l_l_newHeight) [
             l_l_newWidth: l_l_newHeight
         ]
-        if ((either (l_l_newHeight < l_l_newWidth) [1.0] [0.0]) <> 0.0) [
+        if (l_l_newHeight < l_l_newWidth) [
             l_l_newHeight: l_l_newWidth
         ]
     ]

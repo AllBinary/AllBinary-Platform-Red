@@ -63,7 +63,7 @@ FilePathData__init_0: func [l_this] [
         return 0.0
     ]
     (FilePathData__initFields l_this)
-    if ((either ((File__sget_separatorChar) == 92.0) [1.0] [0.0]) <> 0.0) [
+    if ((File__sget_separatorChar) == 92.0) [
         (FilePathData__uset_PATH_START l_this (jr_concat (File__sget_separator) (File__sget_separator)))
     ]
     return 0.0

@@ -175,7 +175,7 @@ BuildingLayer__m_onMovement_1__pO__xTrackingEvent: func [l_this l_p_trackingEven
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (not ((jr_aget (jm_getGroupInterface_0 l_l_layerInterface) 0.0) == (jr_aget (jm_getGroupInterface_0 l_this) 0.0))) [1.0] [0.0]) <> 0.0) [
+        if (not ((jr_aget (jm_getGroupInterface_0 l_l_layerInterface) 0.0) == (jr_aget (jm_getGroupInterface_0 l_this) 0.0))) [
             (jm_onMovementFound_1__hO l_l_layerInterface (BuildingLayer__uget_trackingEvent l_this))
             if (not (jexc == 0.0)) [
                 break
@@ -216,7 +216,7 @@ BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager: func [l_this l_
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            either ((either (all [((either (l_l_currentFrame == l_l_size) [1.0] [0.0]) <> 0.0) ((jnot (jm_isTimeTNT_0 (BuildingLayer__uget_timeDelayHelper l_this))) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+            either (all [(l_l_currentFrame == l_l_size) ((jnot (jm_isTimeTNT_0 (BuildingLayer__uget_timeDelayHelper l_this))) <> 0.0)]) [
                 if ((jnot (jm_isAlive_0 (jm_getHealthInterface_0 l_this))) <> 0.0) [
                     (jm_setDestroyed_1__hZ l_this 1.0)
                     if (not (jexc == 0.0)) [
@@ -412,7 +412,7 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0: func [l_this /local l_l_occu
             l_l_index2: (ji (l_l_index2 - 1.0))
         ]
         l_jfirst_N91561: 0.0
-        if (not ((either (l_l_index2 >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index2 >= 0.0)) [
             break
         ]
         l_l_pathsList: (BasicArrayListD__new_0)
@@ -430,14 +430,14 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0: func [l_this /local l_l_occu
                 l_l_index: (ji (l_l_index - 1.0))
             ]
             l_jfirst_N91654: 0.0
-            if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index >= 0.0)) [
                 break
             ]
             l_l_surroundGeographicMapCellPosition: (jm_get_1__hI l_l_surroundList l_l_index)
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either (not ((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition l_l_geographicMapDirectionUtil l_l_surroundGeographicMapCellPosition l_l_occupyGeographicMapCellPosition) == l_l_NO_DIRECTION)) [1.0] [0.0]) <> 0.0) [
+            if (not ((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition l_l_geographicMapDirectionUtil l_l_surroundGeographicMapCellPosition l_l_occupyGeographicMapCellPosition) == l_l_NO_DIRECTION)) [
                 l_l_list: (BasicArrayListS__new_1 1.0)
                 if (not (jexc == 0.0)) [
                     break
@@ -519,7 +519,7 @@ BuildingLayer__m_damage_2__pII: func [l_this l_p_damage l_p_damageType /local l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_damage > 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_damage > 0.0) [
         (jm_damage_1__hI (jm_getHealthInterface_0 l_this) l_l_damage)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -605,12 +605,12 @@ BuildingLayer__m_setDestroyed_1__pZ: func [l_this l_p_destroyed /local l_l_destr
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            if ((either (l_l_damage > 10.0) [1.0] [0.0]) <> 0.0) [
+            if (l_l_damage > 10.0) [
                 (jm_add_1__hU__xSound (SecondaryPlayerQueueFactory__s_getInstance_0) (ExplosionBasicSound__s_getInstance_0))
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
-                either ((either (l_l_damage < 100.0) [1.0] [0.0]) <> 0.0) [
+                either (l_l_damage < 100.0) [
                     (jm_onSmallShakeEvent_0 (BuildingLayer__uget_shakeListener l_this))
                     if (not (jexc == 0.0)) [
                         return 0.0
@@ -620,7 +620,7 @@ BuildingLayer__m_setDestroyed_1__pZ: func [l_this l_p_destroyed /local l_l_destr
                         return 0.0
                     ]
                 ] [
-                    either ((either (l_l_damage < 1000.0) [1.0] [0.0]) <> 0.0) [
+                    either (l_l_damage < 1000.0) [
                         (jm_onMediumShakeEvent_0 (BuildingLayer__uget_shakeListener l_this))
                         if (not (jexc == 0.0)) [
                             return 0.0
@@ -630,7 +630,7 @@ BuildingLayer__m_setDestroyed_1__pZ: func [l_this l_p_destroyed /local l_l_destr
                             return 0.0
                         ]
                     ] [
-                        if ((either (l_l_damage < 3000.0) [1.0] [0.0]) <> 0.0) [
+                        if (l_l_damage < 3000.0) [
                             (jm_onLargeShakeEvent_0 (BuildingLayer__uget_shakeListener l_this))
                             if (not (jexc == 0.0)) [
                                 return 0.0

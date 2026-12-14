@@ -95,7 +95,7 @@ CommandFormInputProcessor__new_4: func [l_p_gameKeyEventList l_p_playerInputId l
 CommandFormInputProcessor__m_processInput_1__pI: func [l_this l_p_key /local l_l_key] [
     l_l_key: 0.0
     l_l_key: l_p_key
-    either ((either (any [((either (any [((either (any [((either (l_l_key == (Canvas__sget_LEFT)) [1.0] [0.0]) <> 0.0) ((either (l_l_key == (Canvas__sget_RIGHT)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_key == (Canvas__sget_UP)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_key == (Canvas__sget_DOWN)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [(l_l_key == (Canvas__sget_LEFT)) (l_l_key == (Canvas__sget_RIGHT)) (l_l_key == (Canvas__sget_UP)) (l_l_key == (Canvas__sget_DOWN))]) [
         (jm_add_1__hU__xSound (PrimaryPlayerQueueFactory__s_getInstance_0) (SelectSound__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -106,7 +106,7 @@ CommandFormInputProcessor__m_processInput_1__pI: func [l_this l_p_key /local l_l
         ]
         return 1.0
     ] [
-        if ((either (l_l_key == (Canvas__sget_FIRE)) [1.0] [0.0]) <> 0.0) [
+        if (l_l_key == (Canvas__sget_FIRE)) [
             (jm_add_1__hU__xSound (PrimaryPlayerQueueFactory__s_getInstance_0) (SelectSound__s_getInstance_0))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -137,7 +137,7 @@ CommandFormInputProcessor__m_processCommand_0: func [l_this /local l_l_commandCu
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (all [((either (all [((SWTUtil__sget_isSWT) <> 0.0) ((jm_isFeature_1__hU l_l_features (jgetf_OPENGL l_l_openGLFeatureFactory)) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (not (l_l_command == (jgetf_EXIT_COMMAND (GameCommandsFactory__s_getInstance_0)))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (all [((SWTUtil__sget_isSWT) <> 0.0) ((jm_isFeature_1__hU l_l_features (jgetf_OPENGL l_l_openGLFeatureFactory)) <> 0.0) (not (l_l_command == (jgetf_EXIT_COMMAND (GameCommandsFactory__s_getInstance_0))))]) [
         (jm_run_0 (CommandRunnable__new_2 l_this l_l_command))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -148,7 +148,7 @@ CommandFormInputProcessor__m_processCommand_0: func [l_this /local l_l_commandCu
             return 0.0
         ]
     ]
-    either ((either (l_l_command == (jgetf_QUIT_COMMAND (GameCommandsFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    either (l_l_command == (jgetf_QUIT_COMMAND (GameCommandsFactory__s_getInstance_0))) [
         return (0.0 - 1.0)
     ] [
         return 1.0
@@ -180,7 +180,7 @@ CommandFormInputProcessor__m_processInputList_0: func [l_this /local l_l_motionI
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N83635: 0.0
-            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index < l_l_size)) [
                 break
             ]
             l_l_gameKeyEvent: (jr_aget (jgetf_objectArray l_l_list) l_l_index)
@@ -191,8 +191,8 @@ CommandFormInputProcessor__m_processInputList_0: func [l_this /local l_l_motionI
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either (not ((jm_getSourceId_0 l_l_gameKeyEvent) == (CommandFormInputProcessor__uget_MOTION_GESTURE_SOURCE_ID l_this))) [1.0] [0.0]) <> 0.0) [
-                if ((either ((jm_processInput_1__hI l_this l_l_key) == 1.0) [1.0] [0.0]) <> 0.0) [
+            if (not ((jm_getSourceId_0 l_l_gameKeyEvent) == (CommandFormInputProcessor__uget_MOTION_GESTURE_SOURCE_ID l_this))) [
+                if ((jm_processInput_1__hI l_this l_l_key) == 1.0) [
                     break
                 ]
             ]
@@ -204,7 +204,7 @@ CommandFormInputProcessor__m_processInputList_0: func [l_this /local l_l_motionI
         if (not (jexc == 0.0)) [
             break
         ]
-        either ((either (any [((either (l_l_size > 0.0) [1.0] [0.0]) <> 0.0) ((either (l_l_motionInputsIndex >= 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        either (any [(l_l_size > 0.0) (l_l_motionInputsIndex >= 0.0)]) [
             return 1.0
         ] [
             return (0.0 - 1.0)
@@ -232,7 +232,7 @@ CommandFormInputProcessor__m_processMotionInputs_0: func [l_this /local l_l_last
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_lastIndex >= 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_lastIndex >= 0.0) [
         l_l_motionGestureEvent: (jr_aget (jgetf_objectArray (CommandFormInputProcessor__uget_motionGestureEventList l_this)) l_l_lastIndex)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -261,7 +261,7 @@ CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent: func
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_motionGestureInput == (jgetf_RELEASED l_l_touchMotionGestureFactory)) [1.0] [0.0]) <> 0.0) [
+    either (l_l_motionGestureInput == (jgetf_RELEASED l_l_touchMotionGestureFactory)) [
         l_l_point: (jm_getCurrentPoint_0 l_l_motionGestureEvent)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -271,12 +271,12 @@ CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent: func
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            either ((either (not (l_l_index == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0) [
+            either (not (l_l_index == (0.0 - 1.0))) [
                 (jm_add_1__hU__xSound (PrimaryPlayerQueueFactory__s_getInstance_0) (SelectSound__s_getInstance_0))
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
-                either ((either (l_l_index == (jm_getSelectedIndex_0 (CommandFormInputProcessor__uget_form l_this))) [1.0] [0.0]) <> 0.0) [
+                either (l_l_index == (jm_getSelectedIndex_0 (CommandFormInputProcessor__uget_form l_this))) [
                     if ((jm_isTimeTNT_0 (CommandFormInputProcessor__uget_clickTimeHelper l_this)) <> 0.0) [
                         (jm_processCommand_0 l_this)
                         if (not (jexc == 0.0)) [
@@ -311,7 +311,7 @@ CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent: func
         ]
         (CommandFormInputProcessor__uset_hasPressed l_this 0.0)
     ] [
-        if ((either (l_l_motionGestureInput == (jgetf_PRESSED l_l_touchMotionGestureFactory)) [1.0] [0.0]) <> 0.0) [
+        if (l_l_motionGestureInput == (jgetf_PRESSED l_l_touchMotionGestureFactory)) [
             (jsetf_delay (CommandFormInputProcessor__uget_doubleClickTimeHelper l_this) 0.0)
             (CommandFormInputProcessor__uset_hasPressed l_this 1.0)
         ]

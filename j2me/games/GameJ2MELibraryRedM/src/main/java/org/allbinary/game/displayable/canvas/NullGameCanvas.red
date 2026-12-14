@@ -100,7 +100,7 @@ NullGameCanvas__s_createNull_0: func [/local l_l_e] [
 ]
 NullGameCanvas__s_getInstance_0: func [] [
     (NullGameCanvas__clinit)
-    if ((either ((NullGameCanvas__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((NullGameCanvas__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (NullGameCanvas__sset_instance (NullGameCanvas__s_createNull_0))
         if (not (jexc == 0.0)) [
             return 0.0

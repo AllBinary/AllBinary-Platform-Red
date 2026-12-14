@@ -64,7 +64,7 @@ J2MEGameInputMapping__m_init_1__pO__xAbeClientInformationInterface: func [l_this
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (any [((either ((jm_getTotalMapped_0 l_this) == 0.0) [1.0] [0.0]) <> 0.0) ((jm_isDefaultNew_0 l_this) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (any [((jm_getTotalMapped_0 l_this) == 0.0) ((jm_isDefaultNew_0 l_this) <> 0.0)]) [
         (jm_addMapping_1__hU (jm_getInputMapping_0 l_this) (jm_getDefault_0 l_this))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -80,7 +80,7 @@ J2MEGameInputMapping__m_init_1__pO__xAbeClientInformationInterface: func [l_this
 J2MEGameInputMapping__m_isDelete_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    either ((either (l_l_input == (jgetf_GAME_D (GameKeyFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    either (l_l_input == (jgetf_GAME_D (GameKeyFactory__s_getInstance_0))) [
         return 1.0
     ] [
         return 0.0

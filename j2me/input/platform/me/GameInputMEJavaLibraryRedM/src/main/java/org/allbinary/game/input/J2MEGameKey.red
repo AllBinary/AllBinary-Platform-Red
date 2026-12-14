@@ -42,7 +42,7 @@ J2MEGameKey__init_2: func [l_this l_p_key l_p_keyName /local l_l_key l_l_keyName
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_id >= 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_id >= 0.0) [
         l_l_inputFactory: (InputFactory__s_getInstance_0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -79,7 +79,7 @@ J2MEGameKey__s_getString_1__pI: func [l_p_keyCode /local l_l_keyCode l_l_input] 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (not (l_l_input == 0.0)) [1.0] [0.0]) <> 0.0) [
+    either (not (l_l_input == 0.0)) [
         return (jm_getName_0 l_l_input)
     ] [
         return (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))

@@ -176,7 +176,7 @@ UnitWaypointBehavior__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer: func [
 UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO__xAdvancedRTSGameLayer: func [l_this l_p_advancedRTSGameLayer /local l_l_advancedRTSGameLayer] [
     l_l_advancedRTSGameLayer: 0.0
     l_l_advancedRTSGameLayer: l_p_advancedRTSGameLayer
-    if ((either (any [((either (l_l_advancedRTSGameLayer == (jm_getWaypointLayer_0 (PrimaryWaypointHelper__s_getInstance_0))) [1.0] [0.0]) <> 0.0) ((either ((jm_getParentLayer_0 l_l_advancedRTSGameLayer) == (jm_getParentLayer_0 (UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer l_this))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (any [(l_l_advancedRTSGameLayer == (jm_getWaypointLayer_0 (PrimaryWaypointHelper__s_getInstance_0))) ((jm_getParentLayer_0 l_l_advancedRTSGameLayer) == (jm_getParentLayer_0 (UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer l_this)))]) [
         if ((jnot (jm_contains_1__hO__xAdvancedRTSGameLayer (UnitWaypointBehavior__uget_targetList l_this) l_l_advancedRTSGameLayer)) <> 0.0) [
             (jm_addWaypointFromBuilding_2__hOO (jgetf_waypointLogHelperP (UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer l_this)) (UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer l_this) l_l_advancedRTSGameLayer)
             if (not (jexc == 0.0)) [
@@ -265,7 +265,7 @@ UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO__xBasicArrayList
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_size > 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_size > 0.0) [
         l_l_geographicMapCellPositionBasicArrayList: (jm_getRandom_1__hO__xBasicArrayList (BasicArrayListUtil__s_getInstance_0) l_l_pathsList)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -311,7 +311,7 @@ UnitWaypointBehavior__m_canInsertWaypoint_2__pIO__xint_CollidableDestroyableDama
     l_l_index: 0.0 l_l_rtsLayer: 0.0
     l_l_index: l_p_index
     l_l_rtsLayer: l_p_rtsLayer
-    either ((either ((jm_size_0 (UnitWaypointBehavior__uget_targetList l_this)) > 4.0) [1.0] [0.0]) <> 0.0) [
+    either ((jm_size_0 (UnitWaypointBehavior__uget_targetList l_this)) > 4.0) [
     ] [
         either ((jm_contains_1__hO__xCollidableDestroyableDamageableLayer (UnitWaypointBehavior__uget_targetList l_this) l_l_rtsLayer) <> 0.0) [
         ] [
@@ -369,7 +369,7 @@ UnitWaypointBehavior__m_needToMove_0: func [l_this /local l_l_message] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (any [((either (any [((jm_isTrackingWaypoint_0 l_this) <> 0.0) ((either ((UnitWaypointBehavior__uget_sensorAction l_this) == (jgetf_EVADE (SensorActionFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (all [((either (not ((UnitWaypointBehavior__uget_currentTargetLayerInterfaceP l_this) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) [1.0] [0.0]) <> 0.0) ((either ((jm_getCurrentTargetDistance_0 l_this) >= (ji ((UnitWaypointBehavior__uget_longWeaponRange l_this) + (jm_getHalfHeight_0 (UnitWaypointBehavior__uget_currentTargetLayerInterfaceP l_this))))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (any [((jm_isTrackingWaypoint_0 l_this) <> 0.0) ((UnitWaypointBehavior__uget_sensorAction l_this) == (jgetf_EVADE (SensorActionFactory__s_getInstance_0))) (all [(not ((UnitWaypointBehavior__uget_currentTargetLayerInterfaceP l_this) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) ((jm_getCurrentTargetDistance_0 l_this) >= (ji ((UnitWaypointBehavior__uget_longWeaponRange l_this) + (jm_getHalfHeight_0 (UnitWaypointBehavior__uget_currentTargetLayerInterfaceP l_this)))))])]) [
         (jm_setStartTimeTNT_0 (UnitWaypointBehavior__uget_repeatedToLong l_this))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -420,7 +420,7 @@ UnitWaypointBehavior__m_getMovementLogicAsString_0: func [l_this /local l_l_stri
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not ((UnitWaypointBehavior__uget_currentTargetLayerInterfaceP l_this) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if (not ((UnitWaypointBehavior__uget_currentTargetLayerInterfaceP l_this) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) [
         (jm_append_1__hS l_l_stringBuffer (jr_str (jr_lit "jls_725ce28adad6ddfd")))
         if (not (jexc == 0.0)) [
             return 0.0

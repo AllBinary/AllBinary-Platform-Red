@@ -88,7 +88,7 @@ ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker: func [l_this l_p_da
             l_l_i: (ji (l_l_i + 1.0))
         ]
         l_jfirst_N67577: 0.0
-        if (not ((either (l_l_i < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_i < l_l_size)) [
             break
         ]
         (jm_appendint_1__hI l_l_stringBuilder (jm_hashCode_1__hO l_l_tsUtil (jr_aget l_l_data l_l_i)))

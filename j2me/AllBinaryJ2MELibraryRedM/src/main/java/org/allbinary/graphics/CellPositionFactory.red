@@ -126,7 +126,7 @@ CellPositionFactory__m_init_2__pII: func [l_this l_p_columns l_p_rows /local l_l
             l_l_column: (ji (l_l_column + 1.0))
         ]
         l_jfirst_N68153: 0.0
-        if (not ((either (l_l_column < l_l_columns) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_column < l_l_columns)) [
             break
         ]
         l_l_row: 0.0
@@ -136,7 +136,7 @@ CellPositionFactory__m_init_2__pII: func [l_this l_p_columns l_p_rows /local l_l
                 l_l_row: (ji (l_l_row + 1.0))
             ]
             l_jfirst_N68161: 0.0
-            if (not ((either (l_l_row < l_l_rows) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_row < l_l_rows)) [
                 break
             ]
             (jm_createInstance_2__hII l_this l_l_column l_l_row)
@@ -189,7 +189,7 @@ CellPositionFactory__m_createInstance_2__pII: func [l_this l_p_i_column l_p_i_ro
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_cellPositionCanBeNull == 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_cellPositionCanBeNull == 0.0) [
         l_l_cellPositionCanBeNull: (CellPosition__new_4 l_l_i_column l_l_i_row (CellPositionFactory__uget_columns l_this) (CellPositionFactory__uget_rows l_this))
         if (not (jexc == 0.0)) [
             return 0.0

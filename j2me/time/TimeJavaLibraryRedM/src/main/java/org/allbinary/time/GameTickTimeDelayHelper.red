@@ -64,7 +64,7 @@ GameTickTimeDelayHelper__m_setStartTime_0: func [l_this] [
     0.0
 ]
 GameTickTimeDelayHelper__m_loop_0: func [l_this] [
-    either ((either ((GameTickTimeDelayHelper__uget_lastStartTime l_this) == (Long__sget_MIN_VALUE)) [1.0] [0.0]) <> 0.0) [
+    either ((GameTickTimeDelayHelper__uget_lastStartTime l_this) == (Long__sget_MIN_VALUE)) [
         (GameTickTimeDelayHelper__uset_timeDelta l_this 0.0)
     ] [
         (GameTickTimeDelayHelper__uset_timeDelta l_this (jlsub (System__s_currentTimeMillis_0) (GameTickTimeDelayHelper__uget_lastStartTime l_this)))

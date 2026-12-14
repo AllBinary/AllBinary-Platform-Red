@@ -73,7 +73,7 @@ SelectableTextItem__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graph
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not (l_l_stringComponent == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_stringComponent == 0.0)) [
         (jm_setColor_1__hI l_l_graphics (jm_intValue_0 (jm_getForegroundBasicColor_0 l_l_stringComponent)))
         if (not (jexc == 0.0)) [
             return 0.0

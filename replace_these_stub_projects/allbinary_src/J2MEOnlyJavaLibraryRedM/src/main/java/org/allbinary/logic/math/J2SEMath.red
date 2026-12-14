@@ -77,14 +77,14 @@ J2SEMath__m_round_1__pD: func [l_this l_p_value /local l_l_value] [
 J2SEMath__m_abs_1__pD: func [l_this l_p_value /local l_l_value] [
     l_l_value: 0.0
     l_l_value: l_p_value
-    return (either ((either (l_l_value < 0.0) [1.0] [0.0]) <> 0.0) [(0.0 - l_l_value)] [l_l_value])
+    return (either (l_l_value < 0.0) [(0.0 - l_l_value)] [l_l_value])
     return 0.0
     0.0
 ]
 J2SEMath__m_absdouble_1__pD: func [l_this l_p_value /local l_l_value] [
     l_l_value: 0.0
     l_l_value: l_p_value
-    return (either ((either (l_l_value < 0.0) [1.0] [0.0]) <> 0.0) [(0.0 - l_l_value)] [l_l_value])
+    return (either (l_l_value < 0.0) [(0.0 - l_l_value)] [l_l_value])
     return 0.0
     0.0
 ]

@@ -73,7 +73,7 @@ ReverseVelocityBoundsVisitor__m_getY_0: func [l_this] [
     0.0
 ]
 ReverseVelocityBoundsVisitor__m_minX_0: func [l_this] [
-    if ((either ((jm_getUnscaled_0 (jm_getVelocityXBasicDecimalP_0 (ReverseVelocityBoundsVisitor__uget_velocityInterface l_this))) < 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((jm_getUnscaled_0 (jm_getVelocityXBasicDecimalP_0 (ReverseVelocityBoundsVisitor__uget_velocityInterface l_this))) < 0.0) [
         (jm_multiplyint_1__hI (jm_getVelocityXBasicDecimalP_0 (ReverseVelocityBoundsVisitor__uget_velocityInterface l_this)) (0.0 - 1.0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -83,7 +83,7 @@ ReverseVelocityBoundsVisitor__m_minX_0: func [l_this] [
     0.0
 ]
 ReverseVelocityBoundsVisitor__m_maxX_0: func [l_this] [
-    if ((either ((jm_getUnscaled_0 (jm_getVelocityXBasicDecimalP_0 (ReverseVelocityBoundsVisitor__uget_velocityInterface l_this))) > 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((jm_getUnscaled_0 (jm_getVelocityXBasicDecimalP_0 (ReverseVelocityBoundsVisitor__uget_velocityInterface l_this))) > 0.0) [
         (jm_multiplyint_1__hI (jm_getVelocityXBasicDecimalP_0 (ReverseVelocityBoundsVisitor__uget_velocityInterface l_this)) (0.0 - 1.0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -93,7 +93,7 @@ ReverseVelocityBoundsVisitor__m_maxX_0: func [l_this] [
     0.0
 ]
 ReverseVelocityBoundsVisitor__m_minY_0: func [l_this] [
-    if ((either ((jm_getUnscaled_0 (jm_getVelocityYBasicDecimalP_0 (ReverseVelocityBoundsVisitor__uget_velocityInterface l_this))) < 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((jm_getUnscaled_0 (jm_getVelocityYBasicDecimalP_0 (ReverseVelocityBoundsVisitor__uget_velocityInterface l_this))) < 0.0) [
         (jm_multiplyint_1__hI (jm_getVelocityYBasicDecimalP_0 (ReverseVelocityBoundsVisitor__uget_velocityInterface l_this)) (0.0 - 1.0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -103,7 +103,7 @@ ReverseVelocityBoundsVisitor__m_minY_0: func [l_this] [
     0.0
 ]
 ReverseVelocityBoundsVisitor__m_maxY_0: func [l_this] [
-    if ((either ((jm_getUnscaled_0 (jm_getVelocityYBasicDecimalP_0 (ReverseVelocityBoundsVisitor__uget_velocityInterface l_this))) > 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((jm_getUnscaled_0 (jm_getVelocityYBasicDecimalP_0 (ReverseVelocityBoundsVisitor__uget_velocityInterface l_this))) > 0.0) [
         (jm_multiplyint_1__hI (jm_getVelocityYBasicDecimalP_0 (ReverseVelocityBoundsVisitor__uget_velocityInterface l_this)) (0.0 - 1.0))
         if (not (jexc == 0.0)) [
             return 0.0

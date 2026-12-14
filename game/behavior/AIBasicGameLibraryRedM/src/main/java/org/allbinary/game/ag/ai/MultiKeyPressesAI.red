@@ -88,14 +88,14 @@ MultiKeyPressesAI__m_update_0: func [l_this /local l_l_gameInput l_l_keys l_l_si
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N71843: 0.0
-            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index < l_l_size)) [
                 break
             ]
             l_l_key: (jm_intValue_0 (jr_aget l_l_keys l_l_index))
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either (not (l_l_key == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0) [
+            if (not (l_l_key == (0.0 - 1.0))) [
                 (jm_add_1__hU l_l_gameInput (jm_getInstanceForKey_2__hOI (MultiKeyPressesAI__uget_gameKeyEventFactory l_this) l_this l_l_key))
                 if (not (jexc == 0.0)) [
                     break
@@ -113,14 +113,14 @@ MultiKeyPressesAI__m_update_0: func [l_this /local l_l_gameInput l_l_keys l_l_si
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N71622: 0.0
-            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index < l_l_size)) [
                 break
             ]
             l_l_key: (jm_intValue_0 (jr_aget l_l_keys l_l_index))
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either (not (l_l_key == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0) [
+            if (not (l_l_key == (0.0 - 1.0))) [
                 (jm_addForRemoval_1__hU l_l_gameInput (jm_getInstanceForKey_2__hOI (MultiKeyPressesAI__uget_gameKeyEventFactory l_this) l_this l_l_key))
                 if (not (jexc == 0.0)) [
                     break

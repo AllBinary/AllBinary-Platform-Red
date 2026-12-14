@@ -198,7 +198,7 @@ PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean: f
     l_l_basicColor: l_p_basicColor
     l_l_permanent: l_p_permanent
     either ((jm_booleanValue_0 l_l_permanent) <> 0.0) [
-        if ((either (not ((PlayerGameNotificationHud__uget_lastString l_this) == l_l_string)) [1.0] [0.0]) <> 0.0) [
+        if (not ((PlayerGameNotificationHud__uget_lastString l_this) == l_l_string)) [
             (PlayerGameNotificationHud__uset_lastString l_this l_l_string)
             (jm_putF_3__hSOS (PlayerGameNotificationHud__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (PlayerGameNotificationHud__uget_PERMANENT_GAME_NOTIFICATION l_this)) l_l_string)) l_this (jgetf_ADD (PlayerGameNotificationHud__uget_commonStrings l_this)))
             if (not (jexc == 0.0)) [
@@ -234,13 +234,13 @@ PlayerGameNotificationHud__m_processTick_0: func [l_this /local l_l_gameAdState]
         ] [
             (PlayerGameNotificationHud__uset_offsetY l_this 0.0)
         ]
-        either ((either ((jm_getSize_0 (PlayerGameNotificationHud__uget_gameNotification l_this)) > 0.0) [1.0] [0.0]) <> 0.0) [
+        either ((jm_getSize_0 (PlayerGameNotificationHud__uget_gameNotification l_this)) > 0.0) [
             (jm_setAndRemove_0 l_this)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
-            either ((either ((jm_getSize_0 (PlayerGameNotificationHud__uget_permanentGameNotification l_this)) > 0.0) [1.0] [0.0]) <> 0.0) [
+            either ((jm_getSize_0 (PlayerGameNotificationHud__uget_permanentGameNotification l_this)) > 0.0) [
                 (jm_setNextUnremoveable_0 l_this)
                 if (not (jexc == 0.0)) [
                     return 0.0
@@ -284,7 +284,7 @@ PlayerGameNotificationHud__m_setAndRemoveProcess_0: func [l_this /local l_l_time
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_iTime == 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_iTime == 0.0) [
         l_l_iTime: 500.0
     ]
     (jsetf_delay (PlayerGameNotificationHud__uget_timeDelayHelper l_this) l_l_iTime)

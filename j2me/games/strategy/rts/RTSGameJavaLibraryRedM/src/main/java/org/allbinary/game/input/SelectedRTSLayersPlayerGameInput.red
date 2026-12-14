@@ -150,7 +150,7 @@ SelectedRTSLayersPlayerGameInput__m_upgrade_0: func [l_this /local l_l_anyChange
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N90874: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_rtsLayer: (jm_get_1__hI (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList l_this) l_l_index)
@@ -166,7 +166,7 @@ SelectedRTSLayersPlayerGameInput__m_upgrade_0: func [l_this /local l_l_anyChange
             if (not (jexc == 0.0)) [
                 break
             ]
-            either ((either (l_l_upgradeCost <= (jm_getTotalMoney_0 l_l_capital)) [1.0] [0.0]) <> 0.0) [
+            either (l_l_upgradeCost <= (jm_getTotalMoney_0 l_l_capital)) [
                 l_l_anyChanged: 1.0
                 (jm_add_1__hU__xSound (SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface l_this) (UpgradeSound__s_getInstance_0))
                 if (not (jexc == 0.0)) [
@@ -223,7 +223,7 @@ SelectedRTSLayersPlayerGameInput__m_downgrade_0: func [l_this /local l_l_anyChan
     l_jfirst_N91689: 1.0
     forever [
         l_jfirst_N91689: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_rtsLayer: (jm_get_1__hI (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList l_this) l_l_index)
@@ -295,7 +295,7 @@ SelectedRTSLayersPlayerGameInput__m_initInputProcessors_0: func [l_this] [
 SelectedRTSLayersPlayerGameInput__m_processInputKey_1__pI: func [l_this l_p_key /local l_l_key] [
     l_l_key: 0.0
     l_l_key: l_p_key
-    if ((either (not ((SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList l_this) == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not ((SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList l_this) == 0.0)) [
         (jm_processEvent_2__hUU (jr_aget (SelectedRTSLayersPlayerGameInput__uget_inputProcessorArray l_this) l_l_key) (AllBinaryGameLayerManager__s_getNullInstance_0) (GameKeyEvent__sget_NONE))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -320,7 +320,7 @@ SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager: 
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N92691: 0.0
-            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index < l_l_size)) [
                 break
             ]
             l_l_gameKeyEvent: (jm_get_1__hI (SelectedRTSLayersPlayerGameInput__uget_list l_this) l_l_index)
@@ -378,7 +378,7 @@ SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer: func [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_selectedLayer == (CollidableDestroyableDamageableLayer__s_getNullInstance_0)) [1.0] [0.0]) <> 0.0) [
+    either (l_l_selectedLayer == (CollidableDestroyableDamageableLayer__s_getNullInstance_0)) [
         (jm_deselectAll_0 l_this)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -410,7 +410,7 @@ SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestro
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not (l_l_selectedLayer == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_selectedLayer == 0.0)) [
         (jm_append_1__hS l_l_stringBuffer (jm_getName_0 l_l_selectedLayer))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -432,7 +432,7 @@ SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestro
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((jm_size_0 (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList l_this)) > 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((jm_size_0 (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList l_this)) > 0.0) [
         (jm_clear_0 (jm_getPreSelectedRTSLayersList_0 l_this))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -448,7 +448,7 @@ SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestro
             return 0.0
         ]
     ]
-    if ((either (not (l_l_selectedLayer == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_selectedLayer == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) [
         (jm_add_1__hO__xCollidableDestroyableDamageableLayer (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList l_this) l_l_selectedLayer)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -492,7 +492,7 @@ SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0: func [l_this /local 
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N94467: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_rtsLayer: (jm_get_1__hI (SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList l_this) l_l_index)
@@ -535,7 +535,7 @@ SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0: func [l_this /loca
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N94839: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_rtsLayer: (jm_get_1__hI (SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList l_this) l_l_index)
@@ -566,7 +566,7 @@ SelectedRTSLayersPlayerGameInput__m_deselectAll_0: func [l_this /local l_l_index
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N95070: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_rtsLayer: (jm_get_1__hI (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList l_this) l_l_index)
@@ -585,7 +585,7 @@ SelectedRTSLayersPlayerGameInput__m_deselectAll_0: func [l_this /local l_l_index
     0.0
 ]
 SelectedRTSLayersPlayerGameInput__m_isAnyRTSLayerSelected_0: func [l_this] [
-    if ((either ((jm_size_0 (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList l_this)) == 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((jm_size_0 (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList l_this)) == 0.0) [
         return 0.0
     ]
     return 1.0

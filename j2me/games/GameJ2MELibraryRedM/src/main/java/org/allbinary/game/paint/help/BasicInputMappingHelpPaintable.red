@@ -90,7 +90,7 @@ BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input: func [l_this l_
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69665: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_gameInputMapping: (jr_aget (BasicInputMappingHelpPaintable__uget_gameInputMappingArray l_this) l_l_index)
@@ -148,7 +148,7 @@ BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList: func [l_this l_p_k
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N70340: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_key: (jr_aget (jgetf_objectArray l_l_keyList) l_l_index)
@@ -159,14 +159,14 @@ BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList: func [l_this l_p_k
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either ((ji (l_l_index + 1.0)) < (jm_size_0 l_l_keyList)) [1.0] [0.0]) <> 0.0) [
-            either ((either ((jm_size_0 l_l_keyList) == 2.0) [1.0] [0.0]) <> 0.0) [
+        if ((ji (l_l_index + 1.0)) < (jm_size_0 l_l_keyList)) [
+            either ((jm_size_0 l_l_keyList) == 2.0) [
                 (jm_append_1__hS (jm_append_1__hS l_l_stringBuffer (jgetf_SPACE l_l_commonSeps)) l_l_AND)
                 if (not (jexc == 0.0)) [
                     break
                 ]
             ] [
-                either ((either ((ji (l_l_index + 2.0)) == (jm_size_0 l_l_keyList)) [1.0] [0.0]) <> 0.0) [
+                either ((ji (l_l_index + 2.0)) == (jm_size_0 l_l_keyList)) [
                     (jm_append_1__hS l_l_stringBuffer (jgetf_COMMA_SEP l_l_commonSeps))
                     if (not (jexc == 0.0)) [
                         break

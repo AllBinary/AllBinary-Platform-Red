@@ -118,7 +118,7 @@ CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject
     l_jfirst_N67801: 1.0
     forever [
         l_jfirst_N67801: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         forever [

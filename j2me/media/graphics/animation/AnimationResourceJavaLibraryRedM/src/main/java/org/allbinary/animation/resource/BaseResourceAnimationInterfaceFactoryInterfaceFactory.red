@@ -121,7 +121,7 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterf
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_basicAnimationInterfaceFactoryInterfaceCanBeNull == 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_basicAnimationInterfaceFactoryInterfaceCanBeNull == 0.0) [
         return (NullAnimationFactory__sget_NULL_NOT_FOR_USE_ANIMATION_FACTORY)
     ]
     return l_l_basicAnimationInterfaceFactoryInterfaceCanBeNull
@@ -135,7 +135,7 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS: fun
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_rectangleCanBeNull == 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_rectangleCanBeNull == 0.0) [
         return (RectangleFactory__sget_SINGLETON)
     ]
     return l_l_rectangleCanBeNull
@@ -160,7 +160,7 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfArra
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (not (l_l_valueCanBeNull == 0.0)) [1.0] [0.0]) <> 0.0) [
+    either (not (l_l_valueCanBeNull == 0.0)) [
         l_l_rectangleArrayOfArrays: l_l_valueCanBeNull
         return l_l_rectangleArrayOfArrays
     ] [
@@ -192,7 +192,7 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__pI: f
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_level == (jm_getLevel_0 (jgetf_LOAD_ALL l_l_resourceLoadingLevelFactory))) [1.0] [0.0]) <> 0.0) [
+    either (l_l_level == (jm_getLevel_0 (jgetf_LOAD_ALL l_l_resourceLoadingLevelFactory))) [
         return 1.0
     ] [
         return 0.0

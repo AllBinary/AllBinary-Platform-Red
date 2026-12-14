@@ -125,7 +125,7 @@ TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO__xComp
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (l_l_motionGestureInput == (jgetf_RELEASED l_l_touchMotionGestureFactory)) [1.0] [0.0]) <> 0.0) [
+        if (l_l_motionGestureInput == (jgetf_RELEASED l_l_touchMotionGestureFactory)) [
             (jm_putF_3__hSOS (TouchButtonsPaintableComposite__uget_logUtil l_this) (TouchButtonsPaintableComposite__uget_RELEASE l_this) l_this (TouchButtonsPaintableComposite__uget_METHOD_NAME l_this))
             if (not (jexc == 0.0)) [
                 break
@@ -133,7 +133,7 @@ TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO__xComp
             (TouchButtonsPaintableComposite__uset_released l_this 1.0)
             return 0.0
         ]
-        if ((either (all [((either (l_l_motionGestureInput == (jgetf_NO_MOTION (TouchMotionGestureFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) ((jnot (jm_isTimeTNT_0 (TouchButtonsPaintableComposite__uget_timeHelper l_this))) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        if (all [(l_l_motionGestureInput == (jgetf_NO_MOTION (TouchMotionGestureFactory__s_getInstance_0))) ((jnot (jm_isTimeTNT_0 (TouchButtonsPaintableComposite__uget_timeHelper l_this))) <> 0.0)]) [
             (jm_putF_3__hSOS (TouchButtonsPaintableComposite__uget_logUtil l_this) (TouchButtonsPaintableComposite__uget_FAST_REPEAT l_this) l_this (TouchButtonsPaintableComposite__uget_METHOD_NAME l_this))
             if (not (jexc == 0.0)) [
                 break

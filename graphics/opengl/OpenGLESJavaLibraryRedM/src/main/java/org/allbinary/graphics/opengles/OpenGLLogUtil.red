@@ -73,7 +73,7 @@ OpenGLLogUtil__m_logError_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl l_l_er
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not (l_l_error == (GL10__sget_GL_NO_ERROR))) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_error == (GL10__sget_GL_NO_ERROR))) [
         l_l_stringBuffer: (StringMaker__new_0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -86,7 +86,7 @@ OpenGLLogUtil__m_logError_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl l_l_er
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if ((either (l_l_error == 1281.0) [1.0] [0.0]) <> 0.0) [
+        if (l_l_error == 1281.0) [
             (jm_append_1__hS l_l_stringBuffer (OpenGLLogUtil__uget_MAX_TEXTURE l_this))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -104,7 +104,7 @@ OpenGLLogUtil__m_logError_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl l_l_er
                 return 0.0
             ]
         ]
-        either ((either (l_l_error == 1280.0) [1.0] [0.0]) <> 0.0) [
+        either (l_l_error == 1280.0) [
             (PreLogUtil__s_put_3__hSOS (jm_toString_0 l_l_stringBuffer) l_this (jgetf_SET (OpenGLStrings__s_getInstance_0)))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -127,7 +127,7 @@ OpenGLLogUtil__m_logError_2__pOO__xGL10_Image: func [l_this l_p_gl l_p_image /lo
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not (l_l_error == (GL10__sget_GL_NO_ERROR))) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_error == (GL10__sget_GL_NO_ERROR))) [
         l_l_stringBuffer: (StringMaker__new_0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -140,7 +140,7 @@ OpenGLLogUtil__m_logError_2__pOO__xGL10_Image: func [l_this l_p_gl l_p_image /lo
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if ((either (l_l_error == 1281.0) [1.0] [0.0]) <> 0.0) [
+        if (l_l_error == 1281.0) [
             (jm_append_1__hS l_l_stringBuffer (OpenGLLogUtil__uget_MAX_TEXTURE l_this))
             if (not (jexc == 0.0)) [
                 return 0.0

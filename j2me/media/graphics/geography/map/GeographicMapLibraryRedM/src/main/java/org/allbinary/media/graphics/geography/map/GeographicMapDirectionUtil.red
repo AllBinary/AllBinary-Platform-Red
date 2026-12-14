@@ -105,22 +105,22 @@ GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either ((ji (l_l_fromColumn - 1.0)) == l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+    either ((ji (l_l_fromColumn - 1.0)) == l_l_goColumn) [
         return (jgetf_LEFT l_l_directionFactory)
     ] [
-        either ((either ((ji (l_l_fromColumn + 1.0)) == l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+        either ((ji (l_l_fromColumn + 1.0)) == l_l_goColumn) [
             return (jgetf_RIGHT l_l_directionFactory)
         ] [
-            either ((either ((ji (l_l_fromRow - 1.0)) == l_l_goRow) [1.0] [0.0]) <> 0.0) [
+            either ((ji (l_l_fromRow - 1.0)) == l_l_goRow) [
                 return (jgetf_UP l_l_directionFactory)
             ] [
-                either ((either ((ji (l_l_fromRow + 1.0)) == l_l_goRow) [1.0] [0.0]) <> 0.0) [
+                either ((ji (l_l_fromRow + 1.0)) == l_l_goRow) [
                     return (jgetf_DOWN l_l_directionFactory)
                 ] [
-                    either ((either (l_l_fromGeographicMapCellPosition == l_l_toGeographicMapCellPosition) [1.0] [0.0]) <> 0.0) [
+                    either (l_l_fromGeographicMapCellPosition == l_l_toGeographicMapCellPosition) [
                         return (jgetf_NO_DIRECTION l_l_directionFactory)
                     ] [
-                        if ((either (all [((either (l_l_fromRow == l_l_goRow) [1.0] [0.0]) <> 0.0) ((either (l_l_fromColumn == l_l_goColumn) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                        if (all [(l_l_fromRow == l_l_goRow) (l_l_fromColumn == l_l_goColumn)]) [
                             (jthrow (Exception__new_1 (GeographicMapDirectionUtil__uget_MESSAGE l_this)))
                             if (not (jexc == 0.0)) [
                                 return 0.0
@@ -159,43 +159,43 @@ GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPos
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_fromRow == l_l_goRow) [1.0] [0.0]) <> 0.0) [
-        either ((either ((ji (l_l_fromColumn - 1.0)) == l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+    either (l_l_fromRow == l_l_goRow) [
+        either ((ji (l_l_fromColumn - 1.0)) == l_l_goColumn) [
             return (jgetf_LEFT l_l_directionFactory)
         ] [
-            if ((either ((ji (l_l_fromColumn + 1.0)) == l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+            if ((ji (l_l_fromColumn + 1.0)) == l_l_goColumn) [
                 return (jgetf_RIGHT l_l_directionFactory)
             ]
         ]
     ] [
-        either ((either ((ji (l_l_fromRow - 1.0)) == l_l_goRow) [1.0] [0.0]) <> 0.0) [
-            if ((either (l_l_fromColumn == l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+        either ((ji (l_l_fromRow - 1.0)) == l_l_goRow) [
+            if (l_l_fromColumn == l_l_goColumn) [
                 return (jgetf_UP l_l_directionFactory)
             ]
-            either ((either ((ji (l_l_fromColumn - 1.0)) == l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+            either ((ji (l_l_fromColumn - 1.0)) == l_l_goColumn) [
                 return (jgetf_UP_LEFT l_l_directionFactory)
             ] [
-                if ((either ((ji (l_l_fromColumn + 1.0)) == l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+                if ((ji (l_l_fromColumn + 1.0)) == l_l_goColumn) [
                     return (jgetf_UP_RIGHT l_l_directionFactory)
                 ]
             ]
         ] [
-            either ((either ((ji (l_l_fromRow + 1.0)) == l_l_goRow) [1.0] [0.0]) <> 0.0) [
-                if ((either (l_l_fromColumn == l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+            either ((ji (l_l_fromRow + 1.0)) == l_l_goRow) [
+                if (l_l_fromColumn == l_l_goColumn) [
                     return (jgetf_DOWN l_l_directionFactory)
                 ]
-                either ((either ((ji (l_l_fromColumn - 1.0)) == l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+                either ((ji (l_l_fromColumn - 1.0)) == l_l_goColumn) [
                     return (jgetf_DOWN_LEFT l_l_directionFactory)
                 ] [
-                    if ((either ((ji (l_l_fromColumn + 1.0)) == l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+                    if ((ji (l_l_fromColumn + 1.0)) == l_l_goColumn) [
                         return (jgetf_DOWN_RIGHT l_l_directionFactory)
                     ]
                 ]
             ] [
-                either ((either (l_l_fromGeographicMapCellPosition == l_l_toGeographicMapCellPosition) [1.0] [0.0]) <> 0.0) [
+                either (l_l_fromGeographicMapCellPosition == l_l_toGeographicMapCellPosition) [
                     return (jgetf_NO_DIRECTION l_l_directionFactory)
                 ] [
-                    if ((either (all [((either (l_l_fromRow == l_l_goRow) [1.0] [0.0]) <> 0.0) ((either (l_l_fromColumn == l_l_goColumn) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+                    if (all [(l_l_fromRow == l_l_goRow) (l_l_fromColumn == l_l_goColumn)]) [
                         (jthrow (Exception__new_1 (GeographicMapDirectionUtil__uget_MESSAGE l_this)))
                         if (not (jexc == 0.0)) [
                             return 0.0
@@ -233,16 +233,16 @@ GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_fromColumn > l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+    either (l_l_fromColumn > l_l_goColumn) [
         return (jgetf_LEFT l_l_directionFactory)
     ] [
-        either ((either (l_l_fromColumn < l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+        either (l_l_fromColumn < l_l_goColumn) [
             return (jgetf_RIGHT l_l_directionFactory)
         ] [
-            either ((either (l_l_fromRow > l_l_goRow) [1.0] [0.0]) <> 0.0) [
+            either (l_l_fromRow > l_l_goRow) [
                 return (jgetf_UP l_l_directionFactory)
             ] [
-                if ((either (l_l_fromRow < l_l_goRow) [1.0] [0.0]) <> 0.0) [
+                if (l_l_fromRow < l_l_goRow) [
                     return (jgetf_DOWN l_l_directionFactory)
                 ]
             ]
@@ -291,39 +291,39 @@ GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_fromGeographicMapCellPosition == l_l_toGeographicMapCellPosition) [1.0] [0.0]) <> 0.0) [
+    either (l_l_fromGeographicMapCellPosition == l_l_toGeographicMapCellPosition) [
         return (jgetf_NO_DIRECTION l_l_directionFactory)
     ] [
-        either ((either (l_l_fromRow == l_l_goRow) [1.0] [0.0]) <> 0.0) [
-            either ((either (l_l_fromColumn > l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+        either (l_l_fromRow == l_l_goRow) [
+            either (l_l_fromColumn > l_l_goColumn) [
                 return (jgetf_LEFT l_l_directionFactory)
             ] [
-                if ((either (l_l_fromColumn < l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+                if (l_l_fromColumn < l_l_goColumn) [
                     return (jgetf_RIGHT l_l_directionFactory)
                 ]
             ]
         ] [
-            either ((either (l_l_fromRow > l_l_goRow) [1.0] [0.0]) <> 0.0) [
-                either ((either (l_l_fromColumn > l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+            either (l_l_fromRow > l_l_goRow) [
+                either (l_l_fromColumn > l_l_goColumn) [
                     return (jgetf_UP_LEFT l_l_directionFactory)
                 ] [
-                    either ((either (l_l_fromColumn < l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+                    either (l_l_fromColumn < l_l_goColumn) [
                         return (jgetf_UP_RIGHT l_l_directionFactory)
                     ] [
-                        if ((either (l_l_fromColumn == l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+                        if (l_l_fromColumn == l_l_goColumn) [
                             return (jgetf_UP l_l_directionFactory)
                         ]
                     ]
                 ]
             ] [
-                if ((either (l_l_fromRow < l_l_goRow) [1.0] [0.0]) <> 0.0) [
-                    either ((either (l_l_fromColumn > l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+                if (l_l_fromRow < l_l_goRow) [
+                    either (l_l_fromColumn > l_l_goColumn) [
                         return (jgetf_DOWN_LEFT l_l_directionFactory)
                     ] [
-                        either ((either (l_l_fromColumn < l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+                        either (l_l_fromColumn < l_l_goColumn) [
                             return (jgetf_DOWN_RIGHT l_l_directionFactory)
                         ] [
-                            if ((either (l_l_fromColumn == l_l_goColumn) [1.0] [0.0]) <> 0.0) [
+                            if (l_l_fromColumn == l_l_goColumn) [
                                 return (jgetf_DOWN l_l_directionFactory)
                             ]
                         ]

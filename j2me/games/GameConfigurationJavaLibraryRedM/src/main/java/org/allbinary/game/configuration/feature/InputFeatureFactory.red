@@ -95,7 +95,7 @@ InputFeatureFactory__m_isSingleKeyProcessing_0: func [l_this /local l_l_features
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (any [((jm_isFeature_1__hO l_l_features (InputFeatureFactory__uget_SINGLE_KEY_REPEAT_PRESS l_this)) <> 0.0) ((jm_isFeature_1__hO l_l_features (InputFeatureFactory__uget_SINGLE_KEY_PRESS l_this)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [((jm_isFeature_1__hO l_l_features (InputFeatureFactory__uget_SINGLE_KEY_REPEAT_PRESS l_this)) <> 0.0) ((jm_isFeature_1__hO l_l_features (InputFeatureFactory__uget_SINGLE_KEY_PRESS l_this)) <> 0.0)]) [
         return 1.0
     ] [
         return 0.0

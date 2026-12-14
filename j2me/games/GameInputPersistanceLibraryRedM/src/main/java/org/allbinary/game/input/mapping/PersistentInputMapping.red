@@ -69,7 +69,7 @@ PersistentInputMapping__initFields: func [l_this] [
 ]
 PersistentInputMapping__s_getNullInstance_0: func [] [
     (PersistentInputMapping__clinit)
-    if ((either ((PersistentInputMapping__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((PersistentInputMapping__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (PersistentInputMapping__sset_instance (PersistentInputMapping__new_1 (jgetf_SAVED_INPUT_CONFIGURATION_RECORD_ID (GamePersistanceStrings__s_getInstance_0))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -163,7 +163,7 @@ PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface: func [l_th
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not ((jm_getInputMappingEventListenerInterface_0 l_this) == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not ((jm_getInputMappingEventListenerInterface_0 l_this) == 0.0)) [
         (jm_onInputMappingEvent_1__hO (jm_getInputMappingEventListenerInterface_0 l_this) (PersistentInputMapping__uget_inputMappingEvent l_this))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -229,7 +229,7 @@ PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface: func [l_th
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N72094: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_hashtable: (jr_aget (jgetf_objectArray l_l_list) l_l_index)

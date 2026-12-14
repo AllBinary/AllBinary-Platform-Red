@@ -97,14 +97,14 @@ SecretComposite__m_mutilate_1__pA__xbyteA: func [l_this l_p_array /local l_l_arr
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N66844: 0.0
-        if (not ((either (l_l_index < (jr_alen (SecretComposite__uget_key l_this))) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < (jr_alen (SecretComposite__uget_key l_this)))) [
             break
         ]
         l_l_value: (jr_aget (SecretComposite__uget_key l_this) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (all [((either (l_l_value < 8.0) [1.0] [0.0]) <> 0.0) ((either (l_l_value > 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        if (all [(l_l_value < 8.0) (l_l_value > 0.0)]) [
             l_l_array: (jm_xorByte_2__hAI__xbyteA_int (SecretComposite__uget_byteUtil l_this) l_l_array l_l_value)
             if (not (jexc == 0.0)) [
                 break

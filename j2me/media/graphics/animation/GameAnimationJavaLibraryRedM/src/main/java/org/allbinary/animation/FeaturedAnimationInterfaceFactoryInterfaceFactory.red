@@ -103,7 +103,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII: fun
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69194: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_featureInterface: (jr_aget (jgetf_objectArray l_l_list) l_l_index)
@@ -115,7 +115,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII: fun
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either (not (l_l_rectangle == (RectangleFactory__sget_SINGLETON))) [1.0] [0.0]) <> 0.0) [
+            if (not (l_l_rectangle == (RectangleFactory__sget_SINGLETON))) [
                 return (Rectangle__new_3 (jm_createXY_2__hII l_l_pointFactory l_l_x l_l_y) (jishr (ji (jr_imul (jm_getWidth_0 l_l_rectangle) l_l_scale)) 1.0) (jishr (ji (jr_imul (jm_getHeight_0 l_l_rectangle) l_l_scale)) 1.0))
             ]
         ]
@@ -168,7 +168,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N70186: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_featureInterface: (jr_aget (jgetf_objectArray l_l_list) l_l_index)
@@ -184,7 +184,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either (not (l_l_animationInterfaceFactoryInterface == (NullAnimationFactory__sget_NULL_NOT_FOR_USE_ANIMATION_FACTORY))) [1.0] [0.0]) <> 0.0) [
+            if (not (l_l_animationInterfaceFactoryInterface == (NullAnimationFactory__sget_NULL_NOT_FOR_USE_ANIMATION_FACTORY))) [
                 return l_l_animationInterfaceFactoryInterface
             ]
         ]
@@ -192,7 +192,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either ((jm_size_0 l_l_resourceTypeAvailableList) > 0.0) [1.0] [0.0]) <> 0.0) [
+    either ((jm_size_0 l_l_resourceTypeAvailableList) > 0.0) [
         l_l_NO_ANIMATION_AVAILABLE_FROM: (jr_str (jr_lit "jls_ab3e0d6712a3b14b"))
         l_l_FOR_FACTORIES: (jr_str (jr_lit "jls_95e7c45bdcb8a5db"))
         l_l_FOR_RESOURCE: (jr_str (jr_lit "jls_0894972ffb621a1c"))
@@ -233,7 +233,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N71431: 0.0
-            if (not ((either (l_l_index < l_l_size2) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index < l_l_size2)) [
                 break
             ]
             (jm_append_1__hS l_l_stringBuffer (jm_toString_0 (jm_get_1__hI l_l_resourceTypeAvailableList l_l_index)))
@@ -263,7 +263,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N71672: 0.0
-            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index < l_l_size)) [
                 break
             ]
             (jm_append_1__hS l_l_stringBuffer (jgetf_NEW_LINE (CommonSeps__s_getInstance_0)))
@@ -312,7 +312,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N70550: 0.0
-            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index < l_l_size)) [
                 break
             ]
             l_l_featureInterface: (jr_aget (jgetf_objectArray l_l_list) l_l_index)

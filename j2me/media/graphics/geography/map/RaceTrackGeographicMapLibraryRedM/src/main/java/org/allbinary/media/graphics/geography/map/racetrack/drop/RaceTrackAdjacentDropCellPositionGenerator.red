@@ -125,7 +125,7 @@ RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPositio
     l_jfirst_N75528: 1.0
     forever [
         l_jfirst_N75528: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_geographicMapCellPosition: (jr_aget (RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions l_this) l_l_index)
@@ -175,7 +175,7 @@ RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManage
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_randomGeographicMapCellPosition == 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_randomGeographicMapCellPosition == 0.0) [
         return 0.0
     ]
     l_l_dropCellPositionHistory: (DropCellPositionHistory__s_getInstance_0)
@@ -191,7 +191,7 @@ RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManage
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        either ((either (not (l_l_objectCanBeNull == 0.0)) [1.0] [0.0]) <> 0.0) [
+        either (not (l_l_objectCanBeNull == 0.0)) [
         ] [
             (jm_put_2__hUU (RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable l_this) (jgetf_ID (RaceTrackAdjacentDropCellPositionGenerator__uget_groupCommonFactory l_this)) (jgetf_NONE_ARRAY (BasicGroupFactory__s_getInstance_0)))
             if (not (jexc == 0.0)) [
@@ -235,7 +235,7 @@ RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManage
         l_jfirst_N77284: 1.0
         forever [
             l_jfirst_N77284: 0.0
-            if (not ((either ((l_l_index2: (ji (l_l_index2 - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+            if (not ((l_l_index2: (ji (l_l_index2 - 1.0))) >= 0.0)) [
                 break
             ]
             l_l_geographicMapCellType: (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap l_this) (jm_get_1__hI l_l_list l_l_index2))

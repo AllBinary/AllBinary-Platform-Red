@@ -53,7 +53,7 @@ GameConfigurationCentral__initFields: func [l_this] [
 ]
 GameConfigurationCentral__s_getInstance_0: func [] [
     (GameConfigurationCentral__clinit)
-    if ((either ((GameConfigurationCentral__sget_SINGLETON) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((GameConfigurationCentral__sget_SINGLETON) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (GameConfigurationCentral__sset_SINGLETON (GameConfigurationCentral__new_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -176,7 +176,7 @@ GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface: func [l_
         if (not (jexc == 0.0)) [
             break
         ]
-        either ((either ((jm_size_0 l_l_list) > 0.0) [1.0] [0.0]) <> 0.0) [
+        either ((jm_size_0 l_l_list) > 0.0) [
             l_l_hashtable: (jm_get_1__hI l_l_keyValuePersistance 0.0)
             if (not (jexc == 0.0)) [
                 break

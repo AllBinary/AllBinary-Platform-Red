@@ -109,7 +109,7 @@ PooledThread__m_run_0: func [l_this /local l_l_task2 l_l_ex l_l_logUtil l_l_e] [
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (l_l_task2 == (jgetf_NULL_PRIORITY_RUNNABLE (PooledThread__uget_threadObjectUtil l_this))) [1.0] [0.0]) <> 0.0) [
+        if (l_l_task2 == (jgetf_NULL_PRIORITY_RUNNABLE (PooledThread__uget_threadObjectUtil l_this))) [
             break
         ]
         forever [

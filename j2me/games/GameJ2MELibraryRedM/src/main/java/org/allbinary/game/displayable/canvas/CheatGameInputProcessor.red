@@ -96,7 +96,7 @@ CheatGameInputProcessor__m_update_0: func [l_this /local l_l_gameLayerManager l_
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N83214: 0.0
-            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index < l_l_size)) [
                 break
             ]
             l_l_anyType: (jr_aget (jgetf_objectArray l_l_list) l_l_index)
@@ -107,14 +107,14 @@ CheatGameInputProcessor__m_update_0: func [l_this /local l_l_gameLayerManager l_
             if (not (jexc == 0.0)) [
                 break
             ]
-            either ((either (l_l_key == (jm_getId_0 (jgetf_LEVEL_DOWN (CheatGameInputProcessor__uget_gameKeyFactory l_this)))) [1.0] [0.0]) <> 0.0) [
+            either (l_l_key == (jm_getId_0 (jgetf_LEVEL_DOWN (CheatGameInputProcessor__uget_gameKeyFactory l_this)))) [
                 (jm_strafeLeft_0 (CheatGameInputProcessor__sget_inputProcessor))
                 if (not (jexc == 0.0)) [
                     break
                 ]
                 break
             ] [
-                if ((either (l_l_key == (jm_getId_0 (jgetf_LEVEL_UP (CheatGameInputProcessor__uget_gameKeyFactory l_this)))) [1.0] [0.0]) <> 0.0) [
+                if (l_l_key == (jm_getId_0 (jgetf_LEVEL_UP (CheatGameInputProcessor__uget_gameKeyFactory l_this)))) [
                     (jm_strafeRight_0 (CheatGameInputProcessor__sget_inputProcessor))
                     if (not (jexc == 0.0)) [
                         break
@@ -122,42 +122,42 @@ CheatGameInputProcessor__m_update_0: func [l_this /local l_l_gameLayerManager l_
                     break
                 ]
             ]
-            either ((either (l_l_key == (jm_getId_0 (jgetf_LEFT (CheatGameInputProcessor__uget_gameKeyFactory l_this)))) [1.0] [0.0]) <> 0.0) [
+            either (l_l_key == (jm_getId_0 (jgetf_LEFT (CheatGameInputProcessor__uget_gameKeyFactory l_this)))) [
                 (jm_left_0 (CheatGameInputProcessor__sget_inputProcessor))
                 if (not (jexc == 0.0)) [
                     break
                 ]
                 break
             ] [
-                either ((either (l_l_key == (jm_getId_0 (jgetf_RIGHT (CheatGameInputProcessor__uget_gameKeyFactory l_this)))) [1.0] [0.0]) <> 0.0) [
+                either (l_l_key == (jm_getId_0 (jgetf_RIGHT (CheatGameInputProcessor__uget_gameKeyFactory l_this)))) [
                     (jm_right_0 (CheatGameInputProcessor__sget_inputProcessor))
                     if (not (jexc == 0.0)) [
                         break
                     ]
                     break
                 ] [
-                    either ((either (l_l_key == (jm_getId_0 (jgetf_UP (CheatGameInputProcessor__uget_gameKeyFactory l_this)))) [1.0] [0.0]) <> 0.0) [
+                    either (l_l_key == (jm_getId_0 (jgetf_UP (CheatGameInputProcessor__uget_gameKeyFactory l_this)))) [
                         (jm_up_0 (CheatGameInputProcessor__sget_inputProcessor))
                         if (not (jexc == 0.0)) [
                             break
                         ]
                         break
                     ] [
-                        either ((either (l_l_key == (jm_getId_0 (jgetf_DOWN (CheatGameInputProcessor__uget_gameKeyFactory l_this)))) [1.0] [0.0]) <> 0.0) [
+                        either (l_l_key == (jm_getId_0 (jgetf_DOWN (CheatGameInputProcessor__uget_gameKeyFactory l_this)))) [
                             (jm_down_0 (CheatGameInputProcessor__sget_inputProcessor))
                             if (not (jexc == 0.0)) [
                                 break
                             ]
                             break
                         ] [
-                            either ((either (l_l_key == (jm_getId_0 (jgetf_KEY_NUM1 (CheatGameInputProcessor__uget_gameKeyFactory l_this)))) [1.0] [0.0]) <> 0.0) [
+                            either (l_l_key == (jm_getId_0 (jgetf_KEY_NUM1 (CheatGameInputProcessor__uget_gameKeyFactory l_this)))) [
                                 (jm_special1_2__hOU (CheatGameInputProcessor__sget_inputProcessor) l_l_gameLayerManager (GameKeyEvent__sget_NONE))
                                 if (not (jexc == 0.0)) [
                                     break
                                 ]
                                 break
                             ] [
-                                if ((either (l_l_key == (jm_getId_0 (jgetf_KEY_NUM3 (CheatGameInputProcessor__uget_gameKeyFactory l_this)))) [1.0] [0.0]) <> 0.0) [
+                                if (l_l_key == (jm_getId_0 (jgetf_KEY_NUM3 (CheatGameInputProcessor__uget_gameKeyFactory l_this)))) [
                                     (jm_special2_2__hOU (CheatGameInputProcessor__sget_inputProcessor) l_l_gameLayerManager (GameKeyEvent__sget_NONE))
                                     if (not (jexc == 0.0)) [
                                         break

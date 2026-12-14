@@ -98,7 +98,7 @@ SpeedTechnology__m_getUpgradeCost_0: func [l_this] [
     0.0
 ]
 SpeedTechnology__m_isUpgradeable_0: func [l_this] [
-    either ((either ((jm_getLevel_0 l_this) < (jm_getMaxLevel_0 l_this)) [1.0] [0.0]) <> 0.0) [
+    either ((jm_getLevel_0 l_this) < (jm_getMaxLevel_0 l_this)) [
         return 1.0
     ] [
         return 0.0

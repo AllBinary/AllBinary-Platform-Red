@@ -101,10 +101,10 @@ AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int
     ]
     l_l_sprite: 0.0
     l_l_scaledImage: 0.0
-    either ((either (all [((either (not (l_l_scaleWidth == 0.0)) [1.0] [0.0]) <> 0.0) ((either (not (l_l_scaleHeight == 0.0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (all [(not (l_l_scaleWidth == 0.0)) (not (l_l_scaleHeight == 0.0))]) [
         l_l_scaleX: (jr_f32 ((jr_f32 l_l_scaleWidth) / (jr_f32 l_l_width)))
         l_l_scaleY: (jr_f32 ((jr_f32 l_l_scaleHeight) / (jr_f32 l_l_height)))
-        either ((either (any [((either (all [((either (jr_feq l_l_scaleX 1.0) [1.0] [0.0]) <> 0.0) ((either (jr_feq l_l_scaleY 1.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (any [((either (jr_feq l_l_scaleX 0.0) [1.0] [0.0]) <> 0.0) ((either (jr_feq l_l_scaleY 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        either (any [(all [(jr_feq l_l_scaleX 1.0) (jr_feq l_l_scaleY 1.0)]) (any [(jr_feq l_l_scaleX 0.0) (jr_feq l_l_scaleY 0.0)])]) [
             l_l_scaledImage: (jm_addImage_1__hO__xImage (AnimationFactorySpriteScaleUtil__uget_openGLUtil l_this) l_l_image)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -129,10 +129,10 @@ AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int
                 l_l_multiplesOf16Height: (jidiv l_l_height2 16.0)
                 l_l_by16Height: (ji (jr_imul l_l_multiplesOf16Height 16.0))
                 l_l_scaleY: (jr_f32 ((jr_f32 l_l_by16Height) / (jr_f32 l_l_height)))
-                if ((either (l_l_scaleWidth < l_l_width) [1.0] [0.0]) <> 0.0) [
+                if (l_l_scaleWidth < l_l_width) [
                     l_l_scaleX: (jr_f32 (l_l_scaleX * 2.35))
                 ]
-                if ((either (l_l_scaleHeight < l_l_height) [1.0] [0.0]) <> 0.0) [
+                if (l_l_scaleHeight < l_l_height) [
                     l_l_scaleY: (jr_f32 (l_l_scaleY * 2.35))
                 ]
             ]

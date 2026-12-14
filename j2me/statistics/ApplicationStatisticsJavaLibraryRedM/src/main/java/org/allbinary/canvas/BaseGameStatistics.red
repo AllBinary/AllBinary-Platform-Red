@@ -134,7 +134,7 @@ BaseGameStatistics__m_getRefreshRate_0: func [l_this /local l_l_elapsed l_l_time
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_elapsed > 1.0) [1.0] [0.0]) <> 0.0) [
+    either (l_l_elapsed > 1.0) [
         l_l_time: (jr_i16 (jldiv (BaseGameStatistics__uget_totalRefreshes l_this) (jlshr l_l_elapsed (BaseGameStatistics__uget_DEFAULT_SCALE_FACTOR l_this))))
         return l_l_time
     ] [
@@ -155,9 +155,9 @@ BaseGameStatistics__m_to2DCharArray_0: func [l_this /local l_l_totalTime l_l_fra
         return 0.0
     ]
     l_l_totalTime: (jlshr l_l_totalTime (BaseGameStatistics__uget_DEFAULT_SCALE_FACTOR l_this))
-    if ((either (all [((either (l_l_totalTime > 0.0) [1.0] [0.0]) <> 0.0) ((jm_isTime_1__hL (BaseGameStatistics__uget_updateDelayHelper l_this) (jgetf_startTime (BaseGameStatistics__uget_gameTickTimeDelayHelper l_this))) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (all [(l_l_totalTime > 0.0) ((jm_isTime_1__hL (BaseGameStatistics__uget_updateDelayHelper l_this) (jgetf_startTime (BaseGameStatistics__uget_gameTickTimeDelayHelper l_this))) <> 0.0)]) [
         l_l_framesPerSec: (ji (jldiv (BaseGameStatistics__uget_totalFrames l_this) l_l_totalTime))
-        either ((either (l_l_framesPerSec < 10.0) [1.0] [0.0]) <> 0.0) [
+        either (l_l_framesPerSec < 10.0) [
             (jr_aset (jr_aget (BaseGameStatistics__uget_CHAR_ARRAY l_this) 1.0) 0.0 (BaseGameStatistics__uget_SPACE_CHAR l_this))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -167,7 +167,7 @@ BaseGameStatistics__m_to2DCharArray_0: func [l_this /local l_l_totalTime l_l_fra
                 return 0.0
             ]
         ] [
-            either ((either (l_l_framesPerSec < 100.0) [1.0] [0.0]) <> 0.0) [
+            either (l_l_framesPerSec < 100.0) [
                 l_l_tens: (jidiv l_l_framesPerSec 10.0)
                 l_l_removeTens: (ji (jr_imul l_l_tens 10.0))
                 (jr_aset (jr_aget (BaseGameStatistics__uget_CHAR_ARRAY l_this) 1.0) 0.0 (jr_aget (jgetf_NUMBER_CHAR_ARRAY (BaseGameStatistics__uget_primitiveLongSingleton l_this)) l_l_tens))
@@ -190,7 +190,7 @@ BaseGameStatistics__m_to2DCharArray_0: func [l_this /local l_l_totalTime l_l_fra
             ]
         ]
         l_l_refreshesPerSec: (ji (jldiv (BaseGameStatistics__uget_totalRefreshes l_this) l_l_totalTime))
-        either ((either (l_l_refreshesPerSec < 10.0) [1.0] [0.0]) <> 0.0) [
+        either (l_l_refreshesPerSec < 10.0) [
             (jr_aset (jr_aget (BaseGameStatistics__uget_CHAR_ARRAY l_this) 3.0) 0.0 (BaseGameStatistics__uget_X_CHAR l_this))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -200,7 +200,7 @@ BaseGameStatistics__m_to2DCharArray_0: func [l_this /local l_l_totalTime l_l_fra
                 return 0.0
             ]
         ] [
-            either ((either (l_l_refreshesPerSec < 100.0) [1.0] [0.0]) <> 0.0) [
+            either (l_l_refreshesPerSec < 100.0) [
                 l_l_tens: (jidiv l_l_refreshesPerSec 10.0)
                 l_l_removeTens: (ji (jr_imul l_l_tens 10.0))
                 (jr_aset (jr_aget (BaseGameStatistics__uget_CHAR_ARRAY l_this) 3.0) 0.0 (jr_aget (jgetf_NUMBER_CHAR_ARRAY (BaseGameStatistics__uget_primitiveLongSingleton l_this)) (jidiv l_l_refreshesPerSec 10.0)))
@@ -234,7 +234,7 @@ BaseGameStatistics__m_toStringArray_0: func [l_this /local l_l_totalTime l_l_str
         return 0.0
     ]
     l_l_totalTime: (jldiv l_l_totalTime 10000.0)
-    either ((either (l_l_totalTime > 0.0) [1.0] [0.0]) <> 0.0) [
+    either (l_l_totalTime > 0.0) [
         (jr_aset (BaseGameStatistics__uget_STRING_ARRAY l_this) 1.0 (jr_strOfLong l_l_totalTime))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -313,7 +313,7 @@ BaseGameStatistics__m_toStringAt_1__pL: func [l_this l_p_totalTime /local l_l_to
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((BaseGameStatistics__uget_totalRefreshes l_this) > 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((BaseGameStatistics__uget_totalRefreshes l_this) > 0.0) [
         (jm_append_1__hS l_l_stringBuffer (jr_aget (BaseGameStatistics__uget_STRING_ARRAY l_this) 6.0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -346,7 +346,7 @@ BaseGameStatistics__m_toString_0: func [l_this /local l_l_totalTime] [
         return 0.0
     ]
     l_l_totalTime: (jldiv l_l_totalTime 1000.0)
-    either ((either (l_l_totalTime > 0.0) [1.0] [0.0]) <> 0.0) [
+    either (l_l_totalTime > 0.0) [
         return (jm_toStringAt_1__hL l_this l_l_totalTime)
     ] [
         return (BaseGameStatistics__uget_NOT l_this)

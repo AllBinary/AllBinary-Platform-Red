@@ -114,7 +114,7 @@ MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO__xGeographicMapCell
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_index >= 0.0) [
         (jm_removeAt_1__hI (MiniMapLayer__uget_list l_this) l_l_index)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -151,14 +151,14 @@ MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositi
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N73866: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_nextColorCompositeInterface: (jm_get_1__hI (MiniMapLayer__uget_list l_this) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (l_l_nextColorCompositeInterface == l_l_colorCompositeInterface) [1.0] [0.0]) <> 0.0) [
+        if (l_l_nextColorCompositeInterface == l_l_colorCompositeInterface) [
             l_l_layerIndex: l_l_index
             break
         ]
@@ -174,7 +174,7 @@ MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositi
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_layerIndex == (0.0 - 1.0)) [1.0] [0.0]) <> 0.0) [
+    either (l_l_layerIndex == (0.0 - 1.0)) [
         (jm_add_1__hO__xColorCompositeInterface (MiniMapLayer__uget_list l_this) l_l_colorCompositeInterface)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -219,7 +219,7 @@ MiniMapLayer__m_paintDots_1__pO__xGraphics: func [l_this l_p_graphics /local l_l
     l_jfirst_N74722: 1.0
     forever [
         l_jfirst_N74722: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_point: (jm_get_1__hI l_l_localPositionList l_l_index)

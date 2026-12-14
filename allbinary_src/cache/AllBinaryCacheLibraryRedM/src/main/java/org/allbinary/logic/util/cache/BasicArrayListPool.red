@@ -66,7 +66,7 @@ BasicArrayListPool__m_remove_1__pO__xAny: func [l_this l_p_key /local l_l_key l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_size > 0.0) [1.0] [0.0]) <> 0.0) [
+    either (l_l_size > 0.0) [
         return (jm_removeAt_1__hI (BasicArrayListPool__uget_buffers l_this) (ji (l_l_size - 1.0)))
     ] [
         return (jm_getInstance_1__hO__xAny (BasicArrayListPool__uget_cacheableInterfaceFactoryInterface l_this) l_l_key)
@@ -81,7 +81,7 @@ BasicArrayListPool__m_addAll_1__pO__xBasicArrayList: func [l_this l_p_usedList /
     l_jfirst_N67181: 1.0
     forever [
         l_jfirst_N67181: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_anyType: (jr_aget (jgetf_objectArray l_l_usedList) l_l_index)
@@ -110,14 +110,14 @@ BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList: func [l_this
     l_jfirst_N67421: 1.0
     forever [
         l_jfirst_N67421: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         l_l_list: (jr_aget (jgetf_objectArray l_l_usedList) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either ((jm_size_0 l_l_list) == 0.0) [1.0] [0.0]) <> 0.0) [
+        if ((jm_size_0 l_l_list) == 0.0) [
             (jm_removeAt_1__hI l_l_usedList l_l_index)
             if (not (jexc == 0.0)) [
                 break

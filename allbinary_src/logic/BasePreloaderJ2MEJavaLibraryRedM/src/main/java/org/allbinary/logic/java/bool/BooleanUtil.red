@@ -91,10 +91,10 @@ BooleanUtil__m_getFromString_1__pS: func [l_this l_p_booleanString /local l_l_bo
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either ((jm_compareTo_2__hSS (BooleanUtil__uget_tsUtil l_this) l_l_booleanStringLowerCase (jgetf_TRUE_STRING l_l_booleanFactory)) == 0.0) [1.0] [0.0]) <> 0.0) [
+    either ((jm_compareTo_2__hSS (BooleanUtil__uget_tsUtil l_this) l_l_booleanStringLowerCase (jgetf_TRUE_STRING l_l_booleanFactory)) == 0.0) [
         return 1.0
     ] [
-        either ((either ((jm_compareTo_2__hSS (BooleanUtil__uget_tsUtil l_this) l_l_booleanStringLowerCase (jgetf_FALSE_STRING l_l_booleanFactory)) == 0.0) [1.0] [0.0]) <> 0.0) [
+        either ((jm_compareTo_2__hSS (BooleanUtil__uget_tsUtil l_this) l_l_booleanStringLowerCase (jgetf_FALSE_STRING l_l_booleanFactory)) == 0.0) [
             return 0.0
         ] [
             (jthrow (Exception__new_1 (jr_str (jr_lit "jls_78239a5ab8ac5d88"))))
@@ -117,7 +117,7 @@ BooleanUtil__m_isStringBoolean_1__pS: func [l_this l_p_booleanString /local l_l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (any [((either ((jm_compareTo_1__hS l_l_booleanStringLowerCase (jgetf_TRUE_STRING l_l_booleanFactory)) == 0.0) [1.0] [0.0]) <> 0.0) ((either ((jm_compareTo_1__hS l_l_booleanStringLowerCase (jgetf_FALSE_STRING l_l_booleanFactory)) == 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (any [((jm_compareTo_1__hS l_l_booleanStringLowerCase (jgetf_TRUE_STRING l_l_booleanFactory)) == 0.0) ((jm_compareTo_1__hS l_l_booleanStringLowerCase (jgetf_FALSE_STRING l_l_booleanFactory)) == 0.0)]) [
         return 1.0
     ]
     return 0.0
@@ -139,7 +139,7 @@ BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA: func [l_this l_p_boole
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N67537: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         (jm_appendboolean_1__hZ l_l_stringMaker (jr_aget l_l_booleanArray l_l_index))

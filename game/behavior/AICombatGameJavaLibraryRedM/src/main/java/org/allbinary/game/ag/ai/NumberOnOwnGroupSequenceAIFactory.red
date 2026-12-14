@@ -74,14 +74,14 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_Artifici
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N71278: 0.0
-        if (not ((either (l_l_index < (jr_alen l_l_integerArray)) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < (jr_alen l_l_integerArray))) [
             break
         ]
         l_l_integerCanBeNull: (jm_get_1__hO__xAny l_l_hashtable (jr_aget l_l_integerArray l_l_index))
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (l_l_integerCanBeNull == 0.0) [1.0] [0.0]) <> 0.0) [
+        if (l_l_integerCanBeNull == 0.0) [
             break
         ]
         (jm_add_1__hO__xAny l_l_list l_l_integerCanBeNull)
@@ -124,13 +124,13 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_Artifici
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((ji ((jr_alen l_l_artificialIntelligenceInterface) - 1.0)) > (jm_size_0 l_l_list)) [1.0] [0.0]) <> 0.0) [
+    if ((ji ((jr_alen l_l_artificialIntelligenceInterface) - 1.0)) > (jm_size_0 l_l_list)) [
         (jthrow (Exception__new_1 (jr_str (jr_lit "jls_4949687ebd46562f"))))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ]
-    if ((either ((ji ((jr_alen l_l_artificialIntelligenceInterface) - 1.0)) < (jm_size_0 l_l_list)) [1.0] [0.0]) <> 0.0) [
+    if ((ji ((jr_alen l_l_artificialIntelligenceInterface) - 1.0)) < (jm_size_0 l_l_list)) [
         (jthrow (Exception__new_1 (jr_str (jr_lit "jls_ee4fb2284d233a54"))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -147,7 +147,7 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_Artifici
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N72042: 0.0
-        if (not ((either (l_l_index < (jr_alen l_l_numberOnSameTeam)) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < (jr_alen l_l_numberOnSameTeam))) [
             break
         ]
         (jr_aset l_l_numberOnSameTeam l_l_index (jr_aget (jgetf_objectArray l_l_list) l_l_index))

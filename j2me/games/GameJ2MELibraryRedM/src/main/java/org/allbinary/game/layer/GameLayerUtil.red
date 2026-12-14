@@ -76,7 +76,7 @@ GameLayerUtil__s_isInside_8__pIIIIIIII: func [l_p_rectX1 l_p_rectY1 l_p_rectX2 l
     l_l_rect2Y1: l_p_rect2Y1
     l_l_rect2X2: l_p_rect2X2
     l_l_rect2Y2: l_p_rect2Y2
-    either ((either (all [((either (all [((either (all [((either (l_l_rectX1 > l_l_rect2X1) [1.0] [0.0]) <> 0.0) ((either (l_l_rectX2 < l_l_rect2X2) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_rectY1 > l_l_rect2Y1) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_rectY2 < l_l_rect2Y2) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (all [(l_l_rectX1 > l_l_rect2X1) (l_l_rectX2 < l_l_rect2X2) (l_l_rectY1 > l_l_rect2Y1) (l_l_rectY2 < l_l_rect2Y2)]) [
         return 1.0
     ] [
         return 0.0

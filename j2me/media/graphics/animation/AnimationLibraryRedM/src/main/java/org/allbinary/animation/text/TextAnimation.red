@@ -153,7 +153,7 @@ TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int: func [l_this l_p_gr
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N77363: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         (jm_drawString_4__hSIII l_l_graphics (jr_aget (TextAnimation__uget_textArrayP l_this) l_l_index) l_l_x (ji ((ji (l_l_y + (TextAnimation__uget_offsetY l_this))) + (ji (jr_imul l_l_index (TextAnimation__uget_fontHeight l_this))))) (TextAnimation__uget_anchor l_this))
@@ -186,18 +186,18 @@ TextAnimation__m_setText_1__pS: func [l_this l_p_text /local l_l_text l_l_list l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((jm_length_0 l_l_text) > 0.0) [1.0] [0.0]) <> 0.0) [
+    if ((jm_length_0 l_l_text) > 0.0) [
         l_l_index: 0.0
         l_l_startIndex: 0.0
         l_l_endIndex: 0.0
-        while [((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)] [
+        while [(l_l_index >= 0.0)] [
             l_l_startIndex: l_l_index
             l_l_index: (String__m_indexOfChar_2 l_l_text 10.0 l_l_startIndex)
             if (not (jexc == 0.0)) [
                 break
             ]
             l_l_endIndex: l_l_index
-            if ((either (l_l_index < 0.0) [1.0] [0.0]) <> 0.0) [
+            if (l_l_index < 0.0) [
                 l_l_endIndex: (jm_length_0 l_l_text)
                 if (not (jexc == 0.0)) [
                     break
@@ -207,7 +207,7 @@ TextAnimation__m_setText_1__pS: func [l_this l_p_text /local l_l_text l_l_list l
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either (l_l_index < 0.0) [1.0] [0.0]) <> 0.0) [
+            if (l_l_index < 0.0) [
                 break
             ]
             l_l_index: (ji (l_l_index + 1.0))
@@ -216,7 +216,7 @@ TextAnimation__m_setText_1__pS: func [l_this l_p_text /local l_l_text l_l_list l
             return 0.0
         ]
     ]
-    either ((either ((jm_size_0 l_l_list) > 0.0) [1.0] [0.0]) <> 0.0) [
+    either ((jm_size_0 l_l_list) > 0.0) [
         l_l_textArray: (jr_newArray (jm_size_0 l_l_list))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -232,7 +232,7 @@ TextAnimation__m_setText_1__pS: func [l_this l_p_text /local l_l_text l_l_list l
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N78436: 0.0
-            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index < l_l_size)) [
                 break
             ]
             (jr_aset l_l_textArray l_l_index (jm_get_1__hI l_l_list l_l_index))

@@ -134,7 +134,7 @@ LicenseServerInitFileUtil__m_write_0: func [l_this /local l_l_fileOutputStream l
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either (l_l_b == (0.0 - 1.0)) [1.0] [0.0]) <> 0.0) [
+            if (l_l_b == (0.0 - 1.0)) [
                 break
             ]
             (jm_write_1__hI l_l_fileOutputStream l_l_b)

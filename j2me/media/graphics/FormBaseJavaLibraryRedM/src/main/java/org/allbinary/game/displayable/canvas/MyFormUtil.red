@@ -99,7 +99,7 @@ MyFormUtil__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /loc
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_TOTAL_CHAR_WIDTH: (either ((either (all [((jm_isJOGL_0 (SWTJOGLProcessor__s_getInstance_0)) <> 0.0) (l_l_isOpenGL <> 0.0)]) [1.0] [0.0]) <> 0.0) [2.0] [3.0])
+    l_l_TOTAL_CHAR_WIDTH: (either (all [((jm_isJOGL_0 (SWTJOGLProcessor__s_getInstance_0)) <> 0.0) (l_l_isOpenGL <> 0.0)]) [2.0] [3.0])
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -111,7 +111,7 @@ MyFormUtil__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /loc
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either ((jm_getLastHeight_0 l_l_displayInfo) < 320.0) [1.0] [0.0]) <> 0.0) [
+    either ((jm_getLastHeight_0 l_l_displayInfo) < 320.0) [
         (MyFormUtil__uset_popupMenuRectangle l_this (Rectangle__new_3 (jm_createXY_2__hII l_l_pointFactory 0.0 25.0) l_l_width (ji ((ji (jr_imul (jm_getHeight_0 l_l_font) 4.0)) + 2.0))))
         if (not (jexc == 0.0)) [
             return 0.0

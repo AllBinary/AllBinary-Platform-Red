@@ -63,19 +63,19 @@ InGameFeatures__m_init_0: func [l_this /local l_l_LABEL l_l_orientationData l_l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not (l_l_exclusiveOrientationSensorVector == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_exclusiveOrientationSensorVector == 0.0)) [
         l_l_inGameExclusiveOrientationSensorVectorCanBeNull: (jm_get_1__hO__xAny (jm_get_0 l_l_inGameFeatureChoiceGroups) (jgetf_ORIENTATION_SENSOR_INPUT l_l_orientationData))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        either ((either (l_l_inGameExclusiveOrientationSensorVectorCanBeNull == 0.0) [1.0] [0.0]) <> 0.0) [
+        either (l_l_inGameExclusiveOrientationSensorVectorCanBeNull == 0.0) [
             (jm_addToInGameMenu_0 l_this)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
             l_l_inGameExclusiveOrientationSensorVector: l_l_inGameExclusiveOrientationSensorVectorCanBeNull
-            if ((either ((jm_size_0 l_l_inGameExclusiveOrientationSensorVector) == 0.0) [1.0] [0.0]) <> 0.0) [
+            if ((jm_size_0 l_l_inGameExclusiveOrientationSensorVector) == 0.0) [
                 (jm_addToInGameMenu_0 l_this)
                 if (not (jexc == 0.0)) [
                     return 0.0
@@ -87,7 +87,7 @@ InGameFeatures__m_init_0: func [l_this /local l_l_LABEL l_l_orientationData l_l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (any [((either (any [((jm_isFeature_1__hU l_l_features (jgetf_SHOW_SCREEN_BUTTONS (TouchFeatureFactory__s_getInstance_0))) <> 0.0) ((jm_isFeature_1__hU l_l_features (jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS (TouchFeatureFactory__s_getInstance_0))) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((jm_isFeature_1__hU l_l_features (jgetf_HIDE_SCREEN_BUTTONS (TouchFeatureFactory__s_getInstance_0))) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (any [((jm_isFeature_1__hU l_l_features (jgetf_SHOW_SCREEN_BUTTONS (TouchFeatureFactory__s_getInstance_0))) <> 0.0) ((jm_isFeature_1__hU l_l_features (jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS (TouchFeatureFactory__s_getInstance_0))) <> 0.0) ((jm_isFeature_1__hU l_l_features (jgetf_HIDE_SCREEN_BUTTONS (TouchFeatureFactory__s_getInstance_0))) <> 0.0)]) [
         l_l_exclusiveScreenButtonsVector: (BasicArrayListD__new_0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -151,14 +151,14 @@ InGameFeatures__m_isAny_0: func [l_this /local l_l_features l_l_touchFeatureFact
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (any [((either (any [((jm_isFeature_1__hU l_l_features (jgetf_SHOW_SCREEN_BUTTONS l_l_touchFeatureFactory)) <> 0.0) ((jm_isFeature_1__hU l_l_features (jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS l_l_touchFeatureFactory)) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((jm_isFeature_1__hU l_l_features (jgetf_HIDE_SCREEN_BUTTONS l_l_touchFeatureFactory)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (any [((jm_isFeature_1__hU l_l_features (jgetf_SHOW_SCREEN_BUTTONS l_l_touchFeatureFactory)) <> 0.0) ((jm_isFeature_1__hU l_l_features (jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS l_l_touchFeatureFactory)) <> 0.0) ((jm_isFeature_1__hU l_l_features (jgetf_HIDE_SCREEN_BUTTONS l_l_touchFeatureFactory)) <> 0.0)]) [
         return 1.0
     ]
     l_l_exclusiveOrientationSensorVector: (jm_get_1__hO__xAny (jm_get_0 (GameFeatureChoiceGroups__s_getExclusiveInstance_0)) (jgetf_ORIENTATION_SENSOR_INPUT (OrientationData__s_getInstance_0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not (l_l_exclusiveOrientationSensorVector == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_exclusiveOrientationSensorVector == 0.0)) [
         return 1.0
     ]
     return 0.0

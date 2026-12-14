@@ -43,7 +43,7 @@ CapitalEventHandlerFactory__clinit: func [/local l_l_index l_jfirst_N68855] [
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N68855: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         (jr_aset (CapitalEventHandlerFactory__sget_capitalEventHandlerArray) l_l_index (CapitalEventHandler__new_0))
@@ -102,7 +102,7 @@ CapitalEventHandlerFactory__s_removeAll_0: func [/local l_l_index l_jfirst_N6915
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N69154: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         (jm_removeAllListeners_0 (jr_aget (CapitalEventHandlerFactory__sget_capitalEventHandlerArray) l_l_index))

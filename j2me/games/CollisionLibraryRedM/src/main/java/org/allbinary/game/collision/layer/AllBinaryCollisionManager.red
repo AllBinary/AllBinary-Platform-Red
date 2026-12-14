@@ -84,7 +84,7 @@ AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceC
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69978: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_collidableInterfaceCompositeInterface2: (jm_getLayerAt_1__hI l_l_layerManager l_l_index)

@@ -60,7 +60,7 @@ KeyPressesAI__init_3: func [l_this l_p_hashtable l_p_ownerLayerInterface l_p_gam
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N71192: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         (jr_aset (KeyPressesAI__uget_keys l_this) l_l_index (jm_get_1__hO__xAny l_l_hashtable (jr_aget l_l_objectArray l_l_index)))
@@ -96,7 +96,7 @@ KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBin
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N71475: 0.0
-            if (not ((either (l_l_index < (jr_alen (KeyPressesAI__uget_keys l_this))) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index < (jr_alen (KeyPressesAI__uget_keys l_this)))) [
                 break
             ]
             (BasicAI__m_processKeyAI_1__hI l_this (jm_intValue_0 (jr_aget (KeyPressesAI__uget_keys l_this) l_l_index)))

@@ -88,7 +88,7 @@ CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties:
     l_l_scaleProperties: l_p_scaleProperties
     l_l_fontSize: (jgetf_scaleHeight (CustomTextBoxIndexedAnimationFactory__uget_scaleProperties l_this))
     (CustomTextBoxIndexedAnimationFactory__uset_scaleProperties l_this l_l_scaleProperties)
-    if ((either ((jgetf_scaleHeight (CustomTextBoxIndexedAnimationFactory__uget_scaleProperties l_this)) < 6.0) [1.0] [0.0]) <> 0.0) [
+    if ((jgetf_scaleHeight (CustomTextBoxIndexedAnimationFactory__uget_scaleProperties l_this)) < 6.0) [
         (jsetf_scaleHeight (CustomTextBoxIndexedAnimationFactory__uget_scaleProperties l_this) l_l_fontSize)
     ]
     return 0.0

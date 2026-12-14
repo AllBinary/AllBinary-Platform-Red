@@ -82,7 +82,7 @@ ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int: fu
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not ((ImageArrayRotationAnimation__uget_expectedTotalFrames l_this) == (jm_getSize_0 l_this))) [1.0] [0.0]) <> 0.0) [
+    if (not ((ImageArrayRotationAnimation__uget_expectedTotalFrames l_this) == (jm_getSize_0 l_this))) [
         (jthrow (Exception__new_1 (jr_str (jr_lit "jls_645ef9a5e656f58a"))))
         if (not (jexc == 0.0)) [
             return 0.0

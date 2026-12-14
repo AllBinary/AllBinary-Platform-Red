@@ -156,10 +156,10 @@ ScoreComparator__m_getHighTooLow_2__pLL: func [l_this l_p_scoreOne l_p_scoreTwo 
     l_l_scoreOne: 0.0 l_l_scoreTwo: 0.0
     l_l_scoreOne: l_p_scoreOne
     l_l_scoreTwo: l_p_scoreTwo
-    either ((either (l_l_scoreOne > l_l_scoreTwo) [1.0] [0.0]) <> 0.0) [
+    either (l_l_scoreOne > l_l_scoreTwo) [
         return (RecordComparator__sget_PRECEDES)
     ] [
-        either ((either (l_l_scoreOne < l_l_scoreTwo) [1.0] [0.0]) <> 0.0) [
+        either (l_l_scoreOne < l_l_scoreTwo) [
             return (RecordComparator__sget_FOLLOWS)
         ] [
             return (RecordComparator__sget_EQUIVALENT)
@@ -172,10 +172,10 @@ ScoreComparator__m_getLowTooHigh_2__pLL: func [l_this l_p_scoreOne l_p_scoreTwo 
     l_l_scoreOne: 0.0 l_l_scoreTwo: 0.0
     l_l_scoreOne: l_p_scoreOne
     l_l_scoreTwo: l_p_scoreTwo
-    either ((either (l_l_scoreOne < l_l_scoreTwo) [1.0] [0.0]) <> 0.0) [
+    either (l_l_scoreOne < l_l_scoreTwo) [
         return (RecordComparator__sget_PRECEDES)
     ] [
-        either ((either (l_l_scoreOne > l_l_scoreTwo) [1.0] [0.0]) <> 0.0) [
+        either (l_l_scoreOne > l_l_scoreTwo) [
             return (RecordComparator__sget_FOLLOWS)
         ] [
             return (RecordComparator__sget_EQUIVALENT)

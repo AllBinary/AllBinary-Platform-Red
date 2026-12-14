@@ -56,12 +56,12 @@ AllBinaryRendererBase3__new_0: func [/local l_this] [
 AllBinaryRendererBase3__m_update_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl l_l_openGLESImage] [
     l_l_gl: 0.0 l_l_openGLESImage: 0.0
     l_l_gl: l_p_gl
-    while [((either ((jm_size_0 (AllBinaryRendererBase3__uget_list l_this)) > 0.0) [1.0] [0.0]) <> 0.0)] [
+    while [((jm_size_0 (AllBinaryRendererBase3__uget_list l_this)) > 0.0)] [
         l_l_openGLESImage: (jm_removeAt_1__hI (AllBinaryRendererBase3__uget_list l_this) 0.0)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (not (l_l_openGLESImage == 0.0)) [1.0] [0.0]) <> 0.0) [
+        if (not (l_l_openGLESImage == 0.0)) [
             (jm_set_1__hO__xGL10 l_l_openGLESImage l_l_gl)
             if (not (jexc == 0.0)) [
                 break

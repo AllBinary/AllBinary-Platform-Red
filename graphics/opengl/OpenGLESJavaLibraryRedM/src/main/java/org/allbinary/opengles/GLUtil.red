@@ -227,7 +227,7 @@ GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float: func [l_this l_p_uvs l_
             l_l_i: (ji (l_l_i + 2.0))
         ]
         l_jfirst_N67646: 0.0
-        if (not ((either (l_l_i < (jr_alen l_l_uvs)) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_i < (jr_alen l_l_uvs))) [
             break
         ]
         l_l_u: (jr_aget l_l_uvs l_l_i)

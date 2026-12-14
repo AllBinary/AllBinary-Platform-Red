@@ -144,7 +144,7 @@ AllBinaryMediaManager__s_createPlayer_1__pS: func [l_p_resource /local l_l_resou
     l_l_resource: 0.0 l_l_inputStream: 0.0 l_l_bufferedInputStream: 0.0 l_l_e: 0.0 l_l_logUtil: 0.0 l_l_commonString: 0.0
     (AllBinaryMediaManager__clinit)
     l_l_resource: l_p_resource
-    either ((either (all [((either (all [((either (not (l_l_resource == 0.0)) [1.0] [0.0]) <> 0.0) ((either (not ((Manager__sget_TONE_DEVICE_LOCATOR) == 0.0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((jm_startsWith_1__hS l_l_resource (Manager__sget_TONE_DEVICE_LOCATOR)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (all [(not (l_l_resource == 0.0)) (not ((Manager__sget_TONE_DEVICE_LOCATOR) == 0.0)) ((jm_startsWith_1__hS l_l_resource (Manager__sget_TONE_DEVICE_LOCATOR)) <> 0.0)]) [
         return (AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String (ByteArrayInputStream__new_1 (jgetf_NULL_BYTE_ARRAY (NullUtil__s_getInstance_0))) (jm_getName_0 (jgetf_MIME_AUDIO_TONE (AudioContentTypeDataFactory__s_getInstance_0))))
     ] [
         either ((jm_isFeature_1__hU (Features__s_getInstance_0) (jgetf_SOUND (GameFeatureFactory__s_getInstance_0))) <> 0.0) [

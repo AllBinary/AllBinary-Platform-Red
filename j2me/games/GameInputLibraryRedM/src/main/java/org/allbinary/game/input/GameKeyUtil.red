@@ -64,7 +64,7 @@ GameKeyUtil__new_0: func [/local l_this] [
 GameKeyUtil__m_isDirectionKey_1__pI: func [l_this l_p_key /local l_l_key] [
     l_l_key: 0.0
     l_l_key: l_p_key
-    either ((either (any [((either (any [((either (any [((either (l_l_key == (Canvas__sget_UP)) [1.0] [0.0]) <> 0.0) ((either (l_l_key == (Canvas__sget_DOWN)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_key == (Canvas__sget_LEFT)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (l_l_key == (Canvas__sget_RIGHT)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [(l_l_key == (Canvas__sget_UP)) (l_l_key == (Canvas__sget_DOWN)) (l_l_key == (Canvas__sget_LEFT)) (l_l_key == (Canvas__sget_RIGHT))]) [
         return 1.0
     ] [
         return 0.0

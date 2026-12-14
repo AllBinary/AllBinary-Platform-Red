@@ -56,7 +56,7 @@ VectorAnimation__s_createVectorAnimation_3__pAOO: func [l_p_currentPoints2 l_p_b
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69151: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         (jr_aset (jr_aget (jr_aget l_l_currentPoints 0.0) l_l_index) 0.0 (jr_aget (jr_aget l_l_currentPoints2 l_l_index) 0.0))
@@ -111,7 +111,7 @@ VectorAnimation__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColo
     l_l_basicColor: 0.0 l_l_changed: 0.0
     l_l_basicColor: l_p_basicColor
     l_l_changed: 0.0
-    if ((either (any [((either ((jm_getBasicColorP_0 l_this) == 0.0) [1.0] [0.0]) <> 0.0) ((either (not ((jm_intValue_0 (jm_getBasicColorP_0 l_this)) == (jm_intValue_0 l_l_basicColor))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (any [((jm_getBasicColorP_0 l_this) == 0.0) (not ((jm_intValue_0 (jm_getBasicColorP_0 l_this)) == (jm_intValue_0 l_l_basicColor)))]) [
         l_l_changed: 1.0
     ]
     (IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor l_this l_l_basicColor)
@@ -131,7 +131,7 @@ VectorAnimation__m_changeBasicColor_1__pO__xBasicColor: func [l_this l_p_basicCo
     l_l_basicColor: 0.0 l_l_changed: 0.0
     l_l_basicColor: l_p_basicColor
     l_l_changed: 0.0
-    if ((either (any [((either ((jm_getChangeBasicColor_0 l_this) == 0.0) [1.0] [0.0]) <> 0.0) ((either (not ((jm_intValue_0 (jm_getChangeBasicColor_0 l_this)) == (jm_intValue_0 l_l_basicColor))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (any [((jm_getChangeBasicColor_0 l_this) == 0.0) (not ((jm_intValue_0 (jm_getChangeBasicColor_0 l_this)) == (jm_intValue_0 l_l_basicColor)))]) [
         l_l_changed: 1.0
     ]
     (IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor l_this l_l_basicColor)
@@ -151,7 +151,7 @@ VectorAnimation__m_setAlpha_1__pI: func [l_this l_p_alpha /local l_l_alpha l_l_c
     l_l_alpha: 0.0 l_l_changed: 0.0
     l_l_alpha: l_p_alpha
     l_l_changed: 0.0
-    if ((either (not ((VectorAnimation__uget_alphaP l_this) == l_l_alpha)) [1.0] [0.0]) <> 0.0) [
+    if (not ((VectorAnimation__uget_alphaP l_this) == l_l_alpha)) [
         l_l_changed: 1.0
     ]
     (IndexedAnimation__m_setAlpha_1__hI l_this l_l_alpha)
@@ -238,7 +238,7 @@ VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int: func [l_this l_p_gra
         ]
         l_l_size: (jr_alen l_l_currentPointsFrame)
         l_l_index: (ji (l_l_size - 2.0))
-        while [((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)] [
+        while [((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)] [
             l_l_nextPoint: (jr_aget l_l_currentPointsFrame l_l_index)
             if (not (jexc == 0.0)) [
                 break
@@ -255,7 +255,7 @@ VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int: func [l_this l_p_gra
             if (not (jexc == 0.0)) [
                 break
             ]
-            either ((either (not (l_l_nextPointX == 1000.0)) [1.0] [0.0]) <> 0.0) [
+            either (not (l_l_nextPointX == 1000.0)) [
                 (jm_drawLine_4__hIIII l_l_graphics (ji ((jr_aget l_l_point 0.0) + l_l_x)) (ji ((jr_aget l_l_point 1.0) + l_l_y)) (ji (l_l_nextPointX + l_l_x)) (ji (l_l_nextPointY + l_l_y)))
                 if (not (jexc == 0.0)) [
                     break

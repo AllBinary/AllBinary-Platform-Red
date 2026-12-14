@@ -71,7 +71,7 @@ TimeDelayHelper__m_isTimeTNT_0: func [l_this /local l_l_currentTime] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((jlsub l_l_currentTime (TimeDelayHelper__uget_startTime l_this)) > (TimeDelayHelper__uget_delay l_this)) [1.0] [0.0]) <> 0.0) [
+    if ((jlsub l_l_currentTime (TimeDelayHelper__uget_startTime l_this)) > (TimeDelayHelper__uget_delay l_this)) [
         (TimeDelayHelper__uset_startTime l_this l_l_currentTime)
         return 1.0
     ]
@@ -86,7 +86,7 @@ TimeDelayHelper__m_isTimeSinceTNT_1__pI: func [l_this l_p_delay /local l_l_delay
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((jlsub l_l_currentTime (TimeDelayHelper__uget_startTime l_this)) > l_l_delay) [1.0] [0.0]) <> 0.0) [
+    if ((jlsub l_l_currentTime (TimeDelayHelper__uget_startTime l_this)) > l_l_delay) [
         (TimeDelayHelper__uset_startTime l_this l_l_currentTime)
         return 1.0
     ]
@@ -97,7 +97,7 @@ TimeDelayHelper__m_isTimeSinceTNT_1__pI: func [l_this l_p_delay /local l_l_delay
 TimeDelayHelper__m_isTime_1__pL: func [l_this l_p_currentTime /local l_l_currentTime] [
     l_l_currentTime: 0.0
     l_l_currentTime: l_p_currentTime
-    if ((either ((jlsub l_l_currentTime (TimeDelayHelper__uget_startTime l_this)) > (TimeDelayHelper__uget_delay l_this)) [1.0] [0.0]) <> 0.0) [
+    if ((jlsub l_l_currentTime (TimeDelayHelper__uget_startTime l_this)) > (TimeDelayHelper__uget_delay l_this)) [
         (TimeDelayHelper__uset_startTime l_this l_l_currentTime)
         return 1.0
     ]
@@ -108,7 +108,7 @@ TimeDelayHelper__m_isTime_1__pL: func [l_this l_p_currentTime /local l_l_current
 TimeDelayHelper__m_isTimeWithoutReset_1__pL: func [l_this l_p_currentTime /local l_l_currentTime] [
     l_l_currentTime: 0.0
     l_l_currentTime: l_p_currentTime
-    if ((either ((jlsub l_l_currentTime (TimeDelayHelper__uget_startTime l_this)) > (TimeDelayHelper__uget_delay l_this)) [1.0] [0.0]) <> 0.0) [
+    if ((jlsub l_l_currentTime (TimeDelayHelper__uget_startTime l_this)) > (TimeDelayHelper__uget_delay l_this)) [
         return 1.0
     ]
     return 0.0
@@ -119,7 +119,7 @@ TimeDelayHelper__m_isTimeSince_2__pIL: func [l_this l_p_delay l_p_currentTime /l
     l_l_delay: 0.0 l_l_currentTime: 0.0
     l_l_delay: l_p_delay
     l_l_currentTime: l_p_currentTime
-    if ((either ((jlsub l_l_currentTime (TimeDelayHelper__uget_startTime l_this)) > (TimeDelayHelper__uget_delay l_this)) [1.0] [0.0]) <> 0.0) [
+    if ((jlsub l_l_currentTime (TimeDelayHelper__uget_startTime l_this)) > (TimeDelayHelper__uget_delay l_this)) [
         (TimeDelayHelper__uset_startTime l_this l_l_currentTime)
         return 1.0
     ]
@@ -143,7 +143,7 @@ TimeDelayHelper__m_isElapsed_2__pLL: func [l_this l_p_currentTime l_p_time /loca
     l_l_currentTime: 0.0 l_l_time: 0.0
     l_l_currentTime: l_p_currentTime
     l_l_time: l_p_time
-    either ((either ((jm_getElapsed_1__hL l_this l_l_currentTime) > l_l_time) [1.0] [0.0]) <> 0.0) [
+    either ((jm_getElapsed_1__hL l_this l_l_currentTime) > l_l_time) [
         return 1.0
     ] [
         return 0.0
@@ -154,7 +154,7 @@ TimeDelayHelper__m_isElapsed_2__pLL: func [l_this l_p_currentTime l_p_time /loca
 TimeDelayHelper__m_isElapsedTNT_1__pL: func [l_this l_p_time /local l_l_time] [
     l_l_time: 0.0
     l_l_time: l_p_time
-    either ((either ((jm_getElapsedTNT_0 l_this) > l_l_time) [1.0] [0.0]) <> 0.0) [
+    either ((jm_getElapsedTNT_0 l_this) > l_l_time) [
         return 1.0
     ] [
         return 0.0
@@ -192,7 +192,7 @@ TimeDelayHelper__m_pause_0: func [l_this] [
     0.0
 ]
 TimeDelayHelper__m_resume_0: func [l_this] [
-    if ((either (not ((TimeDelayHelper__uget_elapsedTimeAtPause l_this) == (Long__sget_MIN_VALUE))) [1.0] [0.0]) <> 0.0) [
+    if (not ((TimeDelayHelper__uget_elapsedTimeAtPause l_this) == (Long__sget_MIN_VALUE))) [
         (TimeDelayHelper__uset_startTime l_this (jladd (System__s_currentTimeMillis_0) (TimeDelayHelper__uget_elapsedTimeAtPause l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -215,7 +215,7 @@ TimeDelayHelper__m_toStringAt_1__pL: func [l_this l_p_currentTime /local l_l_cur
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_elapsed > 0.0) [1.0] [0.0]) <> 0.0) [
+    either (l_l_elapsed > 0.0) [
         l_l_commonLabels: (CommonLabels__s_getInstance_0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -241,7 +241,7 @@ TimeDelayHelper__m_toString_0: func [l_this /local l_l_currentTime l_l_elapsed l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_elapsed > 0.0) [1.0] [0.0]) <> 0.0) [
+    either (l_l_elapsed > 0.0) [
         l_l_commonLabels: (CommonLabels__s_getInstance_0)
         if (not (jexc == 0.0)) [
             return 0.0

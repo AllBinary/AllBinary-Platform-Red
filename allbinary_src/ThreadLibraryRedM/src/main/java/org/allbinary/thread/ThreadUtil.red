@@ -79,7 +79,7 @@ ThreadUtil__s_getInstance_0: func [] [
 ThreadUtil__m_isRunning_1__pO__xThread: func [l_this l_p_thread /local l_l_thread] [
     l_l_thread: 0.0
     l_l_thread: l_p_thread
-    either ((either (all [((either (not (l_l_thread == 0.0)) [1.0] [0.0]) <> 0.0) ((jm_isAlive_0 l_l_thread) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (all [(not (l_l_thread == 0.0)) ((jm_isAlive_0 l_l_thread) <> 0.0)]) [
         return 1.0
     ] [
         return 0.0

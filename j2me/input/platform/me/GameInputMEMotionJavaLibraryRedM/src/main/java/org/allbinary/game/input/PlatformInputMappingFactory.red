@@ -79,7 +79,7 @@ PlatformInputMappingFactory__s_getInstance_0: func [] [
 PlatformInputMappingFactory__m_getPersistentInputMappingInstance_0: func [l_this /local l_l_e l_l_commonStrings] [
     l_l_e: 0.0 l_l_commonStrings: 0.0
     forever [
-        if ((either ((PlatformInputMappingFactory__uget_inputToGameKeyMapping l_this) == (PersistentInputMapping__s_getNullInstance_0)) [1.0] [0.0]) <> 0.0) [
+        if ((PlatformInputMappingFactory__uget_inputToGameKeyMapping l_this) == (PersistentInputMapping__s_getNullInstance_0)) [
             (PlatformInputMappingFactory__uset_inputToGameKeyMapping l_this (MotionJ2MEGameInputMapping__new_0))
             if (not (jexc == 0.0)) [
                 break

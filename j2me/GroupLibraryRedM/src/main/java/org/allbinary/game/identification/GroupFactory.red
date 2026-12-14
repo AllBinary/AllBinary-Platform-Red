@@ -133,9 +133,9 @@ GroupFactory__m_init_2__pIA__xshort_StringA: func [l_this l_p_groups l_p_nameArr
         return 0.0
     ]
     l_l_name: 0.0
-    while [((either (l_l_size < l_l_groups) [1.0] [0.0]) <> 0.0)] [
+    while [(l_l_size < l_l_groups)] [
         l_l_name: (jgetf_EMPTY_STRING l_l_stringUtil)
-        either ((either (l_l_size < (jr_alen l_l_nameArray)) [1.0] [0.0]) <> 0.0) [
+        either (l_l_size < (jr_alen l_l_nameArray)) [
             l_l_name: (jr_aget l_l_nameArray l_l_size)
             if (not (jexc == 0.0)) [
                 break

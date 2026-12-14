@@ -98,7 +98,7 @@ PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII__xAllBinaryTiledL
     l_l_terrainTiledLayer: l_p_terrainTiledLayer
     l_l_x: l_p_x
     l_l_y: l_p_y
-    return (either (all [((either (any [((either ((ji ((jm_getXP_0 l_l_terrainTiledLayer) + (jm_getLastWidth_0 (DisplayInfoSingleton__s_getInstance_0)))) < (jm_getWidth_0 l_l_terrainTiledLayer)) [1.0] [0.0]) <> 0.0) ((either (l_l_x < 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (any [((either ((jm_getXP_0 l_l_terrainTiledLayer) > 0.0) [1.0] [0.0]) <> 0.0) ((either (l_l_x > 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0])
+    return (either (all [(any [((ji ((jm_getXP_0 l_l_terrainTiledLayer) + (jm_getLastWidth_0 (DisplayInfoSingleton__s_getInstance_0)))) < (jm_getWidth_0 l_l_terrainTiledLayer)) (l_l_x < 0.0)]) (any [((jm_getXP_0 l_l_terrainTiledLayer) > 0.0) (l_l_x > 0.0)])]) [1.0] [0.0])
     return 0.0
     0.0
 ]

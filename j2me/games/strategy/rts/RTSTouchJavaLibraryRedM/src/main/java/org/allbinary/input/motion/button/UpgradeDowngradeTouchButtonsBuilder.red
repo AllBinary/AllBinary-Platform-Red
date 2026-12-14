@@ -76,7 +76,7 @@ UpgradeDowngradeTouchButtonsBuilder__m_getList_0: func [l_this /local l_l_list l
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (all [((either (not ((jgetf_SECOND_FROM_TOP_LEFT l_l_basicTouchButtonCellPositionFactory) == (jgetf_NONE l_l_cellPositionFactory))) [1.0] [0.0]) <> 0.0) ((either (not ((jgetf_SECOND_FROM_TOP_RIGHT l_l_basicTouchButtonCellPositionFactory) == (jgetf_NONE l_l_cellPositionFactory))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        if (all [(not ((jgetf_SECOND_FROM_TOP_LEFT l_l_basicTouchButtonCellPositionFactory) == (jgetf_NONE l_l_cellPositionFactory))) (not ((jgetf_SECOND_FROM_TOP_RIGHT l_l_basicTouchButtonCellPositionFactory) == (jgetf_NONE l_l_cellPositionFactory)))]) [
             l_l_commonButtons: (CommonButtons__s_getInstance_0)
             if (not (jexc == 0.0)) [
                 break

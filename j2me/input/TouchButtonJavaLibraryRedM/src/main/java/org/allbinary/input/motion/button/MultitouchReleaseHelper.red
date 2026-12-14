@@ -68,14 +68,14 @@ MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int: func [l_this l
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N67291: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         l_l_nextTouchButtonInput: (jm_get_1__hI (jgetf_currentlyPressedTouchButtonSingleton (MultitouchReleaseHelper__uget_touchButtonRecognizer l_this)) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (l_l_cancelTouchButtonInput == l_l_nextTouchButtonInput) [1.0] [0.0]) <> 0.0) [
+        if (l_l_cancelTouchButtonInput == l_l_nextTouchButtonInput) [
             l_l_gameKeyEvent: (jm_getGameKeyEvent_0 l_l_nextTouchButtonInput)
             if (not (jexc == 0.0)) [
                 break

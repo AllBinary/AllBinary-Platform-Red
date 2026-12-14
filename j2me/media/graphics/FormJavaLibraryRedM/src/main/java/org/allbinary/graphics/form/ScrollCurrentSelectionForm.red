@@ -92,7 +92,7 @@ ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType: func [l_this l_p
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_formType == (jgetf_TEMP_HORIZONTAL_FORM l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) [
+    either (l_l_formType == (jgetf_TEMP_HORIZONTAL_FORM l_l_formTypeFactory)) [
         (ScrollCurrentSelectionForm__uset_processor l_this (TempHorizontalFormProcessor__new_1 l_this))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -102,7 +102,7 @@ ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType: func [l_this l_p
             return 0.0
         ]
     ] [
-        either ((either (l_l_formType == (jgetf_HORIZONTAL_FORM l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) [
+        either (l_l_formType == (jgetf_HORIZONTAL_FORM l_l_formTypeFactory)) [
             (ScrollCurrentSelectionForm__uset_processor l_this (HorizontalFormProcessor__new_1 l_this))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -112,7 +112,7 @@ ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType: func [l_this l_p
                 return 0.0
             ]
         ] [
-            either ((either (l_l_formType == (jgetf_VERTICAL_CENTER_FORM l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) [
+            either (l_l_formType == (jgetf_VERTICAL_CENTER_FORM l_l_formTypeFactory)) [
                 (ScrollCurrentSelectionForm__uset_processor l_this (VerticalFormProcessor__new_1 l_this))
                 if (not (jexc == 0.0)) [
                     return 0.0
@@ -122,7 +122,7 @@ ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType: func [l_this l_p
                     return 0.0
                 ]
             ] [
-                either ((either (l_l_formType == (jgetf_NULL_FORM_TYPE l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) [
+                either (l_l_formType == (jgetf_NULL_FORM_TYPE l_l_formTypeFactory)) [
                 ] [
                     (jm_putF_3__hSOS (ScrollCurrentSelectionForm__uget_logUtil l_this) (jgetf_UNK l_l_formTypeFactory) l_this (jgetf_INIT (ScrollCurrentSelectionForm__uget_commonStrings l_this)))
                     if (not (jexc == 0.0)) [
@@ -170,7 +170,7 @@ ScrollCurrentSelectionForm__m_processHorizontalForm_0: func [l_this /local l_l_s
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N75104: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_item: (jm_get_1__hI l_this l_l_index)
@@ -195,7 +195,7 @@ ScrollCurrentSelectionForm__m_processHorizontalForm_0: func [l_this /local l_l_s
     ]
     if ((ScrollCurrentSelectionForm__uget_moveForSmallScreen l_this) <> 0.0) [
         l_l_maxTitleHeight: 175.0
-        if ((either ((ScrollCurrentSelectionForm__uget_dy l_this) < l_l_maxTitleHeight) [1.0] [0.0]) <> 0.0) [
+        if ((ScrollCurrentSelectionForm__uget_dy l_this) < l_l_maxTitleHeight) [
             (ScrollCurrentSelectionForm__uset_dy l_this l_l_maxTitleHeight)
         ]
     ]
@@ -217,14 +217,14 @@ ScrollCurrentSelectionForm__m_processVerticalForm_0: func [l_this /local l_l_tot
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N75661: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_item2: (jm_get_1__hI l_this l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either ((ScrollCurrentSelectionForm__uget_maxWidth l_this) < (jm_getMinimumWidth_0 l_l_item2)) [1.0] [0.0]) <> 0.0) [
+        if ((ScrollCurrentSelectionForm__uget_maxWidth l_this) < (jm_getMinimumWidth_0 l_l_item2)) [
             (ScrollCurrentSelectionForm__uset_maxWidth l_this (jm_getMinimumWidth_0 l_l_item2))
             if (not (jexc == 0.0)) [
                 break
@@ -242,14 +242,14 @@ ScrollCurrentSelectionForm__m_processVerticalForm_0: func [l_this /local l_l_tot
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either ((jm_size_0 l_this) > 0.0) [1.0] [0.0]) <> 0.0) [
+    either ((jm_size_0 l_this) > 0.0) [
         (ScrollCurrentSelectionForm__uset_dy l_this (ji ((ScrollCurrentSelectionForm__uget_y l_this) + (jidiv (ji ((jm_getHeight_0 (ScrollCurrentSelectionForm__uget_rectangle l_this)) - l_l_totalHeight)) 2.0))))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
         if ((ScrollCurrentSelectionForm__uget_moveForSmallScreen l_this) <> 0.0) [
             l_l_maxTitleHeight: 175.0
-            if ((either ((ScrollCurrentSelectionForm__uget_dy l_this) < l_l_maxTitleHeight) [1.0] [0.0]) <> 0.0) [
+            if ((ScrollCurrentSelectionForm__uget_dy l_this) < l_l_maxTitleHeight) [
                 (ScrollCurrentSelectionForm__uset_dy l_this l_l_maxTitleHeight)
             ]
         ]
@@ -339,7 +339,7 @@ ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics: func [l_this l_p_graphics 
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N77117: 0.0
-            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index < l_l_size)) [
                 break
             ]
             l_l_item: (jm_get_1__hI l_this l_l_index)
@@ -350,7 +350,7 @@ ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics: func [l_this l_p_graphics 
             if (not (jexc == 0.0)) [
                 break
             ]
-            either ((either (l_l_index == (jm_getSelectedIndex_0 l_this)) [1.0] [0.0]) <> 0.0) [
+            either (l_l_index == (jm_getSelectedIndex_0 l_this)) [
                 l_l_delta: (jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int l_this l_l_graphics l_l_index l_l_item (ji (l_l_deltaX + l_l_diffX)) l_l_deltaY)
                 if (not (jexc == 0.0)) [
                     break
@@ -369,12 +369,12 @@ ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics: func [l_this l_p_graphics 
                     break
                 ]
             ]
-            either ((either ((ScrollCurrentSelectionForm__uget_formType l_this) == (jgetf_TEMP_HORIZONTAL_FORM l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) [
+            either ((ScrollCurrentSelectionForm__uget_formType l_this) == (jgetf_TEMP_HORIZONTAL_FORM l_l_formTypeFactory)) [
             ] [
-                either ((either ((ScrollCurrentSelectionForm__uget_formType l_this) == (jgetf_HORIZONTAL_FORM l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) [
+                either ((ScrollCurrentSelectionForm__uget_formType l_this) == (jgetf_HORIZONTAL_FORM l_l_formTypeFactory)) [
                     l_l_deltaX: l_l_delta
                 ] [
-                    either ((either ((ScrollCurrentSelectionForm__uget_formType l_this) == (jgetf_VERTICAL_CENTER_FORM l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) [
+                    either ((ScrollCurrentSelectionForm__uget_formType l_this) == (jgetf_VERTICAL_CENTER_FORM l_l_formTypeFactory)) [
                         l_l_deltaY: l_l_delta
                     ] [
                         (jthrow (Exception__new_1 (jgetf_UNK l_l_formTypeFactory)))

@@ -91,7 +91,7 @@ StringMaker__m_appendCharArray_3__pAII__xcharA_int_int: func [l_this l_p_charArr
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N67312: 0.0
-        if (not ((either (l_l_index < l_l_end) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_end)) [
             break
         ]
         (jr_aset (StringMaker__uget_charArray l_this) (ji ((StringMaker__uset_currentLength l_this (ji ((StringMaker__uget_currentLength l_this) + 1.0))) - 1.0)) (jr_aget l_l_charArray l_l_index))
@@ -219,9 +219,9 @@ StringMaker__m_ensureCapacity_1__pI: func [l_this l_p_minSize /local l_l_minSize
     l_l_minSize: 0.0 l_l_oldCapacity: 0.0 l_l_newCapacity: 0.0 l_l_copy: 0.0 l_l_min: 0.0
     l_l_minSize: l_p_minSize
     l_l_oldCapacity: (jr_alen (StringMaker__uget_charArray l_this))
-    if ((either (l_l_minSize > l_l_oldCapacity) [1.0] [0.0]) <> 0.0) [
+    if (l_l_minSize > l_l_oldCapacity) [
         l_l_newCapacity: (ji (jr_imul l_l_oldCapacity 3.0))
-        if ((either (l_l_newCapacity < l_l_minSize) [1.0] [0.0]) <> 0.0) [
+        if (l_l_newCapacity < l_l_minSize) [
             l_l_newCapacity: l_l_minSize
         ]
         l_l_copy: (jr_newArray l_l_newCapacity)
@@ -245,7 +245,7 @@ StringMaker__m_min_2__pII: func [l_this l_p_value l_p_value2 /local l_l_value l_
     l_l_value: 0.0 l_l_value2: 0.0
     l_l_value: l_p_value
     l_l_value2: l_p_value2
-    return (either ((either (l_l_value <= l_l_value2) [1.0] [0.0]) <> 0.0) [l_l_value] [l_l_value2])
+    return (either (l_l_value <= l_l_value2) [l_l_value] [l_l_value2])
     return 0.0
     0.0
 ]

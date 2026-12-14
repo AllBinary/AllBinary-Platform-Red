@@ -90,10 +90,10 @@ KeySpecFactory__m_getInstance_2__pSA__xString_byteA: func [l_this l_p_algorithm 
         if (not (jexc == 0.0)) [
             break
         ]
-        either ((either ((jm_compareTo_2__hSS l_l_tsUtil l_l_algorithm (KeySpecFactory__uget_DES l_this)) == 0.0) [1.0] [0.0]) <> 0.0) [
+        either ((jm_compareTo_2__hSS l_l_tsUtil l_l_algorithm (KeySpecFactory__uget_DES l_this)) == 0.0) [
             return (DESKeySpec__new_1 l_l_keyData)
         ] [
-            either ((either ((jm_compareTo_2__hSS l_l_tsUtil l_l_algorithm (KeySpecFactory__uget_DESEDE l_this)) == 0.0) [1.0] [0.0]) <> 0.0) [
+            either ((jm_compareTo_2__hSS l_l_tsUtil l_l_algorithm (KeySpecFactory__uget_DESEDE l_this)) == 0.0) [
                 return (DESedeKeySpec__new_1 l_l_keyData)
             ] [
                 (jthrow (RuntimeException__new_0))

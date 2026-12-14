@@ -103,7 +103,7 @@ CustomTextAnimation__m_setScale_2__pDD: func [l_this l_p_scaleX l_p_scaleY /loca
     l_l_scaleX: 0.0 l_l_scaleY: 0.0
     l_l_scaleX: l_p_scaleX
     l_l_scaleY: l_p_scaleY
-    if ((either (not (jr_feq l_l_scaleX l_l_scaleY)) [1.0] [0.0]) <> 0.0) [
+    if (not (jr_feq l_l_scaleX l_l_scaleY)) [
         (jthrow (RuntimeException__new_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -131,7 +131,7 @@ CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener: 
 CustomTextAnimation__m_setText_1__pS: func [l_this l_p_text /local l_l_text] [
     l_l_text: 0.0
     l_l_text: l_p_text
-    if ((either (not ((CustomTextAnimation__uget_lastText l_this) == l_l_text)) [1.0] [0.0]) <> 0.0) [
+    if (not ((CustomTextAnimation__uget_lastText l_this) == l_l_text)) [
         (CustomTextAnimation__uset_hasChanged l_this 1.0)
         (CustomTextAnimation__uset_lastText l_this l_l_text)
         (TextAnimation__m_setText_1__hS l_this l_l_text)

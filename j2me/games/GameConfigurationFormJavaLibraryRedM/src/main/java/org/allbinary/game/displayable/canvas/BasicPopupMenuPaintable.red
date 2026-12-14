@@ -68,7 +68,7 @@ BasicPopupMenuPaintable__init_3: func [l_this l_p_rectangle l_p_backgroundBasicC
     (BasicPopupMenuPaintable__uset_foregroundBasicColor l_this l_l_foregroundBasicColor)
     (BasicPopupMenuPaintable__uset_label l_this (BasicPopupMenuPaintable__sget_NAME))
     (BasicPopupMenuPaintable__uset_rectangle l_this l_l_rectangle)
-    either ((either (any [((J2MEUtil__s_isJ2ME_0) <> 0.0) ((J2MEUtil__s_isHTML_0) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [((J2MEUtil__s_isJ2ME_0) <> 0.0) ((J2MEUtil__s_isHTML_0) <> 0.0)]) [
         (BasicPopupMenuPaintable__uset_animationInterface l_this (jm_getInstance_1__hI (NullAnimationFactory__s_getFactoryInstance_0) 0.0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -117,13 +117,13 @@ BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_
         return 0.0
     ]
     l_l_BORDER: 0.0
-    either ((either (any [((J2MEUtil__s_isHTML_0) <> 0.0) (l_l_isOpenGL <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [((J2MEUtil__s_isHTML_0) <> 0.0) (l_l_isOpenGL <> 0.0)]) [
         l_l_BORDER: (jidiv (MyFontProcessor__s_defaultCharWidth_1__hO__xFont l_l_font) 2.0)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
-        either ((either (any [((either (any [((AndroidUtil__s_isAndroid_0) <> 0.0) ((J2MEUtil__s_isJ2SE_0) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((SWTUtil__sget_isSWT) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        either (any [((AndroidUtil__s_isAndroid_0) <> 0.0) ((J2MEUtil__s_isJ2SE_0) <> 0.0) ((SWTUtil__sget_isSWT) <> 0.0)]) [
             l_l_BORDER: (MyFontProcessor__s_defaultCharWidth_1__hO__xFont l_l_font)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -180,7 +180,7 @@ BasicPopupMenuPaintable__m_init_1__pO__xRectangle: func [l_this l_p_rectangle /l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (any [((J2MEUtil__s_isJ2ME_0) <> 0.0) ((J2MEUtil__s_isHTML_0) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    either (any [((J2MEUtil__s_isJ2ME_0) <> 0.0) ((J2MEUtil__s_isHTML_0) <> 0.0)]) [
     ] [
         l_l_rectangleFilledAnimation: (BasicPopupMenuPaintable__uget_animationInterface l_this)
         (jm_setWidth_1__hI l_l_rectangleFilledAnimation l_l_width)

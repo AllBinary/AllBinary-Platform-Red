@@ -103,7 +103,7 @@ HighScoresCanvas__init_6: func [l_this l_p_commandListener l_p_allBinaryGameLaye
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either ((jr_alen (jm_getHighScoresArray_0 (HighScoresCanvas__uget_highScoresHelper l_this))) == (jr_alen (jgetf_NO_HIGH_SCORES (NoHighScoresFactory__s_getInstance_0)))) [1.0] [0.0]) <> 0.0) [
+    either ((jr_alen (jm_getHighScoresArray_0 (HighScoresCanvas__uget_highScoresHelper l_this))) == (jr_alen (jgetf_NO_HIGH_SCORES (NoHighScoresFactory__s_getInstance_0)))) [
         (jm_setPaintable_1__hO l_this (HighScoresCanvas__uget_waitPaintable l_this))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -193,7 +193,7 @@ HighScoresCanvas__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not ((HighScoresCanvas__uget_waitPaintable l_this) == (HighScoresCanvas__uget_paintable l_this))) [1.0] [0.0]) <> 0.0) [
+    if (not ((HighScoresCanvas__uget_waitPaintable l_this) == (HighScoresCanvas__uget_paintable l_this))) [
         (jm_paint_1__hO__xGraphics (HighScoresCanvas__uget_highScoresCanvasInputProcessor l_this) l_l_graphics)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -239,7 +239,7 @@ HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA: func [l_this l_p_hig
     l_l_highScoresArray: 0.0 l_l_e: 0.0
     l_l_highScoresArray: l_p_highScoresArray
     forever [
-        either ((either (not (l_l_highScoresArray == 0.0)) [1.0] [0.0]) <> 0.0) [
+        either (not (l_l_highScoresArray == 0.0)) [
             (jm_putF_3__hSOS (HighScoresCanvas__uget_logUtil l_this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_START (HighScoresCanvas__uget_commonStrings l_this))) (jr_alen l_l_highScoresArray))) l_this (jr_str (jr_lit "jls_5ad080838834e5db")))
             if (not (jexc == 0.0)) [
                 break
@@ -299,10 +299,10 @@ HighScoresCanvas__m_updateCommand_1__pO__xCommand: func [l_this l_p_command /loc
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if ((either (l_l_nextIndex >= (jr_alen l_l_highScoresArray)) [1.0] [0.0]) <> 0.0) [
+        if (l_l_nextIndex >= (jr_alen l_l_highScoresArray)) [
             l_l_nextIndex: 0.0
         ]
-        either ((either ((jr_alen l_l_highScoresArray) > 0.0) [1.0] [0.0]) <> 0.0) [
+        either ((jr_alen l_l_highScoresArray) > 0.0) [
             (jm_setHighScores_1__hO (jm_getHighScoresPaintable_0 l_this) (jr_aget l_l_highScoresArray l_l_index))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -313,7 +313,7 @@ HighScoresCanvas__m_updateCommand_1__pO__xCommand: func [l_this l_p_command /loc
                 return 0.0
             ]
         ]
-        if ((either (not (l_l_index == l_l_nextIndex)) [1.0] [0.0]) <> 0.0) [
+        if (not (l_l_index == l_l_nextIndex)) [
             (jm_removeAllCommands_0 l_this)
             if (not (jexc == 0.0)) [
                 return 0.0

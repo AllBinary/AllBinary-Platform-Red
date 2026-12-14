@@ -124,7 +124,7 @@ ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer: 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (any [((either (any [((either (not (l_l_x == 0.0)) [1.0] [0.0]) <> 0.0) ((either (not (l_l_y == 0.0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) ((either (not (l_l_z == 0.0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+    if (any [(not (l_l_x == 0.0)) (not (l_l_y == 0.0)) (not (l_l_z == 0.0))]) [
         (jm_onViewPositionChangeEvent_0 l_l_layer)
         if (not (jexc == 0.0)) [
             return 0.0

@@ -97,7 +97,7 @@ WeaponLayerArrayLayerCircularStaticPool__m_init_0: func [l_this /local l_l_index
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N72132: 0.0
-        if (not ((either (l_l_index < (WeaponLayerArrayLayerCircularStaticPool__uget_MAX l_this)) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < (WeaponLayerArrayLayerCircularStaticPool__uget_MAX l_this))) [
             break
         ]
         (jr_aset (WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY l_this) l_l_index (jr_newArray 1.0))
@@ -125,13 +125,13 @@ WeaponLayerArrayLayerCircularStaticPool__m_init_0: func [l_this /local l_l_index
 WeaponLayerArrayLayerCircularStaticPool__m_getWeaponLayerArrays_1__pI: func [l_this l_p_size /local l_l_size] [
     l_l_size: 0.0
     l_l_size: l_p_size
-    either ((either (l_l_size == 1.0) [1.0] [0.0]) <> 0.0) [
+    either (l_l_size == 1.0) [
         return (WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY l_this)
     ] [
-        either ((either (l_l_size == 2.0) [1.0] [0.0]) <> 0.0) [
+        either (l_l_size == 2.0) [
             return (WeaponLayerArrayLayerCircularStaticPool__uget_TWO_WEAPONLAYER_ARRAY l_this)
         ] [
-            if ((either (l_l_size == 3.0) [1.0] [0.0]) <> 0.0) [
+            if (l_l_size == 3.0) [
                 return (WeaponLayerArrayLayerCircularStaticPool__uget_THREE_WEAPONLAYER_ARRAY l_this)
             ]
         ]

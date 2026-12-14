@@ -129,7 +129,7 @@ SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int:
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_inputStream == 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_inputStream == 0.0) [
         return l_l_stringList
     ]
     l_l_byteArray: (jgetf_NULL_BYTE_ARRAY (SimpleFileUtil__uget_nullUtil l_this))
@@ -163,23 +163,23 @@ SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int:
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_byteArray == 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_byteArray == 0.0) [
         return l_l_stringList
     ]
     l_l_size: (jr_alen l_l_byteArray)
     l_l_index: 0.0
     l_l_startIndex: 0.0
     l_l_returnLine: 0.0
-    while [((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)] [
+    while [(l_l_index < l_l_size)] [
         l_l_startIndex: l_l_index
-        while [((either (all [((either (l_l_index < (ji (l_l_size - 1.0))) [1.0] [0.0]) <> 0.0) ((either (not ((jr_aget l_l_byteArray l_l_index) == (jr_i8 10.0))) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0)] [
+        while [(all [(l_l_index < (ji (l_l_size - 1.0))) (not ((jr_aget l_l_byteArray l_l_index) == (jr_i8 10.0)))])] [
             l_l_index: (ji (l_l_index + 1.0))
         ]
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (l_l_includeReturnLine == 0.0) [1.0] [0.0]) <> 0.0) [
-            either ((either (all [((either (l_l_index > 0.0) [1.0] [0.0]) <> 0.0) ((either ((jr_aget l_l_byteArray (ji (l_l_index - 1.0))) == (jr_i8 13.0)) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        if (l_l_includeReturnLine == 0.0) [
+            either (all [(l_l_index > 0.0) ((jr_aget l_l_byteArray (ji (l_l_index - 1.0))) == (jr_i8 13.0))]) [
                 l_l_returnLine: 1.0
             ] [
                 l_l_returnLine: 0.0
@@ -217,7 +217,7 @@ SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA: func [l_this l
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N73413: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         (jm_append_1__hS l_l_stringMaker (jr_aget l_l_stringArray l_l_index))

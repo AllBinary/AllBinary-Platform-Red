@@ -64,7 +64,7 @@ TerrainEventHandler__s_getInstance_1__pO: func [l_p_anyType /local l_l_anyType l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_eventHandlerCanBeNull == 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_eventHandlerCanBeNull == 0.0) [
         l_l_eventHandlerCanBeNull: (TerrainEventHandler__new_0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -143,7 +143,7 @@ TerrainEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_
     l_jfirst_N69463: 1.0
     forever [
         l_jfirst_N69463: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         forever [

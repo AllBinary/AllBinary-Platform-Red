@@ -84,7 +84,7 @@ J2MEKeyFactory__m_init_0: func [l_this /local l_l_gameKeyArray l_l_inputFactory 
     l_jfirst_N67387: 1.0
     forever [
         l_jfirst_N67387: 0.0
-        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
             break
         ]
         (jm_add_2__hIO l_l_inputFactory (jm_getId_0 (jr_aget l_l_gameKeyArray l_l_index)) (jr_aget l_l_gameKeyArray l_l_index))
@@ -101,7 +101,7 @@ J2MEKeyFactory__m_init_0: func [l_this /local l_l_gameKeyArray l_l_inputFactory 
 J2MEKeyFactory__m_isSubmission_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    if ((either (l_l_input == (jgetf_FIRE (J2MEKeyFactory__uget_gameKeyFactory l_this))) [1.0] [0.0]) <> 0.0) [
+    if (l_l_input == (jgetf_FIRE (J2MEKeyFactory__uget_gameKeyFactory l_this))) [
         return 1.0
     ]
     return 0.0
@@ -111,7 +111,7 @@ J2MEKeyFactory__m_isSubmission_1__pO__xInput: func [l_this l_p_input /local l_l_
 J2MEKeyFactory__m_isDelete_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    if ((either (l_l_input == (jgetf_GAME_D (J2MEKeyFactory__uget_gameKeyFactory l_this))) [1.0] [0.0]) <> 0.0) [
+    if (l_l_input == (jgetf_GAME_D (J2MEKeyFactory__uget_gameKeyFactory l_this))) [
         return 1.0
     ]
     return 0.0
@@ -128,7 +128,7 @@ J2MEKeyFactory__m_isBackSpace_1__pO__xInput: func [l_this l_p_input /local l_l_i
 J2MEKeyFactory__m_isUp_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    if ((either (l_l_input == (jgetf_UP (J2MEKeyFactory__uget_gameKeyFactory l_this))) [1.0] [0.0]) <> 0.0) [
+    if (l_l_input == (jgetf_UP (J2MEKeyFactory__uget_gameKeyFactory l_this))) [
         return 1.0
     ]
     return 0.0
@@ -138,7 +138,7 @@ J2MEKeyFactory__m_isUp_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
 J2MEKeyFactory__m_isDown_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    if ((either (l_l_input == (jgetf_DOWN (J2MEKeyFactory__uget_gameKeyFactory l_this))) [1.0] [0.0]) <> 0.0) [
+    if (l_l_input == (jgetf_DOWN (J2MEKeyFactory__uget_gameKeyFactory l_this))) [
         return 1.0
     ]
     return 0.0
@@ -148,7 +148,7 @@ J2MEKeyFactory__m_isDown_1__pO__xInput: func [l_this l_p_input /local l_l_input]
 J2MEKeyFactory__m_isLeft_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    if ((either (l_l_input == (jgetf_LEFT (J2MEKeyFactory__uget_gameKeyFactory l_this))) [1.0] [0.0]) <> 0.0) [
+    if (l_l_input == (jgetf_LEFT (J2MEKeyFactory__uget_gameKeyFactory l_this))) [
         return 1.0
     ]
     return 0.0
@@ -158,7 +158,7 @@ J2MEKeyFactory__m_isLeft_1__pO__xInput: func [l_this l_p_input /local l_l_input]
 J2MEKeyFactory__m_isRight_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    if ((either (l_l_input == (jgetf_RIGHT (J2MEKeyFactory__uget_gameKeyFactory l_this))) [1.0] [0.0]) <> 0.0) [
+    if (l_l_input == (jgetf_RIGHT (J2MEKeyFactory__uget_gameKeyFactory l_this))) [
         return 1.0
     ]
     return 0.0
@@ -168,7 +168,7 @@ J2MEKeyFactory__m_isRight_1__pO__xInput: func [l_this l_p_input /local l_l_input
 J2MEKeyFactory__m_isEnter_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    if ((either (l_l_input == (jgetf_FIRE (J2MEKeyFactory__uget_gameKeyFactory l_this))) [1.0] [0.0]) <> 0.0) [
+    if (l_l_input == (jgetf_FIRE (J2MEKeyFactory__uget_gameKeyFactory l_this))) [
         return 1.0
     ]
     return 0.0

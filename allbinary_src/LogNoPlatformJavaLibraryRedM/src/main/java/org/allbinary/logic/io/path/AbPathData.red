@@ -92,10 +92,10 @@ AbPathData__m_getExtensionIndex_1__pS: func [l_this l_p_filePath /local l_l_file
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_indexOfFileExtensionDelmiter < 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_indexOfFileExtensionDelmiter < 0.0) [
         return (0.0 - 1.0)
     ]
-    if ((either (l_l_indexOfFileExtensionDelmiter < l_l_indexOfLatDelimiter) [1.0] [0.0]) <> 0.0) [
+    if (l_l_indexOfFileExtensionDelmiter < l_l_indexOfLatDelimiter) [
         return (0.0 - 1.0)
     ]
     return l_l_indexOfFileExtensionDelmiter
@@ -113,7 +113,7 @@ AbPathData__m_getExtensionWithDot_1__pS: func [l_this l_p_filePath /local l_l_fi
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_indexOfFileExtensionDelmiter >= 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_indexOfFileExtensionDelmiter >= 0.0) [
         l_l_extension: (jm_substring_1__hI l_l_filePath l_l_indexOfFileExtensionDelmiter)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -134,7 +134,7 @@ AbPathData__m_getExtension_1__pS: func [l_this l_p_filePath /local l_l_filePath 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_indexOfFileExtensionDelmiter >= 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_indexOfFileExtensionDelmiter >= 0.0) [
         l_l_extension: (jm_substring_1__hI l_l_filePath (ji (l_l_indexOfFileExtensionDelmiter + 1.0)))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -151,16 +151,16 @@ AbPathData__m_getNameFromPath_1__pS: func [l_this l_p_path /local l_l_path l_l_e
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_endIndex < 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_endIndex < 0.0) [
         l_l_endIndex: (jm_lastIndexOf_1__hU l_l_path (jgetf_SEPARATORCHAR (FilePathData__s_getInstance_0)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ]
-    if ((either (l_l_endIndex < 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_endIndex < 0.0) [
         return l_l_path
     ]
-    either ((either ((jm_length_0 l_l_path) == (ji (l_l_endIndex + 1.0))) [1.0] [0.0]) <> 0.0) [
+    either ((jm_length_0 l_l_path) == (ji (l_l_endIndex + 1.0))) [
         l_l_categoryName: (jm_substring_2__hII l_l_path 0.0 l_l_endIndex)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -183,16 +183,16 @@ AbPathData__m_removeNameFromPath_1__pS: func [l_this l_p_path /local l_l_path l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_endIndex < 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_endIndex < 0.0) [
         l_l_endIndex: (jm_lastIndexOf_1__hU l_l_path (jgetf_SEPARATORCHAR (FilePathData__s_getInstance_0)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ]
-    if ((either (l_l_endIndex < 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_endIndex < 0.0) [
         return (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))
     ]
-    either ((either ((jm_length_0 l_l_path) == (ji (l_l_endIndex + 1.0))) [1.0] [0.0]) <> 0.0) [
+    either ((jm_length_0 l_l_path) == (ji (l_l_endIndex + 1.0))) [
         return (jm_removeNameFromPath_1__hS l_this (jm_substring_2__hII l_l_path 0.0 (ji (l_l_endIndex - 1.0))))
     ] [
         l_l_pathWithoutName: (jm_substring_2__hII l_l_path 0.0 l_l_endIndex)

@@ -204,16 +204,16 @@ OpenGLCapabilities__m_initCapabilities_1__pO__xGL10: func [l_this l_p_gl /local 
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either ((OpenGLCapabilities__uget_glShaderVersionString l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
+        if ((OpenGLCapabilities__uget_glShaderVersionString l_this) == 0.0) [
             (OpenGLCapabilities__uset_glShaderVersionString l_this (jgetf_EMPTY_STRING (OpenGLCapabilities__uget_stringUtil l_this)))
         ]
         forever [
-            if ((either (all [((either (not ((OpenGLCapabilities__uget_glShaderVersionString l_this) == 0.0)) [1.0] [0.0]) <> 0.0) ((either ((String__m_indexOfChar_1 (OpenGLCapabilities__uget_glShaderVersionString l_this) 46.0) >= 0.0) [1.0] [0.0]) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+            if (all [(not ((OpenGLCapabilities__uget_glShaderVersionString l_this) == 0.0)) ((String__m_indexOfChar_1 (OpenGLCapabilities__uget_glShaderVersionString l_this) 46.0) >= 0.0)]) [
                 l_l_startIndex: (String__m_lastIndexOfChar_1 (OpenGLCapabilities__uget_glShaderVersionString l_this) 32.0)
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                if ((either (l_l_startIndex >= 0.0) [1.0] [0.0]) <> 0.0) [
+                if (l_l_startIndex >= 0.0) [
                     (OpenGLCapabilities__uset_glShaderVersionString l_this (jm_substring_1__hI (OpenGLCapabilities__uget_glShaderVersionString l_this) (ji (l_l_startIndex + 1.0))))
                     if (not (jexc == 0.0)) [
                         break
@@ -253,20 +253,20 @@ OpenGLCapabilities__m_initCapabilities_1__pO__xGL10: func [l_this l_p_gl /local 
         if (not (jexc == 0.0)) [
             break
         ]
-        either ((either ((jm_indexOf_1__hS (OpenGLCapabilities__uget_glExtensions l_this) (OpenGLCapabilities__uget_GL_EXT_GPU_SHADER_100 l_this)) >= 0.0) [1.0] [0.0]) <> 0.0) [
+        either ((jm_indexOf_1__hS (OpenGLCapabilities__uget_glExtensions l_this) (OpenGLCapabilities__uget_GL_EXT_GPU_SHADER_100 l_this)) >= 0.0) [
             (OpenGLCapabilities__uset_glExtensionGPUShader100 l_this 1.0)
         ] [
             (OpenGLCapabilities__uset_glExtensionGPUShader100 l_this 0.0)
         ]
-        either ((either ((jm_indexOf_1__hS (OpenGLCapabilities__uget_glExtensions l_this) (OpenGLCapabilities__uget_GL_EXT_GPU_SHADER4 l_this)) >= 0.0) [1.0] [0.0]) <> 0.0) [
+        either ((jm_indexOf_1__hS (OpenGLCapabilities__uget_glExtensions l_this) (OpenGLCapabilities__uget_GL_EXT_GPU_SHADER4 l_this)) >= 0.0) [
             (OpenGLCapabilities__uset_glExtensionGPUShader4 l_this 1.0)
         ] [
             (OpenGLCapabilities__uset_glExtensionGPUShader4 l_this 0.0)
         ]
-        if ((either ((OpenGLCapabilities__uget_glRenderer l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
+        if ((OpenGLCapabilities__uget_glRenderer l_this) == 0.0) [
             (OpenGLCapabilities__uset_glRenderer l_this (jgetf_EMPTY_STRING (OpenGLCapabilities__uget_stringUtil l_this)))
         ]
-        either ((either ((jm_indexOf_1__hS (jm_toLowerCase_0 (OpenGLCapabilities__uget_glRenderer l_this)) (jr_str (jr_lit "jls_b4e38f62a7d6c1b1"))) >= 0.0) [1.0] [0.0]) <> 0.0) [
+        either ((jm_indexOf_1__hS (jm_toLowerCase_0 (OpenGLCapabilities__uget_glRenderer l_this)) (jr_str (jr_lit "jls_b4e38f62a7d6c1b1"))) >= 0.0) [
             (OpenGLCapabilities__uset_acceleratedString l_this (jr_concat (jr_str (jr_lit "jls_14093f6a314f3fd6")) (OpenGLCapabilities__uget_glRenderer l_this)))
             (OpenGLCapabilities__uset_possiblyAccelerated l_this 0.0)
         ] [
@@ -274,14 +274,14 @@ OpenGLCapabilities__m_initCapabilities_1__pO__xGL10: func [l_this l_p_gl /local 
             (OpenGLCapabilities__uset_possiblyAccelerated l_this 1.0)
         ]
         (OpenGLCapabilities__uset_glExtensionDrawTexture l_this 0.0)
-        either ((either ((OpenGLCapabilities__uget_glVersionString l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
+        either ((OpenGLCapabilities__uget_glVersionString l_this) == 0.0) [
             (OpenGLCapabilities__uset_glVersionString l_this (jgetf_EMPTY_STRING (OpenGLCapabilities__uget_stringUtil l_this)))
             (OpenGLCapabilities__uset_glVersion l_this (OpenGLCapabilities__uget_VERSION_UNK l_this))
         ] [
-            either ((either ((jm_indexOf_1__hS (OpenGLCapabilities__uget_glVersionString l_this) (jr_str (jr_lit "jls_dabf99f263223979"))) >= 0.0) [1.0] [0.0]) <> 0.0) [
+            either ((jm_indexOf_1__hS (OpenGLCapabilities__uget_glVersionString l_this) (jr_str (jr_lit "jls_dabf99f263223979"))) >= 0.0) [
                 (OpenGLCapabilities__uset_glVersion l_this (OpenGLCapabilities__uget_VERSION_1_0 l_this))
             ] [
-                either ((either ((jm_indexOf_1__hS (OpenGLCapabilities__uget_glVersionString l_this) (jr_str (jr_lit "jls_6c339dfbce2c15dd"))) >= 0.0) [1.0] [0.0]) <> 0.0) [
+                either ((jm_indexOf_1__hS (OpenGLCapabilities__uget_glVersionString l_this) (jr_str (jr_lit "jls_6c339dfbce2c15dd"))) >= 0.0) [
                     (OpenGLCapabilities__uset_glVersion l_this (OpenGLCapabilities__uget_VERSION_1_1 l_this))
                 ] [
                     (OpenGLCapabilities__uset_glVersion l_this (OpenGLCapabilities__uget_VERSION_UNK l_this))
@@ -295,10 +295,10 @@ OpenGLCapabilities__m_initCapabilities_1__pO__xGL10: func [l_this l_p_gl /local 
                 (OpenGLCapabilities__uset_glInstanceVersion l_this (OpenGLCapabilities__uget_VERSION_1_0 l_this))
             ]
         ]
-        if ((either ((OpenGLCapabilities__uget_glVendor l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
+        if ((OpenGLCapabilities__uget_glVendor l_this) == 0.0) [
             (OpenGLCapabilities__uset_glVendor l_this (jgetf_EMPTY_STRING (OpenGLCapabilities__uget_stringUtil l_this)))
         ]
-        if ((either ((OpenGLCapabilities__uget_glExtensions l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
+        if ((OpenGLCapabilities__uget_glExtensions l_this) == 0.0) [
             (OpenGLCapabilities__uset_glExtensions l_this (jgetf_EMPTY_STRING (OpenGLCapabilities__uget_stringUtil l_this)))
         ]
         if ((OpenGLCapabilities__uget_possiblyAccelerated l_this) <> 0.0) [
@@ -306,7 +306,7 @@ OpenGLCapabilities__m_initCapabilities_1__pO__xGL10: func [l_this l_p_gl /local 
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((either (any [((either ((OpenGLCapabilities__uget_glInstanceVersion l_this) == (OpenGLCapabilities__uget_VERSION_1_1 l_this)) [1.0] [0.0]) <> 0.0) ((jm_isExtension_1__hU l_this (jgetf_OPENGL_VERTEX_BUFFER_OBJECT l_l_openGLFeatureFactory)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+            if (any [((OpenGLCapabilities__uget_glInstanceVersion l_this) == (OpenGLCapabilities__uget_VERSION_1_1 l_this)) ((jm_isExtension_1__hU l_this (jgetf_OPENGL_VERTEX_BUFFER_OBJECT l_l_openGLFeatureFactory)) <> 0.0)]) [
                 either ((AndroidUtil__s_isAndroid_0) <> 0.0) [
                     (PreLogUtil__s_put_3__hSOS (jr_str (jr_lit "jls_abf0d5bc728599a8")) l_this l_l_METHOD_NAME)
                     if (not (jexc == 0.0)) [
@@ -410,7 +410,7 @@ OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature: func [l_this l_p_gameFe
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0) [
+    either (l_l_index >= 0.0) [
         return 1.0
     ] [
         return 0.0
@@ -502,7 +502,7 @@ OpenGLCapabilities__m_isTextureSizeValid_1__pI: func [l_this l_p_widthAndHeight 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either ((OpenGLCapabilities__uget_maxTextureSize l_this) >= l_l_widthAndHeight) [1.0] [0.0]) <> 0.0) [
+    if ((OpenGLCapabilities__uget_maxTextureSize l_this) >= l_l_widthAndHeight) [
         return 1.0
     ]
     return 0.0
@@ -615,7 +615,7 @@ OpenGLCapabilities__m_toString_0: func [l_this /local l_l_commonSeps l_l_stringB
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N80327: 0.0
-            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index < l_l_size)) [
                 break
             ]
             (jm_append_1__hS l_l_stringBuffer (jgetf_NEW_LINE l_l_commonSeps))

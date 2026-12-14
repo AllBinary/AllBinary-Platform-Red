@@ -149,7 +149,7 @@ GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N72572: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_basicTopViewGeographicMapCellTypeFactory: (jm_getGeographicMapCellTypeFactory_0 (jr_aget l_l_geographicMapInterfaceArray l_l_index))
@@ -180,7 +180,7 @@ GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA__xBasicGeographicMapA_Geogr
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N72937: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
         l_l_basicTopViewGeographicMapCellTypeFactory: (jm_getGeographicMapCellTypeFactory_0 (jr_aget l_l_geographicMapInterfaceArray l_l_index))

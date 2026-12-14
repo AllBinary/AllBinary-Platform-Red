@@ -79,7 +79,7 @@ ThreedObjResources__m_get_1__pS: func [l_this l_p_resourceName /local l_l_resour
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (not (l_l_resourceName2 == 0.0)) [1.0] [0.0]) <> 0.0) [
+    if (not (l_l_resourceName2 == 0.0)) [
         return l_l_resourceName2
     ]
     return l_l_resourceName

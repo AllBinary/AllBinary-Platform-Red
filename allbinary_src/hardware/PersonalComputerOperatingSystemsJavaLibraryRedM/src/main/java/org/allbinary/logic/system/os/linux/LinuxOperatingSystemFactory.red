@@ -85,7 +85,7 @@ LinuxOperatingSystemFactory__m_getOperatingSystemInstance_0: func [l_this /local
             break
         ]
         l_l_operatingSystemInterface: 0.0
-        either ((either ((jm_compareTo_1__hS l_l_osName (jgetf_LINUX l_l_operatingSystems)) == 0.0) [1.0] [0.0]) <> 0.0) [
+        either ((jm_compareTo_1__hS l_l_osName (jgetf_LINUX l_l_operatingSystems)) == 0.0) [
             l_l_operatingSystemInterface: (LinuxOS__new_0)
             if (not (jexc == 0.0)) [
                 break

@@ -51,10 +51,10 @@ ComparableObject__new_0: func [/local l_this] [
 ComparableObject__m_compareTo_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
-    either ((either ((jm_hashCode_1__hO (TsUtil__s_getInstance_0) l_this) < (jm_hashCode_1__hO__xAny (TsUtil__s_getInstance_0) l_l_anyType)) [1.0] [0.0]) <> 0.0) [
+    either ((jm_hashCode_1__hO (TsUtil__s_getInstance_0) l_this) < (jm_hashCode_1__hO__xAny (TsUtil__s_getInstance_0) l_l_anyType)) [
         return (0.0 - 1.0)
     ] [
-        if ((either ((jm_hashCode_1__hO (TsUtil__s_getInstance_0) l_this) > (jm_hashCode_1__hO__xAny (TsUtil__s_getInstance_0) l_l_anyType)) [1.0] [0.0]) <> 0.0) [
+        if ((jm_hashCode_1__hO (TsUtil__s_getInstance_0) l_this) > (jm_hashCode_1__hO__xAny (TsUtil__s_getInstance_0) l_l_anyType)) [
             return 1.0
         ]
     ]

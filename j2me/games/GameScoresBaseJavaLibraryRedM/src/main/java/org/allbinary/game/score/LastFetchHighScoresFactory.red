@@ -68,7 +68,7 @@ LastFetchHighScoresFactory__new_0: func [/local l_this] [
 ]
 LastFetchHighScoresFactory__s_getInstance_0: func [] [
     (LastFetchHighScoresFactory__clinit)
-    if ((either ((LastFetchHighScoresFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
+    if ((LastFetchHighScoresFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
         (LastFetchHighScoresFactory__sset_instance (LastFetchHighScoresFactory__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

@@ -103,7 +103,7 @@ PartnerIdentifierFileUtil__m_get_0: func [l_this /local l_l_resourceUtil l_l_inp
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((either (l_l_size > 0.0) [1.0] [0.0]) <> 0.0) [
+        if (l_l_size > 0.0) [
             l_l_partnerString: (jr_newString3 l_l_chars 0.0 l_l_size)
             if (not (jexc == 0.0)) [
                 break

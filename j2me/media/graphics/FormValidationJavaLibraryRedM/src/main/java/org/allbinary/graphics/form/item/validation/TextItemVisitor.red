@@ -53,7 +53,7 @@ TextItemVisitor__m_visit_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyTyp
     l_l_anyType: 0.0 l_l_value: 0.0
     l_l_anyType: l_p_anyType
     l_l_value: l_l_anyType
-    either ((either ((jm_length_0 l_l_value) < 2.0) [1.0] [0.0]) <> 0.0) [
+    either ((jm_length_0 l_l_value) < 2.0) [
         return (jgetf_TRUE (BooleanFactory__s_getInstance_0))
     ] [
         return (jgetf_FALSE (BooleanFactory__s_getInstance_0))

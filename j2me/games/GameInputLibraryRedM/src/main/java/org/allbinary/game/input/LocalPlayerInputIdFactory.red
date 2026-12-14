@@ -85,7 +85,7 @@ LocalPlayerInputIdFactory__init_0: func [l_this /local l_l_index l_jfirst_N67697
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N67697: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
         (jr_aset (LocalPlayerInputIdFactory__uget_deviceIdToplayerId l_this) l_l_index (0.0 - 1.0))
@@ -127,12 +127,12 @@ LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI: func [l_this l_p_deviceId
     l_l_deviceId: 0.0 l_l_index: 0.0 l_l_playerInputId: 0.0 l_jfirst_N68032: 0.0
     l_l_deviceId: l_p_deviceId
     l_l_index: 0.0
-    either ((either (l_l_deviceId < (LocalPlayerInputIdFactory__uget_MAX_FAST_DEVICEID l_this)) [1.0] [0.0]) <> 0.0) [
+    either (l_l_deviceId < (LocalPlayerInputIdFactory__uget_MAX_FAST_DEVICEID l_this)) [
         l_l_playerInputId: (jr_aget (LocalPlayerInputIdFactory__uget_deviceIdToplayerId l_this) l_l_deviceId)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if ((either (not (l_l_playerInputId == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0) [
+        if (not (l_l_playerInputId == (0.0 - 1.0))) [
             return l_l_playerInputId
         ]
     ] [
@@ -143,10 +143,10 @@ LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI: func [l_this l_p_deviceId
                 l_l_index: (ji (l_l_index - 1.0))
             ]
             l_jfirst_N68032: 0.0
-            if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+            if (not (l_l_index >= 0.0)) [
                 break
             ]
-            if ((either ((jr_aget (LocalPlayerInputIdFactory__uget_playerIdToDeviceId l_this) l_l_index) == l_l_deviceId) [1.0] [0.0]) <> 0.0) [
+            if ((jr_aget (LocalPlayerInputIdFactory__uget_playerIdToDeviceId l_this) l_l_index) == l_l_deviceId) [
                 return l_l_index
             ]
         ]
@@ -155,7 +155,7 @@ LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI: func [l_this l_p_deviceId
         ]
     ]
     l_l_index: (LocalPlayerInputIdFactory__uget_totalDevicesMapped l_this)
-    either ((either (l_l_deviceId < (LocalPlayerInputIdFactory__uget_MAX_FAST_DEVICEID l_this)) [1.0] [0.0]) <> 0.0) [
+    either (l_l_deviceId < (LocalPlayerInputIdFactory__uget_MAX_FAST_DEVICEID l_this)) [
         (jr_aset (LocalPlayerInputIdFactory__uget_deviceIdToplayerId l_this) l_l_deviceId l_l_index)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -193,10 +193,10 @@ LocalPlayerInputIdFactory__m_getTotalDevicesInPlay_0: func [l_this /local l_l_to
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N68841: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
-        if ((either ((jr_aget (LocalPlayerInputIdFactory__uget_playersInPlay l_this) l_l_index) == 1.0) [1.0] [0.0]) <> 0.0) [
+        if ((jr_aget (LocalPlayerInputIdFactory__uget_playersInPlay l_this) l_l_index) == 1.0) [
             l_l_total: (ji (l_l_total + 1.0))
         ]
     ]

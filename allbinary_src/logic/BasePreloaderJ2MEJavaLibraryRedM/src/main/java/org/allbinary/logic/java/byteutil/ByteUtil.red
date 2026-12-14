@@ -79,7 +79,7 @@ ByteUtil__m_xor_2__pAI__xbyteA_byte: func [l_this l_p_array l_p_mask /local l_l_
     l_l_size: (jr_alen l_l_array)
     l_l_index: 0.0
     l_l_currentByte: 0.0
-    while [((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)] [
+    while [(l_l_index < l_l_size)] [
         l_l_currentByte: (jr_aget l_l_array l_l_index)
         if (not (jexc == 0.0)) [
             break
@@ -106,7 +106,7 @@ ByteUtil__m_not_1__pA__xbyteA: func [l_this l_p_array /local l_l_array l_l_bytes
     ]
     l_l_size: (jr_alen l_l_array)
     l_l_index: 0.0
-    while [((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)] [
+    while [(l_l_index < l_l_size)] [
         (jr_aset l_l_bytes l_l_index (jr_i8 (-1.0 - (jr_aget l_l_array l_l_index))))
         if (not (jexc == 0.0)) [
             break
@@ -125,28 +125,28 @@ ByteUtil__m_xorByte_2__pAI__xbyteA_int: func [l_this l_p_array l_p_index /local 
     l_l_array: l_p_array
     l_l_index: l_p_index
     l_l_mask: 0.0
-    if ((either (l_l_index == 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_index == 0.0) [
         l_l_mask: 1.0
     ]
-    if ((either (l_l_index == 1.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_index == 1.0) [
         l_l_mask: 2.0
     ]
-    if ((either (l_l_index == 2.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_index == 2.0) [
         l_l_mask: 4.0
     ]
-    if ((either (l_l_index == 3.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_index == 3.0) [
         l_l_mask: 8.0
     ]
-    if ((either (l_l_index == 4.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_index == 4.0) [
         l_l_mask: 16.0
     ]
-    if ((either (l_l_index == 5.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_index == 5.0) [
         l_l_mask: 32.0
     ]
-    if ((either (l_l_index == 6.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_index == 6.0) [
         l_l_mask: 64.0
     ]
-    if ((either (l_l_index == 7.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_index == 7.0) [
         l_l_mask: (jr_i8 (0.0 - 127.0))
     ]
     return (jm_xor_2__hAI__xbyteA_byte l_this l_l_array l_l_mask)
@@ -157,7 +157,7 @@ ByteUtil__m_compare_2__pAA__xbyteA_byteA: func [l_this l_p_newByteArray l_p_oldB
     l_l_newByteArray: 0.0 l_l_oldByteArray: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N67088: 0.0
     l_l_newByteArray: l_p_newByteArray
     l_l_oldByteArray: l_p_oldByteArray
-    either ((either (not ((jr_alen l_l_newByteArray) == (jr_alen l_l_oldByteArray))) [1.0] [0.0]) <> 0.0) [
+    either (not ((jr_alen l_l_newByteArray) == (jr_alen l_l_oldByteArray))) [
         return 0.0
     ] [
     ]
@@ -169,10 +169,10 @@ ByteUtil__m_compare_2__pAA__xbyteA_byteA: func [l_this l_p_newByteArray l_p_oldB
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N67088: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
-        if ((either (not ((jr_aget l_l_newByteArray l_l_index) == (jr_aget l_l_oldByteArray l_l_index))) [1.0] [0.0]) <> 0.0) [
+        if (not ((jr_aget l_l_newByteArray l_l_index) == (jr_aget l_l_oldByteArray l_l_index))) [
             return 0.0
         ]
     ]
@@ -189,7 +189,7 @@ ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA: func [l_this l_p_n
     l_l_newSize: l_p_newSize
     l_l_oldByteArray: l_p_oldByteArray
     l_l_stats: l_p_stats
-    either ((either (not (l_l_newSize == (jr_alen l_l_oldByteArray))) [1.0] [0.0]) <> 0.0) [
+    either (not (l_l_newSize == (jr_alen l_l_oldByteArray))) [
         (jr_aset l_l_stats 0.0 (0.0 - 1.0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -221,10 +221,10 @@ ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA: func [l_this l_p_n
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N67576: 0.0
-        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index < l_l_size)) [
             break
         ]
-        if ((either (not ((jr_aget l_l_newByteArray l_l_index) == (jr_aget l_l_oldByteArray l_l_index))) [1.0] [0.0]) <> 0.0) [
+        if (not ((jr_aget l_l_newByteArray l_l_index) == (jr_aget l_l_oldByteArray l_l_index))) [
             return 0.0
         ]
         (jr_aset l_l_stats 1.0 (ji ((jr_aget l_l_stats 1.0) + 1.0)))

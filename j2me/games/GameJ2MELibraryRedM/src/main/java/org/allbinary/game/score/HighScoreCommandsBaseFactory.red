@@ -67,10 +67,10 @@ HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand: func [l_this
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N69178: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
-        if ((either (l_l_command == (jr_aget (HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS l_this) l_l_index)) [1.0] [0.0]) <> 0.0) [
+        if (l_l_command == (jr_aget (HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS l_this) l_l_index)) [
             return 1.0
         ]
     ]
@@ -91,10 +91,10 @@ HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand: func [l_this l_p_comma
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N69381: 0.0
-        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
+        if (not (l_l_index >= 0.0)) [
             break
         ]
-        if ((either (l_l_command == (jr_aget (HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS l_this) l_l_index)) [1.0] [0.0]) <> 0.0) [
+        if (l_l_command == (jr_aget (HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS l_this) l_l_index)) [
             return l_l_index
         ]
     ]

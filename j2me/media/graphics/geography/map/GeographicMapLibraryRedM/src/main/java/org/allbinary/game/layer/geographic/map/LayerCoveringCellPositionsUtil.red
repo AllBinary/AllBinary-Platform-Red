@@ -105,10 +105,10 @@ LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO__xBasicGeographicMap_Geographi
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((either (l_l_columns == 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_columns == 0.0) [
         l_l_columns: 1.0
     ]
-    if ((either (l_l_rows == 0.0) [1.0] [0.0]) <> 0.0) [
+    if (l_l_rows == 0.0) [
         l_l_rows: 1.0
     ]
     return (jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList (LayerCoveringCellPositionsUtil__uget_cellPositionsUtil l_this) l_l_geographicMapInterface l_l_topLeftGeographicMapCellPosition l_l_columns l_l_rows l_l_reusableList)
