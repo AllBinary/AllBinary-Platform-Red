@@ -484,7 +484,7 @@ AllBinaryGameCanvas__m_setCurrentThread_0: func [l_this] [
 AllBinaryGameCanvas__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
-    (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
+    (ForcedLogUtil__s_log_2__hUO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -642,7 +642,7 @@ AllBinaryGameCanvas__m_initMenu2_0: func [l_this /local l_l_formType l_l_gameLim
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setMenuForm_1__hU__xScrollSelectionForm l_this (CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU__xString_ABCustomItemA_Rectangle_FormType_int_boolean_BasicColor_BasicColor (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) l_l_items l_l_rectangle l_l_formType 25.0 0.0 (jm_getBackgroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this)) (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this))))
+    (jm_setMenuForm_1__hU l_this (CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU__xString_ABCustomItemA_Rectangle_FormType_int_boolean_BasicColor_BasicColor (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) l_l_items l_l_rectangle l_l_formType 25.0 0.0 (jm_getBackgroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this)) (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -702,8 +702,8 @@ AllBinaryGameCanvas__m_updateMenu_0: func [l_this /local l_l_e] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_updateMenu2_0: func [l_this /local l_l_scrollSelectionForm l_l_gameLimitedCommandTextItemArrayFactory l_l_commandTextItemArrayFactory l_l_items l_l_size l_l_index l_jfirst_N112531 l_l_formType l_l_rectangle] [
-    l_l_scrollSelectionForm: 0.0 l_l_gameLimitedCommandTextItemArrayFactory: 0.0 l_l_commandTextItemArrayFactory: 0.0 l_l_items: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N112531: 0.0 l_l_formType: 0.0 l_l_rectangle: 0.0
+AllBinaryGameCanvas__m_updateMenu2_0: func [l_this /local l_l_scrollSelectionForm l_l_gameLimitedCommandTextItemArrayFactory l_l_commandTextItemArrayFactory l_l_items l_l_size l_l_index l_jfirst_N89029 l_l_formType l_l_rectangle] [
+    l_l_scrollSelectionForm: 0.0 l_l_gameLimitedCommandTextItemArrayFactory: 0.0 l_l_commandTextItemArrayFactory: 0.0 l_l_items: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N89029: 0.0 l_l_formType: 0.0 l_l_rectangle: 0.0
     l_l_scrollSelectionForm: (jm_getMenuForm_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
@@ -726,16 +726,16 @@ AllBinaryGameCanvas__m_updateMenu2_0: func [l_this /local l_l_scrollSelectionFor
     ]
     l_l_size: (jr_alen l_l_items)
     l_l_index: 0.0
-    l_jfirst_N112531: 1.0
+    l_jfirst_N89029: 1.0
     forever [
-        if (not (l_jfirst_N112531 <> 0.0)) [
+        if (not (l_jfirst_N89029 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N112531: 0.0
+        l_jfirst_N89029: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        (jm_append_1 l_l_scrollSelectionForm (jr_strOf (jr_aget l_l_items l_l_index)))
+        (jm_append_1__hO l_l_scrollSelectionForm (jr_aget l_l_items l_l_index))
         if (not (jexc == 0.0)) [
             break
         ]
@@ -1121,7 +1121,7 @@ AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface: f
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil l_this) (jm_toString_0 (jm_appendboolean_1__hZ (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_920c1dc16f662cf3"))) (jm_isFeature_1__hU l_l_features (jgetf_SOUND l_l_gameFeatureFactory)))) l_this (jr_str (jr_lit "jls_4a582f902df49c8b")))
+        (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil l_this) (jm_toString_0 (jm_appendboolean_1__hU (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_920c1dc16f662cf3"))) (jm_isFeature_1__hU l_l_features (jgetf_SOUND l_l_gameFeatureFactory)))) l_this (jr_str (jr_lit "jls_4a582f902df49c8b")))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -1265,7 +1265,7 @@ AllBinaryGameCanvas__m_updateTouch2_0: func [l_this /local l_l_features] [
     0.0
 ]
 AllBinaryGameCanvas__m_postInitTouch_0: func [l_this] [
-    (jm_setTouchButtonsPaintable_1__hU__xPaintable l_this (TouchButtonsPaintableFactory__s_getInstance_1__hU__xBasicColor (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this))))
+    (jm_setTouchButtonsPaintable_1__hU l_this (TouchButtonsPaintableFactory__s_getInstance_1__hU__xBasicColor (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -1431,7 +1431,7 @@ AllBinaryGameCanvas__m_updateScreenButtonPaintable2_0: func [l_this /local l_l_f
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        (jm_setStartLevel_1__hI l_this (jm_getCurrentLevel_0 (jm_getGameInfo_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this))))
+        (jm_setStartLevel_1__hU l_this (jm_getCurrentLevel_0 (jm_getGameInfo_0 (AllBinaryGameCanvas__uget_gameLayerManager l_this))))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -1516,7 +1516,7 @@ AllBinaryGameCanvas__m_setHighScoreSubmitted_1__pZ: func [l_this l_p_highScoreSu
     l_l_highScoreSubmitted: l_p_highScoreSubmitted
     (AllBinaryGameCanvas__uset_highScoreSubmitted l_this l_l_highScoreSubmitted)
     if (l_l_highScoreSubmitted <> 0.0) [
-        (jm_setSelectedHighScores_1__hU__xHighScores (AllBinaryGameCanvas__uget_highScoresHelper l_this) (NullHighScoresSingletonFactory__s_getInstance_0))
+        (jm_setSelectedHighScores_1__hU (AllBinaryGameCanvas__uget_highScoresHelper l_this) (NullHighScoresSingletonFactory__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
@@ -1602,19 +1602,19 @@ AllBinaryGameCanvas__m_removeAllGameKeyInputListeners_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0: func [l_this /local l_l_index l_jfirst_N121372 l_l_playerGameInput] [
-    l_l_index: 0.0 l_jfirst_N121372: 0.0 l_l_playerGameInput: 0.0
+AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0: func [l_this /local l_l_index l_jfirst_N97870 l_l_playerGameInput] [
+    l_l_index: 0.0 l_jfirst_N97870: 0.0 l_l_playerGameInput: 0.0
     (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil l_this) (jr_str (jr_lit "jls_45ec409956035912")) l_this (jr_str (jr_lit "jls_b7633a2b25d1df9b")))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_index: (ji ((jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList l_this)) - 1.0))
-    l_jfirst_N121372: 1.0
+    l_jfirst_N97870: 1.0
     forever [
-        if (not (l_jfirst_N121372 <> 0.0)) [
+        if (not (l_jfirst_N97870 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N121372: 0.0
+        l_jfirst_N97870: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -1868,20 +1868,20 @@ AllBinaryGameCanvas__m_buildGame_1__pI: func [l_this l_p_portion /local l_l_port
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_buildGame2_0: func [l_this /local l_l_playerGameInput l_l_index l_jfirst_N123968] [
-    l_l_playerGameInput: 0.0 l_l_index: 0.0 l_jfirst_N123968: 0.0
+AllBinaryGameCanvas__m_buildGame2_0: func [l_this /local l_l_playerGameInput l_l_index l_jfirst_N100466] [
+    l_l_playerGameInput: 0.0 l_l_index: 0.0 l_jfirst_N100466: 0.0
     (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_ENABLE_PLAYER_GAME_INPUTS (AllBinaryGameCanvas__uget_gameInputStrings l_this))) (jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList l_this)))) l_this (AllBinaryGameCanvas__uget_BUILD_GAME l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_playerGameInput: 0.0
     l_l_index: (ji ((jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList l_this)) - 1.0))
-    l_jfirst_N123968: 1.0
+    l_jfirst_N100466: 1.0
     forever [
-        if (not (l_jfirst_N123968 <> 0.0)) [
+        if (not (l_jfirst_N100466 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N123968: 0.0
+        l_jfirst_N100466: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -2463,7 +2463,7 @@ AllBinaryGameCanvas__m_run2_0: func [l_this /local l_l_features l_l_currentDispl
     0.0
 ]
 AllBinaryGameCanvas__m_run3_0: func [l_this] [
-    (jm_setStartTime_1__hL (AllBinaryGameCanvas__uget_loopTimeHelper l_this) (jm_setStartTime_0 (AllBinaryGameCanvas__uget_gameTickTimeDelayHelper l_this)))
+    (jm_setStartTime_1__hU (AllBinaryGameCanvas__uget_loopTimeHelper l_this) (jm_setStartTime_0 (AllBinaryGameCanvas__uget_gameTickTimeDelayHelper l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -2734,16 +2734,16 @@ AllBinaryGameCanvas__m_getRealHighScoresPaintable_0: func [l_this] [
     return 0.0
     0.0
 ]
-AllBinaryGameCanvas__m_clearPlayerGameInputList_0: func [l_this /local l_l_playerGameInput l_l_index l_jfirst_N133367] [
-    l_l_playerGameInput: 0.0 l_l_index: 0.0 l_jfirst_N133367: 0.0
+AllBinaryGameCanvas__m_clearPlayerGameInputList_0: func [l_this /local l_l_playerGameInput l_l_index l_jfirst_N109865] [
+    l_l_playerGameInput: 0.0 l_l_index: 0.0 l_jfirst_N109865: 0.0
     l_l_playerGameInput: 0.0
     l_l_index: (ji ((jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList l_this)) - 1.0))
-    l_jfirst_N133367: 1.0
+    l_jfirst_N109865: 1.0
     forever [
-        if (not (l_jfirst_N133367 <> 0.0)) [
+        if (not (l_jfirst_N109865 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N133367: 0.0
+        l_jfirst_N109865: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]

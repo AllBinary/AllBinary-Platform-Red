@@ -99,7 +99,7 @@ SoftwareInformation__m_toString_0: func [l_this /local l_l_NAME l_l_VERSION l_l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1 l_l_stringBuffer (jr_strOf (jm_getVersion_0 l_this)))
+    (jm_append_1__hO l_l_stringBuffer (jm_getVersion_0 l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

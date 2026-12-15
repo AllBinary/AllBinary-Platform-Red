@@ -53,19 +53,19 @@ ReleaseHelper__new_1: func [l_p_touchButtonRecognizer /local l_this] [
     return l_this
     0.0
 ]
-ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int: func [l_this l_p_touchButtonInput l_p_deviceId /local l_l_touchButtonInput l_l_deviceId l_l_nextTouchButtonInput l_l_gameKeyEvent l_l_index l_jfirst_N67207] [
-    l_l_touchButtonInput: 0.0 l_l_deviceId: 0.0 l_l_nextTouchButtonInput: 0.0 l_l_gameKeyEvent: 0.0 l_l_index: 0.0 l_jfirst_N67207: 0.0
+ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int: func [l_this l_p_touchButtonInput l_p_deviceId /local l_l_touchButtonInput l_l_deviceId l_l_nextTouchButtonInput l_l_gameKeyEvent l_l_index l_jfirst_N66548] [
+    l_l_touchButtonInput: 0.0 l_l_deviceId: 0.0 l_l_nextTouchButtonInput: 0.0 l_l_gameKeyEvent: 0.0 l_l_index: 0.0 l_jfirst_N66548: 0.0
     l_l_touchButtonInput: l_p_touchButtonInput
     l_l_deviceId: l_p_deviceId
     l_l_nextTouchButtonInput: 0.0
     l_l_gameKeyEvent: 0.0
     l_l_index: (ji ((jm_size_0 (jgetf_currentlyPressedTouchButtonSingleton (ReleaseHelper__uget_touchButtonRecognizer l_this))) - 1.0))
-    l_jfirst_N67207: 1.0
+    l_jfirst_N66548: 1.0
     forever [
-        if (not (l_jfirst_N67207 <> 0.0)) [
+        if (not (l_jfirst_N66548 <> 0.0)) [
             l_l_index: (ji (l_l_index - 1.0))
         ]
-        l_jfirst_N67207: 0.0
+        l_jfirst_N66548: 0.0
         if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]

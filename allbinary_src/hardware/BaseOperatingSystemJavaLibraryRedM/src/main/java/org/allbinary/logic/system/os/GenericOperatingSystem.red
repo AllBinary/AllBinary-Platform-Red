@@ -162,7 +162,7 @@ GenericOperatingSystem__m_toString_0: func [l_this /local l_l_NEW_LINE l_l_osBuf
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1 l_l_osBuffer (jr_strOf (jm_getArch_0 l_this)))
+    (jm_append_1__hO l_l_osBuffer (jm_getArch_0 l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -170,7 +170,7 @@ GenericOperatingSystem__m_toString_0: func [l_this /local l_l_NEW_LINE l_l_osBuf
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1 l_l_osBuffer (jr_strOf (jm_getVersion_0 l_this)))
+    (jm_append_1__hO l_l_osBuffer (jm_getVersion_0 l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

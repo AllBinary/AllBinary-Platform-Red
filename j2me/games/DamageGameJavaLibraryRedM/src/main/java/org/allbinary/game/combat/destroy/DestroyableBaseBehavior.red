@@ -68,7 +68,7 @@ DestroyableBaseBehavior__s_getInstance_0: func [] [
     0.0
 ]
 DestroyableBaseBehavior__m_getName_0: func [l_this] [
-    return (jr_classNameOf l_this)
+    return (Class__m_getName_0 (jr_classOfObject l_this))
     return 0.0
     0.0
 ]

@@ -201,7 +201,7 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__pI: f
     0.0
 ]
 BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0: func [l_this] [
-    return (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_classNameOf l_this)) (jgetf_SEMICOLON (CommonSeps__s_getInstance_0))) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name l_this)))
+    return (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (Class__m_getName_0 (jr_classOfObject l_this))) (jgetf_SEMICOLON (CommonSeps__s_getInstance_0))) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name l_this)))
     return 0.0
     0.0
 ]

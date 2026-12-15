@@ -79,15 +79,19 @@ AbPath__initFields: func [l_this] [
     return 0.0
     0.0
 ]
-AbPath__s_createAbPath_0: func [/local l_l_EMPTY_STRING l_l_ex] [
-    l_l_EMPTY_STRING: 0.0 l_l_ex: 0.0
+AbPath__s_createAbPath_0: func [/local l_l_EMPTY_STRING l_jreturn_N66708 l_l_ex] [
+    l_l_EMPTY_STRING: 0.0 l_jreturn_N66708: 0.0 l_l_ex: 0.0
     (AbPath__clinit)
     forever [
         l_l_EMPTY_STRING: (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))
         if (not (jexc == 0.0)) [
             break
         ]
-        return (AbPath__new_2 l_l_EMPTY_STRING l_l_EMPTY_STRING)
+        l_jreturn_N66708: (AbPath__new_2 l_l_EMPTY_STRING l_l_EMPTY_STRING)
+        if (not (jexc == 0.0)) [
+            break
+        ]
+        return l_jreturn_N66708
         break
     ]
     if (all [(not (jexc == 0.0)) ((jr_catch jcid_Exception) <> 0.0)]) [
@@ -252,7 +256,7 @@ AbPath__m_toString_0: func [l_this /local l_l_stringBuffer] [
             return 0.0
         ]
     ]
-    (jm_append_1 l_l_stringBuffer (jr_strOf (jm_getPath_0 l_this)))
+    (jm_append_1__hO l_l_stringBuffer (jm_getPath_0 l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

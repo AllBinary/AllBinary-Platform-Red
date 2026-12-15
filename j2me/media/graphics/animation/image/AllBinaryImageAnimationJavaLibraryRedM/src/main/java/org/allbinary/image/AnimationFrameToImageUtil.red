@@ -72,7 +72,7 @@ AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation: f
     l_l_width: l_p_width
     l_l_height: l_p_height
     l_l_animationInterface: l_p_animationInterface
-    l_l_image: (jm_get_3__hSII (GameFeatureImageCacheFactory__s_getInstance_0) (jr_classNameOf (AnimationFrameToImageUtil__sget_instance)) (jishr (ji (jr_imul l_l_width 3.0)) 1.0) (jishr (ji (jr_imul l_l_height 3.0)) 1.0))
+    l_l_image: (jm_get_3__hSII (GameFeatureImageCacheFactory__s_getInstance_0) (Class__m_getName_0 (jr_classOfObject (AnimationFrameToImageUtil__sget_instance))) (jishr (ji (jr_imul l_l_width 3.0)) 1.0) (jishr (ji (jr_imul l_l_height 3.0)) 1.0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -103,7 +103,7 @@ AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation: func [l_
     l_l_width: l_p_width
     l_l_height: l_p_height
     l_l_animationInterface: l_p_animationInterface
-    l_l_image: (jm_get_3__hSII (GameFeatureImageCacheFactory__s_getInstance_0) (jr_classNameOf (AnimationFrameToImageUtil__sget_instance)) l_l_width l_l_height)
+    l_l_image: (jm_get_3__hSII (GameFeatureImageCacheFactory__s_getInstance_0) (Class__m_getName_0 (jr_classOfObject (AnimationFrameToImageUtil__sget_instance))) l_l_width l_l_height)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

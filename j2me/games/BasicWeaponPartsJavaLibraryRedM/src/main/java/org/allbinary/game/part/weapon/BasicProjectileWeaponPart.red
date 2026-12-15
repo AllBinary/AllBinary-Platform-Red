@@ -78,7 +78,7 @@ BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_shor
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1 l_l_allbinaryLayerManager (jr_strOf l_l_weaponLayer))
+    (jm_append_1__hO__xWeaponLayer l_l_allbinaryLayerManager l_l_weaponLayer)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

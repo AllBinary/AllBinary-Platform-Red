@@ -62,7 +62,7 @@ ArrayUtil__m_copyOf_2__pAI__xAnyA_int: func [l_this l_p_original l_p_newLength /
     l_l_original: 0.0 l_l_newLength: 0.0
     l_l_original: l_p_original
     l_l_newLength: l_p_newLength
-    return (jm_copyOfType_3__hAIU l_this l_l_original l_l_newLength (jr_classNameOf l_l_original))
+    return (jm_copyOfType_3__hAIU l_this l_l_original l_l_newLength (jr_classOfObject l_l_original))
     return 0.0
     0.0
 ]
@@ -211,19 +211,19 @@ ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int: func [l_this l_p_original l_p_
     return 0.0
     0.0
 ]
-ArrayUtil__m_reverse_1__pA__xintA: func [l_this l_p_intArray /local l_l_intArray l_l_length l_l_temp l_l_size l_l_index l_jfirst_N70021] [
-    l_l_intArray: 0.0 l_l_length: 0.0 l_l_temp: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N70021: 0.0
+ArrayUtil__m_reverse_1__pA__xintA: func [l_this l_p_intArray /local l_l_intArray l_l_length l_l_temp l_l_size l_l_index l_jfirst_N68923] [
+    l_l_intArray: 0.0 l_l_length: 0.0 l_l_temp: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N68923: 0.0
     l_l_intArray: l_p_intArray
     l_l_length: (ji ((jr_alen l_l_intArray) - 1.0))
     l_l_temp: 0.0
     l_l_size: (jidiv l_l_length 2.0)
     l_l_index: 0.0
-    l_jfirst_N70021: 1.0
+    l_jfirst_N68923: 1.0
     forever [
-        if (not (l_jfirst_N70021 <> 0.0)) [
+        if (not (l_jfirst_N68923 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N70021: 0.0
+        l_jfirst_N68923: 0.0
         if (not ((either (l_l_index <= l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -246,8 +246,8 @@ ArrayUtil__m_reverse_1__pA__xintA: func [l_this l_p_intArray /local l_l_intArray
     return 0.0
     0.0
 ]
-ArrayUtil__m_flip_3__pAII__xintA_int_int: func [l_this l_p_intArray l_p_width l_p_height /local l_l_intArray l_l_width l_l_height l_l_length l_l_temp l_l_index l_l_rowIndex l_l_y l_jfirst_N70424 l_l_x l_jfirst_N70432] [
-    l_l_intArray: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_length: 0.0 l_l_temp: 0.0 l_l_index: 0.0 l_l_rowIndex: 0.0 l_l_y: 0.0 l_jfirst_N70424: 0.0 l_l_x: 0.0 l_jfirst_N70432: 0.0
+ArrayUtil__m_flip_3__pAII__xintA_int_int: func [l_this l_p_intArray l_p_width l_p_height /local l_l_intArray l_l_width l_l_height l_l_length l_l_temp l_l_index l_l_rowIndex l_l_y l_jfirst_N69326 l_l_x l_jfirst_N69334] [
+    l_l_intArray: 0.0 l_l_width: 0.0 l_l_height: 0.0 l_l_length: 0.0 l_l_temp: 0.0 l_l_index: 0.0 l_l_rowIndex: 0.0 l_l_y: 0.0 l_jfirst_N69326: 0.0 l_l_x: 0.0 l_jfirst_N69334: 0.0
     l_l_intArray: l_p_intArray
     l_l_width: l_p_width
     l_l_height: l_p_height
@@ -256,22 +256,22 @@ ArrayUtil__m_flip_3__pAII__xintA_int_int: func [l_this l_p_intArray l_p_width l_
     l_l_index: 0.0
     l_l_rowIndex: 0.0
     l_l_y: 0.0
-    l_jfirst_N70424: 1.0
+    l_jfirst_N69326: 1.0
     forever [
-        if (not (l_jfirst_N70424 <> 0.0)) [
+        if (not (l_jfirst_N69326 <> 0.0)) [
             l_l_y: (ji (l_l_y + 1.0))
         ]
-        l_jfirst_N70424: 0.0
+        l_jfirst_N69326: 0.0
         if (not ((either (l_l_y <= (jidiv l_l_length 2.0)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_x: 0.0
-        l_jfirst_N70432: 1.0
+        l_jfirst_N69334: 1.0
         forever [
-            if (not (l_jfirst_N70432 <> 0.0)) [
+            if (not (l_jfirst_N69334 <> 0.0)) [
                 l_l_x: (ji (l_l_x + 1.0))
             ]
-            l_jfirst_N70432: 0.0
+            l_jfirst_N69334: 0.0
             if (not ((either (l_l_x < l_l_width) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -300,8 +300,8 @@ ArrayUtil__m_flip_3__pAII__xintA_int_int: func [l_this l_p_intArray l_p_width l_
     return 0.0
     0.0
 ]
-ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA: func [l_this l_p_twoDimensionalIntArray /local l_l_twoDimensionalIntArray l_l_stringBuffer l_l_commonSeps l_l_endIndex l_l_endIndex2 l_l_index l_jfirst_N71144 l_l_index2 l_jfirst_N71191] [
-    l_l_twoDimensionalIntArray: 0.0 l_l_stringBuffer: 0.0 l_l_commonSeps: 0.0 l_l_endIndex: 0.0 l_l_endIndex2: 0.0 l_l_index: 0.0 l_jfirst_N71144: 0.0 l_l_index2: 0.0 l_jfirst_N71191: 0.0
+ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA: func [l_this l_p_twoDimensionalIntArray /local l_l_twoDimensionalIntArray l_l_stringBuffer l_l_commonSeps l_l_endIndex l_l_endIndex2 l_l_index l_jfirst_N70046 l_l_index2 l_jfirst_N70093] [
+    l_l_twoDimensionalIntArray: 0.0 l_l_stringBuffer: 0.0 l_l_commonSeps: 0.0 l_l_endIndex: 0.0 l_l_endIndex2: 0.0 l_l_index: 0.0 l_jfirst_N70046: 0.0 l_l_index2: 0.0 l_jfirst_N70093: 0.0
     l_l_twoDimensionalIntArray: l_p_twoDimensionalIntArray
     l_l_stringBuffer: (StringMaker__new_0)
     if (not (jexc == 0.0)) [
@@ -317,12 +317,12 @@ ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA: func [l_this l_p_twoD
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N71144: 1.0
+    l_jfirst_N70046: 1.0
     forever [
-        if (not (l_jfirst_N71144 <> 0.0)) [
+        if (not (l_jfirst_N70046 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N71144: 0.0
+        l_jfirst_N70046: 0.0
         if (not ((either (l_l_index < l_l_endIndex) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -331,12 +331,12 @@ ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA: func [l_this l_p_twoD
             break
         ]
         l_l_index2: 0.0
-        l_jfirst_N71191: 1.0
+        l_jfirst_N70093: 1.0
         forever [
-            if (not (l_jfirst_N71191 <> 0.0)) [
+            if (not (l_jfirst_N70093 <> 0.0)) [
                 l_l_index2: (ji (l_l_index2 + 1.0))
             ]
-            l_jfirst_N71191: 0.0
+            l_jfirst_N70093: 0.0
             if (not ((either (l_l_index2 < l_l_endIndex2) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -368,8 +368,8 @@ ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA: func [l_this l_p_twoD
     return 0.0
     0.0
 ]
-ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA: func [l_this l_p_objectArray /local l_l_objectArray l_l_stringBuffer l_l_commonSeps l_l_index l_jfirst_N71693] [
-    l_l_objectArray: 0.0 l_l_stringBuffer: 0.0 l_l_commonSeps: 0.0 l_l_index: 0.0 l_jfirst_N71693: 0.0
+ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA: func [l_this l_p_objectArray /local l_l_objectArray l_l_stringBuffer l_l_commonSeps l_l_index l_jfirst_N70595] [
+    l_l_objectArray: 0.0 l_l_stringBuffer: 0.0 l_l_commonSeps: 0.0 l_l_index: 0.0 l_jfirst_N70595: 0.0
     l_l_objectArray: l_p_objectArray
     l_l_stringBuffer: (StringMaker__new_0)
     if (not (jexc == 0.0)) [
@@ -380,12 +380,12 @@ ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA: func [l_this l_p_objectArray 
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N71693: 1.0
+    l_jfirst_N70595: 1.0
     forever [
-        if (not (l_jfirst_N71693 <> 0.0)) [
+        if (not (l_jfirst_N70595 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N71693: 0.0
+        l_jfirst_N70595: 0.0
         if (not ((either (l_l_index < (jr_alen l_l_objectArray)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -405,8 +405,8 @@ ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA: func [l_this l_p_objectArray 
     return 0.0
     0.0
 ]
-ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA: func [l_this l_p_byteArray /local l_l_byteArray l_l_stringBuffer l_l_commonSeps l_l_index l_jfirst_N72073] [
-    l_l_byteArray: 0.0 l_l_stringBuffer: 0.0 l_l_commonSeps: 0.0 l_l_index: 0.0 l_jfirst_N72073: 0.0
+ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA: func [l_this l_p_byteArray /local l_l_byteArray l_l_stringBuffer l_l_commonSeps l_l_index l_jfirst_N70975] [
+    l_l_byteArray: 0.0 l_l_stringBuffer: 0.0 l_l_commonSeps: 0.0 l_l_index: 0.0 l_jfirst_N70975: 0.0
     l_l_byteArray: l_p_byteArray
     l_l_stringBuffer: (StringMaker__new_0)
     if (not (jexc == 0.0)) [
@@ -417,12 +417,12 @@ ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA: func [l_this l_p_byteArray /lo
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N72073: 1.0
+    l_jfirst_N70975: 1.0
     forever [
-        if (not (l_jfirst_N72073 <> 0.0)) [
+        if (not (l_jfirst_N70975 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N72073: 0.0
+        l_jfirst_N70975: 0.0
         if (not ((either (l_l_index < (jr_alen l_l_byteArray)) [1.0] [0.0]) <> 0.0)) [
             break
         ]

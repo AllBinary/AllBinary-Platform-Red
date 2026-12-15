@@ -113,7 +113,7 @@ Globals__m_init_2__pOS__xClassLoader_String: func [l_this l_p_classLoader l_p_pa
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (jr_classNameOf l_l_classLoader))
+    (jm_append_1__hS l_l_stringBuffer (Class__m_getName_0 (jr_classOfObject l_l_classLoader)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

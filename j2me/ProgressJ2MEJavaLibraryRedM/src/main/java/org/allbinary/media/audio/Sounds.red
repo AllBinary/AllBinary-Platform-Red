@@ -65,8 +65,8 @@ Sounds__new_1: func [l_p_soundsFactoryInterface /local l_this] [
     return l_this
     0.0
 ]
-Sounds__m_init_0: func [l_this /local l_l_commonLabels l_l_progressCanvas l_l_soundInterfaceArray l_l_smallIntegerSingletonFactory l_l_indexInteger l_l_indexString l_l_stringBuffer l_l_i l_jfirst_N82586 l_l_soundInterface] [
-    l_l_commonLabels: 0.0 l_l_progressCanvas: 0.0 l_l_soundInterfaceArray: 0.0 l_l_smallIntegerSingletonFactory: 0.0 l_l_indexInteger: 0.0 l_l_indexString: 0.0 l_l_stringBuffer: 0.0 l_l_i: 0.0 l_jfirst_N82586: 0.0 l_l_soundInterface: 0.0
+Sounds__m_init_0: func [l_this /local l_l_commonLabels l_l_progressCanvas l_l_soundInterfaceArray l_l_smallIntegerSingletonFactory l_l_indexInteger l_l_indexString l_l_stringBuffer l_l_i l_jfirst_N67383 l_l_soundInterface] [
+    l_l_commonLabels: 0.0 l_l_progressCanvas: 0.0 l_l_soundInterfaceArray: 0.0 l_l_smallIntegerSingletonFactory: 0.0 l_l_indexInteger: 0.0 l_l_indexString: 0.0 l_l_stringBuffer: 0.0 l_l_i: 0.0 l_jfirst_N67383: 0.0 l_l_soundInterface: 0.0
     (jm_putF_3__hSOS (Sounds__uget_logUtil l_this) (jgetf_START (Sounds__uget_commonStrings l_this)) l_this (jgetf_INIT (Sounds__uget_commonStrings l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
@@ -98,12 +98,12 @@ Sounds__m_init_0: func [l_this /local l_l_commonLabels l_l_progressCanvas l_l_so
         return 0.0
     ]
     l_l_i: 0.0
-    l_jfirst_N82586: 1.0
+    l_jfirst_N67383: 1.0
     forever [
-        if (not (l_jfirst_N82586 <> 0.0)) [
+        if (not (l_jfirst_N67383 <> 0.0)) [
             l_l_i: (ji (l_l_i + 1.0))
         ]
-        l_jfirst_N82586: 0.0
+        l_jfirst_N67383: 0.0
         if (not ((either (l_l_i < (jr_alen l_l_soundInterfaceArray)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -132,11 +132,11 @@ Sounds__m_init_0: func [l_this /local l_l_commonLabels l_l_progressCanvas l_l_so
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_append_1__hS l_l_stringBuffer (jgetf_SOUND (Sounds__uget_soundStrings l_this)))
+            (jm_append_1__hU l_l_stringBuffer (jgetf_SOUND (Sounds__uget_soundStrings l_this)))
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_append_1__hS l_l_stringBuffer (jr_classNameOf l_l_soundInterface))
+            (jm_append_1__hS l_l_stringBuffer (Class__m_getName_0 (jr_classOfObject l_l_soundInterface)))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -148,7 +148,7 @@ Sounds__m_init_0: func [l_this /local l_l_commonLabels l_l_progressCanvas l_l_so
             if (not (jexc == 0.0)) [
                 break
             ]
-            (jm_addNormalPortion_2__hIS l_l_progressCanvas 100.0 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_INIT_SOUND (Sounds__uget_soundStrings l_this))) l_l_indexString)))
+            (jm_addNormalPortion_2__hIS l_l_progressCanvas 100.0 (jm_toString_0 (jm_append_1__hS (jm_append_1__hU (StringMaker__new_0) (jgetf_INIT_SOUND (Sounds__uget_soundStrings l_this))) l_l_indexString)))
             if (not (jexc == 0.0)) [
                 break
             ]
@@ -168,9 +168,9 @@ Sounds__m_init_0: func [l_this /local l_l_commonLabels l_l_progressCanvas l_l_so
     return 0.0
     0.0
 ]
-Sounds__m_stopAll_0: func [l_this /local l_l_soundInterfaceArray l_l_progressCanvas l_l_player l_l_index l_jfirst_N83543] [
-    l_l_soundInterfaceArray: 0.0 l_l_progressCanvas: 0.0 l_l_player: 0.0 l_l_index: 0.0 l_jfirst_N83543: 0.0
-    (jm_putF_3__hSOS (Sounds__uget_logUtil l_this) (jgetf_START (Sounds__uget_commonStrings l_this)) l_this (jgetf_STOP_ALL (Sounds__uget_soundStrings l_this)))
+Sounds__m_stopAll_0: func [l_this /local l_l_soundInterfaceArray l_l_progressCanvas l_l_player l_l_index l_jfirst_N68340] [
+    l_l_soundInterfaceArray: 0.0 l_l_progressCanvas: 0.0 l_l_player: 0.0 l_l_index: 0.0 l_jfirst_N68340: 0.0
+    (jm_putF_3__hSOU (Sounds__uget_logUtil l_this) (jgetf_START (Sounds__uget_commonStrings l_this)) l_this (jgetf_STOP_ALL (Sounds__uget_soundStrings l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -184,12 +184,12 @@ Sounds__m_stopAll_0: func [l_this /local l_l_soundInterfaceArray l_l_progressCan
     ]
     l_l_player: 0.0
     l_l_index: 0.0
-    l_jfirst_N83543: 1.0
+    l_jfirst_N68340: 1.0
     forever [
-        if (not (l_jfirst_N83543 <> 0.0)) [
+        if (not (l_jfirst_N68340 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N83543: 0.0
+        l_jfirst_N68340: 0.0
         if (not ((either (l_l_index < (jr_alen l_l_soundInterfaceArray)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -203,7 +203,7 @@ Sounds__m_stopAll_0: func [l_this /local l_l_soundInterfaceArray l_l_progressCan
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                (jm_addPortion_3__hISI l_l_progressCanvas 100.0 (jgetf_STOPPING_SOUND (Sounds__uget_soundStrings l_this)) l_l_index)
+                (jm_addPortion_3__hIUI l_l_progressCanvas 100.0 (jgetf_STOPPING_SOUND (Sounds__uget_soundStrings l_this)) l_l_index)
                 if (not (jexc == 0.0)) [
                     break
                 ]
@@ -216,9 +216,9 @@ Sounds__m_stopAll_0: func [l_this /local l_l_soundInterfaceArray l_l_progressCan
     return 0.0
     0.0
 ]
-Sounds__m_closeAll_0: func [l_this /local l_l_soundInterfaceArray l_l_progressCanvas l_l_player l_l_index l_jfirst_N84048] [
-    l_l_soundInterfaceArray: 0.0 l_l_progressCanvas: 0.0 l_l_player: 0.0 l_l_index: 0.0 l_jfirst_N84048: 0.0
-    (jm_putF_3__hSOS (Sounds__uget_logUtil l_this) (jgetf_START (Sounds__uget_commonStrings l_this)) l_this (jgetf_CLOSE_ALL (Sounds__uget_soundStrings l_this)))
+Sounds__m_closeAll_0: func [l_this /local l_l_soundInterfaceArray l_l_progressCanvas l_l_player l_l_index l_jfirst_N68845] [
+    l_l_soundInterfaceArray: 0.0 l_l_progressCanvas: 0.0 l_l_player: 0.0 l_l_index: 0.0 l_jfirst_N68845: 0.0
+    (jm_putF_3__hSOU (Sounds__uget_logUtil l_this) (jgetf_START (Sounds__uget_commonStrings l_this)) l_this (jgetf_CLOSE_ALL (Sounds__uget_soundStrings l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -232,12 +232,12 @@ Sounds__m_closeAll_0: func [l_this /local l_l_soundInterfaceArray l_l_progressCa
     ]
     l_l_player: 0.0
     l_l_index: 0.0
-    l_jfirst_N84048: 1.0
+    l_jfirst_N68845: 1.0
     forever [
-        if (not (l_jfirst_N84048 <> 0.0)) [
+        if (not (l_jfirst_N68845 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N84048: 0.0
+        l_jfirst_N68845: 0.0
         if (not ((either (l_l_index < (jr_alen l_l_soundInterfaceArray)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -251,7 +251,7 @@ Sounds__m_closeAll_0: func [l_this /local l_l_soundInterfaceArray l_l_progressCa
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                (jm_addPortion_3__hISI l_l_progressCanvas 100.0 (jgetf_CLOSING_SOUND (Sounds__uget_soundStrings l_this)) l_l_index)
+                (jm_addPortion_3__hIUI l_l_progressCanvas 100.0 (jgetf_CLOSING_SOUND (Sounds__uget_soundStrings l_this)) l_l_index)
                 if (not (jexc == 0.0)) [
                     break
                 ]

@@ -131,7 +131,7 @@ LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any: func [l_this l_p_class
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1 l_l_stringBuffer (jr_strOf (jm_getO_1__hO__xAny l_this l_l_exception)))
+    (jm_append_1__hO l_l_stringBuffer (jm_getO_1__hO__xAny l_this l_l_exception))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -237,7 +237,7 @@ LogFormatUtil__m_getO_1__pO__xAny: func [l_this l_p_exception /local l_l_excepti
             return 0.0
         ]
         either ((either (not (l_l_exception == (jgetf_NULL_OBJECT (LogFormatUtil__uget_nullUtil l_this)))) [1.0] [0.0]) <> 0.0) [
-            (jm_append_1__hS l_l_stringBuffer (jm_getStackTrace_1__hO__xThrowable (LogFormatUtil__uget_exceptionUtil l_this) l_l_exception))
+            (jm_append_1__hU l_l_stringBuffer (jm_getStackTrace_1__hO__xThrowable (LogFormatUtil__uget_exceptionUtil l_this) l_l_exception))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]

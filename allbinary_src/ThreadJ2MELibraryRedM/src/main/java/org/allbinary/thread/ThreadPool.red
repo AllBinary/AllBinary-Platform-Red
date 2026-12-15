@@ -111,8 +111,8 @@ ThreadPool__new_3: func [l_p_poolName l_p_numThreads l_p_priority /local l_this]
     return l_this
     0.0
 ]
-ThreadPool__m_init_0: func [l_this /local l_l_pooledThread l_l_i l_jfirst_N70721] [
-    l_l_pooledThread: 0.0 l_l_i: 0.0 l_jfirst_N70721: 0.0
+ThreadPool__m_init_0: func [l_this /local l_l_pooledThread l_l_i l_jfirst_N67879] [
+    l_l_pooledThread: 0.0 l_l_i: 0.0 l_jfirst_N67879: 0.0
     if ((jnot (ThreadPool__uget_isAlive l_this)) <> 0.0) [
         (ThreadPool__uset_isAlive l_this 1.0)
         (ThreadPool__uset_taskQueue l_this (BasicArrayListD__new_0))
@@ -121,12 +121,12 @@ ThreadPool__m_init_0: func [l_this /local l_l_pooledThread l_l_i l_jfirst_N70721
         ]
         l_l_pooledThread: 0.0
         l_l_i: 0.0
-        l_jfirst_N70721: 1.0
+        l_jfirst_N67879: 1.0
         forever [
-            if (not (l_jfirst_N70721 <> 0.0)) [
+            if (not (l_jfirst_N67879 <> 0.0)) [
                 l_l_i: (ji (l_l_i + 1.0))
             ]
-            l_jfirst_N70721: 0.0
+            l_jfirst_N67879: 0.0
             if (not ((either (l_l_i < (ThreadPool__uget_numThreads l_this)) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -158,8 +158,8 @@ ThreadPool__m_runAPriorityTask_0: func [l_this] [
     return 0.0
     0.0
 ]
-ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable: func [l_this l_p_task /local l_l_task l_l_size l_l_runnable l_l_lowerPriorityRunnable l_l_index l_jfirst_N71167] [
-    l_l_task: 0.0 l_l_size: 0.0 l_l_runnable: 0.0 l_l_lowerPriorityRunnable: 0.0 l_l_index: 0.0 l_jfirst_N71167: 0.0
+ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable: func [l_this l_p_task /local l_l_task l_l_size l_l_runnable l_l_lowerPriorityRunnable l_l_index l_jfirst_N68325] [
+    l_l_task: 0.0 l_l_size: 0.0 l_l_runnable: 0.0 l_l_lowerPriorityRunnable: 0.0 l_l_index: 0.0 l_jfirst_N68325: 0.0
     l_l_task: l_p_task
     if ((jnot (ThreadPool__uget_isAlive l_this)) <> 0.0) [
         (jm_init_0 l_this)
@@ -175,12 +175,12 @@ ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable: func [l_this l_p_tas
         l_l_runnable: 0.0
         l_l_lowerPriorityRunnable: (jgetf_NULL_PRIORITY_RUNNABLE (ThreadPool__uget_threadObjectUtil l_this))
         l_l_index: 0.0
-        l_jfirst_N71167: 1.0
+        l_jfirst_N68325: 1.0
         forever [
-            if (not (l_jfirst_N71167 <> 0.0)) [
+            if (not (l_jfirst_N68325 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N71167: 0.0
+            l_jfirst_N68325: 0.0
             if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]

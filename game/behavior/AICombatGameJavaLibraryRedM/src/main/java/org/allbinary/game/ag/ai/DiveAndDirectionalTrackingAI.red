@@ -419,7 +419,7 @@ DiveAndDirectionalTrackingAI__m_attack_0: func [l_this] [
     0.0
 ]
 DiveAndDirectionalTrackingAI__m_drop_0: func [l_this] [
-    if ((jm_isTime_1__hL (DiveAndDirectionalTrackingAI__uget_timeDelayHelper l_this) (jgetf_startTime (DiveAndDirectionalTrackingAI__uget_gameTickTimeDelayHelper l_this))) <> 0.0) [
+    if ((jm_isTime_1__hU (DiveAndDirectionalTrackingAI__uget_timeDelayHelper l_this) (jgetf_startTime (DiveAndDirectionalTrackingAI__uget_gameTickTimeDelayHelper l_this))) <> 0.0) [
         (DiveAndDirectionalTrackingAI__uset_initialDropped l_this 1.0)
         (jm_visit_1__hO (DiveAndDirectionalTrackingAI__uget_aiVistor l_this) l_this)
         if (not (jexc == 0.0)) [
@@ -469,7 +469,7 @@ DiveAndDirectionalTrackingAI__m_isBeyondTarget_0: func [l_this] [
 DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_eventObject /local l_l_eventObject] [
     l_l_eventObject: 0.0
     l_l_eventObject: l_p_eventObject
-    (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
+    (ForcedLogUtil__s_log_2__hUO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0)) l_this)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

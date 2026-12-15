@@ -100,7 +100,7 @@ ResourceUtil__m_setLoadingPaths_2__pSS: func [l_this l_p_path l_p_ext /local l_l
 ResourceUtil__m_setClassLoader_1__pO__xClassLoader: func [l_this l_p_classLoader /local l_l_classLoader] [
     l_l_classLoader: 0.0
     l_l_classLoader: l_p_classLoader
-    (jm_putF_3__hSOS (ResourceUtil__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_02a9d31d4de8db95"))) (jr_classNameOf l_l_classLoader))) l_this (jr_str (jr_lit "jls_205946cd36297f78")))
+    (jm_putF_3__hSOS (ResourceUtil__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_02a9d31d4de8db95"))) (Class__m_getName_0 (jr_classOfObject l_l_classLoader)))) l_this (jr_str (jr_lit "jls_205946cd36297f78")))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -147,7 +147,7 @@ ResourceUtil__m_getResourceAsStreamAtStart_2__pSI: func [l_this l_p_resource l_p
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_inputStream: (jm_getResourceAsStream_1__hS (jr_classNameOf l_l_resource) l_l_resourcePath)
+    l_l_inputStream: (jm_getResourceAsStream_1__hS (jr_classOfObject l_l_resource) l_l_resourcePath)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

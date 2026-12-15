@@ -177,8 +177,8 @@ DisplayInfoSingleton__s_getInstance_0: func [] [
     return 0.0
     0.0
 ]
-DisplayInfoSingleton__init_0: func [l_this /local l_l_size l_l_index l_jfirst_N78942] [
-    l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N78942: 0.0
+DisplayInfoSingleton__init_0: func [l_this /local l_l_size l_l_index l_jfirst_N69628] [
+    l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N69628: 0.0
     (Object__init_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
@@ -186,12 +186,12 @@ DisplayInfoSingleton__init_0: func [l_this /local l_l_size l_l_index l_jfirst_N7
     (DisplayInfoSingleton__initFields l_this)
     l_l_size: (jr_alen (DisplayInfoSingleton__uget_last l_this))
     l_l_index: 0.0
-    l_jfirst_N78942: 1.0
+    l_jfirst_N69628: 1.0
     forever [
-        if (not (l_jfirst_N78942 <> 0.0)) [
+        if (not (l_jfirst_N69628 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N78942: 0.0
+        l_jfirst_N69628: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -800,7 +800,7 @@ DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker: func [l_this l_p_str
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1 l_l_stringBuffer (jr_strOf (either ((jm_isPortrait_0 l_this) <> 0.0) [(DisplayInfoSingleton__uget_PORTRAIT l_this)] [(DisplayInfoSingleton__uget_LANDSCAPE l_this)])))
+    (jm_append_1__hO l_l_stringBuffer (either ((jm_isPortrait_0 l_this) <> 0.0) [(DisplayInfoSingleton__uget_PORTRAIT l_this)] [(DisplayInfoSingleton__uget_LANDSCAPE l_this)]))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

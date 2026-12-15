@@ -133,8 +133,8 @@ GameOptionsForm__m_addTextFieldsIfSimulated_0: func [l_this /local l_l_key l_l_h
     return 0.0
     0.0
 ]
-GameOptionsForm__m_addTextFields_0: func [l_this /local l_l_hashtable l_l_size l_l_objectArray l_l_gameConfigurationTextInput l_l_textField l_l_index l_jfirst_N83527] [
-    l_l_hashtable: 0.0 l_l_size: 0.0 l_l_objectArray: 0.0 l_l_gameConfigurationTextInput: 0.0 l_l_textField: 0.0 l_l_index: 0.0 l_jfirst_N83527: 0.0
+GameOptionsForm__m_addTextFields_0: func [l_this /local l_l_hashtable l_l_size l_l_objectArray l_l_gameConfigurationTextInput l_l_textField l_l_index l_jfirst_N71192] [
+    l_l_hashtable: 0.0 l_l_size: 0.0 l_l_objectArray: 0.0 l_l_gameConfigurationTextInput: 0.0 l_l_textField: 0.0 l_l_index: 0.0 l_jfirst_N71192: 0.0
     l_l_hashtable: (GameConfigurationTextInput__s_getHashtable_0)
     if (not (jexc == 0.0)) [
         return 0.0
@@ -150,12 +150,12 @@ GameOptionsForm__m_addTextFields_0: func [l_this /local l_l_hashtable l_l_size l
     l_l_gameConfigurationTextInput: 0.0
     l_l_textField: 0.0
     l_l_index: 0.0
-    l_jfirst_N83527: 1.0
+    l_jfirst_N71192: 1.0
     forever [
-        if (not (l_jfirst_N83527 <> 0.0)) [
+        if (not (l_jfirst_N71192 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N83527: 0.0
+        l_jfirst_N71192: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -178,8 +178,8 @@ GameOptionsForm__m_addTextFields_0: func [l_this /local l_l_hashtable l_l_size l
     return 0.0
     0.0
 ]
-GameOptionsForm__m_addConfiguration_0: func [l_this /local l_l_METHOD_NAME l_l_NAME l_l_list l_l_GAUGE_CHANGE l_l_stringMaker l_l_size l_l_gameConfiguration l_l_gauge l_l_index l_jfirst_N84165] [
-    l_l_METHOD_NAME: 0.0 l_l_NAME: 0.0 l_l_list: 0.0 l_l_GAUGE_CHANGE: 0.0 l_l_stringMaker: 0.0 l_l_size: 0.0 l_l_gameConfiguration: 0.0 l_l_gauge: 0.0 l_l_index: 0.0 l_jfirst_N84165: 0.0
+GameOptionsForm__m_addConfiguration_0: func [l_this /local l_l_METHOD_NAME l_l_NAME l_l_list l_l_GAUGE_CHANGE l_l_stringMaker l_l_size l_l_gameConfiguration l_l_gauge l_l_index l_jfirst_N71830] [
+    l_l_METHOD_NAME: 0.0 l_l_NAME: 0.0 l_l_list: 0.0 l_l_GAUGE_CHANGE: 0.0 l_l_stringMaker: 0.0 l_l_size: 0.0 l_l_gameConfiguration: 0.0 l_l_gauge: 0.0 l_l_index: 0.0 l_jfirst_N71830: 0.0
     l_l_METHOD_NAME: (jr_str (jr_lit "jls_8ee8583bf83f6331"))
     l_l_NAME: (jr_str (jr_lit "jls_5e76f9640107b2bb"))
     l_l_list: (jm_getOptionsBasicArrayList_0 (GameConfigurationSingleton__s_getInstance_0))
@@ -201,12 +201,12 @@ GameOptionsForm__m_addConfiguration_0: func [l_this /local l_l_METHOD_NAME l_l_N
     l_l_gameConfiguration: 0.0
     l_l_gauge: 0.0
     l_l_index: 0.0
-    l_jfirst_N84165: 1.0
+    l_jfirst_N71830: 1.0
     forever [
-        if (not (l_jfirst_N84165 <> 0.0)) [
+        if (not (l_jfirst_N71830 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N84165: 0.0
+        l_jfirst_N71830: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -271,8 +271,8 @@ GameOptionsForm__m_initCommands_1__pO__xCommandListener: func [l_this l_p_cmdLis
     return 0.0
     0.0
 ]
-GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation l_l_size l_l_item l_l_index l_jfirst_N84906 l_l_hashtable l_l_SCALE l_l_keyValuePersistance l_l_list l_l_size2 l_l_integer l_jfirst_N85683] [
-    l_l_abeClientInformation: 0.0 l_l_size: 0.0 l_l_item: 0.0 l_l_index: 0.0 l_jfirst_N84906: 0.0 l_l_hashtable: 0.0 l_l_SCALE: 0.0 l_l_keyValuePersistance: 0.0 l_l_list: 0.0 l_l_size2: 0.0 l_l_integer: 0.0 l_jfirst_N85683: 0.0
+GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface: func [l_this l_p_abeClientInformation /local l_l_abeClientInformation l_l_size l_l_item l_l_index l_jfirst_N72571 l_l_hashtable l_l_SCALE l_l_keyValuePersistance l_l_list l_l_size2 l_l_integer l_jfirst_N73348] [
+    l_l_abeClientInformation: 0.0 l_l_size: 0.0 l_l_item: 0.0 l_l_index: 0.0 l_jfirst_N72571: 0.0 l_l_hashtable: 0.0 l_l_SCALE: 0.0 l_l_keyValuePersistance: 0.0 l_l_list: 0.0 l_l_size2: 0.0 l_l_integer: 0.0 l_jfirst_N73348: 0.0
     l_l_abeClientInformation: l_p_abeClientInformation
     l_l_size: (jm_size_0 l_this)
     if (not (jexc == 0.0)) [
@@ -280,12 +280,12 @@ GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface: func [l_this l_p_
     ]
     l_l_item: 0.0
     l_l_index: 0.0
-    l_jfirst_N84906: 1.0
+    l_jfirst_N72571: 1.0
     forever [
-        if (not (l_jfirst_N84906 <> 0.0)) [
+        if (not (l_jfirst_N72571 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N84906: 0.0
+        l_jfirst_N72571: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -352,12 +352,12 @@ GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface: func [l_this l_p_
     ]
     l_l_integer: 0.0
     l_l_index: 0.0
-    l_jfirst_N85683: 1.0
+    l_jfirst_N73348: 1.0
     forever [
-        if (not (l_jfirst_N85683 <> 0.0)) [
+        if (not (l_jfirst_N73348 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N85683: 0.0
+        l_jfirst_N73348: 0.0
         if (not ((either (l_l_index < l_l_size2) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -365,7 +365,7 @@ GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface: func [l_this l_p_
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_delete_2__hOI__xAbeClientInformationInterface_int l_l_keyValuePersistance l_l_abeClientInformation (jm_intValue_0 l_l_integer))
+        (jm_delete_2__hOU l_l_keyValuePersistance l_l_abeClientInformation (jm_intValue_0 l_l_integer))
         if (not (jexc == 0.0)) [
             break
         ]

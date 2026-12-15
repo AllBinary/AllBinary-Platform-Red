@@ -64,8 +64,8 @@ ArcedMultiBeamWeaponPart__new_7: func [l_p_animationInterface l_p_sourceLayerInt
     return l_this
     0.0
 ]
-ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface: func [l_this l_p_allbinaryLayerManager l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreableInterface /local l_l_allbinaryLayerManager l_l_angle l_l_otherAngle l_l_weaponProperties l_l_scoreableInterface l_l_increment l_l_minAngle l_l_next l_l_weaponLayer l_l_index l_jfirst_N73862] [
-    l_l_allbinaryLayerManager: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0 l_l_weaponProperties: 0.0 l_l_scoreableInterface: 0.0 l_l_increment: 0.0 l_l_minAngle: 0.0 l_l_next: 0.0 l_l_weaponLayer: 0.0 l_l_index: 0.0 l_jfirst_N73862: 0.0
+ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface: func [l_this l_p_allbinaryLayerManager l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreableInterface /local l_l_allbinaryLayerManager l_l_angle l_l_otherAngle l_l_weaponProperties l_l_scoreableInterface l_l_increment l_l_minAngle l_l_next l_l_weaponLayer l_l_index l_jfirst_N68501] [
+    l_l_allbinaryLayerManager: 0.0 l_l_angle: 0.0 l_l_otherAngle: 0.0 l_l_weaponProperties: 0.0 l_l_scoreableInterface: 0.0 l_l_increment: 0.0 l_l_minAngle: 0.0 l_l_next: 0.0 l_l_weaponLayer: 0.0 l_l_index: 0.0 l_jfirst_N68501: 0.0
     l_l_allbinaryLayerManager: l_p_allbinaryLayerManager
     l_l_angle: l_p_angle
     l_l_otherAngle: l_p_otherAngle
@@ -76,12 +76,12 @@ ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short
     l_l_next: 0.0
     l_l_weaponLayer: 0.0
     l_l_index: 0.0
-    l_jfirst_N73862: 1.0
+    l_jfirst_N68501: 1.0
     forever [
-        if (not (l_jfirst_N73862 <> 0.0)) [
+        if (not (l_jfirst_N68501 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N73862: 0.0
+        l_jfirst_N68501: 0.0
         if (not ((either (l_l_index < (ArcedMultiBeamWeaponPart__uget_total l_this)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -89,7 +89,7 @@ ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short
         if (not (jexc == 0.0)) [
             break
         ]
-        (jm_append_1 l_l_allbinaryLayerManager (jr_strOf l_l_weaponLayer))
+        (jm_append_1__hO__xWeaponLayer l_l_allbinaryLayerManager l_l_weaponLayer)
         if (not (jexc == 0.0)) [
             break
         ]

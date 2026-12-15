@@ -67,7 +67,7 @@ PaintableToImageUtil__s_getImage_3__pOII: func [l_p_paintableInterface l_p_width
     l_l_paintableInterface: l_p_paintableInterface
     l_l_width: l_p_width
     l_l_height: l_p_height
-    l_l_image: (jm_get_3__hSII (GameFeatureImageCacheFactory__s_getInstance_0) (jr_classNameOf (PaintableToImageUtil__sget_instance)) l_l_width l_l_height)
+    l_l_image: (jm_get_3__hSII (GameFeatureImageCacheFactory__s_getInstance_0) (Class__m_getName_0 (jr_classOfObject (PaintableToImageUtil__sget_instance))) l_l_width l_l_height)
     if (not (jexc == 0.0)) [
         return 0.0
     ]

@@ -112,14 +112,14 @@ GameInput__m_clear_0: func [l_this] [
     return 0.0
     0.0
 ]
-GameInput__m_removeNonAIInputGameKeyEvents_0: func [l_this /local l_l_list l_l_gameKeyEvent l_l_index l_jfirst_N69046] [
-    l_l_list: 0.0 l_l_gameKeyEvent: 0.0 l_l_index: 0.0 l_jfirst_N69046: 0.0
+GameInput__m_removeNonAIInputGameKeyEvents_0: func [l_this /local l_l_list l_l_gameKeyEvent l_l_index l_jfirst_N67620] [
+    l_l_list: 0.0 l_l_gameKeyEvent: 0.0 l_l_index: 0.0 l_jfirst_N67620: 0.0
     l_l_list: (GameInput__uget_gameKeyEventList l_this)
     l_l_gameKeyEvent: 0.0
     l_l_index: (jm_size_0 l_l_list)
-    l_jfirst_N69046: 1.0
+    l_jfirst_N67620: 1.0
     forever [
-        l_jfirst_N69046: 0.0
+        l_jfirst_N67620: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -140,8 +140,8 @@ GameInput__m_removeNonAIInputGameKeyEvents_0: func [l_this /local l_l_list l_l_g
     return 0.0
     0.0
 ]
-GameInput__m_update_0: func [l_this /local l_l_removeList l_l_list l_l_size l_l_index l_jfirst_N69389 l_l_anyType l_l_index2 l_jfirst_N69452] [
-    l_l_removeList: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N69389: 0.0 l_l_anyType: 0.0 l_l_index2: 0.0 l_jfirst_N69452: 0.0
+GameInput__m_update_0: func [l_this /local l_l_removeList l_l_list l_l_size l_l_index l_jfirst_N67963 l_l_anyType l_l_index2 l_jfirst_N68026] [
+    l_l_removeList: 0.0 l_l_list: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N67963: 0.0 l_l_anyType: 0.0 l_l_index2: 0.0 l_jfirst_N68026: 0.0
     l_l_removeList: (GameInput__uget_removalGameKeyEventList l_this)
     l_l_list: (GameInput__uget_gameKeyEventList l_this)
     l_l_size: (jm_size_0 l_l_removeList)
@@ -149,12 +149,12 @@ GameInput__m_update_0: func [l_this /local l_l_removeList l_l_list l_l_size l_l_
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N69389: 1.0
+    l_jfirst_N67963: 1.0
     forever [
-        if (not (l_jfirst_N69389 <> 0.0)) [
+        if (not (l_jfirst_N67963 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N69389: 0.0
+        l_jfirst_N67963: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -163,9 +163,9 @@ GameInput__m_update_0: func [l_this /local l_l_removeList l_l_list l_l_size l_l_
             break
         ]
         l_l_index2: (jm_size_0 l_l_list)
-        l_jfirst_N69452: 1.0
+        l_jfirst_N68026: 1.0
         forever [
-            l_jfirst_N69452: 0.0
+            l_jfirst_N68026: 0.0
             if (not ((either ((l_l_index2: (ji (l_l_index2 - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]

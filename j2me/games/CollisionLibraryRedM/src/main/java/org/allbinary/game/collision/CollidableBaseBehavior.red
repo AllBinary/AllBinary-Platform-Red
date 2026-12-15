@@ -74,7 +74,7 @@ CollidableBaseBehavior__m_update_0: func [l_this] [
     0.0
 ]
 CollidableBaseBehavior__m_getName_0: func [l_this] [
-    return (jr_classNameOf l_this)
+    return (Class__m_getName_0 (jr_classOfObject l_this))
     return 0.0
     0.0
 ]
@@ -96,7 +96,7 @@ CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCo
     l_l_ownerLayer: 0.0 l_l_allbinaryCollidableLayer: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_allbinaryCollidableLayer: l_p_allbinaryCollidableLayer
-    (jthrow (Exception__new_1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_NOT_IMPLEMENTED (CollidableBaseBehavior__uget_commonStrings l_this))) (jgetf_COLON_SEP (CommonLabels__s_getInstance_0))) (jr_classNameOf l_this)))))
+    (jthrow (Exception__new_1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_NOT_IMPLEMENTED (CollidableBaseBehavior__uget_commonStrings l_this))) (jgetf_COLON_SEP (CommonLabels__s_getInstance_0))) (Class__m_getName_0 (jr_classOfObject l_this))))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

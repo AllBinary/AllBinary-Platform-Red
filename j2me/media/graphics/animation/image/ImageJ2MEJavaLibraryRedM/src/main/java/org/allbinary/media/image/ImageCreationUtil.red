@@ -72,7 +72,7 @@ ImageCreationUtil__m_createImageWH_2__pII: func [l_this l_p_width l_p_height /lo
     l_l_width: 0.0 l_l_height: 0.0 l_l_image: 0.0
     l_l_width: l_p_width
     l_l_height: l_p_height
-    l_l_image: (jm_get_3__hSII (GameFeatureImageCacheFactory__s_getInstance_0) (jr_classNameOf l_this) l_l_width l_l_height)
+    l_l_image: (jm_get_3__hSII (GameFeatureImageCacheFactory__s_getInstance_0) (Class__m_getName_0 (jr_classOfObject l_this)) l_l_width l_l_height)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -86,7 +86,7 @@ ImageCreationUtil__m_createImage_4__pIIDD: func [l_this l_p_width l_p_height l_p
     l_l_height: l_p_height
     l_l_maxScaleX: l_p_maxScaleX
     l_l_maxScaleY: l_p_maxScaleY
-    l_l_image: (jm_get_3__hSII (GameFeatureImageCacheFactory__s_getInstance_0) (jr_classNameOf l_this) (ji ((jr_d2i (jr_f32 ((jr_f32 l_l_width) * l_l_maxScaleX))) + 1.0)) (ji ((jr_d2i (jr_f32 ((jr_f32 l_l_height) * l_l_maxScaleY))) + 1.0)))
+    l_l_image: (jm_get_3__hSII (GameFeatureImageCacheFactory__s_getInstance_0) (Class__m_getName_0 (jr_classOfObject l_this)) (ji ((jr_d2i (jr_f32 ((jr_f32 l_l_width) * l_l_maxScaleX))) + 1.0)) (ji ((jr_d2i (jr_f32 ((jr_f32 l_l_height) * l_l_maxScaleY))) + 1.0)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

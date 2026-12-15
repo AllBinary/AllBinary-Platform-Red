@@ -224,7 +224,7 @@ PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean: f
 ]
 PlayerGameNotificationHud__m_processTick_0: func [l_this /local l_l_gameAdState] [
     l_l_gameAdState: 0.0
-    if ((jm_isTime_1__hL (PlayerGameNotificationHud__uget_timeDelayHelper l_this) (jgetf_startTime (PlayerGameNotificationHud__uget_gameTickTimeDelayHelper l_this))) <> 0.0) [
+    if ((jm_isTime_1__hU (PlayerGameNotificationHud__uget_timeDelayHelper l_this) (jgetf_startTime (PlayerGameNotificationHud__uget_gameTickTimeDelayHelper l_this))) <> 0.0) [
         l_l_gameAdState: (jm_getCurrentInstance_0 (GameAdStateFactory__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0

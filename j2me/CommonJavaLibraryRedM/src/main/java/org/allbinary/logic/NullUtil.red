@@ -44,7 +44,7 @@ NullUtil__initFields: func [l_this] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (NullUtil__uset_NULL_CLASS l_this (jr_classNameOf (NullUtil__uget_NULL_OBJECT l_this)))
+    (NullUtil__uset_NULL_CLASS l_this (jr_classOfObject (NullUtil__uget_NULL_OBJECT l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

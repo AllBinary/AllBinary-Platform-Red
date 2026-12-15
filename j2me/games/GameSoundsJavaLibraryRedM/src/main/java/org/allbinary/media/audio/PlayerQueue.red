@@ -100,8 +100,8 @@ PlayerQueue__m_add_1__pO__xSound: func [l_this l_p_sound /local l_l_sound l_l_e]
     return 0.0
     0.0
 ]
-PlayerQueue__m_process_0: func [l_this /local l_l_sound l_l_played l_l_e l_l_resource] [
-    l_l_sound: 0.0 l_l_played: 0.0 l_l_e: 0.0 l_l_resource: 0.0
+PlayerQueue__m_process_0: func [l_this /local l_l_sound l_l_played l_jreturn_N67410 l_l_e l_l_resource] [
+    l_l_sound: 0.0 l_l_played: 0.0 l_jreturn_N67410: 0.0 l_l_e: 0.0 l_l_resource: 0.0
     l_l_sound: (NoSound__s_getInstance_0)
     if (not (jexc == 0.0)) [
         return 0.0
@@ -130,7 +130,11 @@ PlayerQueue__m_process_0: func [l_this /local l_l_sound l_l_played l_l_e l_l_res
             ]
             l_l_played: 1.0
         ]
-        return l_l_played
+        l_jreturn_N67410: l_l_played
+        if (not (jexc == 0.0)) [
+            break
+        ]
+        return l_jreturn_N67410
         break
     ]
     if (all [(not (jexc == 0.0)) ((jr_catch jcid_Exception) <> 0.0)]) [

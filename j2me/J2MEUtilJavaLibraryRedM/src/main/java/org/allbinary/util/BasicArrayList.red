@@ -169,17 +169,17 @@ BasicArrayList__m_removeAt_1__pI: func [l_this l_p_index /local l_l_index l_l_st
     return 0.0
     0.0
 ]
-BasicArrayList__m_remove_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType l_l_index l_jfirst_N69308 l_l_numMoved l_jfirst_N68906] [
-    l_l_anyType: 0.0 l_l_index: 0.0 l_jfirst_N69308: 0.0 l_l_numMoved: 0.0 l_jfirst_N68906: 0.0
+BasicArrayList__m_remove_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType l_l_index l_jfirst_N68405 l_l_numMoved l_jfirst_N68003] [
+    l_l_anyType: 0.0 l_l_index: 0.0 l_jfirst_N68405: 0.0 l_l_numMoved: 0.0 l_jfirst_N68003: 0.0
     l_l_anyType: l_p_anyType
     either ((either (l_l_anyType == 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_index: 0.0
-        l_jfirst_N69308: 1.0
+        l_jfirst_N68405: 1.0
         forever [
-            if (not (l_jfirst_N69308 <> 0.0)) [
+            if (not (l_jfirst_N68405 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N69308: 0.0
+            l_jfirst_N68405: 0.0
             if (not ((either (l_l_index < (BasicArrayList__uget_currentIndex l_this)) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -203,12 +203,12 @@ BasicArrayList__m_remove_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyTyp
         ]
     ] [
         l_l_index: 0.0
-        l_jfirst_N68906: 1.0
+        l_jfirst_N68003: 1.0
         forever [
-            if (not (l_jfirst_N68906 <> 0.0)) [
+            if (not (l_jfirst_N68003 <> 0.0)) [
                 l_l_index: (ji (l_l_index + 1.0))
             ]
-            l_jfirst_N68906: 0.0
+            l_jfirst_N68003: 0.0
             if (not ((either (l_l_index < (BasicArrayList__uget_currentIndex l_this)) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -235,8 +235,8 @@ BasicArrayList__m_remove_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyTyp
     return 0.0
     0.0
 ]
-BasicArrayList__m_removeAll2_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list l_l_result l_l_size l_l_index l_jfirst_N69795] [
-    l_l_list: 0.0 l_l_result: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N69795: 0.0
+BasicArrayList__m_removeAll2_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list l_l_result l_l_size l_l_index l_jfirst_N68892] [
+    l_l_list: 0.0 l_l_result: 0.0 l_l_size: 0.0 l_l_index: 0.0 l_jfirst_N68892: 0.0
     l_l_list: l_p_list
     l_l_result: 1.0
     l_l_size: (jm_size_0 l_l_list)
@@ -244,12 +244,12 @@ BasicArrayList__m_removeAll2_1__pO__xBasicArrayList: func [l_this l_p_list /loca
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N69795: 1.0
+    l_jfirst_N68892: 1.0
     forever [
-        if (not (l_jfirst_N69795 <> 0.0)) [
+        if (not (l_jfirst_N68892 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N69795: 0.0
+        l_jfirst_N68892: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -265,8 +265,8 @@ BasicArrayList__m_removeAll2_1__pO__xBasicArrayList: func [l_this l_p_list /loca
     return 0.0
     0.0
 ]
-BasicArrayList__m_addAll2_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list l_l_listSize l_l_index l_jfirst_N70110] [
-    l_l_list: 0.0 l_l_listSize: 0.0 l_l_index: 0.0 l_jfirst_N70110: 0.0
+BasicArrayList__m_addAll2_1__pO__xBasicArrayList: func [l_this l_p_list /local l_l_list l_l_listSize l_l_index l_jfirst_N69207] [
+    l_l_list: 0.0 l_l_listSize: 0.0 l_l_index: 0.0 l_jfirst_N69207: 0.0
     l_l_list: l_p_list
     (jm_ensureCapacity_1__hU l_this (ji ((BasicArrayList__uget_currentIndex l_this) + (jgetf_currentIndex l_l_list))))
     if (not (jexc == 0.0)) [
@@ -274,12 +274,12 @@ BasicArrayList__m_addAll2_1__pO__xBasicArrayList: func [l_this l_p_list /local l
     ]
     l_l_listSize: (jgetf_currentIndex l_l_list)
     l_l_index: 0.0
-    l_jfirst_N70110: 1.0
+    l_jfirst_N69207: 1.0
     forever [
-        if (not (l_jfirst_N70110 <> 0.0)) [
+        if (not (l_jfirst_N69207 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N70110: 0.0
+        l_jfirst_N69207: 0.0
         if (not ((either (l_l_index < l_l_listSize) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -352,17 +352,17 @@ BasicArrayList__m_trimToSize_0: func [l_this /local l_l_oldCapacity] [
     return 0.0
     0.0
 ]
-BasicArrayList__m_indexOf_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType l_l_i l_jfirst_N71421 l_jfirst_N71272] [
-    l_l_anyType: 0.0 l_l_i: 0.0 l_jfirst_N71421: 0.0 l_jfirst_N71272: 0.0
+BasicArrayList__m_indexOf_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType l_l_i l_jfirst_N70518 l_jfirst_N70369] [
+    l_l_anyType: 0.0 l_l_i: 0.0 l_jfirst_N70518: 0.0 l_jfirst_N70369: 0.0
     l_l_anyType: l_p_anyType
     either ((either (l_l_anyType == 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_i: 0.0
-        l_jfirst_N71421: 1.0
+        l_jfirst_N70518: 1.0
         forever [
-            if (not (l_jfirst_N71421 <> 0.0)) [
+            if (not (l_jfirst_N70518 <> 0.0)) [
                 l_l_i: (ji (l_l_i + 1.0))
             ]
-            l_jfirst_N71421: 0.0
+            l_jfirst_N70518: 0.0
             if (not ((either (l_l_i < (BasicArrayList__uget_currentIndex l_this)) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -375,12 +375,12 @@ BasicArrayList__m_indexOf_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyTy
         ]
     ] [
         l_l_i: 0.0
-        l_jfirst_N71272: 1.0
+        l_jfirst_N70369: 1.0
         forever [
-            if (not (l_jfirst_N71272 <> 0.0)) [
+            if (not (l_jfirst_N70369 <> 0.0)) [
                 l_l_i: (ji (l_l_i + 1.0))
             ]
-            l_jfirst_N71272: 0.0
+            l_jfirst_N70369: 0.0
             if (not ((either (l_l_i < (BasicArrayList__uget_currentIndex l_this)) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -396,17 +396,17 @@ BasicArrayList__m_indexOf_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyTy
     return 0.0
     0.0
 ]
-BasicArrayList__m_lastIndexOf_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType l_l_i l_jfirst_N71814 l_jfirst_N71656] [
-    l_l_anyType: 0.0 l_l_i: 0.0 l_jfirst_N71814: 0.0 l_jfirst_N71656: 0.0
+BasicArrayList__m_lastIndexOf_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType l_l_i l_jfirst_N70911 l_jfirst_N70753] [
+    l_l_anyType: 0.0 l_l_i: 0.0 l_jfirst_N70911: 0.0 l_jfirst_N70753: 0.0
     l_l_anyType: l_p_anyType
     either ((either (l_l_anyType == 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_i: (ji ((BasicArrayList__uget_currentIndex l_this) - 1.0))
-        l_jfirst_N71814: 1.0
+        l_jfirst_N70911: 1.0
         forever [
-            if (not (l_jfirst_N71814 <> 0.0)) [
+            if (not (l_jfirst_N70911 <> 0.0)) [
                 l_l_i: (ji (l_l_i - 1.0))
             ]
-            l_jfirst_N71814: 0.0
+            l_jfirst_N70911: 0.0
             if (not ((either (l_l_i >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -419,12 +419,12 @@ BasicArrayList__m_lastIndexOf_1__pO__xAny: func [l_this l_p_anyType /local l_l_a
         ]
     ] [
         l_l_i: (ji ((BasicArrayList__uget_currentIndex l_this) - 1.0))
-        l_jfirst_N71656: 1.0
+        l_jfirst_N70753: 1.0
         forever [
-            if (not (l_jfirst_N71656 <> 0.0)) [
+            if (not (l_jfirst_N70753 <> 0.0)) [
                 l_l_i: (ji (l_l_i - 1.0))
             ]
-            l_jfirst_N71656: 0.0
+            l_jfirst_N70753: 0.0
             if (not ((either (l_l_i >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
@@ -515,15 +515,15 @@ BasicArrayList__m_set_2__pIO__xint_Any: func [l_this l_p_index l_p_element /loca
     return 0.0
     0.0
 ]
-BasicArrayList__m_clear_0: func [l_this /local l_l_i l_jfirst_N72856] [
-    l_l_i: 0.0 l_jfirst_N72856: 0.0
+BasicArrayList__m_clear_0: func [l_this /local l_l_i l_jfirst_N71953] [
+    l_l_i: 0.0 l_jfirst_N71953: 0.0
     l_l_i: 0.0
-    l_jfirst_N72856: 1.0
+    l_jfirst_N71953: 1.0
     forever [
-        if (not (l_jfirst_N72856 <> 0.0)) [
+        if (not (l_jfirst_N71953 <> 0.0)) [
             l_l_i: (ji (l_l_i + 1.0))
         ]
-        l_jfirst_N72856: 0.0
+        l_jfirst_N71953: 0.0
         if (not ((either (l_l_i < (BasicArrayList__uget_currentIndex l_this)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -565,7 +565,7 @@ BasicArrayList__m_toArrayType_1__pA__xAnyA: func [l_this l_p_objectArray /local 
     l_l_objectArray: 0.0
     l_l_objectArray: l_p_objectArray
     if ((either ((jr_alen l_l_objectArray) < (BasicArrayList__uget_currentIndex l_this)) [1.0] [0.0]) <> 0.0) [
-        return (jm_copyOfType_3__hAIU (BasicArrayList__uget_arrayUtil l_this) (BasicArrayList__uget_objectArray l_this) (BasicArrayList__uget_currentIndex l_this) (jr_classNameOf l_l_objectArray))
+        return (jm_copyOfType_3__hAIU (BasicArrayList__uget_arrayUtil l_this) (BasicArrayList__uget_objectArray l_this) (BasicArrayList__uget_currentIndex l_this) (jr_classOfObject l_l_objectArray))
     ]
     (jr_arraycopy (BasicArrayList__uget_objectArray l_this) 0.0 l_l_objectArray 0.0 (BasicArrayList__uget_currentIndex l_this))
     if (not (jexc == 0.0)) [
@@ -581,8 +581,8 @@ BasicArrayList__m_toArrayType_1__pA__xAnyA: func [l_this l_p_objectArray /local 
     return 0.0
     0.0
 ]
-BasicArrayList__m_clone_0: func [l_this /local l_l_size l_l_list l_l_anyType l_l_index l_jfirst_N73795] [
-    l_l_size: 0.0 l_l_list: 0.0 l_l_anyType: 0.0 l_l_index: 0.0 l_jfirst_N73795: 0.0
+BasicArrayList__m_clone_0: func [l_this /local l_l_size l_l_list l_l_anyType l_l_index l_jfirst_N72892] [
+    l_l_size: 0.0 l_l_list: 0.0 l_l_anyType: 0.0 l_l_index: 0.0 l_jfirst_N72892: 0.0
     l_l_size: (jm_size_0 l_this)
     if (not (jexc == 0.0)) [
         return 0.0
@@ -593,12 +593,12 @@ BasicArrayList__m_clone_0: func [l_this /local l_l_size l_l_list l_l_anyType l_l
     ]
     l_l_anyType: 0.0
     l_l_index: 0.0
-    l_jfirst_N73795: 1.0
+    l_jfirst_N72892: 1.0
     forever [
-        if (not (l_jfirst_N73795 <> 0.0)) [
+        if (not (l_jfirst_N72892 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N73795: 0.0
+        l_jfirst_N72892: 0.0
         if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -618,8 +618,8 @@ BasicArrayList__m_clone_0: func [l_this /local l_l_size l_l_list l_l_anyType l_l
     return 0.0
     0.0
 ]
-BasicArrayList__m_toString_0: func [l_this /local l_l_COMMA_SEP l_l_stringBuffer l_l_index l_jfirst_N74097] [
-    l_l_COMMA_SEP: 0.0 l_l_stringBuffer: 0.0 l_l_index: 0.0 l_jfirst_N74097: 0.0
+BasicArrayList__m_toString_0: func [l_this /local l_l_COMMA_SEP l_l_stringBuffer l_l_index l_jfirst_N73194] [
+    l_l_COMMA_SEP: 0.0 l_l_stringBuffer: 0.0 l_l_index: 0.0 l_jfirst_N73194: 0.0
     l_l_COMMA_SEP: (jgetf_COMMA_SEP (CommonSeps__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
@@ -629,12 +629,12 @@ BasicArrayList__m_toString_0: func [l_this /local l_l_COMMA_SEP l_l_stringBuffer
         return 0.0
     ]
     l_l_index: 0.0
-    l_jfirst_N74097: 1.0
+    l_jfirst_N73194: 1.0
     forever [
-        if (not (l_jfirst_N74097 <> 0.0)) [
+        if (not (l_jfirst_N73194 <> 0.0)) [
             l_l_index: (ji (l_l_index + 1.0))
         ]
-        l_jfirst_N74097: 0.0
+        l_jfirst_N73194: 0.0
         if (not ((either (l_l_index < (BasicArrayList__uget_currentIndex l_this)) [1.0] [0.0]) <> 0.0)) [
             break
         ]

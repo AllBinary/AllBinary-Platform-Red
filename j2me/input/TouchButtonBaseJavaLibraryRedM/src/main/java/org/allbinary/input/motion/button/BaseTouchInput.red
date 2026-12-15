@@ -64,7 +64,7 @@ BaseTouchInput__m_getList_0: func [l_this] [
     0.0
 ]
 BaseTouchInput__m_toString_0: func [l_this] [
-    return (jr_classNameOf l_this)
+    return (Class__m_getName_0 (jr_classOfObject l_this))
     return 0.0
     0.0
 ]

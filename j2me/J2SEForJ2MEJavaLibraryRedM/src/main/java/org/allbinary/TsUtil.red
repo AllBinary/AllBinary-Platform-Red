@@ -145,7 +145,7 @@ TsUtil__m_equalsNotstring_2__pOO__xAny_Any: func [l_this l_p_anyType l_p_object2
 TsUtil__m_getClassClassLoader_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyType] [
     l_l_anyType: 0.0
     l_l_anyType: l_p_anyType
-    return (jm_getClassLoader_0 (jr_classNameOf l_l_anyType))
+    return (jm_getClassLoader_0 (jr_classOfObject l_l_anyType))
     return 0.0
     0.0
 ]

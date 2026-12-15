@@ -75,7 +75,7 @@ AllBinaryLayer__init_3: func [l_this l_p_name l_p_rectangle l_p_viewPosition /lo
     ]
     (AllBinaryLayer__initFields l_this)
     l_l_localName: 0.0
-    l_l_localName: (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) l_l_name) (jgetf_COLON (CommonSeps__s_getInstance_0))) (Integer__s_toHexString_1__hI (jm_hashCode_1__hO (TsUtil__s_getInstance_0) l_this))))
+    l_l_localName: (jm_toString_0 (jm_append_1__hU (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) l_l_name) (jgetf_COLON (CommonSeps__s_getInstance_0))) (Integer__s_toHexString_1__hI (jm_hashCode_1__hO (TsUtil__s_getInstance_0) l_this))))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -84,7 +84,7 @@ AllBinaryLayer__init_3: func [l_this l_p_name l_p_rectangle l_p_viewPosition /lo
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_setPosition_3__hIII l_this (jm_getX_0 l_l_point) (jm_getY_0 l_l_point) (jm_getZ_0 l_l_point))
+    (jm_setPosition_3__hUUU l_this (jm_getX_0 l_l_point) (jm_getY_0 l_l_point) (jm_getZ_0 l_l_point))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -325,7 +325,7 @@ AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker: func [l_this l_p_stringBuf
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1 l_l_stringBuffer (jr_strOf (AllBinaryLayer__sget_TYPE)))
+    (jm_append_1__hS l_l_stringBuffer (AllBinaryLayer__sget_TYPE))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -337,7 +337,7 @@ AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker: func [l_this l_p_stringBuf
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (jgetf_X_LABEL l_l_positionStrings))
+    (jm_append_1__hU l_l_stringBuffer (jgetf_X_LABEL l_l_positionStrings))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -349,7 +349,7 @@ AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker: func [l_this l_p_stringBuf
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (jgetf_Y_LABEL l_l_positionStrings))
+    (jm_append_1__hU l_l_stringBuffer (jgetf_Y_LABEL l_l_positionStrings))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
@@ -361,7 +361,7 @@ AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker: func [l_this l_p_stringBuf
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (jgetf_Z_LABEL l_l_positionStrings))
+    (jm_append_1__hU l_l_stringBuffer (jgetf_Z_LABEL l_l_positionStrings))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

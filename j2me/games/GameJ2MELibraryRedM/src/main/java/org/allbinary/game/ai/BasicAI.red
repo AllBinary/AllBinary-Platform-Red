@@ -142,7 +142,7 @@ BasicAI__m_getGameInput_0: func [l_this] [
     0.0
 ]
 BasicAI__m_getName_0: func [l_this] [
-    return (jr_classNameOf l_this)
+    return (Class__m_getName_0 (jr_classOfObject l_this))
     return 0.0
     0.0
 ]
@@ -164,7 +164,7 @@ BasicAI__m_toString_0: func [l_this /local l_l_stringBuffer] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    (jm_append_1__hS l_l_stringBuffer (CanvasUtil__s_getKeyName_1__hI (jm_getLastKey_0 l_this)))
+    (jm_append_1__hU l_l_stringBuffer (CanvasUtil__s_getKeyName_1__hI (jm_getLastKey_0 l_this)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
