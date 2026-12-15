@@ -42,7 +42,7 @@ TrackingEvent__init_1: func [l_this l_p_allBinaryLayerInterface /local l_l_allBi
         return 0.0
     ]
     (TrackingEvent__initFields l_this)
-    if (not (l_l_allBinaryLayerInterface == (TrackingEventHandler__s_getInstance_0))) [
+    if ((either (not (l_l_allBinaryLayerInterface == (TrackingEventHandler__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (jm_setLayerInterface_1__hO__xAllBinaryLayer l_this l_l_allBinaryLayerInterface)
         if (not (jexc == 0.0)) [
             return 0.0

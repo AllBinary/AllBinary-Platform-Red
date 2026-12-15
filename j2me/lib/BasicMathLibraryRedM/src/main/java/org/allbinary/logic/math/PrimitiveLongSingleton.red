@@ -99,10 +99,10 @@ PrimitiveLongSingleton__m_getNumberFromChar_1__pC: func [l_this l_p_numberAsChar
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N66717: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        if ((jr_aget (PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY l_this) l_l_index) == l_l_numberAsChar) [
+        if ((either ((jr_aget (PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY l_this) l_l_index) == l_l_numberAsChar) [1.0] [0.0]) <> 0.0) [
             return (jr_aget (PrimitiveLongSingleton__uget_NUMBER_ARRAY l_this) l_l_index)
         ]
     ]

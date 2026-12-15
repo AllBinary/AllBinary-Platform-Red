@@ -68,14 +68,14 @@ CollidableVehicleBehavior__m_collide_2__pOO__xCollidableCompositeLayer_Collidabl
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_collisionType == (jgetf_PICKUP l_l_collisionTypeFactory)) [
+    either ((either (l_l_collisionType == (jgetf_PICKUP l_l_collisionTypeFactory)) [1.0] [0.0]) <> 0.0) [
         l_l_collidableDestroyableDamageableLayer: l_l_ownerLayer
         (jm_doPickupLayer_1__hO__xPickedUpLayerInterface (jm_getPickupBehavior_0 l_l_collidableDestroyableDamageableLayer) l_l_collidableInterfaceCompositeInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
-        either (l_l_collisionType == (jgetf_COLLISION l_l_collisionTypeFactory)) [
+        either ((either (l_l_collisionType == (jgetf_COLLISION l_l_collisionTypeFactory)) [1.0] [0.0]) <> 0.0) [
             (CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -122,7 +122,7 @@ CollidableVehicleBehavior__m_collideVehicle_2__pOO__xCollidableCompositeLayer_Ve
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (not (l_l_impactVelocityX == 0.0)) [
+    either ((either (not (l_l_impactVelocityX == 0.0)) [1.0] [0.0]) <> 0.0) [
         (CollidableVehicleBehavior__uset_halfImpactVelocityX l_this (jlshr l_l_impactVelocityX 1.0))
         (jm_addlong_1__hL (jm_getVelocityXBasicDecimalP_0 (jm_getVelocityProperties_0 l_l_ownerVehicleProperties)) (CollidableVehicleBehavior__uget_halfImpactVelocityX l_this))
         if (not (jexc == 0.0)) [
@@ -134,7 +134,7 @@ CollidableVehicleBehavior__m_collideVehicle_2__pOO__xCollidableCompositeLayer_Ve
         ]
     ] [
     ]
-    either (not (l_l_impactVelocityY == 0.0)) [
+    either ((either (not (l_l_impactVelocityY == 0.0)) [1.0] [0.0]) <> 0.0) [
         (CollidableVehicleBehavior__uset_halfImpactVelocityY l_this (jlshr l_l_impactVelocityY 1.0))
         (jm_addlong_1__hL (jm_getVelocityYBasicDecimalP_0 (jm_getVelocityProperties_0 l_l_ownerVehicleProperties)) (CollidableVehicleBehavior__uget_halfImpactVelocityY l_this))
         if (not (jexc == 0.0)) [

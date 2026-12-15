@@ -139,7 +139,7 @@ UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger: func [l_this l_p_e
     l_jfirst_N68218: 1.0
     forever [
         l_jfirst_N68218: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         forever [
@@ -170,7 +170,7 @@ UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger: func [l_this l_p_e
     ]
     l_l_index: 0.0
     l_l_eventListenerInterface: 0.0
-    while [(l_l_index < (jm_size_0 (UpKeyEventHandlerBase__uget_eventListenerInterfaceList l_this)))] [
+    while [((either (l_l_index < (jm_size_0 (UpKeyEventHandlerBase__uget_eventListenerInterfaceList l_this))) [1.0] [0.0]) <> 0.0)] [
         forever [
             l_l_eventListenerInterface: (jm_get_1__hI (UpKeyEventHandlerBase__uget_eventListenerInterfaceList l_this) l_l_index)
             if (not (jexc == 0.0)) [
@@ -238,7 +238,7 @@ UpKeyEventHandlerBase__m_toString_0: func [l_this /local l_l_stringBuffer l_l_in
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69328: 0.0
-        if (not (l_l_index < (jm_size_0 (UpKeyEventHandlerBase__uget_list l_this)))) [
+        if (not ((either (l_l_index < (jm_size_0 (UpKeyEventHandlerBase__uget_list l_this))) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         forever [

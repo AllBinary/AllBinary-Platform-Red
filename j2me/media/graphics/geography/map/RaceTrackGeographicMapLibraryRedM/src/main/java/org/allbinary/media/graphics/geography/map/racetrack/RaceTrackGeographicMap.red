@@ -74,7 +74,7 @@ RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition: func [l_thi
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((jm_getColumn_0 l_l_geographicMapCellPosition) >= (jr_alen (jr_aget l_l_customMapArray 0.0))) [
+    either ((either ((jm_getColumn_0 l_l_geographicMapCellPosition) >= (jr_alen (jr_aget l_l_customMapArray 0.0))) [1.0] [0.0]) <> 0.0) [
         l_l_stringBuffer: (StringMaker__new_0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -99,13 +99,13 @@ RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition: func [l_thi
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        either ((jm_getColumn_0 l_l_geographicMapCellPosition) == (jr_alen (jr_aget l_l_customMapArray 0.0))) [
+        either ((either ((jm_getColumn_0 l_l_geographicMapCellPosition) == (jr_alen (jr_aget l_l_customMapArray 0.0))) [1.0] [0.0]) <> 0.0) [
             return 1.0
         ] [
             return 0.0
         ]
     ] [
-        if ((jm_getRow_0 l_l_geographicMapCellPosition) > (jr_alen l_l_customMapArray)) [
+        if ((either ((jm_getRow_0 l_l_geographicMapCellPosition) > (jr_alen l_l_customMapArray)) [1.0] [0.0]) <> 0.0) [
             l_l_stringBuffer: (StringMaker__new_0)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -130,7 +130,7 @@ RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition: func [l_thi
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            either ((jm_getRow_0 l_l_geographicMapCellPosition) == (jr_alen l_l_customMapArray)) [
+            either ((either ((jm_getRow_0 l_l_geographicMapCellPosition) == (jr_alen l_l_customMapArray)) [1.0] [0.0]) <> 0.0) [
                 return 1.0
             ] [
                 return 0.0

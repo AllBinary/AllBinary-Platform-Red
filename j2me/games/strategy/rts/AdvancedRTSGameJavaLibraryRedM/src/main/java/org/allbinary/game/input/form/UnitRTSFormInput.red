@@ -132,7 +132,7 @@ UnitRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamagea
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((jr_aget (UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_this) l_l_itemIndex) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0)) [
+    either ((either ((jr_aget (UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_this) l_l_itemIndex) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0)) [1.0] [0.0]) <> 0.0) [
         (jr_aset (UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_this) l_l_itemIndex (jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition l_this l_l_layerManager l_l_item l_l_geographicMapCellPosition))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -226,7 +226,7 @@ UnitRTSFormInput__m_attemptBuild_5__pOOOOI__xRTSLayer_RTSPlayerLayerInterface_Al
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_cost <= (jm_getTotalMoney_0 l_l_capital)) [
+    either ((either (l_l_cost <= (jm_getTotalMoney_0 l_l_capital)) [1.0] [0.0]) <> 0.0) [
         (jm_construct_1__hO__xRTSPlayerLayerInterface l_l_layerInterface l_l_rtsPlayerLayerInterface)
         if (not (jexc == 0.0)) [
             return 0.0

@@ -143,8 +143,8 @@ WaypointRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageabl
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (any [((jm_isStickyItemSelected_0 l_this) <> 0.0) (l_l_associatedRtsLayer == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))]) [
-        either (all [((jm_isStickyItemSelected_0 l_this) <> 0.0) (l_l_associatedRtsLayer == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))]) [
+    either ((either (any [((jm_isStickyItemSelected_0 l_this) <> 0.0) (l_l_associatedRtsLayer == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))]) [1.0] [0.0]) <> 0.0) [
+        either ((either (all [((jm_isStickyItemSelected_0 l_this) <> 0.0) (l_l_associatedRtsLayer == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))]) [1.0] [0.0]) <> 0.0) [
             l_l_geographicMapCompositeInterface: l_l_layerManager
             l_l_geographicMapInterface: (jr_aget (jm_getGeographicMapInterface_0 l_l_geographicMapCompositeInterface) 0.0)
             if (not (jexc == 0.0)) [
@@ -198,7 +198,7 @@ WaypointRTSFormInput__m_processCellPosition_3__pOOO__xRTSPlayerLayerInterface_Al
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((jr_aget (WaypointRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_this) l_l_itemIndex) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0)) [
+    either ((either ((jr_aget (WaypointRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_this) l_l_itemIndex) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0)) [1.0] [0.0]) <> 0.0) [
         (jr_aset (WaypointRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_this) l_l_itemIndex (jm_getInstance_3__hOUO l_this l_l_layerManager (jm_getSelectedStickyItem_0 l_this) l_l_geographicMapCellPosition))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -274,7 +274,7 @@ WaypointRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinar
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_layerInterface == 0.0) [
+    if ((either (l_l_layerInterface == 0.0) [1.0] [0.0]) <> 0.0) [
         (jm_put_4__hSOSO (WaypointRTSFormInput__uget_logUtil l_this) (jr_str (jr_lit "jls_893e71c8b7b86aea")) l_this (jr_str (jr_lit "jls_57b3670aff2d22f1")) (Exception__new_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -286,7 +286,7 @@ WaypointRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinar
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (any [((jm_anyCellPositionWithDrop_1__hO__xBasicArrayList (DropCellPositionHistory__s_getInstance_0) l_l_list) <> 0.0) ((jm_anyCellPositionWithDrop_1__hO__xBasicArrayList (WaypointCellPositionHistory__s_getInstance_0) l_l_list) <> 0.0)]) [
+    if ((either (any [((jm_anyCellPositionWithDrop_1__hO__xBasicArrayList (DropCellPositionHistory__s_getInstance_0) l_l_list) <> 0.0) ((jm_anyCellPositionWithDrop_1__hO__xBasicArrayList (WaypointCellPositionHistory__s_getInstance_0) l_l_list) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
         (jm_add_1__hU__xSound l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -313,7 +313,7 @@ WaypointRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinar
     l_jfirst_N93658: 1.0
     forever [
         l_jfirst_N93658: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_geographicMapCellType: (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition l_l_geographicMapInterface (jm_get_1__hI l_l_list l_l_index))
@@ -377,7 +377,7 @@ WaypointRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinar
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_cost <= (jm_getTotalMoney_0 l_l_capital)) [
+    either ((either (l_l_cost <= (jm_getTotalMoney_0 l_l_capital)) [1.0] [0.0]) <> 0.0) [
         (jm_construct_1__hO__xRTSPlayerLayerInterface l_l_layerInterface l_l_rtsPlayerLayerInterface)
         if (not (jexc == 0.0)) [
             return 0.0

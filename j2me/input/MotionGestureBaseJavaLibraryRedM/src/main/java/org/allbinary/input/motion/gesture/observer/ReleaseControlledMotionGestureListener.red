@@ -192,7 +192,7 @@ ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent: f
     l_l_ev: 0.0 l_l_e: 0.0
     l_l_ev: l_p_ev
     forever [
-        if ((ReleaseControlledMotionGestureListener__uget_isMouseGestureOccurring l_this) == 0.0) [
+        if ((either ((ReleaseControlledMotionGestureListener__uget_isMouseGestureOccurring l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
             return 0.0
         ]
         (ReleaseControlledMotionGestureListener__uset_isMouseGestureOccurring l_this 0.0)
@@ -223,26 +223,26 @@ ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent: f
 ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent: func [l_this l_p_ev /local l_l_ev l_l_motionGestureInput] [
     l_l_ev: 0.0 l_l_motionGestureInput: 0.0
     l_l_ev: l_p_ev
-    if ((ReleaseControlledMotionGestureListener__uget_isMouseGestureOccurring l_this) == 0.0) [
+    if ((either ((ReleaseControlledMotionGestureListener__uget_isMouseGestureOccurring l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
         return 0.0
     ]
     l_l_motionGestureInput: (jm_getMotionGesture_0 l_l_ev)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_motionGestureInput == (jgetf_PRESSED (TouchMotionGestureFactory__s_getInstance_0))) [
+    either ((either (l_l_motionGestureInput == (jgetf_PRESSED (TouchMotionGestureFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent l_this l_l_ev)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
-        either (l_l_motionGestureInput == (jgetf_RELEASED (TouchMotionGestureFactory__s_getInstance_0))) [
+        either ((either (l_l_motionGestureInput == (jgetf_RELEASED (TouchMotionGestureFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
             (jm_released_1__hO__xMotionGestureEvent l_this l_l_ev)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
-            if (not ((ReleaseControlledMotionGestureListener__uget_currentMotionGesture l_this) == l_l_motionGestureInput)) [
+            if ((either (not ((ReleaseControlledMotionGestureListener__uget_currentMotionGesture l_this) == l_l_motionGestureInput)) [1.0] [0.0]) <> 0.0) [
                 (ReleaseControlledMotionGestureListener__uset_currentMotionGesture l_this l_l_motionGestureInput)
                 (jm_add_1__hU__xMotionGestureInput (ReleaseControlledMotionGestureListener__uget_motionGestureCollection l_this) (jm_getMotionGesture_0 l_l_ev))
                 if (not (jexc == 0.0)) [

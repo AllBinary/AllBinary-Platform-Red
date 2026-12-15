@@ -110,7 +110,7 @@ BasicAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLa
 BasicAI__m_processKeyAI_1__pI: func [l_this l_p_key /local l_l_key] [
     l_l_key: 0.0
     l_l_key: l_p_key
-    if (not (l_l_key == (0.0 - 1.0))) [
+    if ((either (not (l_l_key == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0) [
         (jm_add_1__hU__xGameKeyEvent (BasicAI__uget_gameInput l_this) (jm_getInstanceForKey_2__hOI (BasicAI__uget_gameKeyEventFactory l_this) l_this l_l_key))
         if (not (jexc == 0.0)) [
             return 0.0

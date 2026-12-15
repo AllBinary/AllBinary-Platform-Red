@@ -114,7 +114,7 @@ OperatingSystemFactory__m_getOperatingSystemInstance_0: func [l_this /local l_l_
                 break
             ]
             (OperatingSystemFactory__uset_hasDetected l_this 1.0)
-            either ((jm_indexOf_1__hS l_l_osName (jgetf_LINUX l_l_operatingSystems)) >= 0.0) [
+            either ((either ((jm_indexOf_1__hS l_l_osName (jgetf_LINUX l_l_operatingSystems)) >= 0.0) [1.0] [0.0]) <> 0.0) [
                 if ((jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_FACTORYERROR (LogConfigTypeFactory__s_getInstance_0))) <> 0.0) [
                     (jm_putF_3__hSOS (OperatingSystemFactory__uget_logUtil l_this) (jr_str (jr_lit "jls_451b4f3e3f95f06f")) l_this (jgetf_GET_INSTANCE (OperatingSystemFactory__uget_commonStrings l_this)))
                     if (not (jexc == 0.0)) [
@@ -126,7 +126,7 @@ OperatingSystemFactory__m_getOperatingSystemInstance_0: func [l_this /local l_l_
                     break
                 ]
             ] [
-                either ((jm_indexOf_1__hS l_l_osName (jgetf_WINDOWS l_l_operatingSystems)) >= 0.0) [
+                either ((either ((jm_indexOf_1__hS l_l_osName (jgetf_WINDOWS l_l_operatingSystems)) >= 0.0) [1.0] [0.0]) <> 0.0) [
                     if ((jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_FACTORYERROR (LogConfigTypeFactory__s_getInstance_0))) <> 0.0) [
                         (jm_putF_3__hSOS (OperatingSystemFactory__uget_logUtil l_this) (jr_str (jr_lit "jls_a1732daa22b24d58")) l_this (jgetf_GET_INSTANCE (OperatingSystemFactory__uget_commonStrings l_this)))
                         if (not (jexc == 0.0)) [
@@ -138,7 +138,7 @@ OperatingSystemFactory__m_getOperatingSystemInstance_0: func [l_this /local l_l_
                         break
                     ]
                 ] [
-                    either ((jm_indexOf_1__hS l_l_osName (jgetf_SOLARIS l_l_operatingSystems)) >= 0.0) [
+                    either ((either ((jm_indexOf_1__hS l_l_osName (jgetf_SOLARIS l_l_operatingSystems)) >= 0.0) [1.0] [0.0]) <> 0.0) [
                         if ((jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_FACTORYERROR (LogConfigTypeFactory__s_getInstance_0))) <> 0.0) [
                             (jm_putF_3__hSOS (OperatingSystemFactory__uget_logUtil l_this) (jr_str (jr_lit "jls_bdd2b6728b634ab2")) l_this (jgetf_GET_INSTANCE (OperatingSystemFactory__uget_commonStrings l_this)))
                             if (not (jexc == 0.0)) [

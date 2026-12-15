@@ -69,7 +69,7 @@ HorizontalManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((ji ((jm_getXP_0 l_l_ownerLayerInterface) - (HorizontalManeuverAI__uget_currentSpeed l_this))) <= 0.0) [
+    if ((either ((ji ((jm_getXP_0 l_l_ownerLayerInterface) - (HorizontalManeuverAI__uget_currentSpeed l_this))) <= 0.0) [1.0] [0.0]) <> 0.0) [
         (jm_reverse_0 l_this)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -79,7 +79,7 @@ HorizontalManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_
             return 0.0
         ]
     ]
-    if ((ji ((jm_getX2_0 l_l_ownerLayerInterface) + (HorizontalManeuverAI__uget_currentSpeed l_this))) > (jm_getLastWidth_0 (DisplayInfoSingleton__s_getInstance_0))) [
+    if ((either ((ji ((jm_getX2_0 l_l_ownerLayerInterface) + (HorizontalManeuverAI__uget_currentSpeed l_this))) > (jm_getLastWidth_0 (DisplayInfoSingleton__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (jm_reverse_0 l_this)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -93,10 +93,10 @@ HorizontalManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_
             return 0.0
         ]
     ]
-    either ((HorizontalManeuverAI__uget_currentRelativeAngle l_this) == 0.0) [
+    either ((either ((HorizontalManeuverAI__uget_currentRelativeAngle l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_x: (ji (l_l_x + (HorizontalManeuverAI__uget_currentSpeed l_this)))
     ] [
-        if ((HorizontalManeuverAI__uget_currentRelativeAngle l_this) == 180.0) [
+        if ((either ((HorizontalManeuverAI__uget_currentRelativeAngle l_this) == 180.0) [1.0] [0.0]) <> 0.0) [
             l_l_x: (ji (l_l_x - (HorizontalManeuverAI__uget_currentSpeed l_this)))
         ]
     ]
@@ -104,13 +104,13 @@ HorizontalManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((HorizontalManeuverAI__uget_currentRelativeAngle l_this) == 0.0) [
+    either ((either ((HorizontalManeuverAI__uget_currentRelativeAngle l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
         (BasicAI__m_processKeyAI_1__hI l_this (Canvas__sget_KEY_NUM0))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
-        if ((HorizontalManeuverAI__uget_currentRelativeAngle l_this) == 180.0) [
+        if ((either ((HorizontalManeuverAI__uget_currentRelativeAngle l_this) == 180.0) [1.0] [0.0]) <> 0.0) [
             (BasicAI__m_processKeyAI_1__hI l_this (Canvas__sget_KEY_POUND))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -121,10 +121,10 @@ HorizontalManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_
     0.0
 ]
 HorizontalManeuverAI__m_reverse_0: func [l_this] [
-    either ((HorizontalManeuverAI__uget_currentRelativeAngle l_this) == 180.0) [
+    either ((either ((HorizontalManeuverAI__uget_currentRelativeAngle l_this) == 180.0) [1.0] [0.0]) <> 0.0) [
         (HorizontalManeuverAI__uset_currentRelativeAngle l_this 0.0)
     ] [
-        if ((HorizontalManeuverAI__uget_currentRelativeAngle l_this) == 0.0) [
+        if ((either ((HorizontalManeuverAI__uget_currentRelativeAngle l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
             (HorizontalManeuverAI__uset_currentRelativeAngle l_this 180.0)
         ]
     ]
@@ -132,7 +132,7 @@ HorizontalManeuverAI__m_reverse_0: func [l_this] [
     0.0
 ]
 HorizontalManeuverAI__m_accelerate_0: func [l_this] [
-    if ((HorizontalManeuverAI__uget_currentSpeed l_this) < 20.0) [
+    if ((either ((HorizontalManeuverAI__uget_currentSpeed l_this) < 20.0) [1.0] [0.0]) <> 0.0) [
         (HorizontalManeuverAI__uset_currentSpeed l_this (ji ((HorizontalManeuverAI__uget_currentSpeed l_this) + 1.0)))
     ]
     return 0.0
@@ -148,7 +148,7 @@ HorizontalManeuverAI__m_drop_0: func [l_this /local l_l_ownerLayerInterface l_l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((ji ((jm_getY2_0 l_l_ownerLayerInterface) + (jm_getHeight_0 l_l_ownerLayerInterface))) > (jm_getLastHeight_0 (DisplayInfoSingleton__s_getInstance_0))) [
+    either ((either ((ji ((jm_getY2_0 l_l_ownerLayerInterface) + (jm_getHeight_0 l_l_ownerLayerInterface))) > (jm_getLastHeight_0 (DisplayInfoSingleton__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         l_l_y: 0.0
     ] [
         l_l_y: (ji (l_l_y + (ji ((jm_getHeight_0 l_l_ownerLayerInterface) + 1.0))))

@@ -81,7 +81,7 @@ GameFrameRunnable__m_run_0: func [l_this /local l_l_allBinaryGameCanvas l_l_e l_
         if (not (jexc == 0.0)) [
             break
         ]
-        if (any [((jnot (jm_isRunning_0 l_l_allBinaryGameCanvas)) <> 0.0) ((jm_isPaused_0 l_l_allBinaryGameCanvas) <> 0.0)]) [
+        if ((either (any [((jnot (jm_isRunning_0 l_l_allBinaryGameCanvas)) <> 0.0) ((jm_isPaused_0 l_l_allBinaryGameCanvas) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
             (jm_notifyDonePainting_0 l_l_allBinaryGameCanvas)
             if (not (jexc == 0.0)) [
                 break

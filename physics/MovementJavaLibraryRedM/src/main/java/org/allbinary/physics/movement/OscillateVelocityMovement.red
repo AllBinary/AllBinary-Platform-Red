@@ -63,10 +63,10 @@ OscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer: func [l_this l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((OscillateVelocityMovement__uget_oscillate l_this) < (OscillateVelocityMovement__uget_oscillateMin l_this)) [
+    either ((either ((OscillateVelocityMovement__uget_oscillate l_this) < (OscillateVelocityMovement__uget_oscillateMin l_this)) [1.0] [0.0]) <> 0.0) [
         (OscillateVelocityMovement__uset_oscillatePositive l_this 1.0)
     ] [
-        if ((OscillateVelocityMovement__uget_oscillate l_this) > (OscillateVelocityMovement__uget_oscillateMax l_this)) [
+        if ((either ((OscillateVelocityMovement__uget_oscillate l_this) > (OscillateVelocityMovement__uget_oscillateMax l_this)) [1.0] [0.0]) <> 0.0) [
             (OscillateVelocityMovement__uset_oscillatePositive l_this 0.0)
         ]
     ]

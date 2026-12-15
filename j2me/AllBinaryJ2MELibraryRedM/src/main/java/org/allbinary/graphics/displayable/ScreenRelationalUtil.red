@@ -90,7 +90,7 @@ ScreenRelationalUtil__m_getScaleWHA_3__pIII: func [l_this l_p_aWidth l_p_aHeight
         return 0.0
     ]
     l_l_largestSize: l_l_width
-    if (l_l_largestSize < l_l_height) [
+    if ((either (l_l_largestSize < l_l_height) [1.0] [0.0]) <> 0.0) [
         l_l_largestSize: l_l_height
     ]
     l_l_scale: (jr_f32 (l_l_largestSize / (jr_f32 l_l_aWidth)))

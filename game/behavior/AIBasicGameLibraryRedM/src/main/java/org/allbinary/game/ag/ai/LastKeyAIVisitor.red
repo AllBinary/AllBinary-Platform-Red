@@ -67,7 +67,7 @@ LastKeyAIVisitor__m_visit_1__pO__xAny: func [l_this l_p_anyType /local l_l_anyTy
         if (not (jexc == 0.0)) [
             break
         ]
-        if (not (l_l_key == (0.0 - 1.0))) [
+        if ((either (not (l_l_key == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0) [
             (jm_processKeyAI_1__hI l_l_basicAI l_l_key)
             if (not (jexc == 0.0)) [
                 break

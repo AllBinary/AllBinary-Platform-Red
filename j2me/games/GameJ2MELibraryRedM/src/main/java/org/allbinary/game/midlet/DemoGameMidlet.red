@@ -57,7 +57,7 @@ DemoGameMidlet__m_isContinue_0: func [l_this /local l_l_hashtable] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (all [(not (l_l_hashtable == 0.0)) ((jm_size_0 l_l_hashtable) > 0.0)]) [
+    either ((either (all [(not (l_l_hashtable == 0.0)) ((jm_size_0 l_l_hashtable) > 0.0)]) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ] [
         return 0.0

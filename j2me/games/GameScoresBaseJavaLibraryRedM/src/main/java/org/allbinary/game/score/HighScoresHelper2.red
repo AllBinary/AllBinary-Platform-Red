@@ -89,7 +89,7 @@ HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA: func [l_this l_p_hi
 ]
 HighScoresHelper2__m_selectHighScores_0: func [l_this /local l_l_highScores l_l_index] [
     l_l_highScores: 0.0 l_l_index: 0.0
-    if ((jr_alen (HighScoresHelper2__uget_highScoresArrayP l_this)) == 0.0) [
+    if ((either ((jr_alen (HighScoresHelper2__uget_highScoresArrayP l_this)) == 0.0) [1.0] [0.0]) <> 0.0) [
         (jm_setSelectedHighScores_1__hU__xHighScores l_this (NullHighScoresSingletonFactory__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -105,7 +105,7 @@ HighScoresHelper2__m_selectHighScores_0: func [l_this /local l_l_highScores l_l_
         return 0.0
     ]
     l_l_index: 0.0
-    while [(all [((jm_getTotal_0 l_l_highScores) < 1.0) (l_l_index < (jr_alen (HighScoresHelper2__uget_highScoresArrayP l_this)))])] [
+    while [((either (all [((jm_getTotal_0 l_l_highScores) < 1.0) (l_l_index < (jr_alen (HighScoresHelper2__uget_highScoresArrayP l_this)))]) [1.0] [0.0]) <> 0.0)] [
         l_l_highScores: (jr_aget (HighScoresHelper2__uget_highScoresArrayP l_this) (jm_next_0 (HighScoresHelper2__uget_circularIndexUtil l_this)))
         if (not (jexc == 0.0)) [
             break

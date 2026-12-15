@@ -147,7 +147,7 @@ WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_Scoreabl
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not (l_l_scoreable == 0.0)) [
+    if ((either (not (l_l_scoreable == 0.0)) [1.0] [0.0]) <> 0.0) [
         (WeaponLayer__uset_scoreableInterface l_this l_l_scoreable)
     ]
     (WeaponLayer__uset_totalDamage l_this 0.0)
@@ -172,7 +172,7 @@ WeaponLayer__m_setGroupInterfaces_0: func [l_this /local l_l_basicGroupFactory] 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((jr_aget (jm_getGroupInterface_0 (WeaponLayer__uget_sourceLayerInterface l_this)) 0.0) == (jgetf_ENEMY l_l_basicGroupFactory)) [
+    either ((either ((jr_aget (jm_getGroupInterface_0 (WeaponLayer__uget_sourceLayerInterface l_this)) 0.0) == (jgetf_ENEMY l_l_basicGroupFactory)) [1.0] [0.0]) <> 0.0) [
         (jm_setGroupInterface_1__hU l_this (jgetf_ENEMY_ARRAY l_l_basicGroupFactory))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -189,7 +189,7 @@ WeaponLayer__m_setGroupInterfaces_0: func [l_this /local l_l_basicGroupFactory] 
 WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBinaryLayerManager /local l_l_allBinaryLayerManager l_l_indexedAnimationInterface l_l_currentFrame l_l_collidableWeaponBehavior] [
     l_l_allBinaryLayerManager: 0.0 l_l_indexedAnimationInterface: 0.0 l_l_currentFrame: 0.0 l_l_collidableWeaponBehavior: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
-    if (all [((jm_isExhausted_0 l_this) <> 0.0) ((jnot (jm_isDestroyed_0 l_this)) <> 0.0)]) [
+    if ((either (all [((jm_isExhausted_0 l_this) <> 0.0) ((jnot (jm_isDestroyed_0 l_this)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
         either ((jm_isReadyForExplosion_0 l_this) <> 0.0) [
             l_l_indexedAnimationInterface: (jm_getAnimationInterface_0 l_this)
             if (not (jexc == 0.0)) [
@@ -199,7 +199,7 @@ WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBi
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            either (l_l_currentFrame < (ji ((jm_getAnimationSize_0 l_l_indexedAnimationInterface) - 1.0))) [
+            either ((either (l_l_currentFrame < (ji ((jm_getAnimationSize_0 l_l_indexedAnimationInterface) - 1.0))) [1.0] [0.0]) <> 0.0) [
                 (jm_nextFrame_0 l_l_indexedAnimationInterface)
                 if (not (jexc == 0.0)) [
                     return 0.0
@@ -271,7 +271,7 @@ WeaponLayer__m_givePoints_1__pI: func [l_this l_p_total /local l_l_total] [
     0.0
 ]
 WeaponLayer__m_isExhausted_0: func [l_this] [
-    either (any [((WeaponLayer__uget_totalDamage l_this) > (jm_getInitDamage_0 l_this)) ((WeaponLayer__uget_totalDamage l_this) < 0.0)]) [
+    either ((either (any [((WeaponLayer__uget_totalDamage l_this) > (jm_getInitDamage_0 l_this)) ((WeaponLayer__uget_totalDamage l_this) < 0.0)]) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ] [
         return 0.0

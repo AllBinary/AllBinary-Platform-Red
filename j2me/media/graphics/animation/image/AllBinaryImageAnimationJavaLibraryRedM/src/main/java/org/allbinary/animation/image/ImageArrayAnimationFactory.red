@@ -70,7 +70,7 @@ ImageArrayAnimationFactory__new_4: func [l_p_imageArray l_p_dx l_p_dy l_p_animat
 ImageArrayAnimationFactory__m_getInstance_1__pI: func [l_this l_p_instanceId /local l_l_instanceId] [
     l_l_instanceId: 0.0
     l_l_instanceId: l_p_instanceId
-    either (any [(not ((ImageArrayAnimationFactory__uget_dx l_this) == 0.0)) (not ((ImageArrayAnimationFactory__uget_dy l_this) == 0.0))]) [
+    either ((either (any [(not ((ImageArrayAnimationFactory__uget_dx l_this) == 0.0)) (not ((ImageArrayAnimationFactory__uget_dy l_this) == 0.0))]) [1.0] [0.0]) <> 0.0) [
         return (AdjustedImageArrayAnimation__new_4 (ImageArrayAnimationFactory__uget_imageArray l_this) (ImageArrayAnimationFactory__uget_dx l_this) (ImageArrayAnimationFactory__uget_dy l_this) (jm_getOrCreateInstance_0 (ImageArrayAnimationFactory__uget_animationBehaviorFactory l_this)))
     ] [
         return (ImageArrayAnimation__new_2 (ImageArrayAnimationFactory__uget_imageArray l_this) (AnimationBehavior__s_getInstance_0))

@@ -61,7 +61,7 @@ KeylessBasicArrayListCache__new_0: func [/local l_this] [
 KeylessBasicArrayListCache__m_get_0: func [l_this /local l_l_list l_l_e] [
     l_l_list: 0.0 l_l_e: 0.0
     forever [
-        if ((KeylessBasicArrayListCache__uget_index l_this) >= (jm_size_0 (KeylessBasicArrayListCache__uget_list l_this))) [
+        if ((either ((KeylessBasicArrayListCache__uget_index l_this) >= (jm_size_0 (KeylessBasicArrayListCache__uget_list l_this))) [1.0] [0.0]) <> 0.0) [
             (jm_addDefault_0 l_this)
             if (not (jexc == 0.0)) [
                 break
@@ -103,7 +103,7 @@ KeylessBasicArrayListCache__m_clear_0: func [l_this /local l_l_basicArrayList l_
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N68422: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_basicArrayList: (jr_aget (jgetf_objectArray (KeylessBasicArrayListCache__uget_list l_this)) l_l_index)
@@ -144,7 +144,7 @@ KeylessBasicArrayListCache__m_log_0: func [l_this /local l_l_stringBuffer l_l_S_
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N68816: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_append_1__hS l_l_stringBuffer l_l_S_LABEL)

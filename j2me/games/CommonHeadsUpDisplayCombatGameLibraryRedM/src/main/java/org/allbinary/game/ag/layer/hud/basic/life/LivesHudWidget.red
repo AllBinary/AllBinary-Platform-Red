@@ -88,7 +88,7 @@ LivesHudWidget__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics 
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69809: 0.0
-        if (not (l_l_index < l_l_maxLives)) [
+        if (not ((either (l_l_index < l_l_maxLives) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset (LivesHudWidget__uget_xArray l_this) l_l_index (ji ((jm_getX_0 l_this) + (ji (jr_imul l_l_index 16.0)))))
@@ -135,7 +135,7 @@ LivesHudWidget__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_g
     l_jfirst_N70275: 1.0
     forever [
         l_jfirst_N70275: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_paintXY_3__hOII__xGraphics_int_int (LivesHudWidget__uget_animationInterface l_this) l_l_graphics (jr_aget (LivesHudWidget__uget_xArray l_this) l_l_index) (jm_getY_0 l_this))

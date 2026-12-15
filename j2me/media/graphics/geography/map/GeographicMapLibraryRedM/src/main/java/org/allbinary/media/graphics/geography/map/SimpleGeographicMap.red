@@ -119,7 +119,7 @@ SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition: func [l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_cellTypeId < 0.0) [
+    if ((either (l_l_cellTypeId < 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_cellTypeId: (jm_getAnimatedTile_1__hI (SimpleGeographicMap__uget_tiledLayer l_this) l_l_cellTypeId)
         if (not (jexc == 0.0)) [
             return 0.0

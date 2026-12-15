@@ -132,7 +132,7 @@ AllBinarySpriteRotationAnimationFactory__init_7: func [l_this l_p_image l_p_sequ
         return 0.0
     ]
     (AllBinarySpriteRotationAnimationFactory__initFields l_this)
-    if (l_l_animationBehaviorFactory == (AnimationBehaviorFactory__s_getInstance_0)) [
+    if ((either (l_l_animationBehaviorFactory == (AnimationBehaviorFactory__s_getInstance_0)) [1.0] [0.0]) <> 0.0) [
         (ForcedLogUtil__s_log_2__hSO (jr_str (jr_lit "jls_1fe83860bc76887c")) l_this)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -181,7 +181,7 @@ AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI: func [l_this l_p_i
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (any [(not ((jgetf_dx (AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0)) (not ((jgetf_dy (AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0))]) [
+    either ((either (any [(not ((jgetf_dx (AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0)) (not ((jgetf_dy (AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0))]) [1.0] [0.0]) <> 0.0) [
         return (AllBinaryAdjustedSpriteRotationAnimation__new_5 l_l_sprite (jm_getImage_0 l_this) (jgetf_dx (AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) (jgetf_dy (AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) (jm_getOrCreateInstance_0 (AllBinarySpriteRotationAnimationFactory__uget_animationBehaviorFactory l_this)))
     ] [
         return (AllBinarySpriteRotationAnimation__new_3 l_l_sprite (jm_getImage_0 l_this) (jm_getOrCreateInstance_0 (AllBinarySpriteRotationAnimationFactory__uget_animationBehaviorFactory l_this)))

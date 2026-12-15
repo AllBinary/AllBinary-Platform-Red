@@ -82,7 +82,7 @@ BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBi
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if (all [(not ((jm_getLastKey_0 l_this) == (0.0 - 1.0))) ((jm_intValue_0 (jr_aget l_l_repeatLikelyhoodIntegerArray (jm_getLastKey_0 l_this))) >= (BasicRandomAI__uget_i_random l_this))]) [
+        if ((either (all [(not ((jm_getLastKey_0 l_this) == (0.0 - 1.0))) ((jm_intValue_0 (jr_aget l_l_repeatLikelyhoodIntegerArray (jm_getLastKey_0 l_this))) >= (BasicRandomAI__uget_i_random l_this))]) [1.0] [0.0]) <> 0.0) [
             l_l_repeat: 1.0
         ]
         if ((jnot l_l_repeat) <> 0.0) [
@@ -103,7 +103,7 @@ BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBi
                     l_l_index: (ji (l_l_index + 1.0))
                 ]
                 l_jfirst_N78309: 0.0
-                if (not (l_l_index < l_l_size)) [
+                if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                     break
                 ]
                 l_l_key: (jr_aget (BasicRandomAI__uget_keyArray l_this) l_l_index)
@@ -114,8 +114,8 @@ BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBi
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                if (all [((jr_alen l_l_likelyhoodIntegerArray) >= l_l_key) (not ((jr_aget l_l_likelyhoodIntegerKeyArray 0.0) == 0.0))]) [
-                    if (all [((BasicRandomAI__uget_i_random l_this) >= (jm_intValue_0 (jr_aget l_l_likelyhoodIntegerKeyArray 0.0))) ((BasicRandomAI__uget_i_random l_this) < (jm_intValue_0 (jr_aget l_l_likelyhoodIntegerKeyArray 1.0)))]) [
+                if ((either (all [((jr_alen l_l_likelyhoodIntegerArray) >= l_l_key) (not ((jr_aget l_l_likelyhoodIntegerKeyArray 0.0) == 0.0))]) [1.0] [0.0]) <> 0.0) [
+                    if ((either (all [((BasicRandomAI__uget_i_random l_this) >= (jm_intValue_0 (jr_aget l_l_likelyhoodIntegerKeyArray 0.0))) ((BasicRandomAI__uget_i_random l_this) < (jm_intValue_0 (jr_aget l_l_likelyhoodIntegerKeyArray 1.0)))]) [1.0] [0.0]) <> 0.0) [
                         (jm_setLastKey_1__hI l_this l_l_key)
                         if (not (jexc == 0.0)) [
                             break

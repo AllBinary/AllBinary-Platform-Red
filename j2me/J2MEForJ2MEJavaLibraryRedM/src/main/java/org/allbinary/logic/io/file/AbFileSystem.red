@@ -120,7 +120,7 @@ AbFileSystem__m_close_1__pO__xAny: func [l_this l_p_closeable /local l_l_closeab
     l_l_closeable: 0.0 l_l_inputStream: 0.0 l_l_e: 0.0
     l_l_closeable: l_p_closeable
     forever [
-        if (not (l_l_closeable == 0.0)) [
+        if ((either (not (l_l_closeable == 0.0)) [1.0] [0.0]) <> 0.0) [
             l_l_inputStream: l_l_closeable
             (jm_close_0 l_l_inputStream)
             if (not (jexc == 0.0)) [

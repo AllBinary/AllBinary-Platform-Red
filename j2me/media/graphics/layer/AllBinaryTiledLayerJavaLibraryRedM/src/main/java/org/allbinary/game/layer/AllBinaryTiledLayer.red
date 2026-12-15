@@ -139,7 +139,7 @@ AllBinaryTiledLayer__m_setCells_1__pA__xintAA: func [l_this l_p_mapTwoDArray /lo
             l_l_col: (ji (l_l_col + 1.0))
         ]
         l_jfirst_N70274: 0.0
-        if (not (l_l_col < l_l_columns)) [
+        if (not ((either (l_l_col < l_l_columns) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_row: 0.0
@@ -149,7 +149,7 @@ AllBinaryTiledLayer__m_setCells_1__pA__xintAA: func [l_this l_p_mapTwoDArray /lo
                 l_l_row: (ji (l_l_row + 1.0))
             ]
             l_jfirst_N70282: 0.0
-            if (not (l_l_row < l_l_rows)) [
+            if (not ((either (l_l_row < l_l_rows) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             (jm_setCell_3__hIIU l_this l_l_col l_l_row (jr_aget (jr_aget l_l_mapTwoDArray l_l_row) l_l_col))
@@ -187,7 +187,7 @@ AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int: func [l_this l_p_map
             l_l_col: (ji (l_l_col + 1.0))
         ]
         l_jfirst_N70632: 0.0
-        if (not (l_l_col < l_l_columns)) [
+        if (not ((either (l_l_col < l_l_columns) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_row: 0.0
@@ -197,10 +197,10 @@ AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int: func [l_this l_p_map
                 l_l_row: (ji (l_l_row + 1.0))
             ]
             l_jfirst_N70640: 0.0
-            if (not (l_l_row < l_l_rows)) [
+            if (not ((either (l_l_row < l_l_rows) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
-            if (l_l_fromTileId == (jr_aget (jr_aget l_l_mapTwoDArray l_l_row) l_l_col)) [
+            if ((either (l_l_fromTileId == (jr_aget (jr_aget l_l_mapTwoDArray l_l_row) l_l_col)) [1.0] [0.0]) <> 0.0) [
                 (jr_aset (jr_aget l_l_mapTwoDArray l_l_row) l_l_col l_l_toTileId)
                 if (not (jexc == 0.0)) [
                     break
@@ -318,7 +318,7 @@ AllBinaryTiledLayer__m_isOnTileLayer_2__pII: func [l_this l_p_column l_p_row /lo
     l_l_column: 0.0 l_l_row: 0.0
     l_l_column: l_p_column
     l_l_row: l_p_row
-    either (all [((jm_getColumns_0 l_this) > l_l_column) ((jm_getRows_0 l_this) > l_l_row) (l_l_row >= 0.0) (l_l_column >= 0.0)]) [
+    either ((either (all [((jm_getColumns_0 l_this) > l_l_column) ((jm_getRows_0 l_this) > l_l_row) (l_l_row >= 0.0) (l_l_column >= 0.0)]) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ] [
         return 0.0

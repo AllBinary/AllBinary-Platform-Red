@@ -126,7 +126,7 @@ RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList: func [l_this l_p_vect
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N68223: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_eventListenerInterface: (jm_get_1__hI l_l_vector l_l_index)
@@ -195,7 +195,7 @@ RawKeyEventHandler__m_fireEvent_3__pIIZ: func [l_this l_p_keyCode l_p_deviceId l
     l_l_repeated: l_p_repeated
     l_l_eventListenerInterface: 0.0
     l_l_index: 0.0
-    while [(l_l_index < (jm_size_0 (RawKeyEventHandler__uget_eventListenerInterfaceList l_this)))] [
+    while [((either (l_l_index < (jm_size_0 (RawKeyEventHandler__uget_eventListenerInterfaceList l_this))) [1.0] [0.0]) <> 0.0)] [
         forever [
             l_l_eventListenerInterface: (jm_get_1__hI (RawKeyEventHandler__uget_eventListenerInterfaceList l_this) l_l_index)
             if (not (jexc == 0.0)) [
@@ -264,7 +264,7 @@ RawKeyEventHandler__m_toString_0: func [l_this /local l_l_stringBuffer l_l_event
     ]
     l_l_eventListenerInterface: 0.0
     l_l_index: 0.0
-    while [(l_l_index < (jm_size_0 (RawKeyEventHandler__uget_eventListenerInterfaceList l_this)))] [
+    while [((either (l_l_index < (jm_size_0 (RawKeyEventHandler__uget_eventListenerInterfaceList l_this))) [1.0] [0.0]) <> 0.0)] [
         forever [
             l_l_eventListenerInterface: (jm_get_1__hI (RawKeyEventHandler__uget_eventListenerInterfaceList l_this) l_l_index)
             if (not (jexc == 0.0)) [

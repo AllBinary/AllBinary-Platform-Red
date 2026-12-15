@@ -57,7 +57,7 @@ SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny: func [l_this l_p_anyType /lo
     l_l_anyType: 0.0 l_l_selectedLayer: 0.0 l_l_rtsGameLayer: 0.0 l_l_assignWaypointsUtil: 0.0 l_l_list: 0.0 l_l_currentRTSLayer: 0.0 l_l_unitLayer: 0.0 l_l_index: 0.0 l_jfirst_N78937: 0.0
     l_l_anyType: l_p_anyType
     l_l_selectedLayer: l_l_anyType
-    if (all [(not (l_l_selectedLayer == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) ((jm_getType_0 l_l_selectedLayer) == (BuildingLayer__s_getStaticType_0))]) [
+    if ((either (all [(not (l_l_selectedLayer == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) ((jm_getType_0 l_l_selectedLayer) == (BuildingLayer__s_getStaticType_0))]) [1.0] [0.0]) <> 0.0) [
         l_l_rtsGameLayer: l_l_selectedLayer
         l_l_assignWaypointsUtil: (AssignWaypointsUtil__s_getInstance_0)
         if (not (jexc == 0.0)) [
@@ -76,14 +76,14 @@ SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny: func [l_this l_p_anyType /lo
                 l_l_index: (ji (l_l_index - 1.0))
             ]
             l_jfirst_N78937: 0.0
-            if (not (l_l_index >= 0.0)) [
+            if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_currentRTSLayer: (jm_get_1__hI l_l_list l_l_index)
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((jm_getType_0 l_l_currentRTSLayer) == (UnitLayer__s_getStaticType_0)) [
+            if ((either ((jm_getType_0 l_l_currentRTSLayer) == (UnitLayer__s_getStaticType_0)) [1.0] [0.0]) <> 0.0) [
                 l_l_unitLayer: l_l_currentRTSLayer
                 (jm_setParentLayer_1__hO__xAdvancedRTSGameLayer l_l_unitLayer l_l_rtsGameLayer)
                 if (not (jexc == 0.0)) [

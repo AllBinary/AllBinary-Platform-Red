@@ -118,7 +118,7 @@ GeographicMapCellPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject:
     l_jfirst_N70527: 1.0
     forever [
         l_jfirst_N70527: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         forever [
@@ -162,7 +162,7 @@ GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO__xAllBinaryEventO
     l_jfirst_N70966: 1.0
     forever [
         l_jfirst_N70966: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         forever [
@@ -204,7 +204,7 @@ GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO__xAllBinaryEventO
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N71374: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         forever [

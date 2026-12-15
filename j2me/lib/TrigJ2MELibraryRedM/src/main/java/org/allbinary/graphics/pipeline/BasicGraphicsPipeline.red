@@ -92,14 +92,14 @@ BasicGraphicsPipeline__m_translate_2__pII: func [l_this l_p_x l_p_y /local l_l_x
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N67185: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_secondPoint: (jr_aget (jgetf_objectArray (BasicGraphicsPipeline__uget_pointBasicArrayList l_this)) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        either (not ((jm_getX_0 l_l_secondPoint) == 1000.0)) [
+        either ((either (not ((jm_getX_0 l_l_secondPoint) == 1000.0)) [1.0] [0.0]) <> 0.0) [
             (jm_add_1__hU__xGPoint l_l_newBasicArrayList (jm_createXY_2__hII l_l_pointFactory (ji ((jm_getX_0 l_l_secondPoint) + l_l_x)) (ji ((jm_getY_0 l_l_secondPoint) + l_l_y))))
             if (not (jexc == 0.0)) [
                 break
@@ -157,14 +157,14 @@ BasicGraphicsPipeline__m_rotate_1__pI: func [l_this l_p_angle /local l_l_angle l
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N68031: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_secondPoint: (jr_aget (jgetf_objectArray (BasicGraphicsPipeline__uget_pointBasicArrayList l_this)) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        either (not ((jm_getX_0 l_l_secondPoint) == 1000.0)) [
+        either ((either (not ((jm_getX_0 l_l_secondPoint) == 1000.0)) [1.0] [0.0]) <> 0.0) [
             l_l_sin: (jm_sin_1__hI (BasicGraphicsPipeline__uget_noDecimalTrigTable l_this) l_l_angle)
             if (not (jexc == 0.0)) [
                 break
@@ -233,16 +233,16 @@ BasicGraphicsPipeline__m_mirror_1__pI: func [l_this l_p_width /local l_l_width l
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69012: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_secondPoint: (jr_aget (jgetf_objectArray (BasicGraphicsPipeline__uget_pointBasicArrayList l_this)) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        either (not ((jm_getX_0 l_l_secondPoint) == 1000.0)) [
+        either ((either (not ((jm_getX_0 l_l_secondPoint) == 1000.0)) [1.0] [0.0]) <> 0.0) [
             l_l_newX: 0.0
-            either ((jm_getX_0 l_l_secondPoint) > l_l_halfWidth) [
+            either ((either ((jm_getX_0 l_l_secondPoint) > l_l_halfWidth) [1.0] [0.0]) <> 0.0) [
                 l_l_newX: (ji (l_l_halfWidth - (ji ((jm_getX_0 l_l_secondPoint) - l_l_halfWidth))))
                 if (not (jexc == 0.0)) [
                     break

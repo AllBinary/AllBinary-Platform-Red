@@ -57,7 +57,7 @@ AllBinarySensorManager__initFields: func [l_this] [
 ]
 AllBinarySensorManager__s_getInstance_0: func [] [
     (AllBinarySensorManager__clinit)
-    if ((AllBinarySensorManager__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((AllBinarySensorManager__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (AllBinarySensorManager__sset_instance (AllBinarySensorManager__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

@@ -170,7 +170,7 @@ VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayLi
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N71092: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_cellPosition: (jm_get_1__hI l_l_list l_l_index)
@@ -198,7 +198,7 @@ VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArra
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N71354: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_cellPosition: (jm_get_1__hI l_l_list l_l_index)
@@ -218,7 +218,7 @@ VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArra
 ]
 VisibleCellPositionsSingleton__m_update_0: func [l_this /local l_l_temp l_l_index l_jfirst_N71754 l_l_index2 l_jfirst_N71762] [
     l_l_temp: 0.0 l_l_index: 0.0 l_jfirst_N71754: 0.0 l_l_index2: 0.0 l_jfirst_N71762: 0.0
-    if ((VisibleCellPositionsSingleton__uget_currentIndex l_this) == 0.0) [
+    if ((either ((VisibleCellPositionsSingleton__uget_currentIndex l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_temp: (VisibleCellPositionsSingleton__uget_currentlyVisibleCellPositions l_this)
         (VisibleCellPositionsSingleton__uset_currentlyVisibleCellPositions l_this (VisibleCellPositionsSingleton__uget_visibleCellPositions l_this))
         (VisibleCellPositionsSingleton__uset_visibleCellPositions l_this l_l_temp)
@@ -229,7 +229,7 @@ VisibleCellPositionsSingleton__m_update_0: func [l_this /local l_l_temp l_l_inde
                 l_l_index: (ji (l_l_index - 1.0))
             ]
             l_jfirst_N71754: 0.0
-            if (not (l_l_index >= 0.0)) [
+            if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_index2: (ji ((jr_alen (jr_aget (VisibleCellPositionsSingleton__uget_visibleCellPositions l_this) 0.0)) - 1.0))
@@ -239,7 +239,7 @@ VisibleCellPositionsSingleton__m_update_0: func [l_this /local l_l_temp l_l_inde
                     l_l_index2: (ji (l_l_index2 - 1.0))
                 ]
                 l_jfirst_N71762: 0.0
-                if (not (l_l_index2 >= 0.0)) [
+                if (not ((either (l_l_index2 >= 0.0) [1.0] [0.0]) <> 0.0)) [
                     break
                 ]
                 (jr_aset (jr_aget (VisibleCellPositionsSingleton__uget_visibleCellPositions l_this) l_l_index) l_l_index2 (jr_aget (jr_aget (VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions l_this) l_l_index) l_l_index2))
@@ -256,14 +256,14 @@ VisibleCellPositionsSingleton__m_update_0: func [l_this /local l_l_temp l_l_inde
         ]
     ]
     (VisibleCellPositionsSingleton__uset_currentIndex l_this (ji ((VisibleCellPositionsSingleton__uget_currentIndex l_this) + 1.0)))
-    if ((VisibleCellPositionsSingleton__uget_currentIndex l_this) > 10.0) [
+    if ((either ((VisibleCellPositionsSingleton__uget_currentIndex l_this) > 10.0) [1.0] [0.0]) <> 0.0) [
         (VisibleCellPositionsSingleton__uset_currentIndex l_this 0.0)
     ]
     return 0.0
     0.0
 ]
 VisibleCellPositionsSingleton__m_shouldProcess_0: func [l_this] [
-    either ((VisibleCellPositionsSingleton__uget_currentIndex l_this) == 0.0) [
+    either ((either ((VisibleCellPositionsSingleton__uget_currentIndex l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ] [
         return 0.0
@@ -281,7 +281,7 @@ VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList: func [
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N72216: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_cellPosition: (jm_get_1__hI l_l_list l_l_index)
@@ -302,7 +302,7 @@ VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList: func [
 VisibleCellPositionsSingleton__m_isVisible_1__pO__xCellPosition: func [l_this l_p_cellPosition /local l_l_cellPosition] [
     l_l_cellPosition: 0.0
     l_l_cellPosition: l_p_cellPosition
-    either ((jr_aget (jr_aget (VisibleCellPositionsSingleton__uget_visibleCellPositions l_this) (jm_getRow_0 l_l_cellPosition)) (jm_getColumn_0 l_l_cellPosition)) > 0.0) [
+    either ((either ((jr_aget (jr_aget (VisibleCellPositionsSingleton__uget_visibleCellPositions l_this) (jm_getRow_0 l_l_cellPosition)) (jm_getColumn_0 l_l_cellPosition)) > 0.0) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ] [
         return 0.0

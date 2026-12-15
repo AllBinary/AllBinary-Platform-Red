@@ -88,7 +88,7 @@ SmallLongFactory__m_initWithRange_2__pII: func [l_this l_p_value l_p_negativeVal
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N66454: 0.0
-        if (not (l_l_index >= (SmallLongFactory__uget_lastMin l_this))) [
+        if (not ((either (l_l_index >= (SmallLongFactory__uget_lastMin l_this)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset (SmallLongFactory__uget_INTEGER_ARRAY l_this) (ji (l_l_index + (SmallLongFactory__uget_NEGATIVE_MAX l_this))) (Long__new_1 l_l_index))
@@ -106,7 +106,7 @@ SmallLongFactory__m_initWithRange_2__pII: func [l_this l_p_value l_p_negativeVal
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N66615: 0.0
-        if (not (l_l_index >= (SmallLongFactory__uget_lastNegativeMin l_this))) [
+        if (not ((either (l_l_index >= (SmallLongFactory__uget_lastNegativeMin l_this)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset (SmallLongFactory__uget_INTEGER_ARRAY l_this) l_l_index (Long__new_1 (ji (0.0 - l_l_index))))
@@ -117,11 +117,11 @@ SmallLongFactory__m_initWithRange_2__pII: func [l_this l_p_value l_p_negativeVal
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((SmallLongFactory__uget_lastMin l_this) < l_l_value) [
+    if ((either ((SmallLongFactory__uget_lastMin l_this) < l_l_value) [1.0] [0.0]) <> 0.0) [
         (SmallLongFactory__uset_lastMin l_this l_l_value)
         (SmallLongFactory__uset_MIN l_this l_l_value)
     ]
-    if ((SmallLongFactory__uget_lastNegativeMin l_this) < l_l_negativeValue) [
+    if ((either ((SmallLongFactory__uget_lastNegativeMin l_this) < l_l_negativeValue) [1.0] [0.0]) <> 0.0) [
         (SmallLongFactory__uset_lastNegativeMin l_this l_l_negativeValue)
     ]
     return 0.0
@@ -129,8 +129,8 @@ SmallLongFactory__m_initWithRange_2__pII: func [l_this l_p_value l_p_negativeVal
 ]
 SmallLongFactory__m_init_0: func [l_this /local l_l_index l_jfirst_N67075 l_jfirst_N67239] [
     l_l_index: 0.0 l_jfirst_N67075: 0.0 l_jfirst_N67239: 0.0
-    if ((jr_aget (SmallLongFactory__uget_INTEGER_ARRAY l_this) 0.0) == 0.0) [
-        if (any [((SmallLongFactory__uget_lastMin l_this) < (SmallLongFactory__uget_POSITIVE_MAX l_this)) ((SmallLongFactory__uget_lastNegativeMin l_this) < (SmallLongFactory__uget_NEGATIVE_MAX l_this))]) [
+    if ((either ((jr_aget (SmallLongFactory__uget_INTEGER_ARRAY l_this) 0.0) == 0.0) [1.0] [0.0]) <> 0.0) [
+        if ((either (any [((SmallLongFactory__uget_lastMin l_this) < (SmallLongFactory__uget_POSITIVE_MAX l_this)) ((SmallLongFactory__uget_lastNegativeMin l_this) < (SmallLongFactory__uget_NEGATIVE_MAX l_this))]) [1.0] [0.0]) <> 0.0) [
             l_l_index: (ji ((SmallLongFactory__uget_POSITIVE_MAX l_this) - 1.0))
             l_jfirst_N67075: 1.0
             forever [
@@ -138,7 +138,7 @@ SmallLongFactory__m_init_0: func [l_this /local l_l_index l_jfirst_N67075 l_jfir
                     l_l_index: (ji (l_l_index - 1.0))
                 ]
                 l_jfirst_N67075: 0.0
-                if (not (l_l_index >= (SmallLongFactory__uget_lastMin l_this))) [
+                if (not ((either (l_l_index >= (SmallLongFactory__uget_lastMin l_this)) [1.0] [0.0]) <> 0.0)) [
                     break
                 ]
                 (jr_aset (SmallLongFactory__uget_INTEGER_ARRAY l_this) (ji (l_l_index + (SmallLongFactory__uget_NEGATIVE_MAX l_this))) (Long__new_1 l_l_index))
@@ -156,7 +156,7 @@ SmallLongFactory__m_init_0: func [l_this /local l_l_index l_jfirst_N67075 l_jfir
                     l_l_index: (ji (l_l_index - 1.0))
                 ]
                 l_jfirst_N67239: 0.0
-                if (not (l_l_index >= (SmallLongFactory__uget_lastNegativeMin l_this))) [
+                if (not ((either (l_l_index >= (SmallLongFactory__uget_lastNegativeMin l_this)) [1.0] [0.0]) <> 0.0)) [
                     break
                 ]
                 (jr_aset (SmallLongFactory__uget_INTEGER_ARRAY l_this) l_l_index (Long__new_1 (ji (0.0 - l_l_index))))
@@ -197,7 +197,7 @@ SmallLongFactory__new_0: func [/local l_this] [
 SmallLongFactory__m_getInstanceNoThrow_1__pL: func [l_this l_p_index /local l_l_index] [
     l_l_index: 0.0
     l_l_index: l_p_index
-    if ((jladd l_l_index (SmallLongFactory__uget_NEGATIVE_MAX l_this)) > (ji ((jr_alen (SmallLongFactory__uget_INTEGER_ARRAY l_this)) - 1.0))) [
+    if ((either ((jladd l_l_index (SmallLongFactory__uget_NEGATIVE_MAX l_this)) > (ji ((jr_alen (SmallLongFactory__uget_INTEGER_ARRAY l_this)) - 1.0))) [1.0] [0.0]) <> 0.0) [
         return (jr_aget (SmallLongFactory__uget_INTEGER_ARRAY l_this) (ji ((0.0 - 1.0) + (SmallLongFactory__uget_NEGATIVE_MAX l_this))))
     ]
     return (jr_aget (SmallLongFactory__uget_INTEGER_ARRAY l_this) (ji ((ji l_l_index) + (SmallLongFactory__uget_NEGATIVE_MAX l_this))))
@@ -208,7 +208,7 @@ SmallLongFactory__m_getString_1__pI: func [l_this l_p_index /local l_l_index l_l
     l_l_index: 0.0 l_l_i: 0.0
     l_l_index: l_p_index
     l_l_i: (ji (l_l_index + (SmallLongFactory__uget_NEGATIVE_MAX l_this)))
-    if ((jr_aget (SmallLongFactory__uget_STRING_ARRAY l_this) l_l_i) == 0.0) [
+    if ((either ((jr_aget (SmallLongFactory__uget_STRING_ARRAY l_this) l_l_i) == 0.0) [1.0] [0.0]) <> 0.0) [
         (jr_aset (SmallLongFactory__uget_STRING_ARRAY l_this) l_l_i (jm_toString_0 (jr_aget (SmallLongFactory__uget_INTEGER_ARRAY l_this) l_l_i)))
         if (not (jexc == 0.0)) [
             return 0.0

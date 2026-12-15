@@ -86,7 +86,7 @@ MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__p
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not ((jm_size_0 (MotionGestureToMotionGestureActionAssociation__uget_list l_this)) == l_l_size)) [
+    if ((either (not ((jm_size_0 (MotionGestureToMotionGestureActionAssociation__uget_list l_this)) == l_l_size)) [1.0] [0.0]) <> 0.0) [
         return 0.0
     ]
     l_l_i: (ji (l_l_size - 1.0))
@@ -96,10 +96,10 @@ MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__p
             l_l_i: (ji (l_l_i - 1.0))
         ]
         l_jfirst_N67100: 0.0
-        if (not (l_l_i >= 0.0)) [
+        if (not ((either (l_l_i >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        if (not ((jr_aget (jgetf_objectArray l_l_aList) l_l_i) == (jr_aget (jgetf_objectArray (MotionGestureToMotionGestureActionAssociation__uget_list l_this)) l_l_i))) [
+        if ((either (not ((jr_aget (jgetf_objectArray l_l_aList) l_l_i) == (jr_aget (jgetf_objectArray (MotionGestureToMotionGestureActionAssociation__uget_list l_this)) l_l_i))) [1.0] [0.0]) <> 0.0) [
             return 0.0
         ]
     ]

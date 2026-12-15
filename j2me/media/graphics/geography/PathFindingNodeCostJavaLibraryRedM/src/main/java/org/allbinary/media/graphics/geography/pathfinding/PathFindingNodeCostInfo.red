@@ -79,7 +79,7 @@ PathFindingNodeCostInfo__m_setTotalCost_1__pL: func [l_this l_p_totalCost /local
 ]
 PathFindingNodeCostInfo__m_setCalculatedTotalCost_0: func [l_this] [
     (PathFindingNodeCostInfo__uset_totalCostP l_this (jladd (PathFindingNodeCostInfo__uget_costFromStartP l_this) (PathFindingNodeCostInfo__uget_costToEndP l_this)))
-    if ((PathFindingNodeCostInfo__uget_totalCostP l_this) > (jgetf_MAX_NODE_COST (PathFindingNodeCostInfo__uget_pathFindingNodeCostInfoData l_this))) [
+    if ((either ((PathFindingNodeCostInfo__uget_totalCostP l_this) > (jgetf_MAX_NODE_COST (PathFindingNodeCostInfo__uget_pathFindingNodeCostInfoData l_this))) [1.0] [0.0]) <> 0.0) [
         (jthrow (Exception__new_1 (jr_str (jr_lit "jls_ae12f6406ccfaff6"))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -105,10 +105,10 @@ PathFindingNodeCostInfo__m_addCostFromStart_1__pL: func [l_this l_p_cost /local 
 PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo: func [l_this l_p_pathFindingNodeCostInfo /local l_l_pathFindingNodeCostInfo] [
     l_l_pathFindingNodeCostInfo: 0.0
     l_l_pathFindingNodeCostInfo: l_p_pathFindingNodeCostInfo
-    either ((PathFindingNodeCostInfo__uget_totalCostP l_this) < (jgetf_totalCostP l_l_pathFindingNodeCostInfo)) [
+    either ((either ((PathFindingNodeCostInfo__uget_totalCostP l_this) < (jgetf_totalCostP l_l_pathFindingNodeCostInfo)) [1.0] [0.0]) <> 0.0) [
         return (0.0 - 1.0)
     ] [
-        if ((PathFindingNodeCostInfo__uget_totalCostP l_this) > (jgetf_totalCostP l_l_pathFindingNodeCostInfo)) [
+        if ((either ((PathFindingNodeCostInfo__uget_totalCostP l_this) > (jgetf_totalCostP l_l_pathFindingNodeCostInfo)) [1.0] [0.0]) <> 0.0) [
             return 1.0
         ]
     ]

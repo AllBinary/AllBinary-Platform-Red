@@ -108,18 +108,18 @@ PlayerQueue__m_process_0: func [l_this /local l_l_sound l_l_played l_l_e l_l_res
     ]
     forever [
         l_l_played: 0.0
-        if ((jm_size_0 (PlayerQueue__uget_list l_this)) > 0.0) [
+        if ((either ((jm_size_0 (PlayerQueue__uget_list l_this)) > 0.0) [1.0] [0.0]) <> 0.0) [
             l_l_sound: (jm_removeAt_1__hI (PlayerQueue__uget_list l_this) 0.0)
             if (not (jexc == 0.0)) [
                 break
             ]
-            if (not (l_l_sound == 0.0)) [
+            if ((either (not (l_l_sound == 0.0)) [1.0] [0.0]) <> 0.0) [
                 (jm_start_0 (jm_getPlayerP_0 l_l_sound))
                 if (not (jexc == 0.0)) [
                     break
                 ]
             ]
-            while [((jm_size_0 (PlayerQueue__uget_list l_this)) > (PlayerQueue__uget_max l_this))] [
+            while [((either ((jm_size_0 (PlayerQueue__uget_list l_this)) > (PlayerQueue__uget_max l_this)) [1.0] [0.0]) <> 0.0)] [
                 (jm_removeAt_1__hI (PlayerQueue__uget_list l_this) 0.0)
                 if (not (jexc == 0.0)) [
                     break
@@ -140,7 +140,7 @@ PlayerQueue__m_process_0: func [l_this /local l_l_sound l_l_played l_l_e l_l_res
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if (not (l_l_sound == 0.0)) [
+        if ((either (not (l_l_sound == 0.0)) [1.0] [0.0]) <> 0.0) [
             l_l_resource: (jm_getResource_0 l_l_sound)
             if (not (jexc == 0.0)) [
                 return 0.0

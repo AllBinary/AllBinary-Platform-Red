@@ -231,13 +231,13 @@ GameMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent: fu
         if (not (jexc == 0.0)) [
             break
         ]
-        either (l_l_motionGestureInput == (jgetf_PRESSED (TouchMotionGestureFactory__s_getInstance_0))) [
+        either ((either (l_l_motionGestureInput == (jgetf_PRESSED (TouchMotionGestureFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
             (jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent l_this l_l_ev)
             if (not (jexc == 0.0)) [
                 break
             ]
         ] [
-            either (l_l_motionGestureInput == (jgetf_RELEASED (TouchMotionGestureFactory__s_getInstance_0))) [
+            either ((either (l_l_motionGestureInput == (jgetf_RELEASED (TouchMotionGestureFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
                 (jm_released_1__hO__xMotionGestureEvent l_this l_l_ev)
                 if (not (jexc == 0.0)) [
                     break

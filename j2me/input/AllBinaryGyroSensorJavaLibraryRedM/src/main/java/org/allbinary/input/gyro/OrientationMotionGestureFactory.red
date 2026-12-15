@@ -45,7 +45,7 @@ OrientationMotionGestureFactory__initFields: func [l_this] [
 ]
 OrientationMotionGestureFactory__s_getInstance_0: func [] [
     (OrientationMotionGestureFactory__clinit)
-    if ((OrientationMotionGestureFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((OrientationMotionGestureFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (OrientationMotionGestureFactory__sset_instance (OrientationMotionGestureFactory__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

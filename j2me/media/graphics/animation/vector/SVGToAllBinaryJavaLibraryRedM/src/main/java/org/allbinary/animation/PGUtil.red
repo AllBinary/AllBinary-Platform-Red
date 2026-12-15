@@ -79,7 +79,7 @@ PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int
             l_l_i: (ji (l_l_i + 1.0))
         ]
         l_jfirst_N65848: 0.0
-        if (not (l_l_i <= l_l_steps)) [
+        if (not ((either (l_l_i <= l_l_steps) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_t: (jm_div_2__hII l_l_fixedPoint (jm_toFixed_1__hD l_l_fixedPoint l_l_i) (jm_toFixed_1__hI l_l_fixedPoint l_l_steps))
@@ -111,7 +111,7 @@ PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((jr_aget l_l_count 0.0) < l_l_maxPoints) [
+        if ((either ((jr_aget l_l_count 0.0) < l_l_maxPoints) [1.0] [0.0]) <> 0.0) [
             (jr_aset l_l_outX (jr_aget l_l_count 0.0) l_l_x)
             if (not (jexc == 0.0)) [
                 break

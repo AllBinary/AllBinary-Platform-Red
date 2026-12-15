@@ -111,7 +111,7 @@ StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerMana
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N74369: 0.0
-        if (not (l_l_index < (StraightMultiProjectileWeaponPart__uget_total l_this))) [
+        if (not ((either (l_l_index < (StraightMultiProjectileWeaponPart__uget_total l_this)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_sine: (jlmul l_l_next (jm_sin_1__hI (StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable l_this) l_l_angle))

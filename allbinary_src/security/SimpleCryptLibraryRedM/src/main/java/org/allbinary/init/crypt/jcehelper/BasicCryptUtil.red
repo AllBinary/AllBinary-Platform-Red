@@ -94,7 +94,7 @@ BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface: f
         if (not (jexc == 0.0)) [
             break
         ]
-        if (l_l_ch == (0.0 - 1.0)) [
+        if ((either (l_l_ch == (0.0 - 1.0)) [1.0] [0.0]) <> 0.0) [
             break
         ]
         (jm_write_1__hI l_l_buffer l_l_ch)
@@ -117,7 +117,7 @@ BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface: f
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_index > 0.0) [
+    if ((either (l_l_index > 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_decryptedString: (jm_substring_1__hI l_l_decryptedString l_l_index)
         if (not (jexc == 0.0)) [
             return 0.0

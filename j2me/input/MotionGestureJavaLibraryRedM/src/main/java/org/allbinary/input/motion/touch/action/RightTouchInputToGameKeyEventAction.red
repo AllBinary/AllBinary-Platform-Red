@@ -44,7 +44,7 @@ RightTouchInputToGameKeyEventAction__initFields: func [l_this] [
 ]
 RightTouchInputToGameKeyEventAction__s_getInstance_0: func [] [
     (RightTouchInputToGameKeyEventAction__clinit)
-    if ((RightTouchInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((RightTouchInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (RightTouchInputToGameKeyEventAction__sset_instance (RightTouchInputToGameKeyEventAction__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

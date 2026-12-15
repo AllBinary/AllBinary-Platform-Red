@@ -83,7 +83,7 @@ WaypointEventHandlerFactory__s_removeAll_0: func [/local l_l_index l_jfirst_N691
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N69105: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_removeAllListeners_0 (jr_aget (WaypointEventHandlerFactory__sget_eventHandlerArray) l_l_index))

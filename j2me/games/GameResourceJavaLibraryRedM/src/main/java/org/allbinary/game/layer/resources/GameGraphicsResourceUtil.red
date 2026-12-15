@@ -61,7 +61,7 @@ GameGraphicsResourceUtil__initFields: func [l_this] [
 ]
 GameGraphicsResourceUtil__s_getInstance_0: func [] [
     (GameGraphicsResourceUtil__clinit)
-    if ((GameGraphicsResourceUtil__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((GameGraphicsResourceUtil__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (GameGraphicsResourceUtil__sset_instance (GameGraphicsResourceUtil__new_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -166,15 +166,15 @@ GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature: func [l
     either ((jm_isFeature_1__hU l_l_features (jgetf_VECTOR_GRAPHICS l_l_graphicsFeatureFactory)) <> 0.0) [
     ] [
         either ((jm_isFeature_1__hU l_l_features (jgetf_IMAGE_GRAPHICS l_l_graphicsFeatureFactory)) <> 0.0) [
-            either (any [(l_l_graphicsFeature == (jgetf_IMAGE_TO_ARRAY_GRAPHICS l_l_graphicsFeatureFactory)) (l_l_graphicsFeature == (jgetf_IMAGE_ROTATION_ON_THE_FLY l_l_graphicsFeatureFactory))]) [
+            either ((either (any [(l_l_graphicsFeature == (jgetf_IMAGE_TO_ARRAY_GRAPHICS l_l_graphicsFeatureFactory)) (l_l_graphicsFeature == (jgetf_IMAGE_ROTATION_ON_THE_FLY l_l_graphicsFeatureFactory))]) [1.0] [0.0]) <> 0.0) [
             ] [
-                either (l_l_graphicsFeature == (jgetf_SPRITE_FULL_GRAPHICS l_l_graphicsFeatureFactory)) [
+                either ((either (l_l_graphicsFeature == (jgetf_SPRITE_FULL_GRAPHICS l_l_graphicsFeatureFactory)) [1.0] [0.0]) <> 0.0) [
                     (jm_append_1__hS l_l_stringBuffer (GameGraphicsResourceUtil__uget_SPRITE l_this))
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
                 ] [
-                    either (l_l_graphicsFeature == (jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS l_l_graphicsFeatureFactory)) [
+                    either ((either (l_l_graphicsFeature == (jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS l_l_graphicsFeatureFactory)) [1.0] [0.0]) <> 0.0) [
                         (jm_append_1__hS l_l_stringBuffer (GameGraphicsResourceUtil__uget_QUARTER l_this))
                         if (not (jexc == 0.0)) [
                             return 0.0

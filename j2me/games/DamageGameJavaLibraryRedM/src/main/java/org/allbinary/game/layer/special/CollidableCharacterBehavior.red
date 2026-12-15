@@ -63,7 +63,7 @@ CollidableCharacterBehavior__m_collide_2__pOO__xCollidableCompositeLayer_Collida
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_collisionType == (jgetf_PICKUP l_l_collisionTypeFactory)) [
+    either ((either (l_l_collisionType == (jgetf_PICKUP l_l_collisionTypeFactory)) [1.0] [0.0]) <> 0.0) [
         l_l_collidableDestroyableDamageableLayer: l_l_ownerLayer
         (jm_doPickupLayer_1__hO__xPickedUpLayerInterface (jm_getPickupBehavior_0 l_l_collidableDestroyableDamageableLayer) l_l_collidableInterfaceCompositeInterface)
         if (not (jexc == 0.0)) [

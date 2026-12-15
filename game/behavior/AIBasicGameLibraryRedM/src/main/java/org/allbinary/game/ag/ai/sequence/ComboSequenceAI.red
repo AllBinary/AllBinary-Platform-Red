@@ -68,7 +68,7 @@ ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_all
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N70259: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_setIndex_1__hI l_this l_l_index)

@@ -62,7 +62,7 @@ LeftToRightImageAnimationFactory__m_getInstance_1__pI: func [l_this l_p_instance
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (any [(not ((jgetf_dx (LeftToRightImageAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0)) (not ((jgetf_dy (LeftToRightImageAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0))]) [
+    either ((either (any [(not ((jgetf_dx (LeftToRightImageAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0)) (not ((jgetf_dy (LeftToRightImageAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0))]) [1.0] [0.0]) <> 0.0) [
         (jm_processAdjust_1__hO (LeftToRightImageAnimationFactory__uget_animationFactoryImageScaleUtil l_this) l_this)
         if (not (jexc == 0.0)) [
             return 0.0

@@ -153,39 +153,39 @@ DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManage
         if (not (jexc == 0.0)) [
             break
         ]
-        either (l_l_x < 0.0) [
+        either ((either (l_l_x < 0.0) [1.0] [0.0]) <> 0.0) [
             (jm_processAnalog_3__hOOI (jr_aget (DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray l_this) (jm_getKey_0 (DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent l_this))) l_l_allbinaryLayerManager (DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent l_this) l_l_x)
             if (not (jexc == 0.0)) [
                 break
             ]
         ] [
-            if (l_l_x > 0.0) [
+            if ((either (l_l_x > 0.0) [1.0] [0.0]) <> 0.0) [
                 (jm_processAnalog_3__hOOI (jr_aget (DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray l_this) (jm_getKey_0 (DirectionalAnalogLocationInputProcessor__uget_rightGameKeyEvent l_this))) l_l_allbinaryLayerManager (DirectionalAnalogLocationInputProcessor__uget_rightGameKeyEvent l_this) l_l_x)
                 if (not (jexc == 0.0)) [
                     break
                 ]
             ]
         ]
-        either (l_l_y < 0.0) [
+        either ((either (l_l_y < 0.0) [1.0] [0.0]) <> 0.0) [
             (jm_processAnalog_3__hOOI (jr_aget (DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray l_this) (jm_getKey_0 (DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent l_this))) l_l_allbinaryLayerManager (DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent l_this) l_l_y)
             if (not (jexc == 0.0)) [
                 break
             ]
         ] [
-            if (l_l_y > 0.0) [
+            if ((either (l_l_y > 0.0) [1.0] [0.0]) <> 0.0) [
                 (jm_processAnalog_3__hOOI (jr_aget (DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray l_this) (jm_getKey_0 (DirectionalAnalogLocationInputProcessor__uget_upGameKeyEvent l_this))) l_l_allbinaryLayerManager (DirectionalAnalogLocationInputProcessor__uget_upGameKeyEvent l_this) l_l_y)
                 if (not (jexc == 0.0)) [
                     break
                 ]
             ]
         ]
-        if (l_l_leftTrigger > 0.0) [
+        if ((either (l_l_leftTrigger > 0.0) [1.0] [0.0]) <> 0.0) [
             (jm_processAnalog_3__hOOI (jr_aget (DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray l_this) (jm_getKey_0 (DirectionalAnalogLocationInputProcessor__uget_leftTriggerGameKeyEvent l_this))) l_l_allbinaryLayerManager (DirectionalAnalogLocationInputProcessor__uget_leftTriggerGameKeyEvent l_this) l_l_leftTrigger)
             if (not (jexc == 0.0)) [
                 break
             ]
         ]
-        if (l_l_rightTrigger > 0.0) [
+        if ((either (l_l_rightTrigger > 0.0) [1.0] [0.0]) <> 0.0) [
             (jm_processAnalog_3__hOOI (jr_aget (DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray l_this) (jm_getKey_0 (DirectionalAnalogLocationInputProcessor__uget_rightTriggerGameKeyEvent l_this))) l_l_allbinaryLayerManager (DirectionalAnalogLocationInputProcessor__uget_rightTriggerGameKeyEvent l_this) l_l_rightTrigger)
             if (not (jexc == 0.0)) [
                 break

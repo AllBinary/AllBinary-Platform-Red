@@ -120,7 +120,7 @@ UpgradableRTSLayerHudPaintable__m_update_0: func [l_this /local l_l_commonButton
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((jm_getLastWidth_0 l_l_displayInfoSingleton) > 320.0) [
+    either ((either ((jm_getLastWidth_0 l_l_displayInfoSingleton) > 320.0) [1.0] [0.0]) <> 0.0) [
         (UpgradableRTSLayerHudPaintable__uset_rtsLayerCompositePaintableLateInit l_this (UpgradableWideRTSLayerPaintable__new_1 l_this))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -165,10 +165,10 @@ UpgradableRTSLayerHudPaintable__m_updateInfo_0: func [l_this /local l_l_rtsLayer
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((UpgradableRTSLayerHudPaintable__uget_percentComplete l_this) < 10.0) [
+    either ((either ((UpgradableRTSLayerHudPaintable__uget_percentComplete l_this) < 10.0) [1.0] [0.0]) <> 0.0) [
         (UpgradableRTSLayerHudPaintable__uset_percentCompleteX l_this 32.0)
     ] [
-        either ((UpgradableRTSLayerHudPaintable__uget_percentComplete l_this) < 100.0) [
+        either ((either ((UpgradableRTSLayerHudPaintable__uget_percentComplete l_this) < 100.0) [1.0] [0.0]) <> 0.0) [
             (UpgradableRTSLayerHudPaintable__uset_percentCompleteX l_this 24.0)
         ] [
             (UpgradableRTSLayerHudPaintable__uset_percentCompleteX l_this 16.0)

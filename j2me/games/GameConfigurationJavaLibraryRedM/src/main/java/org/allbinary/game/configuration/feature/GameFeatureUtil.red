@@ -129,7 +129,7 @@ GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup: func [l_this l_p_choiceGroup 
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N75258: 0.0
-        if (not (l_l_index < (jr_alen l_l_selectedArray_return))) [
+        if (not ((either (l_l_index < (jr_alen l_l_selectedArray_return)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_isSelected: (jr_aget l_l_selectedArray_return l_l_index)
@@ -235,7 +235,7 @@ GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup: func [l_this l_p_choiceGr
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N76360: 0.0
-        if (not (l_l_index < (jr_alen l_l_selectedArray_return))) [
+        if (not ((either (l_l_index < (jr_alen l_l_selectedArray_return)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_isSelected: (jr_aget l_l_selectedArray_return l_l_index)
@@ -274,13 +274,13 @@ GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup: func [l_this l_p_choiceGr
         if (not (jexc == 0.0)) [
             break
         ]
-        either (all [((jnot l_l_isSelected) <> 0.0) ((jm_isFeature_1__hO__xFeature l_l_features l_l_gameFeature) <> 0.0)]) [
+        either ((either (all [((jnot l_l_isSelected) <> 0.0) ((jm_isFeature_1__hO__xFeature l_l_features l_l_gameFeature) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
             (jm_remove_1__hO__xFeature l_l_features l_l_gameFeature)
             if (not (jexc == 0.0)) [
                 break
             ]
         ] [
-            if (all [(l_l_isSelected <> 0.0) ((jnot (jm_isFeature_1__hO__xFeature l_l_features l_l_gameFeature)) <> 0.0)]) [
+            if ((either (all [(l_l_isSelected <> 0.0) ((jnot (jm_isFeature_1__hO__xFeature l_l_features l_l_gameFeature)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
                 (jm_add_1__hO__xFeature l_l_features l_l_gameFeature)
                 if (not (jexc == 0.0)) [
                     break
@@ -331,7 +331,7 @@ GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup: func [l_th
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N77416: 0.0
-        if (not (l_l_index < (jr_alen l_l_selectedArray_return))) [
+        if (not ((either (l_l_index < (jr_alen l_l_selectedArray_return)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_isSelected: (jr_aget l_l_selectedArray_return l_l_index)
@@ -392,7 +392,7 @@ GameFeatureUtil__m_isExclusive_1__pS: func [l_this l_p_itemLabel /local l_l_item
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((jm_compareTo_2__hSS (GameFeatureUtil__uget_tsUtil l_this) l_l_itemLabel l_l_name) == 0.0) [
+        if ((either ((jm_compareTo_2__hSS (GameFeatureUtil__uget_tsUtil l_this) l_l_itemLabel l_l_name) == 0.0) [1.0] [0.0]) <> 0.0) [
             return 1.0
         ]
     ]
@@ -432,7 +432,7 @@ GameFeatureUtil__m_updateExclusive_1__pS: func [l_this l_p_selectedChoiceLabel /
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N78641: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_anyType: (jr_aget l_l_objectArray l_l_index)
@@ -478,10 +478,10 @@ GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList: func [l_
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N79084: 0.0
-            if (not (l_l_index < l_l_size)) [
+            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
-            either (not (l_l_addIndex == l_l_index)) [
+            either ((either (not (l_l_addIndex == l_l_index)) [1.0] [0.0]) <> 0.0) [
                 (jm_remove_1__hO__xFeature l_l_features (jr_aget (jgetf_objectArray l_l_list) l_l_index))
                 if (not (jexc == 0.0)) [
                     break

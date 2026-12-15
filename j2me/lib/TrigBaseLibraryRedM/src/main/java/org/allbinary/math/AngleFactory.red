@@ -104,7 +104,7 @@ AngleFactory__init_0: func [l_this /local l_l_commonPhoneStrings l_l_total l_l_i
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N68529: 0.0
-        if (not (l_l_index < 90.0)) [
+        if (not ((either (l_l_index < 90.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset (AngleFactory__uget_angleArray l_this) l_l_index (Angle__new_1 (jr_i16 l_l_index)))
@@ -130,7 +130,7 @@ AngleFactory__init_0: func [l_this /local l_l_commonPhoneStrings l_l_total l_l_i
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N68764: 0.0
-        if (not (l_l_index < 180.0)) [
+        if (not ((either (l_l_index < 180.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset (AngleFactory__uget_angleArray l_this) l_l_index (Angle__new_1 (jr_i16 l_l_index)))
@@ -156,7 +156,7 @@ AngleFactory__init_0: func [l_this /local l_l_commonPhoneStrings l_l_total l_l_i
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N68999: 0.0
-        if (not (l_l_index < 270.0)) [
+        if (not ((either (l_l_index < 270.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset (AngleFactory__uget_angleArray l_this) l_l_index (Angle__new_1 (jr_i16 l_l_index)))
@@ -182,7 +182,7 @@ AngleFactory__init_0: func [l_this /local l_l_commonPhoneStrings l_l_total l_l_i
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69234: 0.0
-        if (not (l_l_index < l_l_total)) [
+        if (not ((either (l_l_index < l_l_total) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset (AngleFactory__uget_angleArray l_this) l_l_index (Angle__new_1 (jr_i16 l_l_index)))
@@ -221,16 +221,16 @@ AngleFactory__m_getAt_1__pI: func [l_this l_p_index /local l_l_index l_l_adjuste
 AngleFactory__m_getClosestDirection_1__pI: func [l_this l_p_angle /local l_l_angle] [
     l_l_angle: 0.0
     l_l_angle: l_p_angle
-    either (any [(all [(l_l_angle >= 315.0) (l_l_angle < 360.0)]) (all [(l_l_angle >= 0.0) (l_l_angle < 45.0)])]) [
+    either ((either (any [(all [(l_l_angle >= 315.0) (l_l_angle < 360.0)]) (all [(l_l_angle >= 0.0) (l_l_angle < 45.0)])]) [1.0] [0.0]) <> 0.0) [
         return (AngleFactory__uget_UP l_this)
     ] [
-        either (all [(l_l_angle >= 45.0) (l_l_angle < 135.0)]) [
+        either ((either (all [(l_l_angle >= 45.0) (l_l_angle < 135.0)]) [1.0] [0.0]) <> 0.0) [
             return (AngleFactory__uget_RIGHT l_this)
         ] [
-            either (all [(l_l_angle >= 135.0) (l_l_angle < 225.0)]) [
+            either ((either (all [(l_l_angle >= 135.0) (l_l_angle < 225.0)]) [1.0] [0.0]) <> 0.0) [
                 return (AngleFactory__uget_DOWN l_this)
             ] [
-                if (all [(l_l_angle >= 225.0) (l_l_angle < 315.0)]) [
+                if ((either (all [(l_l_angle >= 225.0) (l_l_angle < 315.0)]) [1.0] [0.0]) <> 0.0) [
                     return (AngleFactory__uget_LEFT l_this)
                 ]
             ]
@@ -267,7 +267,7 @@ AngleFactory__s_main_1__pA: func [l_p_args /local l_l_args l_l_stringMaker l_l_a
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N70150: 0.0
-        if (not (l_l_index < 360.0)) [
+        if (not ((either (l_l_index < 360.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_append_1__hS (jm_appendshort_1__hI (jm_append_1__hS (jm_appendint_1__hI l_l_stringMaker l_l_index) (jgetf_FORWARD_SLASH (CommonSeps__s_getInstance_0))) (jm_getValue_0 (jm_getClosestDirection_1__hI l_l_angleFactory l_l_index))) (jgetf_NEW_LINE (CommonSeps__s_getInstance_0)))

@@ -42,7 +42,7 @@ Tokenizer__init_1: func [l_this l_p_sep /local l_l_sep] [
         return 0.0
     ]
     (Tokenizer__initFields l_this)
-    if ((jm_compareTo_2__hSS (TsUtil__s_getInstance_0) l_l_sep (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))) == 0.0) [
+    if ((either ((jm_compareTo_2__hSS (TsUtil__s_getInstance_0) l_l_sep (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))) == 0.0) [1.0] [0.0]) <> 0.0) [
         (jthrow (Exception__new_1 (jr_str (jr_lit "jls_746702c97fc49886"))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -89,17 +89,17 @@ Tokenizer__m_getInsideSep_1__pS: func [l_this l_p_string /local l_l_string l_l_t
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    while [(l_l_index < l_l_size)] [
+    while [((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)] [
         l_l_index: (jm_indexOf_2__hSI l_l_string (Tokenizer__uget_sep l_this) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        either (not (l_l_index == (0.0 - 1.0))) [
+        either ((either (not (l_l_index == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0) [
             l_l_end: (jm_indexOf_2__hSI l_l_string (Tokenizer__uget_endSep l_this) (ji (l_l_index + (jm_length_0 (Tokenizer__uget_sep l_this)))))
             if (not (jexc == 0.0)) [
                 break
             ]
-            either (not (l_l_end == (0.0 - 1.0))) [
+            either ((either (not (l_l_end == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0) [
                 (jm_add_1__hS l_l_tokenList (jm_substring_2__hII l_l_string (ji (l_l_index + (jm_length_0 (Tokenizer__uget_sep l_this)))) (ji (l_l_end - (ji ((jm_length_0 (Tokenizer__uget_endSep l_this)) - 1.0))))))
                 if (not (jexc == 0.0)) [
                     break
@@ -127,12 +127,12 @@ Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList: func [l_this l_
     l_l_tokenVector: l_p_tokenVector
     l_l_index: 0.0
     l_l_end: 0.0
-    while [(l_l_index < (jm_length_0 l_l_string))] [
+    while [((either (l_l_index < (jm_length_0 l_l_string)) [1.0] [0.0]) <> 0.0)] [
         l_l_end: (jm_indexOf_2__hSI l_l_string (Tokenizer__uget_sep l_this) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        either (not (l_l_end == (0.0 - 1.0))) [
+        either ((either (not (l_l_end == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0) [
             (jm_add_1__hS l_l_tokenVector (jm_substring_2__hII l_l_string l_l_index l_l_end))
             if (not (jexc == 0.0)) [
                 break
@@ -179,7 +179,7 @@ Tokenizer__m_getTokens_1__pO__xBasicArrayList: func [l_this l_p_stringVector /lo
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N70873: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_string: (jr_aget (jgetf_objectArray l_l_stringVector) l_l_index)
@@ -190,7 +190,7 @@ Tokenizer__m_getTokens_1__pO__xBasicArrayList: func [l_this l_p_stringVector /lo
         if (not (jexc == 0.0)) [
             break
         ]
-        if (l_l_end >= 0.0) [
+        if ((either (l_l_end >= 0.0) [1.0] [0.0]) <> 0.0) [
             (jm_put_2__hSS l_l_tokenHashtable (jm_substring_2__hII l_l_string 0.0 l_l_end) (jm_substring_2__hII l_l_string (ji (l_l_end + 1.0)) (jm_length_0 l_l_string)))
             if (not (jexc == 0.0)) [
                 break

@@ -114,7 +114,7 @@ TsUtil__m_getRecord_2__pOI__xAny_int: func [l_this l_p_anyType l_p_recordId /loc
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    return (either ((jr_alen l_l_data) < 1.0) [(jgetf_NULL_BYTE_ARRAY (NullUtil__s_getInstance_0))] [l_l_data])
+    return (either ((either ((jr_alen l_l_data) < 1.0) [1.0] [0.0]) <> 0.0) [(jgetf_NULL_BYTE_ARRAY (NullUtil__s_getInstance_0))] [l_l_data])
     return 0.0
     0.0
 ]

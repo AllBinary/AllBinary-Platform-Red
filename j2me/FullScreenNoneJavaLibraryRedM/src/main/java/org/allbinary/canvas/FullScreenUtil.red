@@ -71,7 +71,7 @@ FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener: func [l_this l_p_fu
     l_l_fullScreenInterface: 0.0 l_l_commandListener: 0.0
     l_l_fullScreenInterface: l_p_fullScreenInterface
     l_l_commandListener: l_p_commandListener
-    if (not (l_l_commandListener == 0.0)) [
+    if ((either (not (l_l_commandListener == 0.0)) [1.0] [0.0]) <> 0.0) [
         (jm_init_1__hO__xCanvas l_this l_l_fullScreenInterface)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -97,7 +97,7 @@ FullScreenUtil__m_isScreenChange_1__pZ: func [l_this l_p_isFullScreen /local l_l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not ((jm_isFeature_1__hU l_l_features (jgetf_FULL_SCREEN l_l_mainFeatureFactory)) == l_l_isFullScreen)) [
+    if ((either (not ((jm_isFeature_1__hU l_l_features (jgetf_FULL_SCREEN l_l_mainFeatureFactory)) == l_l_isFullScreen)) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
     return 0.0

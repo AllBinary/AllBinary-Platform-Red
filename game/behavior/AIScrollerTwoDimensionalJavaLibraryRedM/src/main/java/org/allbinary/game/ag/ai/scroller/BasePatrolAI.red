@@ -161,7 +161,7 @@ BasePatrolAI__m_changeDirectionIfReachedPacingAreaMax_0: func [l_this /local l_l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_totalDistance > (BasePatrolAI__uget_currentDistance l_this)) [
+    if ((either (l_l_totalDistance > (BasePatrolAI__uget_currentDistance l_this)) [1.0] [0.0]) <> 0.0) [
         (jm_nextDirection_0 l_this)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -171,12 +171,12 @@ BasePatrolAI__m_changeDirectionIfReachedPacingAreaMax_0: func [l_this /local l_l
     0.0
 ]
 BasePatrolAI__m_nextDirection_0: func [l_this] [
-    either ((BasePatrolAI__uget_lastKeyDirection l_this) == (Canvas__sget_LEFT)) [
+    either ((either ((BasePatrolAI__uget_lastKeyDirection l_this) == (Canvas__sget_LEFT)) [1.0] [0.0]) <> 0.0) [
         (BasePatrolAI__uset_keyDirection l_this (Canvas__sget_RIGHT))
         (BasePatrolAI__uset_lastKeyDirection l_this (BasePatrolAI__uget_keyDirection l_this))
         (BasePatrolAI__uset_xTotalDistance l_this 0.0)
     ] [
-        if ((BasePatrolAI__uget_lastKeyDirection l_this) == (Canvas__sget_RIGHT)) [
+        if ((either ((BasePatrolAI__uget_lastKeyDirection l_this) == (Canvas__sget_RIGHT)) [1.0] [0.0]) <> 0.0) [
             (BasePatrolAI__uset_keyDirection l_this (Canvas__sget_LEFT))
             (BasePatrolAI__uset_lastKeyDirection l_this (BasePatrolAI__uget_keyDirection l_this))
             (BasePatrolAI__uset_xTotalDistance l_this 0.0)

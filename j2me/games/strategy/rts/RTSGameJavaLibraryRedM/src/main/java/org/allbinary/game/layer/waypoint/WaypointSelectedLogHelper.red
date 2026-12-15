@@ -100,7 +100,7 @@ WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not ((jm_getParentLayer_0 l_l_advancedRTSGameLayer) == 0.0)) [
+    if ((either (not ((jm_getParentLayer_0 l_l_advancedRTSGameLayer) == 0.0)) [1.0] [0.0]) <> 0.0) [
         (jm_append_1__hS l_l_stringBuffer (jr_str (jr_lit "jls_eae96f9ceb51a0d0")))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -137,7 +137,7 @@ WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerIn
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not ((jm_getParentLayer_0 l_l_advancedRTSGameLayer) == 0.0)) [
+    if ((either (not ((jm_getParentLayer_0 l_l_advancedRTSGameLayer) == 0.0)) [1.0] [0.0]) <> 0.0) [
         (jm_append_1__hS l_l_stringBuffer (jr_str (jr_lit "jls_eae96f9ceb51a0d0")))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -348,7 +348,7 @@ WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xP
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_existingCurrentPathGeographicMapCellPosition: l_p_existingCurrentPathGeographicMapCellPosition
     l_l_currentPathGeographicMapCellPosition: l_p_currentPathGeographicMapCellPosition
-    if (l_l_existingCurrentPathGeographicMapCellPosition == 0.0) [
+    if ((either (l_l_existingCurrentPathGeographicMapCellPosition == 0.0) [1.0] [0.0]) <> 0.0) [
         (jm_putF_3__hSOS (WaypointSelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer)) (jr_str (jr_lit "jls_a61697f7b41498b8"))) (jm_toString_1__hO__xGeographicMapCellPosition (WaypointSelectedLogHelper__uget_stringUtil l_this) l_l_currentPathGeographicMapCellPosition))) l_this (jr_str (jr_lit "jls_0f86d03219a12bd5")))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -362,7 +362,7 @@ WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pO
     l_l_associatedAdvancedRTSGameLayer: l_p_associatedAdvancedRTSGameLayer
     l_l_existingNextUnvisitedPathGeographicMapCellPosition: l_p_existingNextUnvisitedPathGeographicMapCellPosition
     l_l_nextUnvisitedPathGeographicMapCellPosition: l_p_nextUnvisitedPathGeographicMapCellPosition
-    if (not (l_l_existingNextUnvisitedPathGeographicMapCellPosition == l_l_nextUnvisitedPathGeographicMapCellPosition)) [
+    if ((either (not (l_l_existingNextUnvisitedPathGeographicMapCellPosition == l_l_nextUnvisitedPathGeographicMapCellPosition)) [1.0] [0.0]) <> 0.0) [
         (jm_putF_3__hSOS (WaypointSelectedLogHelper__uget_logUtil l_this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 l_l_associatedAdvancedRTSGameLayer)) (jr_str (jr_lit "jls_ca8e8b4d2f6f9a44"))) (jm_toString_1__hO__xGeographicMapCellPosition (WaypointSelectedLogHelper__uget_stringUtil l_this) l_l_nextUnvisitedPathGeographicMapCellPosition))) l_this (jr_str (jr_lit "jls_a666d1a104af84a9")))
         if (not (jexc == 0.0)) [
             return 0.0

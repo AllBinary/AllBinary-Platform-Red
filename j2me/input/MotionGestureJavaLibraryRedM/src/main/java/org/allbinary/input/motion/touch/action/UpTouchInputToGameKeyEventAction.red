@@ -44,7 +44,7 @@ UpTouchInputToGameKeyEventAction__initFields: func [l_this] [
 ]
 UpTouchInputToGameKeyEventAction__s_getInstance_0: func [] [
     (UpTouchInputToGameKeyEventAction__clinit)
-    if ((UpTouchInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((UpTouchInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (UpTouchInputToGameKeyEventAction__sset_instance (UpTouchInputToGameKeyEventAction__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

@@ -79,7 +79,7 @@ TimedFireAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allBina
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (all [((jm_isTime_1__hL (TimedFireAI__uget_maxFireDelayTimeHelper l_this) (jgetf_startTime (GameTickTimeDelayHelperFactory__s_getInstance_0))) <> 0.0) ((jladd (jm_getLastFireTime_0 l_l_timeFiredInterface) (jgetf_delay (TimedFireAI__uget_maxFireDelayTimeHelper l_this))) < (jm_getStartTime_0 (TimedFireAI__uget_maxFireDelayTimeHelper l_this)))]) [
+    if ((either (all [((jm_isTime_1__hL (TimedFireAI__uget_maxFireDelayTimeHelper l_this) (jgetf_startTime (GameTickTimeDelayHelperFactory__s_getInstance_0))) <> 0.0) ((jladd (jm_getLastFireTime_0 l_l_timeFiredInterface) (jgetf_delay (TimedFireAI__uget_maxFireDelayTimeHelper l_this))) < (jm_getStartTime_0 (TimedFireAI__uget_maxFireDelayTimeHelper l_this)))]) [1.0] [0.0]) <> 0.0) [
         (BasicAI__m_processKeyAI_1__hI l_this (Canvas__sget_KEY_NUM1))
         if (not (jexc == 0.0)) [
             return 0.0

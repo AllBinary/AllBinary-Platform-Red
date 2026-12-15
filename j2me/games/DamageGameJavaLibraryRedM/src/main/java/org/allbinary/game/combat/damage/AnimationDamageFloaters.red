@@ -53,7 +53,7 @@ AnimationDamageFloaters__init_4: func [l_this l_p_layerInterface l_p_animationIn
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N71435: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_setFrame_1__hI (jr_aget (AnimationDamageFloaters__uget_animationInterfaceArray l_this) l_l_index) (ji ((jm_getSize_0 (jr_aget (AnimationDamageFloaters__uget_animationInterfaceArray l_this) l_l_index)) - 1.0)))
@@ -126,14 +126,14 @@ AnimationDamageFloaters__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /lo
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N72163: 0.0
-            if (not (l_l_index < (jr_alen (AnimationDamageFloaters__uget_animationInterfaceArray l_this)))) [
+            if (not ((either (l_l_index < (jr_alen (AnimationDamageFloaters__uget_animationInterfaceArray l_this))) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_animationInterface: (jr_aget (AnimationDamageFloaters__uget_animationInterfaceArray l_this) l_l_index)
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((jm_getFrame_0 l_l_animationInterface) < (ji ((jm_getAnimationSize_0 l_l_animationInterface) - 1.0))) [
+            if ((either ((jm_getFrame_0 l_l_animationInterface) < (ji ((jm_getAnimationSize_0 l_l_animationInterface) - 1.0))) [1.0] [0.0]) <> 0.0) [
                 l_l_delta: (ji (jr_imul (jm_getFrame_0 l_l_animationInterface) 20.0))
                 if (not (jexc == 0.0)) [
                     break

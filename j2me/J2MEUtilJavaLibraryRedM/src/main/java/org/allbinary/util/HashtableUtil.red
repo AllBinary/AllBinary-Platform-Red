@@ -91,7 +91,7 @@ HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable: func [l_this l_p_fromH
         if (not (jexc == 0.0)) [
             break
         ]
-        either (l_l_valueCanBeNull == 0.0) [
+        either ((either (l_l_valueCanBeNull == 0.0) [1.0] [0.0]) <> 0.0) [
         ] [
             (jm_put_2__hOO__xAny_Any l_l_hashtable l_l_keyCanBeNull l_l_valueCanBeNull)
             if (not (jexc == 0.0)) [

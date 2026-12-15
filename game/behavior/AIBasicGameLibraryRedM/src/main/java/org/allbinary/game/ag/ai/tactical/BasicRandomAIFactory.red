@@ -57,7 +57,7 @@ BasicRandomAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInp
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_visitor == 0.0) [
+    if ((either (l_l_visitor == 0.0) [1.0] [0.0]) <> 0.0) [
         (jthrow (Exception__new_1 (jr_str (jr_lit "jls_08b14a310e209c91"))))
         if (not (jexc == 0.0)) [
             return 0.0

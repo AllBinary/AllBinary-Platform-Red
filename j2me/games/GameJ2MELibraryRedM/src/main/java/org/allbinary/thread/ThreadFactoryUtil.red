@@ -95,7 +95,7 @@ ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int: func [l_this l_p_run
         return 0.0
     ]
     if ((J2MEUtil__s_isHTML_0) <> 0.0) [
-        either (any [(l_l_type == (DemoCanvas__sget_TYPE)) (l_l_type == (AllBinaryGameCanvas__sget_TYPE))]) [
+        either ((either (any [(l_l_type == (DemoCanvas__sget_TYPE)) (l_l_type == (AllBinaryGameCanvas__sget_TYPE))]) [1.0] [0.0]) <> 0.0) [
             l_l_demoGameSingleThreadStartRunnable: (RunnableCanvasSingleThreadStartRunnable__new_1 l_l_runnable)
             if (not (jexc == 0.0)) [
                 return 0.0

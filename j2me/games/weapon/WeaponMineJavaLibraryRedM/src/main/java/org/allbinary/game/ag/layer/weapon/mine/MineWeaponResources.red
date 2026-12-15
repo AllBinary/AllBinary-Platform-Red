@@ -57,7 +57,7 @@ MineWeaponResources__initFields: func [l_this] [
 ]
 MineWeaponResources__s_getInstance_0: func [] [
     (MineWeaponResources__clinit)
-    if ((MineWeaponResources__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((MineWeaponResources__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (MineWeaponResources__sset_instance (MineWeaponResources__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

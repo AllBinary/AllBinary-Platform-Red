@@ -114,7 +114,7 @@ MultiSelectPaintable__m_update_1__pO__xBasicArrayList: func [l_this l_p_list /lo
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N77819: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_rtsLayer: (jm_get_1__hI l_l_list l_l_index)
@@ -146,7 +146,7 @@ MultiSelectPaintable__m_update_1__pO__xBasicArrayList: func [l_this l_p_list /lo
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N78176: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_rootName: (jm_get_1__hI (MultiSelectPaintable__uget_rootNameList l_this) l_l_index)
@@ -157,7 +157,7 @@ MultiSelectPaintable__m_update_1__pO__xBasicArrayList: func [l_this l_p_list /lo
         if (not (jexc == 0.0)) [
             break
         ]
-        if (not (l_l_index == 0.0)) [
+        if ((either (not (l_l_index == 0.0)) [1.0] [0.0]) <> 0.0) [
             (jm_append_1__hS l_l_stringBuffer l_l_COMMA_SEP)
             if (not (jexc == 0.0)) [
                 break

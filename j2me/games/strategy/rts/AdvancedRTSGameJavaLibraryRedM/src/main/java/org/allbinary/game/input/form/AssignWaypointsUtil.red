@@ -96,7 +96,7 @@ AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer: func [l_this
                 l_l_index: (ji (l_l_index - 1.0))
             ]
             l_jfirst_N79158: 0.0
-            if (not (l_l_index >= 0.0)) [
+            if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_ownedWaypointLayer: (jm_get_1__hI l_l_list l_l_index)
@@ -119,7 +119,7 @@ AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer: func [l_this
         if (not (jexc == 0.0)) [
             break
         ]
-        if (not (l_l_waypointLayer == (NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER))) [
+        if ((either (not (l_l_waypointLayer == (NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER))) [1.0] [0.0]) <> 0.0) [
             (jm_setRtsLayer_1__hO__xPathFindingLayerInterface (AssignWaypointsUtil__uget_WAYPOINT_EVENT l_this) l_l_waypointLayer)
             if (not (jexc == 0.0)) [
                 break

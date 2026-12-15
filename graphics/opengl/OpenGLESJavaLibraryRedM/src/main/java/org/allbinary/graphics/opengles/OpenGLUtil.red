@@ -203,7 +203,7 @@ OpenGLUtil__m_addImage_1__pO__xImage: func [l_this l_p_image /local l_l_image l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not (l_l_encapsulateImage == l_l_image)) [
+    if ((either (not (l_l_encapsulateImage == l_l_image)) [1.0] [0.0]) <> 0.0) [
         (jm_add_1__hO__xImage (OpenGLUtil__uget_list l_this) l_l_encapsulateImage)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -252,7 +252,7 @@ OpenGLUtil__m_processRunnables_0: func [l_this /local l_l_runnable l_l_size l_l_
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N88931: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_runnable: (jm_get_1__hI (OpenGLUtil__uget_runnableList l_this) l_l_index)
@@ -289,7 +289,7 @@ OpenGLUtil__m_set_1__pO__xGL10: func [l_this l_p_gl /local l_l_gl l_l_size l_l_i
             l_l_index2: (ji (l_l_index2 + 1.0))
         ]
         l_jfirst_N89230: 0.0
-        if (not (l_l_index2 < l_l_size)) [
+        if (not ((either (l_l_index2 < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_image: (jm_get_1__hI (OpenGLUtil__uget_list l_this) l_l_index2)

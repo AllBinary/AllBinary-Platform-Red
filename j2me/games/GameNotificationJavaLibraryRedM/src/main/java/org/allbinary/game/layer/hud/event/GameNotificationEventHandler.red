@@ -71,7 +71,7 @@ GameNotificationEventHandler__m_removeAllListeners_0: func [l_this /local l_l_ev
     l_l_eventListenerInterface: 0.0 l_l_list: 0.0
     l_l_eventListenerInterface: (NullEventListener__sget_NULL_EVENT_LISTENER)
     l_l_list: (GameNotificationEventHandler__uget_eventListenerInterfaceList l_this)
-    if ((jm_size_0 l_l_list) > 0.0) [
+    if ((either ((jm_size_0 l_l_list) > 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_eventListenerInterface: (jr_aget (jgetf_objectArray l_l_list) 0.0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -81,7 +81,7 @@ GameNotificationEventHandler__m_removeAllListeners_0: func [l_this /local l_l_ev
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not (l_l_eventListenerInterface == (NullEventListener__sget_NULL_EVENT_LISTENER))) [
+    if ((either (not (l_l_eventListenerInterface == (NullEventListener__sget_NULL_EVENT_LISTENER))) [1.0] [0.0]) <> 0.0) [
         (jm_addListenerInterface_1__hO__xEventListenerInterface l_this l_l_eventListenerInterface)
         if (not (jexc == 0.0)) [
             return 0.0

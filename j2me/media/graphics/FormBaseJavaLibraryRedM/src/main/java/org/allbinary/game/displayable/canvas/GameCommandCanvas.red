@@ -128,7 +128,7 @@ GameCommandCanvas__init_4: func [l_this l_p_cmdListener l_p_name l_p_backgroundB
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not (l_l_cmdListener == (NullCommandListener__sget_NULL_COMMAND_LISTENER))) [
+    if ((either (not (l_l_cmdListener == (NullCommandListener__sget_NULL_COMMAND_LISTENER))) [1.0] [0.0]) <> 0.0) [
         forever [
             (jm_initMenu_0 l_this)
             if (not (jexc == 0.0)) [
@@ -260,7 +260,7 @@ GameCommandCanvas__m_initMenu_0: func [l_this /local l_l_form] [
         return 0.0
     ]
     (GameCommandCanvas__uset_menuForm l_this l_l_form)
-    if (not (l_l_form == (ScrollSelectionFormNoneFactory__s_getInstance_0))) [
+    if ((either (not (l_l_form == (ScrollSelectionFormNoneFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor l_this (ImmediateCommandFormInputProcessor__new_4 (BasicArrayListD__new_0) (0.0 - 1.0) l_this l_l_form))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -443,7 +443,7 @@ GameCommandCanvas__m_addGameKeyEvent_3__pIIZ: func [l_this l_p_keyCode l_p_devic
         if (not (jexc == 0.0)) [
             break
         ]
-        either (not (l_l_gameKey == (jgetf_NONE (GameCommandCanvas__uget_gameKeyFactory l_this)))) [
+        either ((either (not (l_l_gameKey == (jgetf_NONE (GameCommandCanvas__uget_gameKeyFactory l_this)))) [1.0] [0.0]) <> 0.0) [
             l_l_gameKeyEvent: (jm_getInstanceForInput_2__hOO (GameCommandCanvas__uget_gameKeyEventFactory l_this) l_this l_l_gameKey)
             if (not (jexc == 0.0)) [
                 break
@@ -488,7 +488,7 @@ GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ: func [l_this l_p_keyCode l_p_de
         if (not (jexc == 0.0)) [
             break
         ]
-        either (not (l_l_gameKey == (jgetf_NONE (GameCommandCanvas__uget_gameKeyFactory l_this)))) [
+        either ((either (not (l_l_gameKey == (jgetf_NONE (GameCommandCanvas__uget_gameKeyFactory l_this)))) [1.0] [0.0]) <> 0.0) [
             l_l_gameKeyEvent: (jm_getInstanceForInput_2__hOO (GameCommandCanvas__uget_gameKeyEventFactory l_this) l_this l_l_gameKey)
             if (not (jexc == 0.0)) [
                 break

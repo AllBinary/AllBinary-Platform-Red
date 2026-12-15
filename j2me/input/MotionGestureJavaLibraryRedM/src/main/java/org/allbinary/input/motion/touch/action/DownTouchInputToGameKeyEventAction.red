@@ -44,7 +44,7 @@ DownTouchInputToGameKeyEventAction__initFields: func [l_this] [
 ]
 DownTouchInputToGameKeyEventAction__s_getInstance_0: func [] [
     (DownTouchInputToGameKeyEventAction__clinit)
-    if ((DownTouchInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((DownTouchInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (DownTouchInputToGameKeyEventAction__sset_instance (DownTouchInputToGameKeyEventAction__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

@@ -58,7 +58,7 @@ NumberStringHud__init_6: func [l_this l_p_prependString l_p_max l_p_location l_p
     ]
     (NumberStringHud__uset_max l_this l_l_max)
     (NumberStringHud__uset_value l_this 0.0)
-    if (l_l_direction == 0.0) [
+    if ((either (l_l_direction == 0.0) [1.0] [0.0]) <> 0.0) [
         (jthrow (RuntimeException__new_1 (jgetf_DIRECTION_EXCEPTION (BasicHudFactory__s_getInstance_0))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -115,7 +115,7 @@ NumberStringHud__m_set_1__pI: func [l_this l_p_value /local l_l_value] [
     l_l_value: 0.0
     l_l_value: l_p_value
     (NumberStringHud__uset_value l_this l_l_value)
-    if ((NumberStringHud__uget_value l_this) > (NumberStringHud__uget_max l_this)) [
+    if ((either ((NumberStringHud__uget_value l_this) > (NumberStringHud__uget_max l_this)) [1.0] [0.0]) <> 0.0) [
         (NumberStringHud__uset_value l_this 0.0)
     ]
     (NumberStringHud__uset_valueString l_this (jm_getCharArray_1__hI (NumberStringHud__uget_primitiveLongUtil l_this) (NumberStringHud__uget_value l_this)))

@@ -95,7 +95,7 @@ GroupLayerManagerListener__m_clear_0: func [l_this /local l_l_groupList l_l_size
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N72567: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_groupList: (jr_aget (jgetf_objectArray (GroupLayerManagerListener__uget_list l_this)) l_l_index)
@@ -190,15 +190,15 @@ GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup: func [l_this 
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N73600: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        if (not (l_l_id == l_l_index)) [
+        if ((either (not (l_l_id == l_l_index)) [1.0] [0.0]) <> 0.0) [
             l_l_groupSize: (jm_getGroupSizeById_1__hI l_this l_l_index)
             if (not (jexc == 0.0)) [
                 break
             ]
-            if (not (l_l_groupSize == 0.0)) [
+            if ((either (not (l_l_groupSize == 0.0)) [1.0] [0.0]) <> 0.0) [
                 (jm_putF_3__hSOS (GroupLayerManagerListener__uget_logUtil l_this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_0a5f6128c10755bc"))) l_l_groupSize)) l_this (jr_str (jr_lit "jls_58c0e970e3e8fb11")))
                 if (not (jexc == 0.0)) [
                     break
@@ -232,7 +232,7 @@ GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList: func [l_thi
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N74072: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_groupInterfaceArray: (jr_aget (jgetf_objectArray l_l_excludeGroupList) l_l_index)
@@ -247,7 +247,7 @@ GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList: func [l_thi
                 l_l_index2: (ji (l_l_index2 + 1.0))
             ]
             l_jfirst_N74188: 0.0
-            if (not (l_l_index2 < l_l_size2)) [
+            if (not ((either (l_l_index2 < l_l_size2) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_groupInterface: (jr_aget l_l_groupInterfaceArray l_l_index2)
@@ -258,7 +258,7 @@ GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList: func [l_thi
             if (not (jexc == 0.0)) [
                 break
             ]
-            if (l_l_groupId == l_l_id) [
+            if ((either (l_l_groupId == l_l_id) [1.0] [0.0]) <> 0.0) [
                 return 1.0
             ]
         ]
@@ -288,7 +288,7 @@ GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_i
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N74589: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         if ((jnot (jm_isIdInList_2__hIO__xint_BasicArrayList l_this l_l_index l_l_excludeGroupList)) <> 0.0) [
@@ -296,7 +296,7 @@ GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_i
             if (not (jexc == 0.0)) [
                 break
             ]
-            if (l_l_groupSize >= l_l_maxSize) [
+            if ((either (l_l_groupSize >= l_l_maxSize) [1.0] [0.0]) <> 0.0) [
                 return 0.0
             ]
         ]
@@ -311,7 +311,7 @@ GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_i
 GroupLayerManagerListener__m_init_1__pI: func [l_this l_p_total /local l_l_total] [
     l_l_total: 0.0
     l_l_total: l_p_total
-    while [((jm_size_0 (GroupLayerManagerListener__uget_list l_this)) <= (ji (l_l_total + 1.0)))] [
+    while [((either ((jm_size_0 (GroupLayerManagerListener__uget_list l_this)) <= (ji (l_l_total + 1.0))) [1.0] [0.0]) <> 0.0)] [
         (jm_add_1__hO__xBasicArrayListD (GroupLayerManagerListener__uget_list l_this) (BasicArrayListD__new_0))
         if (not (jexc == 0.0)) [
             break
@@ -354,7 +354,7 @@ GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N75341: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_id: (jm_getGroupId_0 (jr_aget l_l_groupInterfaceArray l_l_index))
@@ -365,7 +365,7 @@ GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent
         if (not (jexc == 0.0)) [
             break
         ]
-        if (l_l_groupList == 0.0) [
+        if ((either (l_l_groupList == 0.0) [1.0] [0.0]) <> 0.0) [
             (jm_putF_3__hSOS (GroupLayerManagerListener__uget_logUtil l_this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_a389d084bf2f13ea"))) l_l_id)) l_this (jr_str (jr_lit "jls_2ca10d0cf6c0ee0c")))
             if (not (jexc == 0.0)) [
                 break
@@ -406,7 +406,7 @@ GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N76006: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_id: (jm_getGroupId_0 (jr_aget l_l_groupInterfaceArray l_l_index))
@@ -454,7 +454,7 @@ GroupLayerManagerListener__m_log_0: func [l_this /local l_l_stringBuffer l_l_GRO
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N76544: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_groupList: (jr_aget (jgetf_objectArray (GroupLayerManagerListener__uget_list l_this)) l_l_index)

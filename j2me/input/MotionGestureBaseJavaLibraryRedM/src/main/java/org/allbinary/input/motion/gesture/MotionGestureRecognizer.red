@@ -176,7 +176,7 @@ MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int: f
     l_l_current: l_p_current
     l_l_deviceId: l_p_deviceId
     l_l_buttonMask: l_p_buttonMask
-    if (any [((MotionGestureRecognizer__uget_previous l_this) == (MotionGestureRecognizer__uget_origin l_this)) ((MotionGestureRecognizer__uget_intermediate l_this) == (MotionGestureRecognizer__uget_origin l_this))]) [
+    if ((either (any [((MotionGestureRecognizer__uget_previous l_this) == (MotionGestureRecognizer__uget_origin l_this)) ((MotionGestureRecognizer__uget_intermediate l_this) == (MotionGestureRecognizer__uget_origin l_this))]) [1.0] [0.0]) <> 0.0) [
         (MotionGestureRecognizer__uset_previous l_this l_l_current)
         (MotionGestureRecognizer__uset_intermediate l_this l_l_current)
         return 0.0
@@ -193,7 +193,7 @@ MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int: f
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (all [((jm_abs_1__hD (MotionGestureRecognizer__uget_j2seMath l_this) (jr_f32 (jm_getDeltaX_0 (MotionGestureRecognizer__uget_line l_this)))) < l_l_minimumMotionGesture) ((jm_abs_1__hD (MotionGestureRecognizer__uget_j2seMath l_this) (jr_f32 (jm_getDeltaY_0 (MotionGestureRecognizer__uget_line l_this)))) < l_l_minimumMotionGesture)]) [
+    if ((either (all [((jm_abs_1__hD (MotionGestureRecognizer__uget_j2seMath l_this) (jr_f32 (jm_getDeltaX_0 (MotionGestureRecognizer__uget_line l_this)))) < l_l_minimumMotionGesture) ((jm_abs_1__hD (MotionGestureRecognizer__uget_j2seMath l_this) (jr_f32 (jm_getDeltaY_0 (MotionGestureRecognizer__uget_line l_this)))) < l_l_minimumMotionGesture)]) [1.0] [0.0]) <> 0.0) [
         (MotionGestureRecognizer__uset_intermediate l_this l_l_current)
         return 0.0
     ]
@@ -226,28 +226,28 @@ MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int: f
             return 0.0
         ]
     ]
-    either (l_l_absGradient > (Math__s_tan_1 (Math__s_toRadians_1 l_l_diagonalToleranceHigher))) [
-        either ((jm_getDeltaY_0 (MotionGestureRecognizer__uget_line l_this)) > 0.0) [
+    either ((either (l_l_absGradient > (Math__s_tan_1 (Math__s_toRadians_1 l_l_diagonalToleranceHigher))) [1.0] [0.0]) <> 0.0) [
+        either ((either ((jm_getDeltaY_0 (MotionGestureRecognizer__uget_line l_this)) > 0.0) [1.0] [0.0]) <> 0.0) [
             l_l_newMotionGesture: (jgetf_UP l_l_touchMotionGestureFactory)
         ] [
             l_l_newMotionGesture: (jgetf_DOWN l_l_touchMotionGestureFactory)
         ]
     ] [
-        either (l_l_absGradient < (Math__s_tan_1 (Math__s_toRadians_1 l_l_diagonalToleranceLower))) [
-            either ((jm_getDeltaX_0 (MotionGestureRecognizer__uget_line l_this)) > 0.0) [
+        either ((either (l_l_absGradient < (Math__s_tan_1 (Math__s_toRadians_1 l_l_diagonalToleranceLower))) [1.0] [0.0]) <> 0.0) [
+            either ((either ((jm_getDeltaX_0 (MotionGestureRecognizer__uget_line l_this)) > 0.0) [1.0] [0.0]) <> 0.0) [
                 l_l_newMotionGesture: (jgetf_LEFT l_l_touchMotionGestureFactory)
             ] [
                 l_l_newMotionGesture: (jgetf_RIGHT l_l_touchMotionGestureFactory)
             ]
         ] [
-            either (l_l_gradient > 0.0) [
-                either ((jm_getDeltaX_0 (MotionGestureRecognizer__uget_line l_this)) > 0.0) [
+            either ((either (l_l_gradient > 0.0) [1.0] [0.0]) <> 0.0) [
+                either ((either ((jm_getDeltaX_0 (MotionGestureRecognizer__uget_line l_this)) > 0.0) [1.0] [0.0]) <> 0.0) [
                     l_l_newMotionGesture: (jgetf_DIAGONAL_UP_LEFT l_l_touchMotionGestureFactory)
                 ] [
                     l_l_newMotionGesture: (jgetf_DIAGONAL_DOWN_RIGHT l_l_touchMotionGestureFactory)
                 ]
             ] [
-                either ((jm_getDeltaX_0 (MotionGestureRecognizer__uget_line l_this)) > 0.0) [
+                either ((either ((jm_getDeltaX_0 (MotionGestureRecognizer__uget_line l_this)) > 0.0) [1.0] [0.0]) <> 0.0) [
                     l_l_newMotionGesture: (jgetf_DIAGONAL_DOWN_LEFT l_l_touchMotionGestureFactory)
                 ] [
                     l_l_newMotionGesture: (jgetf_DIAGONAL_UP_RIGHT l_l_touchMotionGestureFactory)
@@ -312,10 +312,10 @@ MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int: 
         return 0.0
     ]
     l_l_newMotionGesture: (jgetf_NO_MOTION l_l_touchMotionGestureFactory)
-    either (l_l_button > 0.0) [
+    either ((either (l_l_button > 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_newMotionGesture: (jgetf_SCROLL_UP l_l_touchMotionGestureFactory)
     ] [
-        if (l_l_button < 0.0) [
+        if ((either (l_l_button < 0.0) [1.0] [0.0]) <> 0.0) [
             l_l_newMotionGesture: (jgetf_SCROLL_DOWN l_l_touchMotionGestureFactory)
         ]
     ]

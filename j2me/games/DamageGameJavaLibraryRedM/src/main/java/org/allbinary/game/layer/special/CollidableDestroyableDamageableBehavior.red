@@ -60,7 +60,7 @@ CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompos
     l_l_ownerLayer: 0.0 l_l_collisionLayer: 0.0
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collisionLayer: l_p_collisionLayer
-    if (not ((jr_aget (jm_getGroupInterface_0 l_l_ownerLayer) 0.0) == (jr_aget (jm_getGroupInterface_0 l_l_collisionLayer) 0.0))) [
+    if ((either (not ((jr_aget (jm_getGroupInterface_0 l_l_ownerLayer) 0.0) == (jr_aget (jm_getGroupInterface_0 l_l_collisionLayer) 0.0))) [1.0] [0.0]) <> 0.0) [
         return (CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer l_this l_l_ownerLayer l_l_collisionLayer)
     ]
     return 0.0

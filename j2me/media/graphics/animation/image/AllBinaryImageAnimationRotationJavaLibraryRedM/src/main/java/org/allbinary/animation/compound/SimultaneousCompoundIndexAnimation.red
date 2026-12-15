@@ -61,7 +61,7 @@ SimultaneousCompoundIndexAnimation__m_setFrame_1__pI: func [l_this l_p_frameInde
     l_jfirst_N68148: 1.0
     forever [
         l_jfirst_N68148: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_setFrame_1__hI (jr_aget (SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_frameIndex)
@@ -96,7 +96,7 @@ SimultaneousCompoundIndexAnimation__m_previousFrame_0: func [l_this /local l_l_i
     l_jfirst_N68542: 1.0
     forever [
         l_jfirst_N68542: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_previousFrame_0 (jr_aget (SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray l_this) l_l_index))
@@ -116,7 +116,7 @@ SimultaneousCompoundIndexAnimation__m_nextFrame_0: func [l_this /local l_l_index
     l_jfirst_N68687: 1.0
     forever [
         l_jfirst_N68687: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_nextFrame_0 (jr_aget (SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray l_this) l_l_index))
@@ -150,7 +150,7 @@ SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [
     l_jfirst_N68965: 1.0
     forever [
         l_jfirst_N68965: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_graphics l_l_x l_l_y)
@@ -174,7 +174,7 @@ SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int
     l_jfirst_N69204: 1.0
     forever [
         l_jfirst_N69204: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (jr_aget (SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_graphics l_l_x l_l_y l_l_z)
@@ -195,7 +195,7 @@ SimultaneousCompoundIndexAnimation__m_set_1__pO__xGL: func [l_this l_p_gl /local
     l_jfirst_N69471: 1.0
     forever [
         l_jfirst_N69471: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_set_1__hO__xGL (jr_aget (SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_gl)

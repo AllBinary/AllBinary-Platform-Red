@@ -72,7 +72,7 @@ PlatformFormInputMappingFactory__new_0: func [/local l_this] [
 ]
 PlatformFormInputMappingFactory__s_getInstance_0: func [] [
     (PlatformFormInputMappingFactory__clinit)
-    if ((PlatformFormInputMappingFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((PlatformFormInputMappingFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (PlatformFormInputMappingFactory__sset_instance (PlatformFormInputMappingFactory__new_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -85,7 +85,7 @@ PlatformFormInputMappingFactory__s_getInstance_0: func [] [
 PlatformFormInputMappingFactory__m_getOrCreate_0: func [l_this /local l_l_inputToGameKeyMapping l_l_gameKeyFactory l_l_e l_l_commonStrings] [
     l_l_inputToGameKeyMapping: 0.0 l_l_gameKeyFactory: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     forever [
-        if ((PlatformFormInputMappingFactory__uget_inputToGameKeyMapping l_this) == (InputToGameKeyMapping__s_getNullInstance_0)) [
+        if ((either ((PlatformFormInputMappingFactory__uget_inputToGameKeyMapping l_this) == (InputToGameKeyMapping__s_getNullInstance_0)) [1.0] [0.0]) <> 0.0) [
             l_l_inputToGameKeyMapping: (InputToGameKeyMapping__new_0)
             if (not (jexc == 0.0)) [
                 break

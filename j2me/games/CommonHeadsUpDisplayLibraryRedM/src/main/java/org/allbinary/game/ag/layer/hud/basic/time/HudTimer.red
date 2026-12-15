@@ -92,16 +92,16 @@ HudTimer__m_update_0: func [l_this /local l_l_lastLowerTime l_l_currentTime] [
     l_l_lastLowerTime: 0.0 l_l_currentTime: 0.0
     l_l_lastLowerTime: (HudTimer__uget_hundredthTime l_this)
     l_l_currentTime: (jlsub (jladd (HudTimer__uget_modifier l_this) (jgetf_startTime (HudTimer__uget_gameTickTimeDelayHelper l_this))) (HudTimer__uget_startTime l_this))
-    if (l_l_currentTime < 0.0) [
+    if ((either (l_l_currentTime < 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_currentTime: 0.0
     ]
     (HudTimer__uset_hundredthTime l_this (jldiv l_l_currentTime 100.0))
-    either ((HudTimer__uget_hundredthTime l_this) >= (HudTimer__uget_maxTime l_this)) [
-        if ((HudTimer__uget_startTime l_this) > 0.0) [
+    either ((either ((HudTimer__uget_hundredthTime l_this) >= (HudTimer__uget_maxTime l_this)) [1.0] [0.0]) <> 0.0) [
+        if ((either ((HudTimer__uget_startTime l_this) > 0.0) [1.0] [0.0]) <> 0.0) [
             (HudTimer__uset_hundrethsString l_this (HudTimer__uget_MAX l_this))
         ]
     ] [
-        if (not (l_l_lastLowerTime == (HudTimer__uget_hundredthTime l_this))) [
+        if ((either (not (l_l_lastLowerTime == (HudTimer__uget_hundredthTime l_this))) [1.0] [0.0]) <> 0.0) [
             (HudTimer__uset_hundrethsString l_this (jm_getCharArray_1__hI (HudTimer__uget_primitiveLongUtil l_this) (ji (HudTimer__uget_hundredthTime l_this))))
             if (not (jexc == 0.0)) [
                 return 0.0

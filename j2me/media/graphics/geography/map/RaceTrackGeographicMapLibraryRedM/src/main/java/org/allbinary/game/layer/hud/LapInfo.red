@@ -83,7 +83,7 @@ LapInfo__m_getTotalLaps_0: func [l_this] [
     0.0
 ]
 LapInfo__m_isDone_0: func [l_this] [
-    if ((LapInfo__uget_numberOfLaps l_this) >= (LapInfo__uget_totalLaps l_this)) [
+    if ((either ((LapInfo__uget_numberOfLaps l_this) >= (LapInfo__uget_totalLaps l_this)) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
     return 0.0

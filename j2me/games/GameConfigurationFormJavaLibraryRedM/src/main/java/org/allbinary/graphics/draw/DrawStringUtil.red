@@ -125,20 +125,20 @@ DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_in
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69122: 0.0
-        if (not (l_l_index < (jr_alen l_l_stringArray))) [
+        if (not ((either (l_l_index < (jr_alen l_l_stringArray)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_string: (jr_aget l_l_stringArray l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if (not (l_l_string == (DrawStringUtil__uget_EMPTY_STRING l_this))) [
+        if ((either (not (l_l_string == (DrawStringUtil__uget_EMPTY_STRING l_this))) [1.0] [0.0]) <> 0.0) [
             l_l_width: (jm_stringWidth_1__hS (jm_getFont_0 l_l_graphics) l_l_string)
             if (not (jexc == 0.0)) [
                 break
             ]
             l_l_minTotalLines: 1.0
-            if (l_l_width > l_l_maxWidth) [
+            if ((either (l_l_width > l_l_maxWidth) [1.0] [0.0]) <> 0.0) [
                 l_l_minTotalLines: (ji ((jidiv l_l_width l_l_maxWidth) + 1.0))
             ]
             l_l_linePortion: (jidiv (jm_length_0 l_l_string) l_l_minTotalLines)
@@ -151,18 +151,18 @@ DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_in
             if (not (jexc == 0.0)) [
                 break
             ]
-            while [(l_l_offset < l_l_size)] [
-                if ((ji (l_l_offset + l_l_currentLength)) > l_l_size) [
+            while [((either (l_l_offset < l_l_size) [1.0] [0.0]) <> 0.0)] [
+                if ((either ((ji (l_l_offset + l_l_currentLength)) > l_l_size) [1.0] [0.0]) <> 0.0) [
                     l_l_currentLength: (ji (l_l_size - l_l_offset))
                 ]
-                if (not ((ji (l_l_offset + l_l_currentLength)) == l_l_size)) [
-                    while [(all [(l_l_currentLength > 0.0) (not ((jm_charAt_1__hI (jr_aget l_l_stringArray l_l_index) (ji (l_l_offset + l_l_currentLength))) == 32.0))])] [
+                if ((either (not ((ji (l_l_offset + l_l_currentLength)) == l_l_size)) [1.0] [0.0]) <> 0.0) [
+                    while [((either (all [(l_l_currentLength > 0.0) (not ((jm_charAt_1__hI (jr_aget l_l_stringArray l_l_index) (ji (l_l_offset + l_l_currentLength))) == 32.0))]) [1.0] [0.0]) <> 0.0)] [
                         l_l_currentLength: (ji (l_l_currentLength - 1.0))
                     ]
                     if (not (jexc == 0.0)) [
                         break
                     ]
-                    if (l_l_currentLength <= 4.0) [
+                    if ((either (l_l_currentLength <= 4.0) [1.0] [0.0]) <> 0.0) [
                         l_l_currentLength: l_l_linePortion
                     ]
                 ]

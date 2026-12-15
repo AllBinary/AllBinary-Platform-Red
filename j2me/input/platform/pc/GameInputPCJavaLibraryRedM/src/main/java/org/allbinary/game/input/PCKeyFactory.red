@@ -395,7 +395,7 @@ PCKeyFactory__s_getInstance_0: func [] [
 PCKeyFactory__m_isSubmission_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    if (l_l_input == (PCKeyFactory__uget_ENTER l_this)) [
+    if ((either (l_l_input == (PCKeyFactory__uget_ENTER l_this)) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
     return 0.0
@@ -405,7 +405,7 @@ PCKeyFactory__m_isSubmission_1__pO__xInput: func [l_this l_p_input /local l_l_in
 PCKeyFactory__m_isDelete_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    if (l_l_input == (PCKeyFactory__uget_DEL l_this)) [
+    if ((either (l_l_input == (PCKeyFactory__uget_DEL l_this)) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
     return 0.0
@@ -415,7 +415,7 @@ PCKeyFactory__m_isDelete_1__pO__xInput: func [l_this l_p_input /local l_l_input]
 PCKeyFactory__m_isBackSpace_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    if (l_l_input == (PCKeyFactory__uget_BACK_SPACE l_this)) [
+    if ((either (l_l_input == (PCKeyFactory__uget_BACK_SPACE l_this)) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
     return 0.0
@@ -425,7 +425,7 @@ PCKeyFactory__m_isBackSpace_1__pO__xInput: func [l_this l_p_input /local l_l_inp
 PCKeyFactory__m_isUp_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    if (any [(l_l_input == (PCKeyFactory__uget_DPAD_UP l_this)) (l_l_input == (PCKeyFactory__uget_DPAD_UP2 l_this))]) [
+    if ((either (any [(l_l_input == (PCKeyFactory__uget_DPAD_UP l_this)) (l_l_input == (PCKeyFactory__uget_DPAD_UP2 l_this))]) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
     return 0.0
@@ -435,7 +435,7 @@ PCKeyFactory__m_isUp_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
 PCKeyFactory__m_isDown_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    if (any [(l_l_input == (PCKeyFactory__uget_DPAD_DOWN l_this)) (l_l_input == (PCKeyFactory__uget_DPAD_DOWN2 l_this))]) [
+    if ((either (any [(l_l_input == (PCKeyFactory__uget_DPAD_DOWN l_this)) (l_l_input == (PCKeyFactory__uget_DPAD_DOWN2 l_this))]) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
     return 0.0
@@ -445,7 +445,7 @@ PCKeyFactory__m_isDown_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
 PCKeyFactory__m_isLeft_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    if (any [(l_l_input == (PCKeyFactory__uget_DPAD_LEFT l_this)) (l_l_input == (PCKeyFactory__uget_DPAD_LEFT2 l_this))]) [
+    if ((either (any [(l_l_input == (PCKeyFactory__uget_DPAD_LEFT l_this)) (l_l_input == (PCKeyFactory__uget_DPAD_LEFT2 l_this))]) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
     return 0.0
@@ -455,7 +455,7 @@ PCKeyFactory__m_isLeft_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
 PCKeyFactory__m_isRight_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    if (any [(l_l_input == (PCKeyFactory__uget_DPAD_RIGHT l_this)) (l_l_input == (PCKeyFactory__uget_DPAD_RIGHT2 l_this))]) [
+    if ((either (any [(l_l_input == (PCKeyFactory__uget_DPAD_RIGHT l_this)) (l_l_input == (PCKeyFactory__uget_DPAD_RIGHT2 l_this))]) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
     return 0.0
@@ -465,7 +465,7 @@ PCKeyFactory__m_isRight_1__pO__xInput: func [l_this l_p_input /local l_l_input] 
 PCKeyFactory__m_isEnter_1__pO__xInput: func [l_this l_p_input /local l_l_input] [
     l_l_input: 0.0
     l_l_input: l_p_input
-    if (l_l_input == (PCKeyFactory__uget_ENTER l_this)) [
+    if ((either (l_l_input == (PCKeyFactory__uget_ENTER l_this)) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
     return 0.0

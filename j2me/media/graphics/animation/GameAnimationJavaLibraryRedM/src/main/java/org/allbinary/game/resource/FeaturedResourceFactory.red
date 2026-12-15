@@ -112,7 +112,7 @@ FeaturedResourceFactory__m_init_1__pI: func [l_this l_p_level /local l_l_level l
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N68986: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_featureInterface: (jr_aget (jgetf_objectArray (FeaturedResourceFactory__uget_list l_this)) l_l_index)
@@ -131,7 +131,7 @@ FeaturedResourceFactory__m_init_1__pI: func [l_this l_p_level /local l_l_level l
         if (not (jexc == 0.0)) [
             break
         ]
-        if (all [(l_l_isLoadingLevel <> 0.0) (l_l_isFeature <> 0.0)]) [
+        if ((either (all [(l_l_isLoadingLevel <> 0.0) (l_l_isFeature <> 0.0)]) [1.0] [0.0]) <> 0.0) [
             (jm_init_1__hI l_l_featureInterface l_l_level)
             if (not (jexc == 0.0)) [
                 break

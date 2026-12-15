@@ -93,10 +93,10 @@ ImageCache__m_getIndex_1__pO__xAny: func [l_this l_p_key /local l_l_key l_l_gdRe
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N75556: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        if ((jr_aget l_l_resourceStringArray l_l_index) == l_l_key) [
+        if ((either ((jr_aget l_l_resourceStringArray l_l_index) == l_l_key) [1.0] [0.0]) <> 0.0) [
             return l_l_index
         ]
     ]
@@ -127,9 +127,9 @@ ImageCache__m_get_3__pSII: func [l_this l_p_caller l_p_width l_p_height /local l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_image == (NullImage__sget_NULL_IMAGE)) [
+    if ((either (l_l_image == (NullImage__sget_NULL_IMAGE)) [1.0] [0.0]) <> 0.0) [
         (ImageCache__uset_volume l_this (jladd (ImageCache__uget_volume l_this) (ji (jr_imul l_l_width l_l_height))))
-        if ((ImageCache__uget_volume l_this) > 32000.0) [
+        if ((either ((ImageCache__uget_volume l_this) > 32000.0) [1.0] [0.0]) <> 0.0) [
             (jm_gc_0 (ImageCache__uget_tsUtil l_this))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -141,8 +141,8 @@ ImageCache__m_get_3__pSII: func [l_this l_p_caller l_p_width l_p_height /local l
             return 0.0
         ]
         l_l_widths: (ImageCache__uget_widths l_this)
-        if ((ImageCache__uget_nextIndex l_this) > (ji ((jr_alen l_l_widths) - 1.0))) [
-            if (l_l_foundIndex == (0.0 - 1.0)) [
+        if ((either ((ImageCache__uget_nextIndex l_this) > (ji ((jr_alen l_l_widths) - 1.0))) [1.0] [0.0]) <> 0.0) [
+            if ((either (l_l_foundIndex == (0.0 - 1.0)) [1.0] [0.0]) <> 0.0) [
                 l_l_foundIndex: (ImageCache__uget_nextIndex l_this)
                 (jr_aset l_l_widths (ImageCache__uget_nextIndex l_this) l_l_width)
                 if (not (jexc == 0.0)) [
@@ -171,7 +171,7 @@ ImageCache__m_getWithKey_1__pO__xAny: func [l_this l_p_key /local l_l_key l_l_im
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_image == (NullImage__sget_NULL_IMAGE)) [
+    if ((either (l_l_image == (NullImage__sget_NULL_IMAGE)) [1.0] [0.0]) <> 0.0) [
         l_l_resourceUtil: (ResourceUtil__s_getInstance_0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -180,7 +180,7 @@ ImageCache__m_getWithKey_1__pO__xAny: func [l_this l_p_key /local l_l_key l_l_im
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if (l_l_resourceInputStream == 0.0) [
+        if ((either (l_l_resourceInputStream == 0.0) [1.0] [0.0]) <> 0.0) [
             (jthrow (RuntimeException__new_1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_04e16b5a80285ce1"))) (jm_toString_1__hO__xAny (StringUtil__s_getInstance_0) l_l_key)))))
             if (not (jexc == 0.0)) [
                 return 0.0

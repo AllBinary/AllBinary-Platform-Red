@@ -86,7 +86,7 @@ PreLogUtil__s_putOE_4__pSOSO: func [l_p_specialMessage l_p_anyType l_p_functionN
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not ((jr_classNameOf l_l_anyType) == 0.0)) [
+    if ((either (not ((jr_classNameOf l_l_anyType) == 0.0)) [1.0] [0.0]) <> 0.0) [
         l_l_className: (jr_newString1 (jr_classNameOf l_l_anyType))
         if (not (jexc == 0.0)) [
             return 0.0

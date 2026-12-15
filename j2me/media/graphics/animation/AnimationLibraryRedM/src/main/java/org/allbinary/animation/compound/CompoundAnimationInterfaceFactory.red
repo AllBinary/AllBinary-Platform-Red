@@ -70,7 +70,7 @@ CompoundAnimationInterfaceFactory__m_getInstance_1__pI: func [l_this l_p_instanc
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N67160: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset l_l_animationInterfaceArray l_l_index (jm_getInstance_1__hI (jr_aget (CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP l_this) l_l_index) l_l_instanceId))
@@ -115,7 +115,7 @@ CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties: fu
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N67688: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_setInitialScale_1__hO__xScaleProperties (jr_aget (CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP l_this) l_l_index) l_l_scaleProperties)

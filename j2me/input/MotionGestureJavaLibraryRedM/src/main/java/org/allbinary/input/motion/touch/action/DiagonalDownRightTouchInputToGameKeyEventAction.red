@@ -44,7 +44,7 @@ DiagonalDownRightTouchInputToGameKeyEventAction__initFields: func [l_this] [
 ]
 DiagonalDownRightTouchInputToGameKeyEventAction__s_getInstance_0: func [] [
     (DiagonalDownRightTouchInputToGameKeyEventAction__clinit)
-    if ((DiagonalDownRightTouchInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((DiagonalDownRightTouchInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (DiagonalDownRightTouchInputToGameKeyEventAction__sset_instance (DiagonalDownRightTouchInputToGameKeyEventAction__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

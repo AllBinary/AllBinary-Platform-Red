@@ -108,7 +108,7 @@ CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker: func [l_this l_p_st
             l_l_i: (ji (l_l_i + 1.0))
         ]
         l_jfirst_N69269: 0.0
-        if (not (l_l_i < l_l_size)) [
+        if (not ((either (l_l_i < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_word: (jm_get_1__hI l_l_list l_l_i)

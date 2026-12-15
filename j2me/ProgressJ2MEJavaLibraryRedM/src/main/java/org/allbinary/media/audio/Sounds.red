@@ -104,14 +104,14 @@ Sounds__m_init_0: func [l_this /local l_l_commonLabels l_l_progressCanvas l_l_so
             l_l_i: (ji (l_l_i + 1.0))
         ]
         l_jfirst_N82586: 0.0
-        if (not (l_l_i < (jr_alen l_l_soundInterfaceArray))) [
+        if (not ((either (l_l_i < (jr_alen l_l_soundInterfaceArray)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_soundInterface: (jr_aget l_l_soundInterfaceArray l_l_i)
         if (not (jexc == 0.0)) [
             break
         ]
-        if (not (l_l_soundInterface == 0.0)) [
+        if ((either (not (l_l_soundInterface == 0.0)) [1.0] [0.0]) <> 0.0) [
             l_l_indexInteger: (jm_getAt_1__hI l_l_smallIntegerSingletonFactory l_l_i)
             if (not (jexc == 0.0)) [
                 break
@@ -190,15 +190,15 @@ Sounds__m_stopAll_0: func [l_this /local l_l_soundInterfaceArray l_l_progressCan
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N83543: 0.0
-        if (not (l_l_index < (jr_alen l_l_soundInterfaceArray))) [
+        if (not ((either (l_l_index < (jr_alen l_l_soundInterfaceArray)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        if (not ((jr_aget l_l_soundInterfaceArray l_l_index) == 0.0)) [
+        if ((either (not ((jr_aget l_l_soundInterfaceArray l_l_index) == 0.0)) [1.0] [0.0]) <> 0.0) [
             l_l_player: (jm_getPlayerP_0 (jr_aget l_l_soundInterfaceArray l_l_index))
             if (not (jexc == 0.0)) [
                 break
             ]
-            if (not (l_l_player == 0.0)) [
+            if ((either (not (l_l_player == 0.0)) [1.0] [0.0]) <> 0.0) [
                 (jm_stop_0 l_l_player)
                 if (not (jexc == 0.0)) [
                     break
@@ -238,15 +238,15 @@ Sounds__m_closeAll_0: func [l_this /local l_l_soundInterfaceArray l_l_progressCa
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N84048: 0.0
-        if (not (l_l_index < (jr_alen l_l_soundInterfaceArray))) [
+        if (not ((either (l_l_index < (jr_alen l_l_soundInterfaceArray)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        if (not ((jr_aget l_l_soundInterfaceArray l_l_index) == 0.0)) [
+        if ((either (not ((jr_aget l_l_soundInterfaceArray l_l_index) == 0.0)) [1.0] [0.0]) <> 0.0) [
             l_l_player: (jm_getPlayerP_0 (jr_aget l_l_soundInterfaceArray l_l_index))
             if (not (jexc == 0.0)) [
                 break
             ]
-            if (not (l_l_player == 0.0)) [
+            if ((either (not (l_l_player == 0.0)) [1.0] [0.0]) <> 0.0) [
                 (jm_close_0 l_l_player)
                 if (not (jexc == 0.0)) [
                     break

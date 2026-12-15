@@ -154,7 +154,7 @@ GameInfo__m_setCurrentLevel_1__pI: func [l_this l_p_currentLevel /local l_l_curr
     0.0
 ]
 GameInfo__m_nextGameLevel_0: func [l_this] [
-    if ((jm_getCurrentLevel_0 l_this) < (jm_getHighestLevel_0 l_this)) [
+    if ((either ((jm_getCurrentLevel_0 l_this) < (jm_getHighestLevel_0 l_this)) [1.0] [0.0]) <> 0.0) [
         (GameInfo__uset_currentLevel l_this (ji ((GameInfo__uget_currentLevel l_this) + 1.0)))
     ]
     (jm_putF_3__hSOS (GameInfo__uget_logUtil l_this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_NEXT (CommonLabels__s_getInstance_0))) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (GameInfo__uget_NEW_LEVEL l_this)) (jm_getCurrentLevel_0 l_this))) l_this (GameInfo__uget_NEXT_GAME_LEVEL l_this))
@@ -165,14 +165,14 @@ GameInfo__m_nextGameLevel_0: func [l_this] [
     0.0
 ]
 GameInfo__m_previousGameLevel_0: func [l_this] [
-    if ((jm_getCurrentLevel_0 l_this) > 1.0) [
+    if ((either ((jm_getCurrentLevel_0 l_this) > 1.0) [1.0] [0.0]) <> 0.0) [
         (GameInfo__uset_currentLevel l_this (ji ((GameInfo__uget_currentLevel l_this) - 1.0)))
     ]
     return 0.0
     0.0
 ]
 GameInfo__m_isLastLevel_0: func [l_this] [
-    either ((jm_getCurrentLevel_0 l_this) >= (jm_getHighestLevel_0 l_this)) [
+    either ((either ((jm_getCurrentLevel_0 l_this) >= (jm_getHighestLevel_0 l_this)) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ] [
         return 0.0

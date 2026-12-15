@@ -130,7 +130,7 @@ CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_i
     l_l_x: l_p_x
     l_l_y: l_p_y
     l_l_z: l_p_z
-    either ((CountedLayerInterfaceFactoryPart__uget_total l_this) > 0.0) [
+    either ((either ((CountedLayerInterfaceFactoryPart__uget_total l_this) > 0.0) [1.0] [0.0]) <> 0.0) [
         (jm_setTotal_1__hI l_this (ji ((CountedLayerInterfaceFactoryPart__uget_total l_this) - 1.0)))
         if (not (jexc == 0.0)) [
             return 0.0

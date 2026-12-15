@@ -122,7 +122,7 @@ GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics: func [l_this l_p_g
             l_l_index: (ji (l_l_index - 2.0))
         ]
         l_jfirst_N71240: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_charArray: (jr_aget (GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray l_this) l_l_index)

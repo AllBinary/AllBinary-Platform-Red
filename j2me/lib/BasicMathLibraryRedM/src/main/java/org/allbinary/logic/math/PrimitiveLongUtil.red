@@ -46,7 +46,7 @@ PrimitiveLongUtil__s_createPowerOfTen_1__pI: func [l_p_powerOfTen /local l_l_pow
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not ((jirem l_l_powerOfTen 10.0) == 0.0)) [
+    if ((either (not ((jirem l_l_powerOfTen 10.0) == 0.0)) [1.0] [0.0]) <> 0.0) [
         l_l_logUtil: (LogUtil__s_getInstance_0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -100,14 +100,14 @@ PrimitiveLongUtil__new_2: func [l_p_powerOfTen l_p_unused /local l_this] [
 PrimitiveLongUtil__m_getCharArray_1__pI: func [l_this l_p_value /local l_l_value l_l_index l_l_div l_l_lastValue l_l_digit] [
     l_l_value: 0.0 l_l_index: 0.0 l_l_div: 0.0 l_l_lastValue: 0.0 l_l_digit: 0.0
     l_l_value: l_p_value
-    if (l_l_value < 10.0) [
+    if ((either (l_l_value < 10.0) [1.0] [0.0]) <> 0.0) [
         (jm_setCurrentTotalDigits_1__hI l_this 1.0)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
         return (jr_aget (jgetf_NUMBER_CHAR_ARRAYS (PrimitiveLongUtil__uget_primitiveLongSingleton l_this)) l_l_value)
     ]
-    if (l_l_value > (PrimitiveLongUtil__uget_maxValue l_this)) [
+    if ((either (l_l_value > (PrimitiveLongUtil__uget_maxValue l_this)) [1.0] [0.0]) <> 0.0) [
         (jm_setCurrentTotalDigits_1__hI l_this 3.0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -117,10 +117,10 @@ PrimitiveLongUtil__m_getCharArray_1__pI: func [l_this l_p_value /local l_l_value
     l_l_index: 0.0
     l_l_div: (PrimitiveLongUtil__uget_powerOfTen l_this)
     l_l_lastValue: 0.0
-    while [(l_l_div >= 1.0)] [
+    while [((either (l_l_div >= 1.0) [1.0] [0.0]) <> 0.0)] [
         l_l_digit: (jidiv (ji (l_l_value - l_l_lastValue)) l_l_div)
-        if (all [(l_l_digit >= 0.0) (l_l_digit < 10.0)]) [
-            either (all [(l_l_digit == 0.0) (l_l_index == 0.0)]) [
+        if ((either (all [(l_l_digit >= 0.0) (l_l_digit < 10.0)]) [1.0] [0.0]) <> 0.0) [
+            either ((either (all [(l_l_digit == 0.0) (l_l_index == 0.0)]) [1.0] [0.0]) <> 0.0) [
             ] [
                 (jr_aset (PrimitiveLongUtil__uget_charArray l_this) (ji ((l_l_index: (ji (l_l_index + 1.0))) - 1.0)) (jr_aget (jgetf_NUMBER_CHAR_ARRAY (PrimitiveLongUtil__uget_primitiveLongSingleton l_this)) l_l_digit))
                 if (not (jexc == 0.0)) [

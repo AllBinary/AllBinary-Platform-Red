@@ -119,7 +119,7 @@ LicenseInitInfo__m_getServerList_0: func [l_this] [
 LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList: func [l_this l_p_servers /local l_l_servers] [
     l_l_servers: 0.0
     l_l_servers: l_p_servers
-    if ((DebugFactory__s_getInstance_0) == (NoDebug__s_getInstance_0)) [
+    if ((either ((DebugFactory__s_getInstance_0) == (NoDebug__s_getInstance_0)) [1.0] [0.0]) <> 0.0) [
         (LicenseInitInfo__uset_serverList l_this l_l_servers)
     ]
     return 0.0

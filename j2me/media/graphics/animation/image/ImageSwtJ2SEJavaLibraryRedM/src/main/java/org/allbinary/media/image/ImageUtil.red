@@ -139,7 +139,7 @@ ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean: func [
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N96644: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_bufferedImage: (jr_aget l_l_bufferedImageArray l_l_index)
@@ -183,7 +183,7 @@ ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean: fun
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N97319: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_bufferedImage: (jr_aget l_l_bufferedImageArray l_l_index)
@@ -226,7 +226,7 @@ ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean: 
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N97922: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset l_l_scaledBufferedImageArray l_l_index (jm_createBufferedImage5_4__hOIIZ l_this (jr_aget l_l_bufferedImageArray l_l_index) l_l_width l_l_height l_l_scale))
@@ -289,7 +289,7 @@ ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_b
     ]
     l_l_dx: 0.0
     l_l_dy: 0.0
-    if (all [((jnot l_l_scale) <> 0.0) (l_l_allowTranslate <> 0.0)]) [
+    if ((either (all [((jnot l_l_scale) <> 0.0) (l_l_allowTranslate <> 0.0)]) [1.0] [0.0]) <> 0.0) [
         l_l_dx: (jr_f32 ((jr_f32 ((jr_f32 l_l_newWidth) - l_l_width)) / 2.0))
         l_l_dy: (jr_f32 ((jr_f32 ((jr_f32 l_l_newHeight) - l_l_height)) / 2.0))
         (jm_putF_3__hSOS (ImageUtil__uget_logUtil l_this) (jm_toString_0 (jm_appendfloat_1__hD (jm_append_1__hS (jm_appendfloat_1__hD (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_ad50731feee7a05d"))) l_l_dx) (jr_str (jr_lit "jls_5aa435bbf6c903f6"))) l_l_dy)) l_this (ImageUtil__uget_CREATE_BUFFERED_IMAGE l_this))

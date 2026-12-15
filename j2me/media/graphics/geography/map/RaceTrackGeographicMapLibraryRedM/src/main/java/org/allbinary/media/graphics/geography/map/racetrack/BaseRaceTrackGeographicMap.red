@@ -55,7 +55,7 @@ BaseRaceTrackGeographicMap__init_7: func [l_this l_p_raceTrackInfo l_p_raceTrack
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not ((jm_getColumns_0 l_l_miniTiledLayer) == (jm_getColumns_0 (jm_getGeographicMapCellPositionFactory_0 l_this)))) [
+    if ((either (not ((jm_getColumns_0 l_l_miniTiledLayer) == (jm_getColumns_0 (jm_getGeographicMapCellPositionFactory_0 l_this)))) [1.0] [0.0]) <> 0.0) [
         l_l_error: (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_a8e29e44da0fd7f6"))) (jm_getColumns_0 l_l_miniTiledLayer)) (jr_str (jr_lit "jls_c41912f75657b271"))) (jm_getColumns_0 (jm_getGeographicMapCellPositionFactory_0 l_this))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -73,7 +73,7 @@ BaseRaceTrackGeographicMap__init_7: func [l_this l_p_raceTrackInfo l_p_raceTrack
             return 0.0
         ]
     ]
-    if (not ((jm_getRows_0 l_l_miniTiledLayer) == (jm_getRows_0 (jm_getGeographicMapCellPositionFactory_0 l_this)))) [
+    if ((either (not ((jm_getRows_0 l_l_miniTiledLayer) == (jm_getRows_0 (jm_getGeographicMapCellPositionFactory_0 l_this)))) [1.0] [0.0]) <> 0.0) [
         l_l_error: (jr_str (jr_lit "jls_26b292acc01d0d74"))
         l_l_commonStrings: (CommonStrings__s_getInstance_0)
         if (not (jexc == 0.0)) [

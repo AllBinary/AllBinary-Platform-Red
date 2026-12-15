@@ -117,7 +117,7 @@ UpGameKeyEventHandler__m_removeAllListeners_0: func [l_this /local l_l_index l_j
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N67439: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_removeAllListeners_0 (jr_aget (UpGameKeyEventHandler__sget_instanceArray) l_l_index))
@@ -145,7 +145,7 @@ UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInter
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N67640: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface (jr_aget (UpGameKeyEventHandler__sget_instanceArray) l_l_index) l_l_eventListenerInterface)
@@ -173,7 +173,7 @@ UpGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface: func [l_
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N67872: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_removeListener_1__hO__xEventListenerInterface (jr_aget (UpGameKeyEventHandler__sget_instanceArray) l_l_index) l_l_eventListenerInterface)

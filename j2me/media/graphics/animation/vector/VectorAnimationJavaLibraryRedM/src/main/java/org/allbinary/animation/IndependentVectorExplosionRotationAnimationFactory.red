@@ -81,7 +81,7 @@ IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO
     l_l_animationInterface: 0.0 l_l_frame: 0.0 l_l_rotationAnimationInterface: 0.0 l_l_points: 0.0
     l_l_animationInterface: l_p_animationInterface
     l_l_frame: 0.0
-    if (not (l_l_animationInterface == 0.0)) [
+    if ((either (not (l_l_animationInterface == 0.0)) [1.0] [0.0]) <> 0.0) [
         l_l_rotationAnimationInterface: l_l_animationInterface
         l_l_frame: (jm_getFrame_0 l_l_rotationAnimationInterface)
         if (not (jexc == 0.0)) [

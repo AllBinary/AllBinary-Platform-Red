@@ -76,25 +76,25 @@ ColorTemperatureUtil__m_getBasicColor_1__pI: func [l_this l_p_thirdTemp /local l
     l_l_thirdTemp: 0.0 l_l_basicColor: 0.0
     l_l_thirdTemp: l_p_thirdTemp
     l_l_basicColor: (jgetf_RED (ColorTemperatureUtil__uget_basicColorFactory l_this))
-    either (l_l_thirdTemp > 3700.0) [
+    either ((either (l_l_thirdTemp > 3700.0) [1.0] [0.0]) <> 0.0) [
         l_l_basicColor: (jgetf_PURPLE (ColorTemperatureUtil__uget_basicColorFactory l_this))
     ] [
-        either (l_l_thirdTemp > 3200.0) [
+        either ((either (l_l_thirdTemp > 3200.0) [1.0] [0.0]) <> 0.0) [
             l_l_basicColor: (jgetf_BLUE (ColorTemperatureUtil__uget_basicColorFactory l_this))
         ] [
-            either (l_l_thirdTemp > 2700.0) [
+            either ((either (l_l_thirdTemp > 2700.0) [1.0] [0.0]) <> 0.0) [
                 l_l_basicColor: (jgetf_PUCE (ColorTemperatureUtil__uget_basicColorFactory l_this))
             ] [
-                either (l_l_thirdTemp > 2200.0) [
+                either ((either (l_l_thirdTemp > 2200.0) [1.0] [0.0]) <> 0.0) [
                     l_l_basicColor: (jgetf_WHITE (ColorTemperatureUtil__uget_basicColorFactory l_this))
                 ] [
-                    either (l_l_thirdTemp > 1700.0) [
+                    either ((either (l_l_thirdTemp > 1700.0) [1.0] [0.0]) <> 0.0) [
                         l_l_basicColor: (jgetf_GREEN (ColorTemperatureUtil__uget_basicColorFactory l_this))
                     ] [
-                        either (l_l_thirdTemp > 1200.0) [
+                        either ((either (l_l_thirdTemp > 1200.0) [1.0] [0.0]) <> 0.0) [
                             l_l_basicColor: (jgetf_YELLOW (ColorTemperatureUtil__uget_basicColorFactory l_this))
                         ] [
-                            if (l_l_thirdTemp > 700.0) [
+                            if ((either (l_l_thirdTemp > 700.0) [1.0] [0.0]) <> 0.0) [
                                 l_l_basicColor: (jgetf_ORANGE (ColorTemperatureUtil__uget_basicColorFactory l_this))
                             ]
                         ]

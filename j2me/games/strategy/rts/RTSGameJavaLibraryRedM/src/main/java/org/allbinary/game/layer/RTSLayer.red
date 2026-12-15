@@ -474,7 +474,7 @@ RTSLayer__m_upgrade_0: func [l_this] [
     0.0
 ]
 RTSLayer__m_isCompleted_0: func [l_this] [
-    either ((RTSLayer__uget_hackVerticleBuild l_this) < (RTSLayer__uget_BUILD_VALUE l_this)) [
+    either ((either ((RTSLayer__uget_hackVerticleBuild l_this) < (RTSLayer__uget_BUILD_VALUE l_this)) [1.0] [0.0]) <> 0.0) [
         return 0.0
     ] [
         return 1.0
@@ -520,7 +520,7 @@ RTSLayer__m_getUpgradeCost_0: func [l_this] [
     0.0
 ]
 RTSLayer__m_isUpgradeable_0: func [l_this] [
-    either ((jm_getLevel_0 l_this) < (jm_getMaxLevel_0 l_this)) [
+    either ((either ((jm_getLevel_0 l_this) < (jm_getMaxLevel_0 l_this)) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ] [
         return 0.0
@@ -529,7 +529,7 @@ RTSLayer__m_isUpgradeable_0: func [l_this] [
     0.0
 ]
 RTSLayer__m_isDowngradeable_0: func [l_this] [
-    either ((jm_getLevel_0 l_this) > 1.0) [
+    either ((either ((jm_getLevel_0 l_this) > 1.0) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ] [
         return 0.0
@@ -839,7 +839,7 @@ RTSLayer__s_isRTSLayer_1__pO: func [l_p_layerInterface /local l_l_layerInterface
     l_l_layerInterface: 0.0
     (RTSLayer__clinit)
     l_l_layerInterface: l_p_layerInterface
-    if (all [((jm_getType_0 l_l_layerInterface) >= (RTSLayer__s_getMinStaticType_0)) ((jm_getType_0 l_l_layerInterface) <= (RTSLayer__s_getMaxStaticType_0))]) [
+    if ((either (all [((jm_getType_0 l_l_layerInterface) >= (RTSLayer__s_getMinStaticType_0)) ((jm_getType_0 l_l_layerInterface) <= (RTSLayer__s_getMaxStaticType_0))]) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
     return 0.0

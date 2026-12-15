@@ -69,7 +69,7 @@ CollidableUnitBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_Collidab
         return 0.0
     ]
     l_l_rtsLayer: l_l_collidableInterfaceCompositeInterface
-    if ((jm_getType_0 l_l_rtsLayer) == (UnitLayer__s_getStaticType_0)) [
+    if ((either ((jm_getType_0 l_l_rtsLayer) == (UnitLayer__s_getStaticType_0)) [1.0] [0.0]) <> 0.0) [
         (jm_collideUnit_2__hOO__xCollidableCompositeLayer_UnitLayer l_this l_l_ownerLayer l_l_rtsLayer)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -96,10 +96,10 @@ CollidableUnitBehavior__m_steer_2__pOO__xCollidableCompositeLayer_CollidableComp
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (any [(l_l_angle < 90.0) (l_l_angle > 270.0)]) [
+    either ((either (any [(l_l_angle < 90.0) (l_l_angle > 270.0)]) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ] [
-        if (any [(l_l_angle >= 90.0) (l_l_angle <= 270.0)]) [
+        if ((either (any [(l_l_angle >= 90.0) (l_l_angle <= 270.0)]) [1.0] [0.0]) <> 0.0) [
             (jm_add_1__hU__xGameKeyEvent (jm_getGameKeyEventList_0 l_l_ownerUnitLayer) (jm_getInstanceForKey_2__hOU (GameKeyEventFactory__s_getInstance_0) l_l_ownerUnitLayer (Canvas__sget_RIGHT)))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -119,7 +119,7 @@ CollidableUnitBehavior__m_chase_2__pOO__xCollidableCompositeLayer_CollidableComp
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collidableInterfaceCompositeInterface: l_p_collidableInterfaceCompositeInterface
     l_l_rtsLayer: l_l_collidableInterfaceCompositeInterface
-    if ((jm_getType_0 l_l_rtsLayer) == (UnitLayer__s_getStaticType_0)) [
+    if ((either ((jm_getType_0 l_l_rtsLayer) == (UnitLayer__s_getStaticType_0)) [1.0] [0.0]) <> 0.0) [
         if ((jnot (jm_contains_1__hO__xCollidableCompositeLayer (jm_getList_0 (CollidableUnitBehavior__uget_simpleSteeringVisitor l_this)) l_l_collidableInterfaceCompositeInterface)) <> 0.0) [
             (jm_add_1__hO__xCollidableCompositeLayer (jm_getList_0 (CollidableUnitBehavior__uget_simpleSteeringVisitor l_this)) l_l_collidableInterfaceCompositeInterface)
             if (not (jexc == 0.0)) [
@@ -168,7 +168,7 @@ CollidableUnitBehavior__m_collideUnit_2__pOO__xCollidableCompositeLayer_UnitLaye
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (all [((jm_getXP_0 l_l_ownerLayer) < (jm_getXP_0 l_l_unitLayer)) ((jm_getX2_0 l_l_ownerLayer) > (jm_getXP_0 l_l_unitLayer))]) [
+    if ((either (all [((jm_getXP_0 l_l_ownerLayer) < (jm_getXP_0 l_l_unitLayer)) ((jm_getX2_0 l_l_ownerLayer) > (jm_getXP_0 l_l_unitLayer))]) [1.0] [0.0]) <> 0.0) [
         l_l_diff: (ji ((jm_getWidth_0 l_l_ownerLayer) + 1.0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -226,7 +226,7 @@ CollidableUnitBehavior__m_collideUnit_2__pOO__xCollidableCompositeLayer_UnitLaye
             ]
         ]
     ]
-    if (all [((jm_getYP_0 l_l_ownerLayer) < (jm_getYP_0 l_l_unitLayer)) ((jm_getY2_0 l_l_ownerLayer) > (jm_getYP_0 l_l_unitLayer))]) [
+    if ((either (all [((jm_getYP_0 l_l_ownerLayer) < (jm_getYP_0 l_l_unitLayer)) ((jm_getY2_0 l_l_ownerLayer) > (jm_getYP_0 l_l_unitLayer))]) [1.0] [0.0]) <> 0.0) [
         l_l_diff: (ji ((jm_getHeight_0 l_l_ownerLayer) + 1.0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -333,7 +333,7 @@ SimpleSteeringVisitor__m_visit_1__pO__xAny: func [l_this l_p_anyType /local l_l_
     ]
     forever [
         l_l_ownerLayer: l_l_anyType
-        if ((jm_size_0 (jm_getList_0 l_this)) > 0.0) [
+        if ((either ((jm_size_0 (jm_getList_0 l_this)) > 0.0) [1.0] [0.0]) <> 0.0) [
             l_l_allbinaryLayer: (jm_get_1__hI (jm_getList_0 l_this) 0.0)
             if (not (jexc == 0.0)) [
                 break

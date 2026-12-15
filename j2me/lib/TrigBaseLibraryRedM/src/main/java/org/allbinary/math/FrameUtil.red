@@ -92,15 +92,15 @@ FrameUtil__m_adjustAngleToFrameAngle_1__pI: func [l_this l_p_currentAngle /local
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_currentAngle > 359.0) [
+    if ((either (l_l_currentAngle > 359.0) [1.0] [0.0]) <> 0.0) [
         l_l_currentAngle: (ji (l_l_currentAngle - (jgetf_TOTAL_ANGLE l_l_angleFactory)))
-        while [(l_l_currentAngle > 359.0)] [
+        while [((either (l_l_currentAngle > 359.0) [1.0] [0.0]) <> 0.0)] [
             l_l_currentAngle: (ji (l_l_currentAngle - (jgetf_TOTAL_ANGLE l_l_angleFactory)))
         ]
     ]
-    if (l_l_currentAngle < 0.0) [
+    if ((either (l_l_currentAngle < 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_currentAngle: (ji (l_l_currentAngle + (jgetf_TOTAL_ANGLE l_l_angleFactory)))
-        while [(l_l_currentAngle < 0.0)] [
+        while [((either (l_l_currentAngle < 0.0) [1.0] [0.0]) <> 0.0)] [
             l_l_currentAngle: (ji (l_l_currentAngle + (jgetf_TOTAL_ANGLE l_l_angleFactory)))
         ]
     ]

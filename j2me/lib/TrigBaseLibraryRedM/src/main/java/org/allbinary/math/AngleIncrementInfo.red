@@ -118,16 +118,16 @@ AngleIncrementInfo__m_getClosestGeneralDirection_1__pI: func [l_this l_p_angle /
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((ji ((jm_intValue_0 (AngleIncrementInfo__uget_UP_FRAME l_this)) - l_l_angle)) < (ji ((jm_intValue_0 l_l_closestDirection) - l_l_angle))) [
+    if ((either ((ji ((jm_intValue_0 (AngleIncrementInfo__uget_UP_FRAME l_this)) - l_l_angle)) < (ji ((jm_intValue_0 l_l_closestDirection) - l_l_angle))) [1.0] [0.0]) <> 0.0) [
         l_l_closestDirection: (AngleIncrementInfo__uget_UP_FRAME l_this)
     ]
-    if ((ji ((jm_intValue_0 (AngleIncrementInfo__uget_DOWN_FRAME l_this)) - l_l_angle)) < (ji ((jm_intValue_0 l_l_closestDirection) - l_l_angle))) [
+    if ((either ((ji ((jm_intValue_0 (AngleIncrementInfo__uget_DOWN_FRAME l_this)) - l_l_angle)) < (ji ((jm_intValue_0 l_l_closestDirection) - l_l_angle))) [1.0] [0.0]) <> 0.0) [
         l_l_closestDirection: (AngleIncrementInfo__uget_DOWN_FRAME l_this)
     ]
-    if ((ji ((jm_intValue_0 (AngleIncrementInfo__uget_LEFT_FRAME l_this)) - l_l_angle)) < (ji ((jm_intValue_0 l_l_closestDirection) - l_l_angle))) [
+    if ((either ((ji ((jm_intValue_0 (AngleIncrementInfo__uget_LEFT_FRAME l_this)) - l_l_angle)) < (ji ((jm_intValue_0 l_l_closestDirection) - l_l_angle))) [1.0] [0.0]) <> 0.0) [
         l_l_closestDirection: (AngleIncrementInfo__uget_LEFT_FRAME l_this)
     ]
-    if ((ji ((jm_intValue_0 (AngleIncrementInfo__uget_RIGHT_FRAME l_this)) - l_l_angle)) < (ji ((jm_intValue_0 l_l_closestDirection) - l_l_angle))) [
+    if ((either ((ji ((jm_intValue_0 (AngleIncrementInfo__uget_RIGHT_FRAME l_this)) - l_l_angle)) < (ji ((jm_intValue_0 l_l_closestDirection) - l_l_angle))) [1.0] [0.0]) <> 0.0) [
         l_l_closestDirection: (AngleIncrementInfo__uget_RIGHT_FRAME l_this)
     ]
     return (jm_intValue_0 l_l_closestDirection)

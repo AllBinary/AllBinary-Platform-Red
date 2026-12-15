@@ -48,7 +48,7 @@ FillAnimation__m_setBasicColorP_1__pO__xBasicColor: func [l_this l_p_basicColor 
     l_l_basicColor: 0.0 l_l_changed: 0.0
     l_l_basicColor: l_p_basicColor
     l_l_changed: 0.0
-    if (any [((jm_getBasicColorP_0 l_this) == 0.0) (not ((jm_intValue_0 (jm_getBasicColorP_0 l_this)) == (jm_intValue_0 l_l_basicColor)))]) [
+    if ((either (any [((jm_getBasicColorP_0 l_this) == 0.0) (not ((jm_intValue_0 (jm_getBasicColorP_0 l_this)) == (jm_intValue_0 l_l_basicColor)))]) [1.0] [0.0]) <> 0.0) [
         l_l_changed: 1.0
     ]
     (IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor l_this l_l_basicColor)
@@ -68,7 +68,7 @@ FillAnimation__m_changeBasicColor_1__pO__xBasicColor: func [l_this l_p_basicColo
     l_l_basicColor: 0.0 l_l_changed: 0.0
     l_l_basicColor: l_p_basicColor
     l_l_changed: 0.0
-    if (any [((jm_getChangeBasicColor_0 l_this) == 0.0) (not ((jm_intValue_0 (jm_getChangeBasicColor_0 l_this)) == (jm_intValue_0 l_l_basicColor)))]) [
+    if ((either (any [((jm_getChangeBasicColor_0 l_this) == 0.0) (not ((jm_intValue_0 (jm_getChangeBasicColor_0 l_this)) == (jm_intValue_0 l_l_basicColor)))]) [1.0] [0.0]) <> 0.0) [
         l_l_changed: 1.0
     ]
     (IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor l_this l_l_basicColor)
@@ -88,7 +88,7 @@ FillAnimation__m_setAlpha_1__pI: func [l_this l_p_alpha /local l_l_alpha l_l_cha
     l_l_alpha: 0.0 l_l_changed: 0.0
     l_l_alpha: l_p_alpha
     l_l_changed: 0.0
-    if (not ((FillAnimation__uget_alphaP l_this) == l_l_alpha)) [
+    if ((either (not ((FillAnimation__uget_alphaP l_this) == l_l_alpha)) [1.0] [0.0]) <> 0.0) [
         l_l_changed: 1.0
     ]
     (IndexedAnimation__m_setAlpha_1__hI l_this l_l_alpha)

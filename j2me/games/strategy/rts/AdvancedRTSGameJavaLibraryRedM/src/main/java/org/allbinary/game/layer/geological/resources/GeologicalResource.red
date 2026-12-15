@@ -69,7 +69,7 @@ GeologicalResource__m_add_1__pI: func [l_this l_p_value /local l_l_value l_l_max
     l_l_value: 0.0 l_l_max: 0.0
     l_l_value: l_p_value
     l_l_max: (Integer__sget_MAX_VALUE)
-    either ((ji ((jm_getTotal_0 l_this) + l_l_value)) > l_l_max) [
+    either ((either ((ji ((jm_getTotal_0 l_this) + l_l_value)) > l_l_max) [1.0] [0.0]) <> 0.0) [
         (jm_setTotal_1__hI l_this l_l_max)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -86,7 +86,7 @@ GeologicalResource__m_add_1__pI: func [l_this l_p_value /local l_l_value l_l_max
 GeologicalResource__m_remove_1__pI: func [l_this l_p_value /local l_l_value] [
     l_l_value: 0.0
     l_l_value: l_p_value
-    either ((ji ((jm_getTotal_0 l_this) - l_l_value)) < 0.0) [
+    either ((either ((ji ((jm_getTotal_0 l_this) - l_l_value)) < 0.0) [1.0] [0.0]) <> 0.0) [
         (jm_setTotal_1__hI l_this 0.0)
         if (not (jexc == 0.0)) [
             return 0.0

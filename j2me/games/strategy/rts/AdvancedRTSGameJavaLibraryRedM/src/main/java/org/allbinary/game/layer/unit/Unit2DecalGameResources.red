@@ -44,7 +44,7 @@ Unit2DecalGameResources__initFields: func [l_this] [
 ]
 Unit2DecalGameResources__s_getInstance_0: func [] [
     (Unit2DecalGameResources__clinit)
-    if ((Unit2DecalGameResources__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((Unit2DecalGameResources__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (Unit2DecalGameResources__sset_instance (Unit2DecalGameResources__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

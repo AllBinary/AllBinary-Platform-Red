@@ -59,7 +59,7 @@ PCClipWavPlayer__init_1: func [l_this l_p_inputStream /local l_l_inputStream l_l
         if (not (jexc == 0.0)) [
             break
         ]
-        if (l_l_clip == 0.0) [
+        if ((either (l_l_clip == 0.0) [1.0] [0.0]) <> 0.0) [
             (jm_put_4__hSOSO (PCClipWavPlayer__uget_logUtil l_this) (jr_str (jr_lit "jls_f7b17225db5dd372")) l_this (jgetf_CONSTRUCTOR (PCClipWavPlayer__uget_commonStrings l_this)) (Exception__new_0))
             if (not (jexc == 0.0)) [
                 break
@@ -230,7 +230,7 @@ PCClipWavPlayer__m_getVolume_0: func [l_this /local l_l_masterGainFloatControl] 
 PCClipWavPlayer__m_setVolumeF_1__pD: func [l_this l_p_volume /local l_l_volume l_l_masterGainFloatControl] [
     l_l_volume: 0.0 l_l_masterGainFloatControl: 0.0
     l_l_volume: l_p_volume
-    if (any [(l_l_volume < 0.0) (l_l_volume > 1.0)]) [
+    if ((either (any [(l_l_volume < 0.0) (l_l_volume > 1.0)]) [1.0] [0.0]) <> 0.0) [
         (jthrow (IllegalArgumentException__new_1 (jr_concat (jr_str (jr_lit "jls_1cf7af82387a4c90")) (jr_strOfFloat l_l_volume))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -267,7 +267,7 @@ PCClipWavPlayer__m_update_1__pO__xLineEvent: func [l_this l_p_event /local l_l_e
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N85747: 0.0
-            if (not (l_l_index < l_l_size)) [
+            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_listener: (jm_get_1__hI (PCClipWavPlayer__uget_listenersList l_this) l_l_size)

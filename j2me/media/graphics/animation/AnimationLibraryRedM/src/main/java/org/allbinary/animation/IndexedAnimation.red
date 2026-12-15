@@ -107,7 +107,7 @@ IndexedAnimation__m_previousFrame_0: func [l_this] [
     0.0
 ]
 IndexedAnimation__m_isLastFrame_0: func [l_this] [
-    either ((jm_getFrame_0 l_this) == (ji ((jm_getSize_0 l_this) - 1.0))) [
+    either ((either ((jm_getFrame_0 l_this) == (ji ((jm_getSize_0 l_this) - 1.0))) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ] [
         return 0.0

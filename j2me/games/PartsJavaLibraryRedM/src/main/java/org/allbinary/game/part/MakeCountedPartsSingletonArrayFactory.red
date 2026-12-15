@@ -90,7 +90,7 @@ MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA: func
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69594: 0.0
-        if (not (l_l_index < (jr_alen l_l_partInterfaceArray))) [
+        if (not ((either (l_l_index < (jr_alen l_l_partInterfaceArray)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_add_1__hO (MakeCountedPartsSingletonArrayFactory__uget_list l_this) (jr_aget l_l_partInterfaceArray l_l_index))
@@ -117,7 +117,7 @@ MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA: func
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69846: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_layerInterfaceFactoryInterface: (jr_aget (jgetf_objectArray l_l_countedBasicArrayList) l_l_index)
@@ -172,7 +172,7 @@ MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA: func
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N70449: 0.0
-        if (not (l_l_index < l_l_newSize)) [
+        if (not ((either (l_l_index < l_l_newSize) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset l_l_newPartInterfaceArray l_l_index (jm_get_1__hI (MakeCountedPartsSingletonArrayFactory__uget_list l_this) l_l_index))

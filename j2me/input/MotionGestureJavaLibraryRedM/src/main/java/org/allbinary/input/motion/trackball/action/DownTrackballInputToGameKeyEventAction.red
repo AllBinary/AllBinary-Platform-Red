@@ -44,7 +44,7 @@ DownTrackballInputToGameKeyEventAction__initFields: func [l_this] [
 ]
 DownTrackballInputToGameKeyEventAction__s_getInstance_0: func [] [
     (DownTrackballInputToGameKeyEventAction__clinit)
-    if ((DownTrackballInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((DownTrackballInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (DownTrackballInputToGameKeyEventAction__sset_instance (DownTrackballInputToGameKeyEventAction__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

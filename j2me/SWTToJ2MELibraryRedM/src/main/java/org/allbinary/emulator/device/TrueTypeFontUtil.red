@@ -74,7 +74,7 @@ TrueTypeFontUtil__init_0: func [l_this] [
             return 0.0
         ]
     ]
-    (TrueTypeFontUtil__uset_widthScale l_this (either ((TrueTypeFontUtil__uget_scale l_this) == 2.0) [1.2] [1.0]))
+    (TrueTypeFontUtil__uset_widthScale l_this (either ((either ((TrueTypeFontUtil__uget_scale l_this) == 2.0) [1.0] [0.0]) <> 0.0) [1.2] [1.0]))
     return 0.0
     0.0
 ]
@@ -96,7 +96,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor: func 
     l_l_cellSize: l_p_cellSize
     l_l_basicColor: l_p_basicColor
     forever [
-        either ((TrueTypeFontUtil__uget_fontImage l_this) == (OpenGLESImage__sget_NULL_OPENGL_IMAGE)) [
+        either ((either ((TrueTypeFontUtil__uget_fontImage l_this) == (OpenGLESImage__sget_NULL_OPENGL_IMAGE)) [1.0] [0.0]) <> 0.0) [
             l_l_canvasStrings: (CanvasStrings__s_getInstance_0)
             if (not (jexc == 0.0)) [
                 break
@@ -105,7 +105,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor: func 
             if (not (jexc == 0.0)) [
                 break
             ]
-            either (all [((jm_isTextureSizeValid_1__hI l_l_openGLCapabilities 1024.0) <> 0.0) ((TrueTypeFontUtil__uget_scale l_this) == 2.0)]) [
+            either ((either (all [((jm_isTextureSizeValid_1__hI l_l_openGLCapabilities 1024.0) <> 0.0) ((TrueTypeFontUtil__uget_scale l_this) == 2.0)]) [1.0] [0.0]) <> 0.0) [
                 l_l_FONT_ATLAS_1024: (jr_str (jr_lit "jls_59da47a54a9a4479"))
                 l_l_image: (Image__s_createImageFromInputStream_1__hU__xInputStream (jm_getResourceAsStream_1__hS (ResourceUtil__s_getInstance_0) l_l_FONT_ATLAS_1024))
                 if (not (jexc == 0.0)) [
@@ -215,7 +215,7 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0: func [l_this /local l_l_image l_l_ima
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N81920: 0.0
-        if (not (l_l_index < (jr_alen l_l_pixels))) [
+        if (not ((either (l_l_index < (jr_alen l_l_pixels)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset l_l_pixels l_l_index (jr_and (jr_aget l_l_pixels l_l_index) 16777215.0))
@@ -233,7 +233,7 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0: func [l_this /local l_l_image l_l_ima
             l_l_row: (ji (l_l_row + 1.0))
         ]
         l_jfirst_N82035: 0.0
-        if (not (l_l_row < l_l_height)) [
+        if (not ((either (l_l_row < l_l_height) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_setPixels_5__hIIIAI__xint_int_int_intA_int l_l_imageData 0.0 l_l_row l_l_width l_l_pixels (ji (jr_imul l_l_row l_l_width)))
@@ -296,7 +296,7 @@ TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor: func [l_this 
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N83055: 0.0
-        if (not (l_l_index < (TrueTypeFontUtil__uget_size l_this))) [
+        if (not ((either (l_l_index < (TrueTypeFontUtil__uget_size l_this)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset (TrueTypeFontUtil__uget_characterArray l_this) 0.0 (jm_charAt_1__hI (TrueTypeFontUtil__uget_pattern l_this) l_l_index))
@@ -307,7 +307,7 @@ TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor: func [l_this 
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((ji ((jm_getMaxY_0 l_l_bounds) - (jm_getX_0 (jm_getPoint_0 l_l_bounds)))) > l_l_biggestHeight) [
+        if ((either ((ji ((jm_getMaxY_0 l_l_bounds) - (jm_getX_0 (jm_getPoint_0 l_l_bounds)))) > l_l_biggestHeight) [1.0] [0.0]) <> 0.0) [
             l_l_biggestHeight: (ji ((jm_getMaxY_0 l_l_bounds) - (jm_getX_0 (jm_getPoint_0 l_l_bounds))))
             if (not (jexc == 0.0)) [
                 break
@@ -320,25 +320,25 @@ TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor: func [l_this 
             break
         ]
         l_l_y: (ji (0.0 - (jishr l_l_cellSize 1.0)))
-        if (l_l_index >= (TrueTypeFontUtil__uget_CELLS_PER_ROW l_this)) [
+        if ((either (l_l_index >= (TrueTypeFontUtil__uget_CELLS_PER_ROW l_this)) [1.0] [0.0]) <> 0.0) [
             l_l_y: (ji (l_l_y + l_l_cellSize))
         ]
-        if (l_l_index >= l_l_cellsPerRow2) [
+        if ((either (l_l_index >= l_l_cellsPerRow2) [1.0] [0.0]) <> 0.0) [
             l_l_y: (ji (l_l_y + l_l_cellSize))
         ]
-        if (l_l_index >= l_l_cellsPerRow3) [
+        if ((either (l_l_index >= l_l_cellsPerRow3) [1.0] [0.0]) <> 0.0) [
             l_l_y: (ji (l_l_y + l_l_cellSize))
         ]
-        if (l_l_index >= l_l_cellsPerRow4) [
+        if ((either (l_l_index >= l_l_cellsPerRow4) [1.0] [0.0]) <> 0.0) [
             l_l_y: (ji (l_l_y + l_l_cellSize))
         ]
-        if (l_l_index >= l_l_cellsPerRow5) [
+        if ((either (l_l_index >= l_l_cellsPerRow5) [1.0] [0.0]) <> 0.0) [
             l_l_y: (ji (l_l_y + l_l_cellSize))
         ]
-        if (l_l_index >= l_l_cellsPerRow6) [
+        if ((either (l_l_index >= l_l_cellsPerRow6) [1.0] [0.0]) <> 0.0) [
             l_l_y: (ji (l_l_y + l_l_cellSize))
         ]
-        if (l_l_index >= l_l_cellsPerRow7) [
+        if ((either (l_l_index >= l_l_cellsPerRow7) [1.0] [0.0]) <> 0.0) [
             l_l_y: (ji (l_l_y + l_l_cellSize))
         ]
         l_l_y: (ji (l_l_y + l_l_cellSize))
@@ -370,14 +370,14 @@ TrueTypeFontUtil__m_getFontWidths_2__pSI: func [l_this l_p_filename l_p_fontSize
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N84203: 0.0
-        if (not (l_l_index < (TrueTypeFontUtil__uget_size l_this))) [
+        if (not ((either (l_l_index < (TrueTypeFontUtil__uget_size l_this)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset (TrueTypeFontUtil__uget_characterArray l_this) 0.0 (jm_charAt_1__hI (TrueTypeFontUtil__uget_pattern l_this) l_l_index))
         if (not (jexc == 0.0)) [
             break
         ]
-        either ((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) == 32.0) [
+        either ((either ((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) == 32.0) [1.0] [0.0]) <> 0.0) [
             (jr_aset (TrueTypeFontUtil__uget__characterWidth l_this) l_l_index (jidiv l_l_fontSize 4.0))
             if (not (jexc == 0.0)) [
                 break
@@ -395,37 +395,37 @@ TrueTypeFontUtil__m_getFontWidths_2__pSI: func [l_this l_p_filename l_p_fontSize
             if (not (jexc == 0.0)) [
                 break
             ]
-            if (any [((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) == 46.0) ((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) == 49.0)]) [
+            if ((either (any [((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) == 46.0) ((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) == 49.0)]) [1.0] [0.0]) <> 0.0) [
                 (jr_aset (TrueTypeFontUtil__uget__characterWidth l_this) l_l_index (jladd (jr_aget (TrueTypeFontUtil__uget__characterWidth l_this) l_l_index) 4.0))
                 if (not (jexc == 0.0)) [
                     break
                 ]
             ]
-            if (all [((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) >= 97.0) ((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) < 107.0)]) [
+            if ((either (all [((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) >= 97.0) ((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) < 107.0)]) [1.0] [0.0]) <> 0.0) [
                 (jr_aset (TrueTypeFontUtil__uget__characterWidth l_this) l_l_index (jlsub (jr_aget (TrueTypeFontUtil__uget__characterWidth l_this) l_l_index) 2.0))
                 if (not (jexc == 0.0)) [
                     break
                 ]
             ]
-            if (all [((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) >= 107.0) ((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) < 118.0)]) [
+            if ((either (all [((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) >= 107.0) ((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) < 118.0)]) [1.0] [0.0]) <> 0.0) [
                 (jr_aset (TrueTypeFontUtil__uget__characterWidth l_this) l_l_index (jlsub (jr_aget (TrueTypeFontUtil__uget__characterWidth l_this) l_l_index) 4.0))
                 if (not (jexc == 0.0)) [
                     break
                 ]
             ]
-            if (all [((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) >= 118.0) ((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) < 122.0)]) [
+            if ((either (all [((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) >= 118.0) ((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) < 122.0)]) [1.0] [0.0]) <> 0.0) [
                 (jr_aset (TrueTypeFontUtil__uget__characterWidth l_this) l_l_index (jlsub (jr_aget (TrueTypeFontUtil__uget__characterWidth l_this) l_l_index) 8.0))
                 if (not (jexc == 0.0)) [
                     break
                 ]
             ]
-            if ((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) == 68.0) [
+            if ((either ((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) == 68.0) [1.0] [0.0]) <> 0.0) [
                 (jr_aset (TrueTypeFontUtil__uget__characterWidth l_this) l_l_index (jlsub (jr_aget (TrueTypeFontUtil__uget__characterWidth l_this) l_l_index) 4.0))
                 if (not (jexc == 0.0)) [
                     break
                 ]
             ]
-            if (all [((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) >= 65.0) ((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) <= 90.0)]) [
+            if ((either (all [((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) >= 65.0) ((jr_aget (TrueTypeFontUtil__uget_characterArray l_this) 0.0) <= 90.0)]) [1.0] [0.0]) <> 0.0) [
                 (jr_aset (TrueTypeFontUtil__uget__characterWidth l_this) l_l_index (jlsub (jr_aget (TrueTypeFontUtil__uget__characterWidth l_this) l_l_index) 2.0))
                 if (not (jexc == 0.0)) [
                     break

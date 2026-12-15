@@ -88,7 +88,7 @@ BasicEventHandler__m_toString_0: func [l_this /local l_l_stringBuffer l_l_LISTEN
     ]
     l_l_eventListenerInterface: 0.0
     l_l_index: 0.0
-    while [(l_l_index < (jm_size_0 (BasicEventHandler__uget_eventListenerInterfaceList l_this)))] [
+    while [((either (l_l_index < (jm_size_0 (BasicEventHandler__uget_eventListenerInterfaceList l_this))) [1.0] [0.0]) <> 0.0)] [
         forever [
             l_l_eventListenerInterface: (jr_aget (jgetf_objectArray (BasicEventHandler__uget_eventListenerInterfaceList l_this)) l_l_index)
             if (not (jexc == 0.0)) [
@@ -185,7 +185,7 @@ BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_ev
     l_l_eventObject: l_p_eventObject
     l_l_index: 0.0
     l_l_eventListenerInterface: 0.0
-    while [(l_l_index < (jm_size_0 (BasicEventHandler__uget_eventListenerInterfaceList l_this)))] [
+    while [((either (l_l_index < (jm_size_0 (BasicEventHandler__uget_eventListenerInterfaceList l_this))) [1.0] [0.0]) <> 0.0)] [
         forever [
             l_l_eventListenerInterface: (jr_aget (jgetf_objectArray (BasicEventHandler__uget_eventListenerInterfaceList l_this)) l_l_index)
             if (not (jexc == 0.0)) [

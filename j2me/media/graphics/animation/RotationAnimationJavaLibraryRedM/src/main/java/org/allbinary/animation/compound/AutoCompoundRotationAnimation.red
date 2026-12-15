@@ -280,7 +280,7 @@ AutoCompoundRotationAnimation__m_set_1__pO__xGL: func [l_this l_p_gl /local l_l_
     l_jfirst_N71643: 1.0
     forever [
         l_jfirst_N71643: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_set_1__hO__xGL (jr_aget (AutoCompoundRotationAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_gl)

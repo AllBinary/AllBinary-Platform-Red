@@ -121,7 +121,7 @@ ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor: func [l_thi
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((jgetf_depth l_l_imageData) == 24.0) [
+    if ((either ((jgetf_depth l_l_imageData) == 24.0) [1.0] [0.0]) <> 0.0) [
         l_l_rx: 0.0
         l_l_gx: 0.0
         l_l_bx: 0.0
@@ -133,7 +133,7 @@ ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor: func [l_thi
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N75051: 0.0
-            if (not (l_l_index < l_l_width)) [
+            if (not ((either (l_l_index < l_l_width) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_index2: 0.0
@@ -143,7 +143,7 @@ ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor: func [l_thi
                     l_l_index2: (ji (l_l_index2 + 1.0))
                 ]
                 l_jfirst_N75059: 0.0
-                if (not (l_l_index2 < l_l_height)) [
+                if (not ((either (l_l_index2 < l_l_height) [1.0] [0.0]) <> 0.0)) [
                     break
                 ]
                 l_l_index3: (ji ((ji (jr_imul l_l_index2 (jgetf_bytesPerLine l_l_imageData))) + (ji (jr_imul l_l_index 4.0))))
@@ -159,7 +159,7 @@ ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor: func [l_thi
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                if (any [(not (l_l_rx == 0.0)) (not (l_l_gx == 0.0)) (not (l_l_bx == 0.0))]) [
+                if ((either (any [(not (l_l_rx == 0.0)) (not (l_l_gx == 0.0)) (not (l_l_bx == 0.0))]) [1.0] [0.0]) <> 0.0) [
                     (jr_aset (jgetf_data l_l_imageData) l_l_index3 (jr_i8 l_l_r))
                     if (not (jexc == 0.0)) [
                         break
@@ -192,7 +192,7 @@ ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor: func [l_
     l_l_imageIndex: l_p_imageIndex
     l_l_basicColor: l_p_basicColor
     if ((jm_isFeature_1__hU (ImageModifierUtil__uget_features l_this) (jgetf_OPENGL (OpenGLFeatureFactory__s_getInstance_0))) <> 0.0) [
-        if ((jm_getType_0 l_l_image) >= (OpenGLESImage__sget_TYPE)) [
+        if ((either ((jm_getType_0 l_l_image) >= (OpenGLESImage__sget_TYPE)) [1.0] [0.0]) <> 0.0) [
             l_l_openGLESImage: (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage l_l_image)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -241,7 +241,7 @@ ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor: func [l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((jgetf_depth l_l_imageData) == 24.0) [
+    if ((either ((jgetf_depth l_l_imageData) == 24.0) [1.0] [0.0]) <> 0.0) [
         l_l_size: (jr_alen (jgetf_data l_l_imageData))
         l_l_index: 0.0
         l_jfirst_N77046: 1.0
@@ -250,7 +250,7 @@ ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor: func [l_
                 l_l_index: (ji (l_l_index + 4.0))
             ]
             l_jfirst_N77046: 0.0
-            if (not (l_l_index < l_l_size)) [
+            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_rx: (jishl (jr_and (jr_aget (jgetf_data l_l_imageData) l_l_index) 255.0) 16.0)
@@ -295,7 +295,7 @@ ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int: func [l_this l_p_u
     l_l_imageIndex: l_p_imageIndex
     l_l_alphaInt: l_p_alphaInt
     if ((jm_isFeature_1__hU (ImageModifierUtil__uget_features l_this) (jgetf_OPENGL (OpenGLFeatureFactory__s_getInstance_0))) <> 0.0) [
-        if ((jm_getType_0 l_l_image) >= (OpenGLESImage__sget_TYPE)) [
+        if ((either ((jm_getType_0 l_l_image) >= (OpenGLESImage__sget_TYPE)) [1.0] [0.0]) <> 0.0) [
             l_l_openGLESImage: (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage l_l_image)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -358,7 +358,7 @@ ImageModifierUtil__m_getImageArray_1__pA__xImageA: func [l_this l_p_originalImag
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N78809: 0.0
-            if (not (l_l_index < l_l_size)) [
+            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_originalImage: (jr_aget l_l_originalImageArray l_l_index)

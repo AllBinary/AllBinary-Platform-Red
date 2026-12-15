@@ -139,7 +139,7 @@ DownGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject: func [l_t
     l_jfirst_N68254: 1.0
     forever [
         l_jfirst_N68254: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         forever [
@@ -211,7 +211,7 @@ DownGameKeyEventHandlerBase__m_toString_0: func [l_this /local l_l_stringBuffer 
         return 0.0
     ]
     l_l_index: 0.0
-    while [(l_l_index < l_l_size)] [
+    while [((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)] [
         forever [
             l_l_eventListenerInterface: (jm_get_1__hI (DownGameKeyEventHandlerBase__uget_list l_this) l_l_index)
             if (not (jexc == 0.0)) [

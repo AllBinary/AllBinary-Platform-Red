@@ -82,7 +82,7 @@ MotionEventFactory__m_getInstance_0: func [l_this /local l_l_inputFactory l_l_in
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_input == (jgetf_NO_INPUT l_l_inputFactory)) [
+    either ((either (l_l_input == (jgetf_NO_INPUT l_l_inputFactory)) [1.0] [0.0]) <> 0.0) [
         return (MotionGestureEvent__new_3 (MotionEventFactory__uget_source l_this) (MotionEventFactory__uget_id l_this) (jgetf_NO_MOTION (TouchMotionGestureFactory__s_getInstance_0)))
     ] [
         return (MotionGestureEvent__new_3 (MotionEventFactory__uget_source l_this) (MotionEventFactory__uget_id l_this) l_l_input)

@@ -75,7 +75,7 @@ GameStatisticsFactory__s_getInstance_0: func [] [
 GameStatisticsFactory__m_add_1__pS: func [l_this l_p_string /local l_l_string] [
     l_l_string: 0.0
     l_l_string: l_p_string
-    if ((jm_length_0 (GameStatisticsFactory__uget_stringBuffer l_this)) > 12000.0) [
+    if ((either ((jm_length_0 (GameStatisticsFactory__uget_stringBuffer l_this)) > 12000.0) [1.0] [0.0]) <> 0.0) [
         (jm_delete_2__hII (GameStatisticsFactory__uget_stringBuffer l_this) 0.0 (jm_length_0 (GameStatisticsFactory__uget_stringBuffer l_this)))
         if (not (jexc == 0.0)) [
             return 0.0

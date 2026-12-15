@@ -76,7 +76,7 @@ UpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allB
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((UpDownVectorAI__uget_index l_this) < 5.0) [
+    either ((either ((UpDownVectorAI__uget_index l_this) < 5.0) [1.0] [0.0]) <> 0.0) [
         l_l_basicDecimal: (jm_getVelocityYBasicDecimalP_0 (UpDownVectorAI__uget_velocityInterface l_this))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -91,7 +91,7 @@ UpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_this l_p_allB
         ]
         (UpDownVectorAI__uset_index l_this (ji ((UpDownVectorAI__uget_index l_this) + 1.0)))
     ] [
-        either ((UpDownVectorAI__uget_index l_this) < 10.0) [
+        either ((either ((UpDownVectorAI__uget_index l_this) < 10.0) [1.0] [0.0]) <> 0.0) [
             l_l_basicDecimal: (jm_getVelocityYBasicDecimalP_0 (UpDownVectorAI__uget_velocityInterface l_this))
             if (not (jexc == 0.0)) [
                 return 0.0

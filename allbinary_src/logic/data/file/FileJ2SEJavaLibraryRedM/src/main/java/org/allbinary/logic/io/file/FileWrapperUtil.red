@@ -64,7 +64,7 @@ FileWrapperUtil__s_wrapFiles_1__pA: func [l_p_files /local l_l_files l_l_abFileA
                 l_l_index: (ji (l_l_index - 1.0))
             ]
             l_jfirst_N67319: 0.0
-            if (not (l_l_index >= 0.0)) [
+            if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             (jr_aset l_l_abFileArray l_l_index (AbFile__new_1 (jr_aget l_l_files l_l_index)))

@@ -101,7 +101,7 @@ BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface: func [l_this
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69509: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_integer: (jr_aget (jgetf_objectArray (BasicPersitance__uget_idList l_this)) l_l_index)
@@ -153,7 +153,7 @@ BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int: func [l_th
     ]
     l_jsave_N69820: jexc
     jexc: 0.0
-    if (not (l_l_recordStore == 0.0)) [
+    if ((either (not (l_l_recordStore == 0.0)) [1.0] [0.0]) <> 0.0) [
         (PreLogUtil__s_put_3__hSOS (jgetf_CLOSING_RECORDSTORE (BasicPersitance__uget_persistanceStrings l_this)) l_this (jgetf_delete (BasicPersitance__uget_commonStrings l_this)))
         if (not (jexc == 0.0)) [
             return 0.0

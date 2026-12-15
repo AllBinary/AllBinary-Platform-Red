@@ -123,7 +123,7 @@ HighScoresCanvasLevelChangeInputProcessor__m_update_0: func [l_this /local l_l_l
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N80030: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_anyType: (jr_aget (jgetf_objectArray l_l_list) l_l_index)
@@ -134,13 +134,13 @@ HighScoresCanvasLevelChangeInputProcessor__m_update_0: func [l_this /local l_l_l
         if (not (jexc == 0.0)) [
             break
         ]
-        either (l_l_key == (Canvas__sget_RIGHT)) [
+        either ((either (l_l_key == (Canvas__sget_RIGHT)) [1.0] [0.0]) <> 0.0) [
             (jm_nextGameLevel_0 (jm_getGameInfo_0 (jm_getHighScoresCanvas_0 l_this)))
             if (not (jexc == 0.0)) [
                 break
             ]
         ] [
-            if (l_l_key == (Canvas__sget_LEFT)) [
+            if ((either (l_l_key == (Canvas__sget_LEFT)) [1.0] [0.0]) <> 0.0) [
                 (jm_previousGameLevel_0 (jm_getGameInfo_0 (jm_getHighScoresCanvas_0 l_this)))
                 if (not (jexc == 0.0)) [
                     break

@@ -88,7 +88,7 @@ ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas: func [l_th
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not (l_l_geographicMapInterface == 0.0)) [
+    if ((either (not (l_l_geographicMapInterface == 0.0)) [1.0] [0.0]) <> 0.0) [
         l_l_foregroundBasicColor: (jm_getForegroundBasicColor_0 l_l_geographicMapInterface)
         if (not (jexc == 0.0)) [
             return 0.0

@@ -79,7 +79,7 @@ LurchRotationAI__m_reverse_0: func [l_this] [
 ]
 LurchRotationAI__m_update_0: func [l_this /local l_l_rotationAnimationInterface l_l_angleIncrementInfo l_l_rotationAnimationInterfaceCompositeInterface] [
     l_l_rotationAnimationInterface: 0.0 l_l_angleIncrementInfo: 0.0 l_l_rotationAnimationInterfaceCompositeInterface: 0.0
-    either ((LurchRotationAI__uget_currentRelativeAngle l_this) == 0.0) [
+    either ((either ((LurchRotationAI__uget_currentRelativeAngle l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_rotationAnimationInterface: (LurchRotationAI__uget_rotationAnimationInterface l_this)
         l_l_angleIncrementInfo: (jm_getAngleIncrementInfo_0 (jm_getAngleInfoP_0 l_l_rotationAnimationInterface))
         if (not (jexc == 0.0)) [
@@ -94,7 +94,7 @@ LurchRotationAI__m_update_0: func [l_this /local l_l_rotationAnimationInterface 
             return 0.0
         ]
     ] [
-        if ((LurchRotationAI__uget_currentRelativeAngle l_this) == 180.0) [
+        if ((either ((LurchRotationAI__uget_currentRelativeAngle l_this) == 180.0) [1.0] [0.0]) <> 0.0) [
             l_l_rotationAnimationInterface: (LurchRotationAI__uget_rotationAnimationInterface l_this)
             l_l_angleIncrementInfo: (jm_getAngleIncrementInfo_0 (jm_getAngleInfoP_0 l_l_rotationAnimationInterface))
             if (not (jexc == 0.0)) [

@@ -115,12 +115,12 @@ ResourceUtil__m_getResourceAsStream_1__pS: func [l_this l_p_resource /local l_l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_inputStream == 0.0) [
+    if ((either (l_l_inputStream == 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_inputStream: (jm_getResourceAsStreamAtStart_2__hSI l_this l_l_resource 1.0)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if (l_l_inputStream == 0.0) [
+        if ((either (l_l_inputStream == 0.0) [1.0] [0.0]) <> 0.0) [
             (jthrow (Exception__new_1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_b667dc9f8bec306d"))) l_l_resource))))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -151,7 +151,7 @@ ResourceUtil__m_getResourceAsStreamAtStart_2__pSI: func [l_this l_p_resource l_p
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not (l_l_inputStream == 0.0)) [
+    if ((either (not (l_l_inputStream == 0.0)) [1.0] [0.0]) <> 0.0) [
         return l_l_inputStream
     ]
     l_l_classLoader: (ResourceUtil__sget_classLoader)
@@ -159,14 +159,14 @@ ResourceUtil__m_getResourceAsStreamAtStart_2__pSI: func [l_this l_p_resource l_p
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not (l_l_inputStream == 0.0)) [
+    if ((either (not (l_l_inputStream == 0.0)) [1.0] [0.0]) <> 0.0) [
         return l_l_inputStream
     ]
     l_l_inputStream: (jm_getResourceAsStream_1__hS (jm_getContextClassLoader_0 (Thread__s_currentThread_0)) l_l_resourcePath)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not (l_l_inputStream == 0.0)) [
+    if ((either (not (l_l_inputStream == 0.0)) [1.0] [0.0]) <> 0.0) [
         return l_l_inputStream
     ]
     return l_l_inputStream

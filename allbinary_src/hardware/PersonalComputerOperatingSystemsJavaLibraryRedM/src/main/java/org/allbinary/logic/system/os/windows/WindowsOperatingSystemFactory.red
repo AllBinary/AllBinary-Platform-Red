@@ -85,37 +85,37 @@ WindowsOperatingSystemFactory__m_getOperatingSystemInstance_0: func [l_this /loc
             break
         ]
         l_l_operatingSystemInterface: 0.0
-        either ((jm_compareTo_1__hS l_l_osName (jgetf_WINDOWS_NT l_l_operatingSystems)) == 0.0) [
+        either ((either ((jm_compareTo_1__hS l_l_osName (jgetf_WINDOWS_NT l_l_operatingSystems)) == 0.0) [1.0] [0.0]) <> 0.0) [
             l_l_operatingSystemInterface: (WindowsOS__new_0)
             if (not (jexc == 0.0)) [
                 break
             ]
         ] [
-            either ((jm_compareTo_1__hS l_l_osName (jgetf_WINDOWS_10 l_l_operatingSystems)) == 0.0) [
+            either ((either ((jm_compareTo_1__hS l_l_osName (jgetf_WINDOWS_10 l_l_operatingSystems)) == 0.0) [1.0] [0.0]) <> 0.0) [
                 l_l_operatingSystemInterface: (WindowsOS__new_0)
                 if (not (jexc == 0.0)) [
                     break
                 ]
             ] [
-                either ((jm_compareTo_1__hS l_l_osName (jgetf_WINDOWS_11 l_l_operatingSystems)) == 0.0) [
+                either ((either ((jm_compareTo_1__hS l_l_osName (jgetf_WINDOWS_11 l_l_operatingSystems)) == 0.0) [1.0] [0.0]) <> 0.0) [
                     l_l_operatingSystemInterface: (WindowsOS__new_0)
                     if (not (jexc == 0.0)) [
                         break
                     ]
                 ] [
-                    either ((jm_compareTo_1__hS l_l_osName (jgetf_WINDOWS2000 l_l_operatingSystems)) == 0.0) [
+                    either ((either ((jm_compareTo_1__hS l_l_osName (jgetf_WINDOWS2000 l_l_operatingSystems)) == 0.0) [1.0] [0.0]) <> 0.0) [
                         l_l_operatingSystemInterface: (WindowsOS__new_0)
                         if (not (jexc == 0.0)) [
                             break
                         ]
                     ] [
-                        either ((jm_compareTo_1__hS l_l_osName (jgetf_WINDOWS_XP l_l_operatingSystems)) == 0.0) [
+                        either ((either ((jm_compareTo_1__hS l_l_osName (jgetf_WINDOWS_XP l_l_operatingSystems)) == 0.0) [1.0] [0.0]) <> 0.0) [
                             l_l_operatingSystemInterface: (WindowsOS__new_0)
                             if (not (jexc == 0.0)) [
                                 break
                             ]
                         ] [
-                            either ((jm_compareTo_1__hS l_l_osName (jgetf_WINDOWS_VISTA l_l_operatingSystems)) == 0.0) [
+                            either ((either ((jm_compareTo_1__hS l_l_osName (jgetf_WINDOWS_VISTA l_l_operatingSystems)) == 0.0) [1.0] [0.0]) <> 0.0) [
                                 l_l_operatingSystemInterface: (WindowsOS__new_0)
                                 if (not (jexc == 0.0)) [
                                     break

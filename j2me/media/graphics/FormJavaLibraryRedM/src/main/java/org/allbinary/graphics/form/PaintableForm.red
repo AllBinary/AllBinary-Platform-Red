@@ -43,7 +43,7 @@ PaintableForm__initFields: func [l_this] [
 ]
 PaintableForm__s_getNullPaintableForm_0: func [] [
     (PaintableForm__clinit)
-    if ((PaintableForm__sget_NULL_PAINTABLE_FORM) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((PaintableForm__sget_NULL_PAINTABLE_FORM) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (PaintableForm__sset_NULL_PAINTABLE_FORM (PaintableForm__new_4 (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) (jr_newArray 0.0) (jgetf_BLACK (BasicColorFactory__s_getInstance_0)) (jgetf_WHITE (BasicColorFactory__s_getInstance_0))))
         if (not (jexc == 0.0)) [
             return 0.0

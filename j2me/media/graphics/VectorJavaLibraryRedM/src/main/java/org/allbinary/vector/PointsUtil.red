@@ -84,7 +84,7 @@ PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int: func [l_this l_p_points l_p_x l
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N66026: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_size2: (jr_alen (jr_aget l_l_points l_l_index))
@@ -102,10 +102,10 @@ PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int: func [l_this l_p_points l_p_x l
                 l_l_index2: (ji (l_l_index2 + 1.0))
             ]
             l_jfirst_N66152: 0.0
-            if (not (l_l_index2 < l_l_size2)) [
+            if (not ((either (l_l_index2 < l_l_size2) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
-            either (not ((jr_aget (jr_aget (jr_aget l_l_points l_l_index) l_l_index2) 0.0) == 1000.0)) [
+            either ((either (not ((jr_aget (jr_aget (jr_aget l_l_points l_l_index) l_l_index2) 0.0) == 1000.0)) [1.0] [0.0]) <> 0.0) [
                 (jr_aset (jr_aget (jr_aget l_l_newPoints l_l_index) l_l_index2) 0.0 (ji ((jr_aget (jr_aget (jr_aget l_l_points l_l_index) l_l_index2) 0.0) + l_l_x)))
                 if (not (jexc == 0.0)) [
                     break
@@ -160,10 +160,10 @@ PointsUtil__m_adjust_3__pAII__xintAA_int_int: func [l_this l_p_points l_p_x l_p_
             l_l_index2: (ji (l_l_index2 + 1.0))
         ]
         l_jfirst_N67001: 0.0
-        if (not (l_l_index2 < (jr_alen l_l_points))) [
+        if (not ((either (l_l_index2 < (jr_alen l_l_points)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        either (not ((jr_aget (jr_aget l_l_points l_l_index2) 0.0) == 1000.0)) [
+        either ((either (not ((jr_aget (jr_aget l_l_points l_l_index2) 0.0) == 1000.0)) [1.0] [0.0]) <> 0.0) [
             (jr_aset (jr_aget l_l_newPoints l_l_index2) 0.0 (ji ((jr_aget (jr_aget l_l_points l_l_index2) 0.0) + l_l_x)))
             if (not (jexc == 0.0)) [
                 break

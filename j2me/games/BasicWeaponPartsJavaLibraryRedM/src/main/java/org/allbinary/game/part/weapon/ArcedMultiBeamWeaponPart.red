@@ -82,7 +82,7 @@ ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N73862: 0.0
-        if (not (l_l_index < (ArcedMultiBeamWeaponPart__uget_total l_this))) [
+        if (not ((either (l_l_index < (ArcedMultiBeamWeaponPart__uget_total l_this)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_weaponLayer: (jm_getInstanceWeaponLayer_8__hUIIIIIOO (ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool l_this) (jm_getOwnerLayerInterface_0 l_this) (jm_getX_0 (ArcedMultiBeamWeaponPart__uget_relativeRelationship l_this)) (jm_getY_0 (ArcedMultiBeamWeaponPart__uget_relativeRelationship l_this)) 0.0 (ji (l_l_minAngle + l_l_increment)) l_l_otherAngle l_l_weaponProperties l_l_scoreableInterface)

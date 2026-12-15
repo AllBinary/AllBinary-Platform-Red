@@ -107,7 +107,7 @@ BasicGeographicMapCellPositionFactory__m_init_0: func [l_this /local l_l_tiledLa
             l_l_column: (ji (l_l_column + 1.0))
         ]
         l_jfirst_N70566: 0.0
-        if (not (l_l_column < l_l_columns)) [
+        if (not ((either (l_l_column < l_l_columns) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_row: 0.0
@@ -117,7 +117,7 @@ BasicGeographicMapCellPositionFactory__m_init_0: func [l_this /local l_l_tiledLa
                 l_l_row: (ji (l_l_row + 1.0))
             ]
             l_jfirst_N70574: 0.0
-            if (not (l_l_row < l_l_rows)) [
+            if (not ((either (l_l_row < l_l_rows) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             (jm_createInstance_4__hIIII l_this l_l_column l_l_row l_l_width l_l_height)
@@ -156,7 +156,7 @@ BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPosition
                 l_l_column: (ji (l_l_column + 1.0))
             ]
             l_jfirst_N70970: 0.0
-            if (not (l_l_column < l_l_columns)) [
+            if (not ((either (l_l_column < l_l_columns) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_row: 0.0
@@ -166,7 +166,7 @@ BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPosition
                     l_l_row: (ji (l_l_row + 1.0))
                 ]
                 l_jfirst_N70978: 0.0
-                if (not (l_l_row < l_l_rows)) [
+                if (not ((either (l_l_row < l_l_rows) [1.0] [0.0]) <> 0.0)) [
                     break
                 ]
                 l_l_cellPosition: (jm_getAt_2__hII l_this l_l_column l_l_row)
@@ -234,7 +234,7 @@ BasicGeographicMapCellPositionFactory__m_createInstance_4__pIIII: func [l_this l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_cellPositionCanBeNull == 0.0) [
+    if ((either (l_l_cellPositionCanBeNull == 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_cellPositionCanBeNull: (jm_getInstance_7__hOIIIIII (BasicGeographicMapCellPositionFactory__uget_geographicMapCellPositionFactoryInterface l_this) (BasicGeographicMapCellPositionFactory__uget_geographicMapInterface l_this) l_l_i_column l_l_i_row (BasicGeographicMapCellPositionFactory__uget_columns l_this) (BasicGeographicMapCellPositionFactory__uget_rows l_this) l_l_width l_l_height)
         if (not (jexc == 0.0)) [
             return 0.0

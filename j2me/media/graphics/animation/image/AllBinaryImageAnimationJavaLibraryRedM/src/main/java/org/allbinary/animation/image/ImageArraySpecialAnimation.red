@@ -92,13 +92,13 @@ ImageArraySpecialAnimation__m_reset_0: func [l_this] [
     0.0
 ]
 ImageArraySpecialAnimation__m_nextFrame_0: func [l_this] [
-    if ((jm_getFrame_0 l_this) > 0.0) [
+    if ((either ((jm_getFrame_0 l_this) > 0.0) [1.0] [0.0]) <> 0.0) [
         if ((jm_isTime_1__hL (ImageArraySpecialAnimation__uget_timeDelayHelper l_this) (jgetf_startTime (GameTickTimeDelayHelperFactory__s_getInstance_0))) <> 0.0) [
             (jm_previousFrame_0 l_this)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            if ((jm_getFrame_0 l_this) == 0.0) [
+            if ((either ((jm_getFrame_0 l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
                 (ImageArraySpecialAnimation__uset_loopCount l_this (ji ((ImageArraySpecialAnimation__uget_loopCount l_this) + 1.0)))
             ]
         ]
@@ -107,7 +107,7 @@ ImageArraySpecialAnimation__m_nextFrame_0: func [l_this] [
     0.0
 ]
 ImageArraySpecialAnimation__m_isComplete_0: func [l_this] [
-    either (any [((ImageArraySpecialAnimation__uget_loopCount l_this) < (ImageArraySpecialAnimation__uget_loopCountTotal l_this)) (not ((jm_getFrame_0 l_this) == 0.0))]) [
+    either ((either (any [((ImageArraySpecialAnimation__uget_loopCount l_this) < (ImageArraySpecialAnimation__uget_loopCountTotal l_this)) (not ((jm_getFrame_0 l_this) == 0.0))]) [1.0] [0.0]) <> 0.0) [
         return 0.0
     ] [
         return 1.0

@@ -126,7 +126,7 @@ LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject: func [l_this
     l_jfirst_N68378: 1.0
     forever [
         l_jfirst_N68378: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         forever [
@@ -169,7 +169,7 @@ LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject: func [
     l_jfirst_N68870: 1.0
     forever [
         l_jfirst_N68870: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         forever [
@@ -202,7 +202,7 @@ LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject: func [
     l_l_eventListenerInterface: 0.0
     l_l_layerManagerEventListenerInterface: 0.0
     l_l_listenerIndex: 0.0
-    while [(l_l_listenerIndex < (jm_size_0 l_l_eventListenerInterfaceList))] [
+    while [((either (l_l_listenerIndex < (jm_size_0 l_l_eventListenerInterfaceList)) [1.0] [0.0]) <> 0.0)] [
         forever [
             l_l_eventListenerInterface: (jr_aget (jgetf_objectArray l_l_eventListenerInterfaceList) l_l_listenerIndex)
             if (not (jexc == 0.0)) [

@@ -291,7 +291,7 @@ ProgressCanvas__m_endFromInitialLazyLoadingComplete_0: func [l_this] [
     0.0
 ]
 ProgressCanvas__m_isInGame_0: func [l_this] [
-    if ((ProgressCanvas__uget_inGameProcessor l_this) == (ProgressCanvas__uget_IN_GAME_PROCESSOR l_this)) [
+    if ((either ((ProgressCanvas__uget_inGameProcessor l_this) == (ProgressCanvas__uget_IN_GAME_PROCESSOR l_this)) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
     return 0.0
@@ -342,7 +342,7 @@ ProgressCanvas__m_addNormalPortion_2__pIS: func [l_this l_p_value l_p_text /loca
     l_l_value: 0.0 l_l_text: 0.0
     l_l_value: l_p_value
     l_l_text: l_p_text
-    if (not ((ProgressCanvas__uget_text l_this) == l_l_text)) [
+    if ((either (not ((ProgressCanvas__uget_text l_this) == l_l_text)) [1.0] [0.0]) <> 0.0) [
         (PreLogUtil__s_put_3__hSOS l_l_text l_this (ProgressCanvas__uget_ADD_PORTION l_this))
         if (not (jexc == 0.0)) [
             return 0.0

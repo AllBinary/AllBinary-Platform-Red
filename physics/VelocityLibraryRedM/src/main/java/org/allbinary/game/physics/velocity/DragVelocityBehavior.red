@@ -66,7 +66,7 @@ DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int: func [
     l_l_velocityProperties: l_p_velocityProperties
     l_l_nominator: l_p_nominator
     l_l_denominator: l_p_denominator
-    if (not ((jm_getUnscaled_0 (jm_getVelocityXBasicDecimalP_0 l_l_velocityProperties)) == 0.0)) [
+    if ((either (not ((jm_getUnscaled_0 (jm_getVelocityXBasicDecimalP_0 l_l_velocityProperties)) == 0.0)) [1.0] [0.0]) <> 0.0) [
         l_l_basicDecimal: (jm_getVelocityXBasicDecimalP_0 l_l_velocityProperties)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -80,7 +80,7 @@ DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int: func [
             return 0.0
         ]
     ]
-    if (not ((jm_getUnscaled_0 (jm_getVelocityYBasicDecimalP_0 l_l_velocityProperties)) == 0.0)) [
+    if ((either (not ((jm_getUnscaled_0 (jm_getVelocityYBasicDecimalP_0 l_l_velocityProperties)) == 0.0)) [1.0] [0.0]) <> 0.0) [
         l_l_basicDecimal: (jm_getVelocityYBasicDecimalP_0 l_l_velocityProperties)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -106,7 +106,7 @@ DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int: func 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not ((jm_getUnscaled_0 l_l_basicDecimal) == 0.0)) [
+    if ((either (not ((jm_getUnscaled_0 l_l_basicDecimal) == 0.0)) [1.0] [0.0]) <> 0.0) [
         (jm_multiplyint_1__hI l_l_basicDecimal l_l_nominator)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -124,7 +124,7 @@ DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int: func 
     l_l_velocityProperties: l_p_velocityProperties
     l_l_nominator: l_p_nominator
     l_l_denominator: l_p_denominator
-    if (not ((jm_getUnscaled_0 (jm_getVelocityYBasicDecimalP_0 l_l_velocityProperties)) == 0.0)) [
+    if ((either (not ((jm_getUnscaled_0 (jm_getVelocityYBasicDecimalP_0 l_l_velocityProperties)) == 0.0)) [1.0] [0.0]) <> 0.0) [
         l_l_basicDecimal: (jm_getVelocityYBasicDecimalP_0 l_l_velocityProperties)
         if (not (jexc == 0.0)) [
             return 0.0

@@ -231,7 +231,7 @@ GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfigurat
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_gameConfiguration == (jgetf_CHALLENGE_LEVEL l_l_gameConfigurationCentral)) [
+    if ((either (l_l_gameConfiguration == (jgetf_CHALLENGE_LEVEL l_l_gameConfigurationCentral)) [1.0] [0.0]) <> 0.0) [
         (jm_putF_3__hSOS (GameConfigurationUtil__uget_logUtil l_this) (jgetf_START (GameConfigurationUtil__uget_commonStrings l_this)) l_this (jr_str (jr_lit "jls_f7afe02c9cabdc91")))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -263,7 +263,7 @@ GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfigurat
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N81035: 0.0
-            if (not (l_l_index < l_l_size)) [
+            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_item: (jm_get_1__hI l_l_gameOptionsForm l_l_index)
@@ -280,25 +280,25 @@ GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfigurat
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                either (l_l_nextGameConfiguration == (jgetf_COLLIDE_DAMAGE l_l_gameConfigurationCentral)) [
+                either ((either (l_l_nextGameConfiguration == (jgetf_COLLIDE_DAMAGE l_l_gameConfigurationCentral)) [1.0] [0.0]) <> 0.0) [
                     (jm_setValue_1__hI l_l_gauge (ji ((jm_intValue_0 (jm_getValue_0 (jgetf_COLLIDE_DAMAGE l_l_gameConfigurationCentral))) - (jm_intValue_0 (jm_getMinValue_0 l_l_gameConfiguration)))))
                     if (not (jexc == 0.0)) [
                         break
                     ]
                 ] [
-                    either (l_l_nextGameConfiguration == (jgetf_DURABILITY_CHALLENGE_LEVEL l_l_gameConfigurationCentral)) [
+                    either ((either (l_l_nextGameConfiguration == (jgetf_DURABILITY_CHALLENGE_LEVEL l_l_gameConfigurationCentral)) [1.0] [0.0]) <> 0.0) [
                         (jm_setValue_1__hI l_l_gauge (ji ((jm_intValue_0 (jm_getValue_0 (jgetf_DURABILITY_CHALLENGE_LEVEL l_l_gameConfigurationCentral))) - (jm_intValue_0 (jm_getMinValue_0 l_l_gameConfiguration)))))
                         if (not (jexc == 0.0)) [
                             break
                         ]
                     ] [
-                        either (l_l_nextGameConfiguration == (jgetf_ATTACK_CHALLENGE_LEVEL l_l_gameConfigurationCentral)) [
+                        either ((either (l_l_nextGameConfiguration == (jgetf_ATTACK_CHALLENGE_LEVEL l_l_gameConfigurationCentral)) [1.0] [0.0]) <> 0.0) [
                             (jm_setValue_1__hI l_l_gauge (ji ((jm_intValue_0 (jm_getValue_0 (jgetf_ATTACK_CHALLENGE_LEVEL l_l_gameConfigurationCentral))) - (jm_intValue_0 (jm_getMinValue_0 l_l_gameConfiguration)))))
                             if (not (jexc == 0.0)) [
                                 break
                             ]
                         ] [
-                            if (l_l_nextGameConfiguration == (jgetf_SPEED_CHALLENGE_LEVEL l_l_gameConfigurationCentral)) [
+                            if ((either (l_l_nextGameConfiguration == (jgetf_SPEED_CHALLENGE_LEVEL l_l_gameConfigurationCentral)) [1.0] [0.0]) <> 0.0) [
                                 (jm_setValue_1__hI l_l_gauge (ji ((jm_intValue_0 (jm_getValue_0 (jgetf_SPEED_CHALLENGE_LEVEL l_l_gameConfigurationCentral))) - (jm_intValue_0 (jm_getMinValue_0 l_l_gameConfiguration)))))
                                 if (not (jexc == 0.0)) [
                                     break

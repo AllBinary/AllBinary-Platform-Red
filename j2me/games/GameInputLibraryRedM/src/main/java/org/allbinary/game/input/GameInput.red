@@ -70,10 +70,10 @@ GameInput__new_2: func [l_p_gameKeyEventList l_p_removalGameKeyEventList /local 
 GameInput__m_add_1__pO__xGameKeyEvent: func [l_this l_p_gameKeyEvent /local l_l_gameKeyEvent] [
     l_l_gameKeyEvent: 0.0
     l_l_gameKeyEvent: l_p_gameKeyEvent
-    if (all [((GameInput__uget_isRemoveDuplicateKeyPresses l_this) <> 0.0) ((jm_contains_1__hO__xGameKeyEvent (GameInput__uget_gameKeyEventList l_this) l_l_gameKeyEvent) <> 0.0)]) [
+    if ((either (all [((GameInput__uget_isRemoveDuplicateKeyPresses l_this) <> 0.0) ((jm_contains_1__hO__xGameKeyEvent (GameInput__uget_gameKeyEventList l_this) l_l_gameKeyEvent) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
         return 0.0
     ]
-    either (not (l_l_gameKeyEvent == 0.0)) [
+    either ((either (not (l_l_gameKeyEvent == 0.0)) [1.0] [0.0]) <> 0.0) [
         (jm_add_1__hO__xGameKeyEvent (GameInput__uget_gameKeyEventList l_this) l_l_gameKeyEvent)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -120,14 +120,14 @@ GameInput__m_removeNonAIInputGameKeyEvents_0: func [l_this /local l_l_list l_l_g
     l_jfirst_N69046: 1.0
     forever [
         l_jfirst_N69046: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_gameKeyEvent: (jr_aget (jgetf_objectArray l_l_list) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if (not ((jm_getSourceId_0 l_l_gameKeyEvent) == 1.0)) [
+        if ((either (not ((jm_getSourceId_0 l_l_gameKeyEvent) == 1.0)) [1.0] [0.0]) <> 0.0) [
             (jm_removeAt_1__hI l_l_list l_l_index)
             if (not (jexc == 0.0)) [
                 break
@@ -155,7 +155,7 @@ GameInput__m_update_0: func [l_this /local l_l_removeList l_l_list l_l_size l_l_
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69389: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_anyType: (jr_aget (jgetf_objectArray l_l_removeList) l_l_index)
@@ -166,10 +166,10 @@ GameInput__m_update_0: func [l_this /local l_l_removeList l_l_list l_l_size l_l_
         l_jfirst_N69452: 1.0
         forever [
             l_jfirst_N69452: 0.0
-            if (not ((l_l_index2: (ji (l_l_index2 - 1.0))) >= 0.0)) [
+            if (not ((either ((l_l_index2: (ji (l_l_index2 - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
-            if ((jr_aget (jgetf_objectArray l_l_list) l_l_index2) == l_l_anyType) [
+            if ((either ((jr_aget (jgetf_objectArray l_l_list) l_l_index2) == l_l_anyType) [1.0] [0.0]) <> 0.0) [
                 (jm_removeAt_1__hI l_l_list l_l_index2)
                 if (not (jexc == 0.0)) [
                     break

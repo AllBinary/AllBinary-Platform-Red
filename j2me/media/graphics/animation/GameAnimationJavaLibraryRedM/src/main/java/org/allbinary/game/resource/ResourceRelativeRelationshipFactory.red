@@ -74,7 +74,7 @@ ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList_1__pS
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_listCanBeNull == 0.0) [
+    if ((either (l_l_listCanBeNull == 0.0) [1.0] [0.0]) <> 0.0) [
         return (jm_getImmutableInstance_0 (ResourceRelativeRelationshipFactory__uget_basicArrayListUtil l_this))
     ]
     return l_l_listCanBeNull
@@ -89,7 +89,7 @@ ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__x
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_list == (jm_getImmutableInstance_0 (ResourceRelativeRelationshipFactory__uget_basicArrayListUtil l_this))) [
+    if ((either (l_l_list == (jm_getImmutableInstance_0 (ResourceRelativeRelationshipFactory__uget_basicArrayListUtil l_this))) [1.0] [0.0]) <> 0.0) [
         l_l_list: (BasicArrayListD__new_0)
         if (not (jexc == 0.0)) [
             return 0.0

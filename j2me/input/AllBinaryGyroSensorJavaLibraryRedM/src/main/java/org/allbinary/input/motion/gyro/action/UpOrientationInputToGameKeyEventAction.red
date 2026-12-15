@@ -44,7 +44,7 @@ UpOrientationInputToGameKeyEventAction__initFields: func [l_this] [
 ]
 UpOrientationInputToGameKeyEventAction__s_getInstance_0: func [] [
     (UpOrientationInputToGameKeyEventAction__clinit)
-    if ((UpOrientationInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((UpOrientationInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (UpOrientationInputToGameKeyEventAction__sset_instance (UpOrientationInputToGameKeyEventAction__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

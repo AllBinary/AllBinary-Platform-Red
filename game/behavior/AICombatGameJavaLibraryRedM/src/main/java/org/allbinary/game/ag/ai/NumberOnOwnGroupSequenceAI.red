@@ -67,12 +67,12 @@ NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_t
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((jr_alen (NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam l_this)) > l_l_index) [
+    if ((either ((jr_alen (NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam l_this)) > l_l_index) [1.0] [0.0]) <> 0.0) [
         l_l_size: (jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer (GroupLayerManagerListener__s_getInstance_0) l_l_layerInterface)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if ((jm_intValue_0 (jr_aget (NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam l_this) l_l_index)) > l_l_size) [
+        if ((either ((jm_intValue_0 (jr_aget (NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam l_this) l_l_index)) > l_l_size) [1.0] [0.0]) <> 0.0) [
             (jm_next_0 l_this)
             if (not (jexc == 0.0)) [
                 return 0.0

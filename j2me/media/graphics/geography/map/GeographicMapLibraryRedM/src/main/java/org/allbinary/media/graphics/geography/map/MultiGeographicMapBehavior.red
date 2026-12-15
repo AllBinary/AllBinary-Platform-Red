@@ -59,7 +59,7 @@ MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_Geogra
     l_jfirst_N68073: 1.0
     forever [
         l_jfirst_N68073: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_cellType: (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (jr_aget l_l_geographicMapInterfaceArray l_l_index) l_l_geographicMapCellPosition)

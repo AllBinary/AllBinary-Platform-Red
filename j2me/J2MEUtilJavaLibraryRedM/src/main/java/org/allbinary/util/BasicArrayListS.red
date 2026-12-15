@@ -37,7 +37,7 @@ BasicArrayListS__init_1: func [l_this l_p_size /local l_l_size] [
         return 0.0
     ]
     (BasicArrayListS__initFields l_this)
-    if (l_l_size < 0.0) [
+    if ((either (l_l_size < 0.0) [1.0] [0.0]) <> 0.0) [
         (jthrow (IllegalArgumentException__new_1 (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_7c248a63701fb5c5"))) l_l_size))))
         if (not (jexc == 0.0)) [
             return 0.0

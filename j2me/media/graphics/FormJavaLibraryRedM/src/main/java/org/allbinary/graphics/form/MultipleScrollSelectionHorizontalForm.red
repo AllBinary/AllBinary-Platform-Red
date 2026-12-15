@@ -75,7 +75,7 @@ MultipleScrollSelectionHorizontalForm__init_6: func [l_this l_p_title l_p_items 
         return 0.0
     ]
     (MultipleScrollSelectionHorizontalForm__initFields l_this)
-    either (any [((J2MEUtil__s_isJ2ME_0) <> 0.0) ((J2MEUtil__s_isHTML_0) <> 0.0)]) [
+    either ((either (any [((J2MEUtil__s_isJ2ME_0) <> 0.0) ((J2MEUtil__s_isHTML_0) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
     ] [
         (MultipleScrollSelectionHorizontalForm__uset_rectPaintable l_this (MultipleScrollSelectionFormRectPaintable__new_1 l_this))
         if (not (jexc == 0.0)) [
@@ -122,19 +122,19 @@ MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType: func 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_formType == (jgetf_HORIZONTAL_FORM l_l_formTypeFactory)) [
+    either ((either (l_l_formType == (jgetf_HORIZONTAL_FORM l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) [
         (MultipleScrollSelectionHorizontalForm__uset_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable l_this (MultipleScrollSelectionFormHorizontalPaintable__new_1 l_this))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
-        either (l_l_formType == (jgetf_VERTICAL_CENTER_FORM l_l_formTypeFactory)) [
+        either ((either (l_l_formType == (jgetf_VERTICAL_CENTER_FORM l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) [
             (MultipleScrollSelectionHorizontalForm__uset_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable l_this (MultipleScrollSelectionFormVerticalPaintable__new_1 l_this))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
-            either (l_l_formType == (jgetf_NULL_FORM_TYPE l_l_formTypeFactory)) [
+            either ((either (l_l_formType == (jgetf_NULL_FORM_TYPE l_l_formTypeFactory)) [1.0] [0.0]) <> 0.0) [
             ] [
                 (jthrow (Exception__new_1 (jgetf_UNK l_l_formTypeFactory)))
                 if (not (jexc == 0.0)) [
@@ -242,14 +242,14 @@ MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics: func [l_this l_
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N77557: 0.0
-            if (not (l_l_index < l_l_size)) [
+            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_item: (jm_get_1__hI l_this l_l_index)
             if (not (jexc == 0.0)) [
                 break
             ]
-            if (l_l_dx >= (jm_getMaxX_0 (MultipleScrollSelectionHorizontalForm__uget_rectangle l_this))) [
+            if ((either (l_l_dx >= (jm_getMaxX_0 (MultipleScrollSelectionHorizontalForm__uget_rectangle l_this))) [1.0] [0.0]) <> 0.0) [
                 either ((MultipleScrollSelectionHorizontalForm__uget_logged l_this) <> 0.0) [
                 ] [
                     (MultipleScrollSelectionHorizontalForm__uset_logged l_this 1.0)

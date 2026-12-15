@@ -58,7 +58,7 @@ TextItemUserIdentifierVisitor__m_visit_1__pO__xAny: func [l_this l_p_anyType /lo
     l_l_anyType: 0.0 l_l_value: 0.0 l_l_charValue: 0.0 l_l_stringValidationUtil: 0.0 l_l_e: 0.0 l_l_commonStrings: 0.0
     l_l_anyType: l_p_anyType
     l_l_value: l_l_anyType
-    either ((jm_length_0 l_l_value) < 2.0) [
+    either ((either ((jm_length_0 l_l_value) < 2.0) [1.0] [0.0]) <> 0.0) [
         l_l_charValue: (jm_charAt_1__hI l_l_value 0.0)
         if (not (jexc == 0.0)) [
             return 0.0

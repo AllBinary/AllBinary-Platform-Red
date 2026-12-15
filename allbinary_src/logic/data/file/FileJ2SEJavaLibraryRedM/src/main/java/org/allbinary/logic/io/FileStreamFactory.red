@@ -44,7 +44,7 @@ FileStreamFactory__initFields: func [l_this] [
 ]
 FileStreamFactory__s_getInstance_0: func [] [
     (FileStreamFactory__clinit)
-    if ((FileStreamFactory__sget_SINGLETON) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((FileStreamFactory__sget_SINGLETON) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (FileStreamFactory__sset_SINGLETON (FileStreamFactory__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

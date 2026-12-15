@@ -134,7 +134,7 @@ AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics: func [l_this l_p_graphic
             l_l_y: (ji (l_l_y + l_l_tileHeight))
         ]
         l_jfirst_N70553: 0.0
-        if (not (l_l_rowIndex < l_l_totalRows)) [
+        if (not ((either (l_l_rowIndex < l_l_totalRows) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_x: l_l_x0
@@ -146,20 +146,20 @@ AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics: func [l_this l_p_graphic
                 l_l_x: (ji (l_l_x + l_l_tileWidth))
             ]
             l_jfirst_N70586: 0.0
-            if (not (l_l_columnIndex < l_l_totalColumns)) [
+            if (not ((either (l_l_columnIndex < l_l_totalColumns) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_tile: (jm_getCell_2__hII (AllBinaryJ2METiledLayer__uget_tiledLayerP l_this) l_l_columnIndex l_l_rowIndex)
             if (not (jexc == 0.0)) [
                 break
             ]
-            if (l_l_tile < 0.0) [
+            if ((either (l_l_tile < 0.0) [1.0] [0.0]) <> 0.0) [
                 l_l_tile: (jm_getAnimatedTile_1__hI (AllBinaryJ2METiledLayer__uget_tiledLayerP l_this) l_l_tile)
                 if (not (jexc == 0.0)) [
                     break
                 ]
             ]
-            if (l_l_tile == 0.0) [
+            if ((either (l_l_tile == 0.0) [1.0] [0.0]) <> 0.0) [
                 continue
             ]
             l_l_tile: (ji (l_l_tile - 1.0))

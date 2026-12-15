@@ -105,14 +105,14 @@ ImageTypeUtil__m_isSupported_1__pS: func [l_this l_p_mediaFileType /local l_l_me
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N66672: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_name: (jm_get_1__hI (ImageTypeUtil__uget_list l_this) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((jm_compareTo_1__hS l_l_mediaFileType l_l_name) == 0.0) [
+        if ((either ((jm_compareTo_1__hS l_l_mediaFileType l_l_name) == 0.0) [1.0] [0.0]) <> 0.0) [
             return 1.0
         ]
     ]

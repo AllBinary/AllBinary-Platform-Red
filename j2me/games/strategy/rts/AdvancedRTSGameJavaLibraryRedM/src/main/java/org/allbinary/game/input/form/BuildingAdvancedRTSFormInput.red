@@ -84,7 +84,7 @@ BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGa
     0.0
 ]
 BuildingAdvancedRTSFormInput__m_isPositionBlocked_0: func [l_this] [
-    either (any [((jm_isCellPositionWithDrop_1__hU (DropCellPositionHistory__s_getInstance_0) (jm_getSelectedGeographicCellPosition_0 l_this)) <> 0.0) ((jm_isCellPositionWithDrop_1__hU (WaypointCellPositionHistory__s_getInstance_0) (jm_getSelectedGeographicCellPosition_0 l_this)) <> 0.0)]) [
+    either ((either (any [((jm_isCellPositionWithDrop_1__hU (DropCellPositionHistory__s_getInstance_0) (jm_getSelectedGeographicCellPosition_0 l_this)) <> 0.0) ((jm_isCellPositionWithDrop_1__hU (WaypointCellPositionHistory__s_getInstance_0) (jm_getSelectedGeographicCellPosition_0 l_this)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ] [
         return 0.0
@@ -105,7 +105,7 @@ BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInter
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (all [(l_l_totalHouses < 1.0) ((jm_indexOf_1__hS (jm_getName_0 l_l_layerInterface) (jr_str (jr_lit "jls_a98903ce33b8975e"))) < 0.0)]) [
+    if ((either (all [(l_l_totalHouses < 1.0) ((jm_indexOf_1__hS (jm_getName_0 l_l_layerInterface) (jr_str (jr_lit "jls_a98903ce33b8975e"))) < 0.0)]) [1.0] [0.0]) <> 0.0) [
         (jm_add_1__hU__xSound l_l_rtsPlayerLayerInterface (ErrorSound__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0

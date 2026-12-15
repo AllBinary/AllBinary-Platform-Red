@@ -118,7 +118,7 @@ BasicHighScoresFactory__s_loaded_1__pI: func [l_p_index2 /local l_l_index2] [
     l_l_index2: 0.0
     (BasicHighScoresFactory__clinit)
     l_l_index2: l_p_index2
-    if (l_l_index2 >= 0.0) [
+    if ((either (l_l_index2 >= 0.0) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
     return 0.0

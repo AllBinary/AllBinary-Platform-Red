@@ -66,14 +66,14 @@ DatabaseEncoder__s_encode_1__pA: func [l_p_value /local l_l_value l_l_array l_l_
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N69125: 0.0
-            if (not (l_l_index < (jr_alen l_l_array))) [
+            if (not ((either (l_l_index < (jr_alen l_l_array)) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             (jm_append_1__hS l_l_stringBuffer (jm_toString_0 (Byte__new_1 (jr_aget l_l_array l_l_index))))
             if (not (jexc == 0.0)) [
                 break
             ]
-            if (l_l_index < (ji ((jr_alen l_l_array) - 1.0))) [
+            if ((either (l_l_index < (ji ((jr_alen l_l_array) - 1.0))) [1.0] [0.0]) <> 0.0) [
                 (jm_append_1__hS l_l_stringBuffer (jgetf_SPACE (CommonSeps__s_getInstance_0)))
                 if (not (jexc == 0.0)) [
                     break
@@ -134,7 +134,7 @@ DatabaseEncoder__s_decode_1__pS: func [l_p_value /local l_l_value l_l_tokenizer 
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N69908: 0.0
-            if (not (l_l_index < l_l_size)) [
+            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_byteOfData: (jr_aget (jgetf_objectArray l_l_vector) l_l_index)

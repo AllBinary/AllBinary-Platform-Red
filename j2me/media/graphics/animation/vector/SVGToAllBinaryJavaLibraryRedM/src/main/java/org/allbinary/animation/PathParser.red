@@ -53,15 +53,15 @@ PathParser__s_tokenize_1__pS: func [l_p_d /local l_l_d l_l_tokens l_l_sb l_l_i l
             l_l_i: (ji (l_l_i + 1.0))
         ]
         l_jfirst_N67749: 0.0
-        if (not (l_l_i < (jm_length_0 l_l_d))) [
+        if (not ((either (l_l_i < (jm_length_0 l_l_d)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_c: (jm_charAt_1__hI l_l_d l_l_i)
         if (not (jexc == 0.0)) [
             break
         ]
-        either (any [(l_l_c == 32.0) (l_l_c == 44.0) (l_l_c == 9.0) (l_l_c == 10.0) (l_l_c == 13.0)]) [
-            if ((jm_length_0 l_l_sb) > 0.0) [
+        either ((either (any [(l_l_c == 32.0) (l_l_c == 44.0) (l_l_c == 9.0) (l_l_c == 10.0) (l_l_c == 13.0)]) [1.0] [0.0]) <> 0.0) [
+            if ((either ((jm_length_0 l_l_sb) > 0.0) [1.0] [0.0]) <> 0.0) [
                 (jm_add_1__hS l_l_tokens (jm_toString_0 l_l_sb))
                 if (not (jexc == 0.0)) [
                     break
@@ -72,8 +72,8 @@ PathParser__s_tokenize_1__pS: func [l_p_d /local l_l_d l_l_tokens l_l_sb l_l_i l
                 ]
             ]
         ] [
-            either (any [(l_l_c == 77.0) (l_l_c == 109.0) (l_l_c == 76.0) (l_l_c == 108.0) (l_l_c == 86.0) (l_l_c == 118.0) (l_l_c == 67.0) (l_l_c == 99.0) (l_l_c == 90.0) (l_l_c == 122.0)]) [
-                if ((jm_length_0 l_l_sb) > 0.0) [
+            either ((either (any [(l_l_c == 77.0) (l_l_c == 109.0) (l_l_c == 76.0) (l_l_c == 108.0) (l_l_c == 86.0) (l_l_c == 118.0) (l_l_c == 67.0) (l_l_c == 99.0) (l_l_c == 90.0) (l_l_c == 122.0)]) [1.0] [0.0]) <> 0.0) [
+                if ((either ((jm_length_0 l_l_sb) > 0.0) [1.0] [0.0]) <> 0.0) [
                     (jm_add_1__hS l_l_tokens (jm_toString_0 l_l_sb))
                     if (not (jexc == 0.0)) [
                         break
@@ -98,7 +98,7 @@ PathParser__s_tokenize_1__pS: func [l_p_d /local l_l_d l_l_tokens l_l_sb l_l_i l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((jm_length_0 l_l_sb) > 0.0) [
+    if ((either ((jm_length_0 l_l_sb) > 0.0) [1.0] [0.0]) <> 0.0) [
         (jm_add_1__hS l_l_tokens (jm_toString_0 l_l_sb))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -140,7 +140,7 @@ PathParser__s_parsePath_4__pSAAI: func [l_p_d l_p_outX l_p_outY l_p_maxPoints /l
     l_l_startX: 0.0
     l_l_startY: 0.0
     l_l_idx: 0.0
-    while [(l_l_idx < (jr_alen l_l_tokens))] [
+    while [((either (l_l_idx < (jr_alen l_l_tokens)) [1.0] [0.0]) <> 0.0)] [
         l_l_tok: (jr_aget l_l_tokens (ji ((l_l_idx: (ji (l_l_idx + 1.0))) - 1.0)))
         if (not (jexc == 0.0)) [
             break
@@ -149,7 +149,7 @@ PathParser__s_parsePath_4__pSAAI: func [l_p_d l_p_outX l_p_outY l_p_maxPoints /l
         if (not (jexc == 0.0)) [
             break
         ]
-        either (any [(l_l_cmd == 77.0) (l_l_cmd == 109.0)]) [
+        either ((either (any [(l_l_cmd == 77.0) (l_l_cmd == 109.0)]) [1.0] [0.0]) <> 0.0) [
             l_l_x: (jm_toFixed_1__hD l_l_fixedPoint (Double__s_parseDouble_1__hS (jr_aget l_l_tokens (ji ((l_l_idx: (ji (l_l_idx + 1.0))) - 1.0)))))
             if (not (jexc == 0.0)) [
                 break
@@ -158,7 +158,7 @@ PathParser__s_parsePath_4__pSAAI: func [l_p_d l_p_outX l_p_outY l_p_maxPoints /l
             if (not (jexc == 0.0)) [
                 break
             ]
-            if (l_l_cmd == 109.0) [
+            if ((either (l_l_cmd == 109.0) [1.0] [0.0]) <> 0.0) [
                 l_l_x: (ji (l_l_x + l_l_curX))
                 l_l_y: (ji (l_l_y + l_l_curY))
             ]
@@ -179,7 +179,7 @@ PathParser__s_parsePath_4__pSAAI: func [l_p_d l_p_outX l_p_outY l_p_maxPoints /l
                 break
             ]
         ] [
-            either (any [(l_l_cmd == 76.0) (l_l_cmd == 108.0)]) [
+            either ((either (any [(l_l_cmd == 76.0) (l_l_cmd == 108.0)]) [1.0] [0.0]) <> 0.0) [
                 l_l_x: (jm_toFixed_1__hD l_l_fixedPoint (Double__s_parseDouble_1__hS (jr_aget l_l_tokens (ji ((l_l_idx: (ji (l_l_idx + 1.0))) - 1.0)))))
                 if (not (jexc == 0.0)) [
                     break
@@ -188,7 +188,7 @@ PathParser__s_parsePath_4__pSAAI: func [l_p_d l_p_outX l_p_outY l_p_maxPoints /l
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                if (l_l_cmd == 108.0) [
+                if ((either (l_l_cmd == 108.0) [1.0] [0.0]) <> 0.0) [
                     l_l_x: (ji (l_l_x + l_l_curX))
                     l_l_y: (ji (l_l_y + l_l_curY))
                 ]
@@ -207,12 +207,12 @@ PathParser__s_parsePath_4__pSAAI: func [l_p_d l_p_outX l_p_outY l_p_maxPoints /l
                     break
                 ]
             ] [
-                either (any [(l_l_cmd == 86.0) (l_l_cmd == 118.0)]) [
+                either ((either (any [(l_l_cmd == 86.0) (l_l_cmd == 118.0)]) [1.0] [0.0]) <> 0.0) [
                     l_l_y: (jm_toFixed_1__hD l_l_fixedPoint (Double__s_parseDouble_1__hS (jr_aget l_l_tokens (ji ((l_l_idx: (ji (l_l_idx + 1.0))) - 1.0)))))
                     if (not (jexc == 0.0)) [
                         break
                     ]
-                    if (l_l_cmd == 118.0) [
+                    if ((either (l_l_cmd == 118.0) [1.0] [0.0]) <> 0.0) [
                         l_l_y: (ji (l_l_y + l_l_curY))
                     ]
                     l_l_curY: l_l_y
@@ -229,7 +229,7 @@ PathParser__s_parsePath_4__pSAAI: func [l_p_d l_p_outX l_p_outY l_p_maxPoints /l
                         break
                     ]
                 ] [
-                    either (any [(l_l_cmd == 67.0) (l_l_cmd == 99.0)]) [
+                    either ((either (any [(l_l_cmd == 67.0) (l_l_cmd == 99.0)]) [1.0] [0.0]) <> 0.0) [
                         l_l_x1: (jm_toFixed_1__hD l_l_fixedPoint (Double__s_parseDouble_1__hS (jr_aget l_l_tokens (ji ((l_l_idx: (ji (l_l_idx + 1.0))) - 1.0)))))
                         if (not (jexc == 0.0)) [
                             break
@@ -254,7 +254,7 @@ PathParser__s_parsePath_4__pSAAI: func [l_p_d l_p_outX l_p_outY l_p_maxPoints /l
                         if (not (jexc == 0.0)) [
                             break
                         ]
-                        if (l_l_cmd == 99.0) [
+                        if ((either (l_l_cmd == 99.0) [1.0] [0.0]) <> 0.0) [
                             l_l_x1: (ji (l_l_x1 + l_l_curX))
                             l_l_y1: (ji (l_l_y1 + l_l_curY))
                             l_l_x2: (ji (l_l_x2 + l_l_curX))
@@ -269,7 +269,7 @@ PathParser__s_parsePath_4__pSAAI: func [l_p_d l_p_outX l_p_outY l_p_maxPoints /l
                         l_l_curX: l_l_x3
                         l_l_curY: l_l_y3
                     ] [
-                        if (any [(l_l_cmd == 90.0) (l_l_cmd == 122.0)]) [
+                        if ((either (any [(l_l_cmd == 90.0) (l_l_cmd == 122.0)]) [1.0] [0.0]) <> 0.0) [
                             l_l_curX: l_l_startX
                             l_l_curY: l_l_startY
                             (jr_aset l_l_outX (jr_aget l_l_count 0.0) l_l_curX)
@@ -289,8 +289,8 @@ PathParser__s_parsePath_4__pSAAI: func [l_p_d l_p_outX l_p_outY l_p_maxPoints /l
                 ]
             ]
         ]
-        while [(all [(l_l_idx < (jr_alen l_l_tokens)) ((jnot (PathParser__s_isCommand_1__hS (jr_aget l_l_tokens l_l_idx))) <> 0.0)])] [
-            either (any [(l_l_cmd == 77.0) (l_l_cmd == 109.0) (l_l_cmd == 76.0) (l_l_cmd == 108.0)]) [
+        while [((either (all [(l_l_idx < (jr_alen l_l_tokens)) ((jnot (PathParser__s_isCommand_1__hS (jr_aget l_l_tokens l_l_idx))) <> 0.0)]) [1.0] [0.0]) <> 0.0)] [
+            either ((either (any [(l_l_cmd == 77.0) (l_l_cmd == 109.0) (l_l_cmd == 76.0) (l_l_cmd == 108.0)]) [1.0] [0.0]) <> 0.0) [
                 l_l_x: (jm_toFixed_1__hD l_l_fixedPoint (Double__s_parseDouble_1__hS (jr_aget l_l_tokens (ji ((l_l_idx: (ji (l_l_idx + 1.0))) - 1.0)))))
                 if (not (jexc == 0.0)) [
                     break
@@ -299,7 +299,7 @@ PathParser__s_parsePath_4__pSAAI: func [l_p_d l_p_outX l_p_outY l_p_maxPoints /l
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                if (any [(l_l_cmd == 109.0) (l_l_cmd == 108.0)]) [
+                if ((either (any [(l_l_cmd == 109.0) (l_l_cmd == 108.0)]) [1.0] [0.0]) <> 0.0) [
                     l_l_x: (ji (l_l_x + l_l_curX))
                     l_l_y: (ji (l_l_y + l_l_curY))
                 ]
@@ -318,12 +318,12 @@ PathParser__s_parsePath_4__pSAAI: func [l_p_d l_p_outX l_p_outY l_p_maxPoints /l
                     break
                 ]
             ] [
-                if (any [(l_l_cmd == 86.0) (l_l_cmd == 118.0)]) [
+                if ((either (any [(l_l_cmd == 86.0) (l_l_cmd == 118.0)]) [1.0] [0.0]) <> 0.0) [
                     l_l_y: (jm_toFixed_1__hD l_l_fixedPoint (Double__s_parseDouble_1__hS (jr_aget l_l_tokens (ji ((l_l_idx: (ji (l_l_idx + 1.0))) - 1.0)))))
                     if (not (jexc == 0.0)) [
                         break
                     ]
-                    if (l_l_cmd == 118.0) [
+                    if ((either (l_l_cmd == 118.0) [1.0] [0.0]) <> 0.0) [
                         l_l_y: (ji (l_l_y + l_l_curY))
                     ]
                     l_l_curY: l_l_y

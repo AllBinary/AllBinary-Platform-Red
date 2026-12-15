@@ -44,7 +44,8 @@ fail_on_error="${9:-true}"
 run_seconds="${compiler_flags[0]:-300}"
 generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/red/RedProgramGenerator.java"
 interpreter="$(cygpath -u "${RED_CLI:-$(dirname "$compiler")/red-cli-066.exe}")"
-rt_cache="$(cygpath -u "${RED_RT_CACHE:-G:/c/Users/User/AppData/Local/Temp/claude/allbinary_scratch/red/redrt}")"
+# Red integration s1 (user rule): the toolchain's compiled runtime cache lives beside the toolchain in C:/red, never under Temp
+rt_cache="$(cygpath -u "${RED_RT_CACHE:-C:/red/redrt-cache}")"
 
 if [ ! -d "$source_dir" ]; then
     echo "No Red sources: $source_dir"
@@ -155,8 +156,16 @@ errors=$((errors + findings))
 # The compile to Red/System (no executable): an undefined word or a syntax error is a "*** Compilation Error" or
 # "*** Syntax Error" and a non zero exit
 mkdir -p "$rt_cache"
-timeout -k 10 "${RED_COMPILE_TIMEOUT:-1200}" "$compiler" -c --red-only -o "$(cygpath -w "$rt_cache")\x_check_red.exe" "$(cygpath -w "$short_tree/jprogram.red")" < /dev/null > toolchain.out 2>&1
-compile_status=$?
+# Red integration s1 (newt6): a program over RED_WHOLE_LINES (default 40000) lines never fits the toolchain (word table
+# from ~45000 lines), so it goes straight to the module subset below (the whole compile only spent minutes failing)
+program_lines="$(wc -l < jprogram.red)"
+if [ "$program_lines" -gt "${RED_WHOLE_LINES:-40000}" ]; then
+    echo "Red compile: the program has $program_lines lines (over ${RED_WHOLE_LINES:-40000}): No more global variable space expected" > toolchain.out
+    compile_status=1
+else
+    timeout -k 10 "${RED_COMPILE_TIMEOUT:-1200}" "$compiler" -c --red-only -o "$(cygpath -w "$rt_cache")\x_check_red.exe" "$(cygpath -w "$short_tree/jprogram.red")" < /dev/null > toolchain.out 2>&1
+    compile_status=$?
+fi
 # The toolchain runs on Rebol 2, whose word table is full for the programs of bigger modules ("No more global variable
 # space": a capacity limit, not an error of the program). Then the module subset is compiled instead (RedToolchainSubset:
 # the runtime core, this module's files and stubs of the other names they use), so an undefined word of the module still
@@ -168,30 +177,20 @@ compile_status=$?
 compile_failed=0
 # Red integration s1: the toolchain's parse limit ("Internal limit reached: parse", j2me-json) is a capacity limit too;
 # every toolchain run has a timeout (RED_COMPILE_TIMEOUT, default 1200 s: exit 124 fails the module)
-if grep -q -E 'No more global variable space|Internal limit reached: parse' toolchain.out; then
+if [ "$compile_status" = "100" ] || grep -q -E 'No more global variable space|Internal limit reached|Not enough memory' toolchain.out; then
     (cd "$source_dir" && find . -type f -name '*.red') > module_files.txt
-    java -Xmx2g "$(dirname "$generator")/RedToolchainSubset.java" jprogram.red jsubset.red module_files.txt "${RED_SUBSET_LINES:-10000}" > subset.out 2>&1
+    # Red integration s1 (newt5): RedToolchainSubset compiles the chunks itself (units = top-level functions; a chunk the
+    # 32-bit toolchain cannot hold - exit 100 / "Not enough memory" / word table / parse limit - is split in halves down to
+    # one function; a function alone that does not fit, any other compile error or a timeout fails the module)
+    echo "Red compile: the whole program is too big for the toolchain, compiling the module subset in chunks"
+    java -Xmx2g "$(dirname "$generator")/RedToolchainSubset.java" jprogram.red jsubset.red module_files.txt "${RED_SUBSET_LINES:-10000}" "$(cygpath -w "$compiler")" "$(cygpath -w "$rt_cache")" "${RED_COMPILE_TIMEOUT:-1200}" < /dev/null > subset.out 2>&1
     subset_status=$?
-    tail -1 subset.out
-    chunk_count="$(ls jsubset_*.red 2>/dev/null | wc -l)"
-    if [ "$subset_status" != "0" ] || [ "$chunk_count" = "0" ]; then
-        cat subset.out
-        echo "Red toolchain subset failed (exit $subset_status, $chunk_count chunks)"
+    tr -d '\r' < subset.out
+    if [ "$subset_status" != "0" ] || ! grep -q -E '^Red toolchain subset: [0-9]+ units of [0-9]+ module files, [0-9]+ chunks compiled, [0-9]+ split for the toolchain.s capacity, 0 failed' subset.out; then
+        echo "Red compile: the module subset failed (exit $subset_status)"
         compile_failed=1
+        compile_status=$subset_status
     fi
-    echo "Red compile: the whole program is too big for the toolchain's word table, compiling the module subset in $chunk_count chunks"
-    chunk=1
-    while [ "$chunk" -le "$chunk_count" ]; do
-        timeout -k 10 "${RED_COMPILE_TIMEOUT:-1200}" "$compiler" -c --red-only -o "$(cygpath -w "$rt_cache")\x_check_red.exe" "$(cygpath -w "$short_tree/jsubset_$chunk.red")" < /dev/null > toolchain.out 2>&1
-        chunk_status=$?
-        if [ "$chunk_status" != "0" ] || grep -q '^\*\*\* ' toolchain.out; then
-            grep -A3 '^\*\*\* ' toolchain.out | head -20
-            echo "Red compile: chunk $chunk of $chunk_count failed (exit $chunk_status)"
-            compile_failed=1
-            compile_status=$chunk_status
-        fi
-        chunk=$((chunk + 1))
-    done
 elif [ "$compile_status" != "0" ] || grep -q '^\*\*\* ' toolchain.out; then
     grep -A3 '^\*\*\* ' toolchain.out | head -20
     compile_failed=1

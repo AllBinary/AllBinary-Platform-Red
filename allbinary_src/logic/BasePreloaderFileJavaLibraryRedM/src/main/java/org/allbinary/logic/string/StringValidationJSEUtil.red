@@ -64,14 +64,14 @@ StringValidationJSEUtil__s_isBlank_1__pS: func [l_p_string /local l_l_string l_l
             l_l_i: (ji (l_l_i + 1.0))
         ]
         l_jfirst_N66168: 0.0
-        if (not (l_l_i < l_l_len)) [
+        if (not ((either (l_l_i < l_l_len) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_c: (jm_charAt_1__hI l_l_string l_l_i)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((Character__s_isWhitespace_1__hC l_l_c) == 0.0) [
+        if ((either ((Character__s_isWhitespace_1__hC l_l_c) == 0.0) [1.0] [0.0]) <> 0.0) [
             return 0.0
         ]
     ]

@@ -112,7 +112,7 @@ MirrorMotionGestureEventUtil__m_getNewX_2__pII: func [l_this l_p_x l_p_halfWidth
     l_l_x: l_p_x
     l_l_halfWidth: l_p_halfWidth
     l_l_newX: 0.0
-    either (l_l_x > l_l_halfWidth) [
+    either ((either (l_l_x > l_l_halfWidth) [1.0] [0.0]) <> 0.0) [
         l_l_newX: (ji (l_l_halfWidth - (ji (l_l_x - l_l_halfWidth))))
     ] [
         l_l_newX: (ji (l_l_halfWidth + (ji (l_l_halfWidth - l_l_x))))

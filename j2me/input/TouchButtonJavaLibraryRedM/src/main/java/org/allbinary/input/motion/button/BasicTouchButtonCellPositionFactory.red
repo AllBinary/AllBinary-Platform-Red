@@ -101,7 +101,7 @@ BasicTouchButtonCellPositionFactory__init_0: func [l_this /local l_l_touchButton
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((jm_getTotalRows_0 l_l_touchButtonLocationHelper) > 2.0) [
+    either ((either ((jm_getTotalRows_0 l_l_touchButtonLocationHelper) > 2.0) [1.0] [0.0]) <> 0.0) [
         (BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_TOP_LEFT l_this (jm_getInstanceColRow_2__hII l_l_cellPositionFactory 0.0 1.0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -114,7 +114,7 @@ BasicTouchButtonCellPositionFactory__init_0: func [l_this /local l_l_touchButton
         (BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_TOP_LEFT l_this (jgetf_NONE l_l_cellPositionFactory))
         (BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_TOP_RIGHT l_this (jgetf_NONE l_l_cellPositionFactory))
     ]
-    either ((jm_getTotalRows_0 l_l_touchButtonLocationHelper) >= 4.0) [
+    either ((either ((jm_getTotalRows_0 l_l_touchButtonLocationHelper) >= 4.0) [1.0] [0.0]) <> 0.0) [
         (BasicTouchButtonCellPositionFactory__uset_THIRD_FROM_BOTTOM_RIGHT l_this (jm_getInstanceColRow_2__hII l_l_cellPositionFactory (ji ((jm_getTotalColumns_0 l_l_touchButtonLocationHelper) - 1.0)) (ji ((jm_getTotalRows_0 l_l_touchButtonLocationHelper) - 3.0))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -132,7 +132,7 @@ BasicTouchButtonCellPositionFactory__init_0: func [l_this /local l_l_touchButton
         (BasicTouchButtonCellPositionFactory__uset_FOURTH_FROM_BOTTOM_RIGHT l_this (jgetf_NONE l_l_cellPositionFactory))
         (BasicTouchButtonCellPositionFactory__uset_THIRD_FROM_BOTTOM_LEFT l_this (jgetf_NONE l_l_cellPositionFactory))
     ]
-    either ((jm_getTotalColumns_0 l_l_touchButtonLocationHelper) >= 4.0) [
+    either ((either ((jm_getTotalColumns_0 l_l_touchButtonLocationHelper) >= 4.0) [1.0] [0.0]) <> 0.0) [
         (BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_THIRD_FROM_RIGHT l_this (jm_getInstanceColRow_2__hII l_l_cellPositionFactory (ji ((jm_getTotalColumns_0 l_l_touchButtonLocationHelper) - 3.0)) (ji ((jm_getTotalRows_0 l_l_touchButtonLocationHelper) - 2.0))))
         if (not (jexc == 0.0)) [
             return 0.0

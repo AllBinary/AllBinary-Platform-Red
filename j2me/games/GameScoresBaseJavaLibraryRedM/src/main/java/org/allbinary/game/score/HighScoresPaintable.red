@@ -159,7 +159,7 @@ HighScoresPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local 
     ]
     l_l_vectorIndex: 0.0
     l_l_highScore: 0.0
-    while [(all [(l_l_vectorIndex < l_l_size) ((ji (jr_imul l_l_charHeight l_l_index)) < (ji (l_l_height - (ji (jr_imul l_l_charHeight 2.0)))))])] [
+    while [((either (all [(l_l_vectorIndex < l_l_size) ((ji (jr_imul l_l_charHeight l_l_index)) < (ji (l_l_height - (ji (jr_imul l_l_charHeight 2.0)))))]) [1.0] [0.0]) <> 0.0)] [
         l_l_highScore: (jr_aget (jgetf_objectArray l_l_list) l_l_vectorIndex)
         if (not (jexc == 0.0)) [
             break
@@ -168,7 +168,7 @@ HighScoresPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local 
         if (not (jexc == 0.0)) [
             break
         ]
-        if (l_l_nextScoreWidth > l_l_largestSecondColumnWidth) [
+        if ((either (l_l_nextScoreWidth > l_l_largestSecondColumnWidth) [1.0] [0.0]) <> 0.0) [
             l_l_largestSecondColumnWidth: l_l_nextScoreWidth
         ]
         l_l_vectorIndex: (ji (l_l_vectorIndex + 1.0))
@@ -177,7 +177,7 @@ HighScoresPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local 
         return 0.0
     ]
     l_l_vectorIndex: 0.0
-    while [(all [(l_l_vectorIndex < l_l_size) ((ji (jr_imul l_l_charHeight l_l_index)) < (ji (l_l_height - (ji (jr_imul l_l_charHeight 2.0)))))])] [
+    while [((either (all [(l_l_vectorIndex < l_l_size) ((ji (jr_imul l_l_charHeight l_l_index)) < (ji (l_l_height - (ji (jr_imul l_l_charHeight 2.0)))))]) [1.0] [0.0]) <> 0.0)] [
         l_l_highScore: (jr_aget (jgetf_objectArray l_l_list) l_l_vectorIndex)
         if (not (jexc == 0.0)) [
             break

@@ -63,7 +63,7 @@ PlatformKeyFactory__new_0: func [/local l_this] [
 ]
 PlatformKeyFactory__s_getInstance_0: func [] [
     (PlatformKeyFactory__clinit)
-    if ((PlatformKeyFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((PlatformKeyFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (PlatformKeyFactory__sset_instance (PlatformKeyFactory__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

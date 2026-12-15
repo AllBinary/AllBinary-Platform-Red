@@ -38,7 +38,7 @@ CollisionThreedProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer: 
     l_l_myLayer: 0.0 l_l_myLayer2: 0.0
     l_l_myLayer: l_p_myLayer
     l_l_myLayer2: l_p_myLayer2
-    either (any [((jm_getXP_0 l_l_myLayer2) >= (jm_getX2_0 l_l_myLayer)) ((jm_getYP_0 l_l_myLayer2) >= (jm_getY2_0 l_l_myLayer)) ((jm_getX2_0 l_l_myLayer2) <= (jm_getXP_0 l_l_myLayer)) ((jm_getY2_0 l_l_myLayer2) <= (jm_getYP_0 l_l_myLayer)) ((jm_getZP_0 l_l_myLayer2) < (jm_getZ2_0 l_l_myLayer)) ((jm_getZ2_0 l_l_myLayer2) > (jm_getZP_0 l_l_myLayer))]) [
+    either ((either (any [((jm_getXP_0 l_l_myLayer2) >= (jm_getX2_0 l_l_myLayer)) ((jm_getYP_0 l_l_myLayer2) >= (jm_getY2_0 l_l_myLayer)) ((jm_getX2_0 l_l_myLayer2) <= (jm_getXP_0 l_l_myLayer)) ((jm_getY2_0 l_l_myLayer2) <= (jm_getYP_0 l_l_myLayer)) ((jm_getZP_0 l_l_myLayer2) < (jm_getZ2_0 l_l_myLayer)) ((jm_getZ2_0 l_l_myLayer2) > (jm_getZP_0 l_l_myLayer))]) [1.0] [0.0]) <> 0.0) [
         return 0.0
     ] [
         return 1.0

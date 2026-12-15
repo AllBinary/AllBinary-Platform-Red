@@ -128,7 +128,7 @@ TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamagea
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        either (l_l_cost <= (jm_getTotalMoney_0 l_l_capital)) [
+        either ((either (l_l_cost <= (jm_getTotalMoney_0 l_l_capital)) [1.0] [0.0]) <> 0.0) [
             (jm_add_1__hU__xSound l_l_rtsPlayerLayerInterface (BuildingSound__s_getInstance_0))
             if (not (jexc == 0.0)) [
                 return 0.0

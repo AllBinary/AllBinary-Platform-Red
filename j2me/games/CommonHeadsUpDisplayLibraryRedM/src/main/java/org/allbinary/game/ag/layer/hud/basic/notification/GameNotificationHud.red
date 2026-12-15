@@ -89,7 +89,7 @@ GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject: func [l_this l_p_ev
 GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent: func [l_this l_p_gameNotificationEvent /local l_l_gameNotificationEvent] [
     l_l_gameNotificationEvent: 0.0
     l_l_gameNotificationEvent: l_p_gameNotificationEvent
-    if (not ((GameNotificationHud__uget_lastGameNotificationEvent l_this) == l_l_gameNotificationEvent)) [
+    if ((either (not ((GameNotificationHud__uget_lastGameNotificationEvent l_this) == l_l_gameNotificationEvent)) [1.0] [0.0]) <> 0.0) [
         (GameNotificationHud__uset_lastGameNotificationEvent l_this l_l_gameNotificationEvent)
         (jm_putF_3__hSOS (GameNotificationHud__uget_logUtil l_this) (jm_getString_0 l_l_gameNotificationEvent) l_this (GameNotificationHud__uget_METHOD_NAME l_this))
         if (not (jexc == 0.0)) [

@@ -73,7 +73,7 @@ CaptionAnimationHelper__new_5: func [l_p_captionAnimation l_p_captionDx l_p_capt
     0.0
 ]
 CaptionAnimationHelper__m_isShowing_0: func [l_this] [
-    either ((CaptionAnimationHelper__uget_animation l_this) == (CaptionAnimationHelper__uget_captionAnimation l_this)) [
+    either ((either ((CaptionAnimationHelper__uget_animation l_this) == (CaptionAnimationHelper__uget_captionAnimation l_this)) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ] [
         return 0.0

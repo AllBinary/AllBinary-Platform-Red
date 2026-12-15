@@ -93,7 +93,7 @@ NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosi
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_startGeographicMapCellPosition == l_l_endGeographicMapCellPosition) [
+    if ((either (l_l_startGeographicMapCellPosition == l_l_endGeographicMapCellPosition) [1.0] [0.0]) <> 0.0) [
         l_l_index: (ji ((jm_size_0 l_l_endList) - 1.0))
         l_jfirst_N79733: 1.0
         forever [
@@ -101,14 +101,14 @@ NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosi
                 l_l_index: (ji (l_l_index - 1.0))
             ]
             l_jfirst_N79733: 0.0
-            if (not (l_l_index >= 0.0)) [
+            if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_endGeographicMapCellPosition: (jm_get_1__hI l_l_endList l_l_index)
             if (not (jexc == 0.0)) [
                 break
             ]
-            if (not (l_l_startGeographicMapCellPosition == l_l_endGeographicMapCellPosition)) [
+            if ((either (not (l_l_startGeographicMapCellPosition == l_l_endGeographicMapCellPosition)) [1.0] [0.0]) <> 0.0) [
                 break
             ]
         ]
@@ -127,10 +127,10 @@ NoCacheWaypoint__m_createPaths_1__pO__xGeographicMapCellPosition: func [l_this l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_endGeographicMapCellPosition == 0.0) [
+    if ((either (l_l_endGeographicMapCellPosition == 0.0) [1.0] [0.0]) <> 0.0) [
         return (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0))
     ]
-    if (l_l_startGeographicMapCellPosition == l_l_endGeographicMapCellPosition) [
+    if ((either (l_l_startGeographicMapCellPosition == l_l_endGeographicMapCellPosition) [1.0] [0.0]) <> 0.0) [
         either ((jm_shouldHandleStartSameAsEnd_0 (NoCacheWaypoint__uget_ownerLayer l_this)) <> 0.0) [
             return (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0))
         ] [
@@ -178,7 +178,7 @@ NoCacheWaypoint__m_createPaths_1__pO__xGeographicMapCellPosition: func [l_this l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((jm_size_0 l_l_list) < 1.0) [
+    if ((either ((jm_size_0 l_l_list) < 1.0) [1.0] [0.0]) <> 0.0) [
         (jthrow (Exception__new_1 (jr_str (jr_lit "jls_68f9016931c132b1"))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -215,19 +215,19 @@ NoCacheWaypoint__m_reset_0: func [l_this] [
 NoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface: func [l_this l_p_unitLayer /local l_l_unitLayer l_l_size l_l_unitWaypointBehavior l_l_rtsLayer] [
     l_l_unitLayer: 0.0 l_l_size: 0.0 l_l_unitWaypointBehavior: 0.0 l_l_rtsLayer: 0.0
     l_l_unitLayer: l_p_unitLayer
-    if (not ((jr_aget (jm_getGroupInterface_0 l_l_unitLayer) 0.0) == (jr_aget (jm_getGroupInterface_0 (NoCacheWaypoint__uget_ownerLayer l_this)) 0.0))) [
+    if ((either (not ((jr_aget (jm_getGroupInterface_0 l_l_unitLayer) 0.0) == (jr_aget (jm_getGroupInterface_0 (NoCacheWaypoint__uget_ownerLayer l_this)) 0.0))) [1.0] [0.0]) <> 0.0) [
         return 0.0
     ]
     l_l_size: (jm_size_0 (jm_getConnectedWaypointList_0 l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_size > 0.0) [
+    if ((either (l_l_size > 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_unitWaypointBehavior: (jm_getWaypointBehavior_0 l_l_unitLayer)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        while [((jm_size_0 (jm_getConnectedWaypointList_0 l_this)) > 0.0)] [
+        while [((either ((jm_size_0 (jm_getConnectedWaypointList_0 l_this)) > 0.0) [1.0] [0.0]) <> 0.0)] [
             l_l_rtsLayer: (jm_get_1__hI (jm_getConnectedWaypointList_0 l_this) 0.0)
             if (not (jexc == 0.0)) [
                 break

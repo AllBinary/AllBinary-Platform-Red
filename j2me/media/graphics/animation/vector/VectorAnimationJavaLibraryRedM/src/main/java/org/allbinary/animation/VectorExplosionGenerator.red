@@ -106,7 +106,7 @@ VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplos
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N67412: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_point: (jr_aget (jgetf_objectArray l_l_list) l_l_index)
@@ -168,7 +168,7 @@ VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExp
         l_l_frameIndex: 0.0
         l_l_tempBasicArrayList: 0.0
         l_l_pointBasicArrayList: 0.0
-        while [(l_l_frameIndex < l_l_howMuch)] [
+        while [((either (l_l_frameIndex < l_l_howMuch) [1.0] [0.0]) <> 0.0)] [
             l_l_tempBasicArrayList: (jr_aget (jgetf_objectArray l_l_pointsBasicArrayList) l_l_frameIndex)
             if (not (jexc == 0.0)) [
                 break
@@ -221,18 +221,18 @@ VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA
         return 0.0
     ]
     l_l_sectionBasicArrayList: 0.0
-    while [(l_l_index < (jr_alen l_l_points))] [
+    while [((either (l_l_index < (jr_alen l_l_points)) [1.0] [0.0]) <> 0.0)] [
         l_l_sectionBasicArrayList: (BasicArrayListD__new_0)
         if (not (jexc == 0.0)) [
             break
         ]
-        while [(not ((jr_aget (jr_aget l_l_points l_l_index) 0.0) == 1000.0))] [
+        while [((either (not ((jr_aget (jr_aget l_l_points l_l_index) 0.0) == 1000.0)) [1.0] [0.0]) <> 0.0)] [
             (jm_add_1__hU l_l_sectionBasicArrayList (jr_aget (jgetf_objectArray l_l_tempBasicArrayList) l_l_index))
             if (not (jexc == 0.0)) [
                 break
             ]
             l_l_index: (ji (l_l_index + 1.0))
-            if (l_l_index >= (jr_alen l_l_points)) [
+            if ((either (l_l_index >= (jr_alen l_l_points)) [1.0] [0.0]) <> 0.0) [
                 break
             ]
         ]
@@ -243,7 +243,7 @@ VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA
         if (not (jexc == 0.0)) [
             break
         ]
-        if (l_l_type == (VectorExplosionGenerator__uget_ROTATION l_this)) [
+        if ((either (l_l_type == (VectorExplosionGenerator__uget_ROTATION l_this)) [1.0] [0.0]) <> 0.0) [
             l_l_sectionBasicArrayList: (jm_getInstanceList_2__hOI__xBasicArrayList_int (VectorExplosionGenerator__uget_randomRotationFactory l_this) l_l_sectionBasicArrayList l_l_howMuch)
             if (not (jexc == 0.0)) [
                 break
@@ -260,7 +260,7 @@ VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA
                 l_l_index2: (ji (l_l_index2 + 1.0))
             ]
             l_jfirst_N69374: 0.0
-            if (not (l_l_index2 < l_l_size)) [
+            if (not ((either (l_l_index2 < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             (jm_add_1__hU l_l_pointBasicArrayList (jr_aget (jgetf_objectArray l_l_sectionBasicArrayList) l_l_index2))
@@ -271,10 +271,10 @@ VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA
         if (not (jexc == 0.0)) [
             break
         ]
-        either (l_l_index >= (jr_alen l_l_points)) [
+        either ((either (l_l_index >= (jr_alen l_l_points)) [1.0] [0.0]) <> 0.0) [
             break
         ] [
-            if ((jr_aget (jr_aget l_l_points l_l_index) 0.0) == 1000.0) [
+            if ((either ((jr_aget (jr_aget l_l_points l_l_index) 0.0) == 1000.0) [1.0] [0.0]) <> 0.0) [
                 (jm_add_1__hU l_l_pointBasicArrayList (jr_aget (jgetf_objectArray l_l_tempBasicArrayList) l_l_index))
                 if (not (jexc == 0.0)) [
                     break
@@ -293,7 +293,7 @@ VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA
 VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA: func [l_this l_p_points /local l_l_points l_l_firstPointBasicArrayList l_l_pointFactory l_l_index l_jfirst_N70022] [
     l_l_points: 0.0 l_l_firstPointBasicArrayList: 0.0 l_l_pointFactory: 0.0 l_l_index: 0.0 l_jfirst_N70022: 0.0
     l_l_points: l_p_points
-    if ((jr_alen l_l_points) == 0.0) [
+    if ((either ((jr_alen l_l_points) == 0.0) [1.0] [0.0]) <> 0.0) [
         (jthrow (Exception__new_1 (jr_str (jr_lit "jls_58a03327d6d5f1c8"))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -314,7 +314,7 @@ VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA: func [l_th
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N70022: 0.0
-        if (not (l_l_index < (jr_alen l_l_points))) [
+        if (not ((either (l_l_index < (jr_alen l_l_points)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_add_1__hU__xGPoint l_l_firstPointBasicArrayList (jm_createXY_2__hUU l_l_pointFactory (jr_aget (jr_aget l_l_points l_l_index) 0.0) (jr_aget (jr_aget l_l_points l_l_index) 1.0)))

@@ -118,7 +118,7 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface: func [l_this 
             if (not (jexc == 0.0)) [
                 break
             ]
-            either (not (l_l_recordAsBytes == 0.0)) [
+            either ((either (not (l_l_recordAsBytes == 0.0)) [1.0] [0.0]) <> 0.0) [
                 l_l_byteArrayInputStream: (ByteArrayInputStream__new_1 l_l_recordAsBytes)
                 if (not (jexc == 0.0)) [
                     break
@@ -132,7 +132,7 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface: func [l_this 
                     break
                 ]
                 l_l_value: 0.0
-                while [((jm_available_0 l_l_inputStream) > 0.0)] [
+                while [((either ((jm_available_0 l_l_inputStream) > 0.0) [1.0] [0.0]) <> 0.0)] [
                     l_l_gameActionInputIdAsString: (jm_readUTF_0 l_l_inputStream)
                     if (not (jexc == 0.0)) [
                         break
@@ -159,12 +159,12 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface: func [l_this 
                     if (not (jexc == 0.0)) [
                         break
                     ]
-                    either (any [(l_l_input == (jgetf_NO_INPUT l_l_inputFactory)) (l_l_gameActionInput == 0.0)]) [
+                    either ((either (any [(l_l_input == (jgetf_NO_INPUT l_l_inputFactory)) (l_l_gameActionInput == 0.0)]) [1.0] [0.0]) <> 0.0) [
                         (jm_delete_2__hII l_l_stringBuffer 0.0 (jm_length_0 l_l_stringBuffer))
                         if (not (jexc == 0.0)) [
                             break
                         ]
-                        if (l_l_input == (jgetf_NO_INPUT l_l_inputFactory)) [
+                        if ((either (l_l_input == (jgetf_NO_INPUT l_l_inputFactory)) [1.0] [0.0]) <> 0.0) [
                             (jm_append_1__hS l_l_stringBuffer (jgetf_ERROR_LOADING_ID (InputPersistance__uget_persistanceStrings l_this)))
                             if (not (jexc == 0.0)) [
                                 break
@@ -186,7 +186,7 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface: func [l_this 
                                 break
                             ]
                         ]
-                        if (l_l_gameActionInput == 0.0) [
+                        if ((either (l_l_gameActionInput == 0.0) [1.0] [0.0]) <> 0.0) [
                             (jm_delete_2__hII l_l_stringBuffer 0.0 (jm_length_0 l_l_stringBuffer))
                             if (not (jexc == 0.0)) [
                                 break
@@ -248,7 +248,7 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface: func [l_this 
     ]
     l_jsave_N72892: jexc
     jexc: 0.0
-    if (not (l_l_recordStore == 0.0)) [
+    if ((either (not (l_l_recordStore == 0.0)) [1.0] [0.0]) <> 0.0) [
         (PreLogUtil__s_put_3__hSOS (jgetf_CLOSING_RECORDSTORE (InputPersistance__uget_persistanceStrings l_this)) l_this (jgetf_LOAD_ALL (InputPersistance__uget_persistanceStrings l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -317,7 +317,7 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable: fun
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N76198: 0.0
-            if (not (l_l_index < l_l_size)) [
+            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_gameActionInput: (jr_aget l_l_inputObjectArray l_l_index)
@@ -335,7 +335,7 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable: fun
                     l_l_index2: (ji (l_l_index2 + 1.0))
                 ]
                 l_jfirst_N76335: 0.0
-                if (not (l_l_index2 < (jm_size_0 l_l_list))) [
+                if (not ((either (l_l_index2 < (jm_size_0 l_l_list)) [1.0] [0.0]) <> 0.0)) [
                     break
                 ]
                 l_l_gameActionInputIdAsString: (jm_toString_0 (jm_getAt_1__hI l_l_smallIntegerSingletonFactory (jm_getId_0 l_l_gameActionInput)))
@@ -390,7 +390,7 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable: fun
     ]
     l_jsave_N75410: jexc
     jexc: 0.0
-    if (not (l_l_recordStore == 0.0)) [
+    if ((either (not (l_l_recordStore == 0.0)) [1.0] [0.0]) <> 0.0) [
         (PreLogUtil__s_put_3__hSOS (jgetf_CLOSING_RECORDSTORE (InputPersistance__uget_persistanceStrings l_this)) l_this (jgetf_SAVE (InputPersistance__uget_commonStrings l_this)))
         if (not (jexc == 0.0)) [
             return 0.0

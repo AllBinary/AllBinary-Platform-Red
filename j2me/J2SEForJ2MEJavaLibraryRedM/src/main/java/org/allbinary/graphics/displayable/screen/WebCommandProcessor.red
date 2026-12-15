@@ -86,7 +86,7 @@ WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas: func [l
     l_l_command: l_p_command
     l_l_canvas: l_p_canvas
     forever [
-        if (all [((Desktop__s_isDesktopSupported_0) <> 0.0) ((jm_isSupported_1__hU (Desktop__s_getDesktop_0) (jgetf_BROWSE (Desktop__sget_Action))) <> 0.0)]) [
+        if ((either (all [((Desktop__s_isDesktopSupported_0) <> 0.0) ((jm_isSupported_1__hU (Desktop__s_getDesktop_0) (jgetf_BROWSE (Desktop__sget_Action))) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
             (jm_browse_1__hO__xURI (Desktop__s_getDesktop_0) (URI__new_1 (jm_removeAt_1__hI (WebCommandProcessor__uget_list l_this) 0.0)))
             if (not (jexc == 0.0)) [
                 break

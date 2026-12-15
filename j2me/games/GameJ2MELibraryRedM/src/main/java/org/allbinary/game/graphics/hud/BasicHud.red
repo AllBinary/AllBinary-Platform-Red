@@ -178,37 +178,37 @@ BasicHud__m_getHudGraphicsPositionWH_4__pIIII: func [l_this l_p_width l_p_height
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((jgetf_BOTTOMLEFT l_l_basicHudFactory) == (jm_getLocation_0 l_this)) [
+    either ((either ((jgetf_BOTTOMLEFT l_l_basicHudFactory) == (jm_getLocation_0 l_this)) [1.0] [0.0]) <> 0.0) [
         l_l_x: (ji ((BasicHud__uget_bufferZone l_this) + 2.0))
         l_l_y: (ji ((ji (l_l_height - l_l_maxHeight)) - (BasicHud__uget_bufferZone l_this)))
         l_l_anchor: (jr_and (Graphics__sget_BOTTOM) (Graphics__sget_LEFT))
     ] [
-        either ((jgetf_BOTTOMRIGHT l_l_basicHudFactory) == (jm_getLocation_0 l_this)) [
+        either ((either ((jgetf_BOTTOMRIGHT l_l_basicHudFactory) == (jm_getLocation_0 l_this)) [1.0] [0.0]) <> 0.0) [
             l_l_x: (ji (l_l_width - l_l_maxWidth))
             l_l_y: (ji ((ji (l_l_height - l_l_maxHeight)) - (BasicHud__uget_bufferZone l_this)))
             l_l_anchor: (jr_and (Graphics__sget_BOTTOM) (Graphics__sget_RIGHT))
         ] [
-            either ((jgetf_TOPLEFT l_l_basicHudFactory) == (jm_getLocation_0 l_this)) [
+            either ((either ((jgetf_TOPLEFT l_l_basicHudFactory) == (jm_getLocation_0 l_this)) [1.0] [0.0]) <> 0.0) [
                 l_l_x: (ji ((BasicHud__uget_bufferZone l_this) + 2.0))
                 l_l_y: (BasicHud__uget_bufferZoneY l_this)
                 l_l_anchor: (Anchor__sget_TOP_LEFT)
             ] [
-                either ((jgetf_TOPRIGHT l_l_basicHudFactory) == (jm_getLocation_0 l_this)) [
+                either ((either ((jgetf_TOPRIGHT l_l_basicHudFactory) == (jm_getLocation_0 l_this)) [1.0] [0.0]) <> 0.0) [
                     l_l_x: (ji (l_l_width - l_l_maxWidth))
                     l_l_y: (BasicHud__uget_bufferZoneY l_this)
                     l_l_anchor: (jr_and (Graphics__sget_TOP) (Graphics__sget_RIGHT))
                 ] [
-                    either ((jgetf_TOPCENTER l_l_basicHudFactory) == (jm_getLocation_0 l_this)) [
+                    either ((either ((jgetf_TOPCENTER l_l_basicHudFactory) == (jm_getLocation_0 l_this)) [1.0] [0.0]) <> 0.0) [
                         l_l_x: (jidiv (ji (l_l_width - l_l_maxWidth)) 2.0)
                         l_l_y: (BasicHud__uget_bufferZoneY l_this)
                         l_l_anchor: (jr_and (Graphics__sget_TOP) (Graphics__sget_HCENTER))
                     ] [
-                        either ((jgetf_BOTTOMCENTER l_l_basicHudFactory) == (jm_getLocation_0 l_this)) [
+                        either ((either ((jgetf_BOTTOMCENTER l_l_basicHudFactory) == (jm_getLocation_0 l_this)) [1.0] [0.0]) <> 0.0) [
                             l_l_x: (jidiv (ji (l_l_width - l_l_maxWidth)) 2.0)
                             l_l_y: (ji ((ji (l_l_height - l_l_maxHeight)) - (BasicHud__uget_bufferZone l_this)))
                             l_l_anchor: (jr_and (Graphics__sget_BOTTOM) (Graphics__sget_HCENTER))
                         ] [
-                            if ((jgetf_ABSOLUTE l_l_basicHudFactory) == (jm_getLocation_0 l_this)) [
+                            if ((either ((jgetf_ABSOLUTE l_l_basicHudFactory) == (jm_getLocation_0 l_this)) [1.0] [0.0]) <> 0.0) [
                                 l_l_x: l_l_maxHeight
                                 l_l_y: l_l_maxWidth
                                 l_l_anchor: 0.0

@@ -91,17 +91,17 @@ ResourceUtil__m_getResourceAsStream_1__pS: func [l_this l_p_resource /local l_l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_inputStream == 0.0) [
+    if ((either (l_l_inputStream == 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_inputStream: (jm_getResourceAsStreamAtStart_2__hSI l_this l_l_resource 2.0)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if (l_l_inputStream == 0.0) [
+        if ((either (l_l_inputStream == 0.0) [1.0] [0.0]) <> 0.0) [
             l_l_inputStream: (jm_getResourceAsStreamAtStart_2__hSI l_this l_l_resource 1.0)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            if (l_l_inputStream == 0.0) [
+            if ((either (l_l_inputStream == 0.0) [1.0] [0.0]) <> 0.0) [
                 l_l_stringMaker: (StringMaker__new_0)
                 if (not (jexc == 0.0)) [
                     return 0.0
@@ -118,7 +118,7 @@ ResourceUtil__m_getResourceAsStream_1__pS: func [l_this l_p_resource /local l_l_
                 if (not (jexc == 0.0)) [
                     return 0.0
                 ]
-                if (l_l_inputStream == 0.0) [
+                if ((either (l_l_inputStream == 0.0) [1.0] [0.0]) <> 0.0) [
                     l_l_resourcePath: (jm_substring_1__hI l_l_resource l_l_index)
                     if (not (jexc == 0.0)) [
                         return 0.0
@@ -127,7 +127,7 @@ ResourceUtil__m_getResourceAsStream_1__pS: func [l_this l_p_resource /local l_l_
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
-                    if (l_l_inputStream == 0.0) [
+                    if ((either (l_l_inputStream == 0.0) [1.0] [0.0]) <> 0.0) [
                         l_l_RES: (jr_str (jr_lit "jls_f78beafff34e52fb"))
                         l_l_resourcePath: (jm_toString_0 (jm_append_1__hS (jm_append_1__hS l_l_stringMaker l_l_RES) (jm_substring_1__hI l_l_resource l_l_index)))
                         if (not (jexc == 0.0)) [
@@ -137,7 +137,7 @@ ResourceUtil__m_getResourceAsStream_1__pS: func [l_this l_p_resource /local l_l_
                         if (not (jexc == 0.0)) [
                             return 0.0
                         ]
-                        if (l_l_inputStream == 0.0) [
+                        if ((either (l_l_inputStream == 0.0) [1.0] [0.0]) <> 0.0) [
                             (jm_delete_2__hII l_l_stringMaker 0.0 (jm_length_0 l_l_stringMaker))
                             if (not (jexc == 0.0)) [
                                 return 0.0
@@ -154,7 +154,7 @@ ResourceUtil__m_getResourceAsStream_1__pS: func [l_this l_p_resource /local l_l_
                             if (not (jexc == 0.0)) [
                                 return 0.0
                             ]
-                            if (l_l_inputStream == 0.0) [
+                            if ((either (l_l_inputStream == 0.0) [1.0] [0.0]) <> 0.0) [
                                 (jm_delete_2__hII l_l_stringMaker 0.0 (jm_length_0 l_l_stringMaker))
                                 if (not (jexc == 0.0)) [
                                     return 0.0
@@ -167,7 +167,7 @@ ResourceUtil__m_getResourceAsStream_1__pS: func [l_this l_p_resource /local l_l_
                                 if (not (jexc == 0.0)) [
                                     return 0.0
                                 ]
-                                if (l_l_inputStream == 0.0) [
+                                if ((either (l_l_inputStream == 0.0) [1.0] [0.0]) <> 0.0) [
                                     (jm_delete_2__hII l_l_stringMaker 0.0 (jm_length_0 l_l_stringMaker))
                                     if (not (jexc == 0.0)) [
                                         return 0.0
@@ -180,7 +180,7 @@ ResourceUtil__m_getResourceAsStream_1__pS: func [l_this l_p_resource /local l_l_
                                     if (not (jexc == 0.0)) [
                                         return 0.0
                                     ]
-                                    if (l_l_inputStream == 0.0) [
+                                    if ((either (l_l_inputStream == 0.0) [1.0] [0.0]) <> 0.0) [
                                         l_l_RESOURCE_STRING: (jr_str (jr_lit "jls_87a0ffe02a8d89f9"))
                                         (jm_delete_2__hII l_l_stringMaker 0.0 (jm_length_0 l_l_stringMaker))
                                         if (not (jexc == 0.0)) [
@@ -194,7 +194,7 @@ ResourceUtil__m_getResourceAsStream_1__pS: func [l_this l_p_resource /local l_l_
                                         if (not (jexc == 0.0)) [
                                             return 0.0
                                         ]
-                                        if (l_l_inputStream == 0.0) [
+                                        if ((either (l_l_inputStream == 0.0) [1.0] [0.0]) <> 0.0) [
                                             (jm_delete_2__hII l_l_stringMaker 0.0 (jm_length_0 l_l_stringMaker))
                                             if (not (jexc == 0.0)) [
                                                 return 0.0
@@ -207,7 +207,7 @@ ResourceUtil__m_getResourceAsStream_1__pS: func [l_this l_p_resource /local l_l_
                                             if (not (jexc == 0.0)) [
                                                 return 0.0
                                             ]
-                                            if (l_l_inputStream == 0.0) [
+                                            if ((either (l_l_inputStream == 0.0) [1.0] [0.0]) <> 0.0) [
                                                 (jm_delete_2__hII l_l_stringMaker 0.0 (jm_length_0 l_l_stringMaker))
                                                 if (not (jexc == 0.0)) [
                                                     return 0.0
@@ -251,7 +251,7 @@ ResourceUtil__m_getResourceAsStreamAtStart_2__pSI: func [l_this l_p_resource l_p
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not (l_l_inputStream == 0.0)) [
+    if ((either (not (l_l_inputStream == 0.0)) [1.0] [0.0]) <> 0.0) [
         return l_l_inputStream
     ]
     return l_l_inputStream

@@ -69,7 +69,7 @@ IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO: func [l_p_width l_p_hei
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N71261: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_setFrame_1__hI l_l_sequentialAnimationInterface l_l_index)

@@ -76,7 +76,7 @@ RTSPlayerGameInput__init_7: func [l_this l_p_gameCanvas l_p_inputList l_p_player
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not ((RTSPlayerGameInput__uget_rtsPlayerLayerInterface l_this) == (NullRTSLayer__sget_NULL_RTS_LAYER))) [
+    if ((either (not ((RTSPlayerGameInput__uget_rtsPlayerLayerInterface l_this) == (NullRTSLayer__sget_NULL_RTS_LAYER))) [1.0] [0.0]) <> 0.0) [
         (jm_setSelectedRtsFormInput_1__hU__xRTSFormInput l_this (jm_getRTSFormInput_0 (RTSPlayerGameInput__uget_rtsPlayerLayerInterface l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -116,7 +116,7 @@ RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerMan
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not ((RTSPlayerGameInput__uget_selectedRtsFormInput l_this) == (NullRTSFormInputFactory__s_getInstance_0))) [
+    if ((either (not ((RTSPlayerGameInput__uget_selectedRtsFormInput l_this) == (NullRTSFormInputFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (RTSPlayerGameInput__uget_selectedRtsFormInput l_this) l_l_allBinaryGameLayerManager)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -245,7 +245,7 @@ RTSPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager: func [l_this l
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N97809: 0.0
-            if (not (l_l_index < l_l_size)) [
+            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_gameKeyEvent: (jm_get_1__hI (RTSPlayerGameInput__uget_inputList l_this) l_l_index)
@@ -340,7 +340,7 @@ RTSPlayerGameInput__m_select_1__pO__xMotionGestureEvent: func [l_this l_p_motion
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (not (l_l_geographicMapCellPosition == (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION))) [
+    either ((either (not (l_l_geographicMapCellPosition == (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION))) [1.0] [0.0]) <> 0.0) [
         (jm_add_1__hU__xSound (SecondaryPlayerQueueFactory__s_getInstance_0) (SelectSound__s_getInstance_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -349,7 +349,7 @@ RTSPlayerGameInput__m_select_1__pO__xMotionGestureEvent: func [l_this l_p_motion
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        either (l_l_layer == (AllBinaryLayer__sget_NULL_ALLBINARY_LAYER)) [
+        either ((either (l_l_layer == (AllBinaryLayer__sget_NULL_ALLBINARY_LAYER)) [1.0] [0.0]) <> 0.0) [
             l_l_layer: (CollidableDestroyableDamageableLayer__s_getNullInstance_0)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -418,7 +418,7 @@ RTSPlayerGameInput__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l
     ]
     l_l_width: 0.0
     l_l_height: 0.0
-    either ((jm_size_0 l_l_list) > 0.0) [
+    either ((either ((jm_size_0 l_l_list) > 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_index: (ji ((jm_size_0 l_l_list) - 1.0))
         l_jfirst_N100338: 1.0
         forever [
@@ -426,7 +426,7 @@ RTSPlayerGameInput__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l
                 l_l_index: (ji (l_l_index - 1.0))
             ]
             l_jfirst_N100338: 0.0
-            if (not (l_l_index >= 0.0)) [
+            if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_rtsLayer: (jm_get_1__hI l_l_list l_l_index)
@@ -450,7 +450,7 @@ RTSPlayerGameInput__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l
             return 0.0
         ]
     ] [
-        if (not (l_l_geographicMapCellPosition == (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION))) [
+        if ((either (not (l_l_geographicMapCellPosition == (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION))) [1.0] [0.0]) <> 0.0) [
             l_l_point: (jm_getPoint_0 l_l_geographicMapCellPosition)
             if (not (jexc == 0.0)) [
                 return 0.0

@@ -75,7 +75,7 @@ OnDemandLoader__m_init_3__pOIS__xImageCache_int_String: func [l_this l_p_imageCa
             return 0.0
         ]
     ] [
-        if (not (l_l_level == (jm_getLevel_0 (jgetf_LOAD_ALL l_l_resourceLoadingLevelFactory)))) [
+        if ((either (not (l_l_level == (jm_getLevel_0 (jgetf_LOAD_ALL l_l_resourceLoadingLevelFactory)))) [1.0] [0.0]) <> 0.0) [
             l_l_layerPlacementInterfaceBasicArrayListFactoryInterface: (jm_getInstance_1__hI (OnDemandLoader__uget_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory l_this) l_l_level)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -100,14 +100,14 @@ OnDemandLoader__m_initAll_2__pOS__xImageCache_String: func [l_this l_p_imageCach
     l_jfirst_N70819: 1.0
     forever [
         l_jfirst_N70819: 0.0
-        if (not ((l_l_onDemandIndex: (ji (l_l_onDemandIndex - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_onDemandIndex: (ji (l_l_onDemandIndex - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_onDemandResources: (jm_removeAt_1 (OnDemandLoader__uget_onDemandResourcesFactory l_this) l_l_onDemandIndex)
         if (not (jexc == 0.0)) [
             break
         ]
-        if (not (l_l_onDemandResources == (OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES))) [
+        if ((either (not (l_l_onDemandResources == (OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES))) [1.0] [0.0]) <> 0.0) [
             l_l_index: (jm_initAt_5__hOOISI l_l_onDemandResources l_l_imageCache (OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory l_this) l_l_portion l_l_loadingString l_l_index)
             if (not (jexc == 0.0)) [
                 break
@@ -145,14 +145,14 @@ OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFact
     l_jfirst_N71443: 1.0
     forever [
         l_jfirst_N71443: 0.0
-        if (not ((l_l_onDemandIndex: (ji (l_l_onDemandIndex - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_onDemandIndex: (ji (l_l_onDemandIndex - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_onDemandResources: (jm_removeAt_1 (OnDemandLoader__uget_onDemandResourcesFactory l_this) (jr_aget l_l_onDemandArray l_l_onDemandIndex))
         if (not (jexc == 0.0)) [
             break
         ]
-        if (not (l_l_onDemandResources == (OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES))) [
+        if ((either (not (l_l_onDemandResources == (OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES))) [1.0] [0.0]) <> 0.0) [
             l_l_index: (jm_initAt_5__hOOISI l_l_onDemandResources l_l_imageCache (OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory l_this) l_l_portion l_l_loadingString l_l_index)
             if (not (jexc == 0.0)) [
                 break

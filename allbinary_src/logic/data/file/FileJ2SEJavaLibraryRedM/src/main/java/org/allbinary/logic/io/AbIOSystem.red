@@ -80,7 +80,7 @@ AbIOSystem__m_getType_0: func [l_this] [
 AbIOSystem__m_isType_1__pS: func [l_this l_p_type /local l_l_type] [
     l_l_type: 0.0
     l_l_type: l_p_type
-    either ((jm_compareTo_1__hS (AbIOSystem__uget_type l_this) l_l_type) == 0.0) [
+    either ((either ((jm_compareTo_1__hS (AbIOSystem__uget_type l_this) l_l_type) == 0.0) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ] [
         return 0.0

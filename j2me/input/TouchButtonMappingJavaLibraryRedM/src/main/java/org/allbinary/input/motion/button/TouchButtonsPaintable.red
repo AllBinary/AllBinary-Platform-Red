@@ -81,7 +81,7 @@ TouchButtonsPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /loca
     l_jfirst_N68982: 1.0
     forever [
         l_jfirst_N68982: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_touchButton: (jr_aget (jgetf_objectArray l_l_list) l_l_index)
@@ -100,7 +100,7 @@ TouchButtonsPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /loca
     l_jfirst_N69141: 1.0
     forever [
         l_jfirst_N69141: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_touchButton: (jr_aget (jgetf_objectArray l_l_list) l_l_index)

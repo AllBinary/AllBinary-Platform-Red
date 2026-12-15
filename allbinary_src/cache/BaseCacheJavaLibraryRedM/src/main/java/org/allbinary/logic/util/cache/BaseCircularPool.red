@@ -89,7 +89,7 @@ BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface: func [l_this l
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N66710: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset (BaseCircularPool__uget_OBJECT_ARRAY l_this) l_l_index (jm_getInstance_0 l_l_allBinaryObjectFactoryInterface))

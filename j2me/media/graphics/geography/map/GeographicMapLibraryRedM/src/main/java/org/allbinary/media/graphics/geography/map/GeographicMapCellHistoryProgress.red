@@ -86,7 +86,7 @@ GeographicMapCellHistoryProgress__m_isAnyProgress_0: func [l_this /local l_l_isP
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N67496: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_totalVisited: (jm_getTotalVisited_0 (jr_aget (GeographicMapCellHistoryProgress__uget_geographicMapCellHistoryArray l_this) l_l_index))
@@ -97,7 +97,7 @@ GeographicMapCellHistoryProgress__m_isAnyProgress_0: func [l_this /local l_l_isP
         if (not (jexc == 0.0)) [
             break
         ]
-        if (l_l_currentTotalVisited < l_l_totalVisited) [
+        if ((either (l_l_currentTotalVisited < l_l_totalVisited) [1.0] [0.0]) <> 0.0) [
             l_l_isProgressing: 1.0
             (jr_aset (GeographicMapCellHistoryProgress__uget_totalVisitedArray l_this) l_l_index l_l_totalVisited)
             if (not (jexc == 0.0)) [

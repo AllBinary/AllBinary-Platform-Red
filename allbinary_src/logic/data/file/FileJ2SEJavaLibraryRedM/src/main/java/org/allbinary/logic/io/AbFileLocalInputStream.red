@@ -32,7 +32,7 @@ AbFileLocalInputStream__initFields: func [l_this] [
 AbFileLocalInputStream__init_1: func [l_this l_p_file /local l_l_file] [
     l_l_file: 0.0
     l_l_file: l_p_file
-    (AbFileInputStream__init_b_1 l_this (jm_getPath_0 (AbFileNativeUtil__s_get_1__hO__xAbFile l_l_file)))
+    (AbFileInputStream__init_1 l_this (jm_getPath_0 (AbFileNativeUtil__s_get_1__hO__xAbFile l_l_file)))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

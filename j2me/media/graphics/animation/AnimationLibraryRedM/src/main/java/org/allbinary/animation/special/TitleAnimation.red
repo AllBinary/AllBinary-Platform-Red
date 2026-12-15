@@ -109,14 +109,14 @@ TitleAnimation__m_nextFrame_0: func [l_this /local l_l_currentTime l_l_totalTime
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_totalTimeElapsed > (jgetf_frameDelayTime l_l_indexedAnimationBehavior)) [
+    if ((either (l_l_totalTimeElapsed > (jgetf_frameDelayTime l_l_indexedAnimationBehavior)) [1.0] [0.0]) <> 0.0) [
         (jm_previousFrame_0 l_this)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
         (TitleAnimation__uset_lastFrameStartTime l_this l_l_currentTime)
     ]
-    if ((jm_getFrame_0 (jr_aget (TitleAnimation__uget_animationInterfaceArray l_this) 0.0)) == 0.0) [
+    if ((either ((jm_getFrame_0 (jr_aget (TitleAnimation__uget_animationInterfaceArray l_this) 0.0)) == 0.0) [1.0] [0.0]) <> 0.0) [
         (jsetf_loopIndex l_l_indexedAnimationBehavior (ji ((jgetf_loopIndex l_l_indexedAnimationBehavior) + 1.0)))
     ]
     return 0.0
@@ -128,7 +128,7 @@ TitleAnimation__m_isComplete_0: func [l_this /local l_l_indexedAnimationBehavior
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (any [((jgetf_loopTotal l_l_indexedAnimationBehavior) == (0.0 - 1.0)) ((jgetf_loopIndex l_l_indexedAnimationBehavior) < (jgetf_loopTotal l_l_indexedAnimationBehavior)) (not ((jm_getFrame_0 l_this) == 0.0))]) [
+    either ((either (any [((jgetf_loopTotal l_l_indexedAnimationBehavior) == (0.0 - 1.0)) ((jgetf_loopIndex l_l_indexedAnimationBehavior) < (jgetf_loopTotal l_l_indexedAnimationBehavior)) (not ((jm_getFrame_0 l_this) == 0.0))]) [1.0] [0.0]) <> 0.0) [
         return 0.0
     ] [
         return 1.0
@@ -167,7 +167,7 @@ TitleAnimation__m_setFrame_1__pI: func [l_this l_p_frame /local l_l_frame l_l_in
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N71363: 0.0
-        if (not (l_l_index < (TitleAnimation__uget_sizeP l_this))) [
+        if (not ((either (l_l_index < (TitleAnimation__uget_sizeP l_this)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_setFrame_1__hI (jr_aget (TitleAnimation__uget_animationInterfaceArray l_this) l_l_index) l_l_frame)
@@ -215,7 +215,7 @@ TitleAnimation__m_previousFrame_0: func [l_this /local l_l_index l_jfirst_N71755
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N71755: 0.0
-        if (not (l_l_index < (TitleAnimation__uget_sizeP l_this))) [
+        if (not ((either (l_l_index < (TitleAnimation__uget_sizeP l_this)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_previousFrame_0 (jr_aget (TitleAnimation__uget_animationInterfaceArray l_this) l_l_index))
@@ -252,7 +252,7 @@ TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics 
     l_l_ax: l_p_ax
     l_l_ay: l_p_ay
     l_l_x: 0.0
-    if (not ((TitleAnimation__uget_widthP l_this) == (Integer__sget_MIN_VALUE))) [
+    if ((either (not ((TitleAnimation__uget_widthP l_this) == (Integer__sget_MIN_VALUE))) [1.0] [0.0]) <> 0.0) [
         l_l_x: (jidiv (ji ((jm_getLastWidth_0 (TitleAnimation__uget_displayInfoSingleton l_this)) - (TitleAnimation__uget_widthP l_this))) 2.0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -267,7 +267,7 @@ TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics 
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N72338: 0.0
-        if (not (l_l_index < (TitleAnimation__uget_sizeP l_this))) [
+        if (not ((either (l_l_index < (TitleAnimation__uget_sizeP l_this)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_deltaX: (ji ((jr_aget (TitleAnimation__uget_dxArray l_this) l_l_index) + l_l_x))
@@ -278,7 +278,7 @@ TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int: func [l_this l_p_graphics 
         if (not (jexc == 0.0)) [
             break
         ]
-        if (not ((jr_aget (TitleAnimation__uget_basicColorArray l_this) l_l_index) == (TitleAnimation__uget_CLEAR_COLOR l_this))) [
+        if ((either (not ((jr_aget (TitleAnimation__uget_basicColorArray l_this) l_l_index) == (TitleAnimation__uget_CLEAR_COLOR l_this))) [1.0] [0.0]) <> 0.0) [
             (jm_setBasicColorP_2__hOO (TitleAnimation__uget_basicSetColorUtil l_this) l_l_graphics (jr_aget (TitleAnimation__uget_basicColorArray l_this) l_l_index))
             if (not (jexc == 0.0)) [
                 break

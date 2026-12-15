@@ -74,7 +74,7 @@ Life__init_2: func [l_this l_p_lives l_p_maxlives /local l_l_lives l_l_maxlives]
     ]
     (Life__initFields l_this)
     (Life__uset_maxlives l_this l_l_maxlives)
-    if (l_l_lives > (Life__uget_maxlives l_this)) [
+    if ((either (l_l_lives > (Life__uget_maxlives l_this)) [1.0] [0.0]) <> 0.0) [
         (jthrow (Exception__new_1 (jr_str (jr_lit "jls_712764a25af0dff2"))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -117,7 +117,7 @@ Life__m_add_1__pI: func [l_this l_p_lives /local l_l_lives] [
     l_l_lives: 0.0
     l_l_lives: l_p_lives
     if ((jnot (jm_reachedLimit_0 l_this)) <> 0.0) [
-        either ((ji ((Life__uget_lives l_this) + l_l_lives)) <= (jm_getMaxlives_0 l_this)) [
+        either ((either ((ji ((Life__uget_lives l_this) + l_l_lives)) <= (jm_getMaxlives_0 l_this)) [1.0] [0.0]) <> 0.0) [
             (Life__uset_lives l_this (jr_i16 (ji ((Life__uget_lives l_this) + l_l_lives))))
         ] [
             (Life__uset_lives l_this (jm_getMaxlives_0 l_this))
@@ -130,7 +130,7 @@ Life__m_add_1__pI: func [l_this l_p_lives /local l_l_lives] [
     0.0
 ]
 Life__m_isAlive_0: func [l_this] [
-    either ((Life__uget_lives l_this) <= 0.0) [
+    either ((either ((Life__uget_lives l_this) <= 0.0) [1.0] [0.0]) <> 0.0) [
         return 0.0
     ] [
         return 1.0
@@ -144,7 +144,7 @@ Life__m_getMaxlives_0: func [l_this] [
     0.0
 ]
 Life__m_reachedLimit_0: func [l_this] [
-    either (any [((Life__uget_lives l_this) > (Life__uget_maxlives l_this)) ((Life__uget_lives l_this) < 0.0)]) [
+    either ((either (any [((Life__uget_lives l_this) > (Life__uget_maxlives l_this)) ((Life__uget_lives l_this) < 0.0)]) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ] [
         return 0.0
@@ -156,7 +156,7 @@ Life__m_deaths_1__pI: func [l_this l_p_lives /local l_l_lives] [
     l_l_lives: 0.0
     l_l_lives: l_p_lives
     if ((jnot (jm_reachedLimit_0 l_this)) <> 0.0) [
-        either ((ji ((Life__uget_lives l_this) - l_l_lives)) >= 0.0) [
+        either ((either ((ji ((Life__uget_lives l_this) - l_l_lives)) >= 0.0) [1.0] [0.0]) <> 0.0) [
             (Life__uset_lives l_this (jr_i16 (ji ((Life__uget_lives l_this) - l_l_lives))))
         ] [
             (Life__uset_lives l_this 0.0)

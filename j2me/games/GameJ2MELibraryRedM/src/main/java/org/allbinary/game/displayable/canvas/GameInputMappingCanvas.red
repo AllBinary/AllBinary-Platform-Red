@@ -100,7 +100,7 @@ GameInputMappingCanvas__init_4: func [l_this l_p_abeClientInformation l_p_comman
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_helpPaintable == 0.0) [
+    if ((either (l_l_helpPaintable == 0.0) [1.0] [0.0]) <> 0.0) [
         (jthrow (Exception__new_1 (jr_str (jr_lit "jls_0b1af8d3b8f87da8"))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -288,7 +288,7 @@ GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input: func [l_th
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (not ((GameInputMappingCanvas__uget_selectedGameKey l_this) == (GameInputMappingCanvas__uget_NONE l_this))) [
+    either ((either (not ((GameInputMappingCanvas__uget_selectedGameKey l_this) == (GameInputMappingCanvas__uget_NONE l_this))) [1.0] [0.0]) <> 0.0) [
         (jm_gameActionCrud_2__hOO__xGameKey_Input l_this l_l_gameKey l_l_input)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -350,7 +350,7 @@ GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input: func [l_this l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((GameInputMappingCanvas__uget_selectedInput l_this) == (GameInputMappingCanvas__uget_NONE l_this)) [
+    either ((either ((GameInputMappingCanvas__uget_selectedInput l_this) == (GameInputMappingCanvas__uget_NONE l_this)) [1.0] [0.0]) <> 0.0) [
         l_l_list: (jm_getMappedInput_1__hO (jm_getInputMapping_0 (GameInputMappingCanvas__uget_inputMapping l_this)) (GameInputMappingCanvas__uget_selectedGameKey l_this))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -408,7 +408,7 @@ GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input: func [l_this l_p
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (all [((jnot l_l_isInputAlreadyMapped) <> 0.0) ((jnot (jm_isSystemInput_1__hO__xInput (GameInputMappingCanvas__uget_inputMapping l_this) l_l_input)) <> 0.0)]) [
+    either ((either (all [((jnot l_l_isInputAlreadyMapped) <> 0.0) ((jnot (jm_isSystemInput_1__hO__xInput (GameInputMappingCanvas__uget_inputMapping l_this) l_l_input)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
         l_l_stringBuffer: (StringMaker__new_0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -462,7 +462,7 @@ GameInputMappingCanvas__m_deleteCurrentMapping_0: func [l_this /local l_l_METHOD
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((jm_size_0 l_l_list) > 1.0) [
+    either ((either ((jm_size_0 l_l_list) > 1.0) [1.0] [0.0]) <> 0.0) [
         l_l_stringBuffer: (StringMaker__new_0)
         if (not (jexc == 0.0)) [
             return 0.0

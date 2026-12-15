@@ -62,7 +62,7 @@ RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList: func [l_this l_p_list
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N67053: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_anyType: (jm_get_1__hI l_l_list l_l_index)
@@ -94,7 +94,7 @@ RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList: func [l_this l_p_lis
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N67383: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_println (jm_toString_0 (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jr_str (jr_lit "jls_5284c16307c97675"))) l_l_index) (jgetf_COLON_SEP (CommonLabels__s_getInstance_0)))))

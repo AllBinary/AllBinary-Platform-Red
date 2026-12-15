@@ -113,7 +113,7 @@ PathUtil__m_getWithoutExtension_1__pS: func [l_this l_p_filePath /local l_l_file
         return 0.0
     ]
     l_l_pathWithoutExtension: l_l_filePath
-    if (l_l_indexOfFileExtensionDelmiter >= 0.0) [
+    if ((either (l_l_indexOfFileExtensionDelmiter >= 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_pathWithoutExtension: (jm_substring_2__hII l_l_filePath 0.0 l_l_indexOfFileExtensionDelmiter)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -138,7 +138,7 @@ PathUtil__m_isValid_1__pS: func [l_this l_p_path /local l_l_path] [
 PathUtil__m_isValidStart_1__pS: func [l_this l_p_path /local l_l_path] [
     l_l_path: 0.0
     l_l_path: l_p_path
-    either (any [((jm_charAt_1__hI l_l_path 0.0) == (jgetf_SEPARATORCHAR (PathUtil__uget_abPathData l_this))) ((jm_charAt_1__hI l_l_path 0.0) == 46.0)]) [
+    either ((either (any [((jm_charAt_1__hI l_l_path 0.0) == (jgetf_SEPARATORCHAR (PathUtil__uget_abPathData l_this))) ((jm_charAt_1__hI l_l_path 0.0) == 46.0)]) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ] [
         return 0.0
@@ -156,7 +156,7 @@ PathUtil__m_isValidEnd_1__pS: func [l_this l_p_path /local l_l_path l_l_stringVa
     if ((jm_isEmpty_1__hS l_l_stringValidationUtil l_l_path) <> 0.0) [
         return 0.0
     ]
-    either ((jm_charAt_1__hI l_l_path (ji ((jm_length_0 l_l_path) - 1.0))) == (jgetf_SEPARATORCHAR (PathUtil__uget_abPathData l_this))) [
+    either ((either ((jm_charAt_1__hI l_l_path (ji ((jm_length_0 l_l_path) - 1.0))) == (jgetf_SEPARATORCHAR (PathUtil__uget_abPathData l_this))) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ] [
         return 0.0
@@ -194,7 +194,7 @@ PathUtil__m_adjust_1__pS: func [l_this l_p_path /local l_l_path l_l_stringValida
     if ((jm_isEmpty_1__hS l_l_stringValidationUtil l_l_path) <> 0.0) [
         return (jgetf_SEPARATOR (PathUtil__uget_abPathData l_this))
     ]
-    if ((jm_indexOf_1__hS l_l_path (jr_str (jr_lit "jls_d646a899ef00959c"))) >= 0.0) [
+    if ((either ((jm_indexOf_1__hS l_l_path (jr_str (jr_lit "jls_d646a899ef00959c"))) >= 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_path: (String__m_replaceChar_2 l_l_path 92.0 (jgetf_SEPARATORCHAR (PathUtil__uget_abPathData l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -211,16 +211,16 @@ PathUtil__m_removeNameFromPath_1__pS: func [l_this l_p_path /local l_l_path l_l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_endIndex < 0.0) [
+    if ((either (l_l_endIndex < 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_endIndex: (String__m_lastIndexOfChar_1 l_l_path (jgetf_SEPARATORCHAR (PathUtil__uget_filePathData l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ]
-    if (l_l_endIndex < 0.0) [
+    if ((either (l_l_endIndex < 0.0) [1.0] [0.0]) <> 0.0) [
         return (AbPath__s_createAbPath_0)
     ]
-    either ((jm_length_0 l_l_path) == (ji (l_l_endIndex + 1.0))) [
+    either ((either ((jm_length_0 l_l_path) == (ji (l_l_endIndex + 1.0))) [1.0] [0.0]) <> 0.0) [
         return (jm_removeNameFromPath_1__hS l_this (jm_substring_2__hII l_l_path 0.0 (ji (l_l_endIndex - 1.0))))
     ] [
         l_l_pathWithoutName: (jm_substring_2__hII l_l_path 0.0 l_l_endIndex)

@@ -30,7 +30,7 @@ ABCustomItem__initFields: func [l_this] [
 ]
 ABCustomItem__s_getNullInstance_0: func [] [
     (ABCustomItem__clinit)
-    if ((ABCustomItem__sget_NULL_CUSTOM_ITEM) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((ABCustomItem__sget_NULL_CUSTOM_ITEM) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (ABCustomItem__sset_NULL_CUSTOM_ITEM (ABCustomItem__new_3 (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) (jgetf_BLACK (BasicColorFactory__s_getInstance_0)) (jgetf_WHITE (BasicColorFactory__s_getInstance_0))))
         if (not (jexc == 0.0)) [
             return 0.0

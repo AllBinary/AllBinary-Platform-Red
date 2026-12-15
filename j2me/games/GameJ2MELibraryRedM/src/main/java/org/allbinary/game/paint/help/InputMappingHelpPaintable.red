@@ -128,7 +128,7 @@ InputMappingHelpPaintable__init_3: func [l_this l_p_gameInputMappingArray l_p_ba
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (any [(l_l_backgroundBasicColor == (jgetf_WHITE (InputMappingHelpPaintable__uget_basicColorFactory l_this))) (l_l_basicColor == (jgetf_WHITE (InputMappingHelpPaintable__uget_basicColorFactory l_this)))]) [
+    either ((either (any [(l_l_backgroundBasicColor == (jgetf_WHITE (InputMappingHelpPaintable__uget_basicColorFactory l_this))) (l_l_basicColor == (jgetf_WHITE (InputMappingHelpPaintable__uget_basicColorFactory l_this)))]) [1.0] [0.0]) <> 0.0) [
         (InputMappingHelpPaintable__uset_selectedBasicColor l_this (jgetf_RED (InputMappingHelpPaintable__uget_basicColorFactory l_this)))
     ] [
         (InputMappingHelpPaintable__uset_selectedBasicColor l_this (jgetf_WHITE (InputMappingHelpPaintable__uget_basicColorFactory l_this)))
@@ -204,7 +204,7 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N73813: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_list: (jr_aget (InputMappingHelpPaintable__uget_keyMappingArray l_this) l_l_index)
@@ -262,7 +262,7 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_
                 l_l_index2: (ji (l_l_index2 + 1.0))
             ]
             l_jfirst_N74608: 0.0
-            if (not (l_l_index2 < l_l_size2)) [
+            if (not ((either (l_l_index2 < l_l_size2) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_input: (jr_aget (jgetf_objectArray l_l_list) l_l_index2)
@@ -277,14 +277,14 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((ji (l_l_index2 + 1.0)) < (jm_size_0 l_l_list)) [
-                either ((jm_size_0 l_l_list) == 2.0) [
+            if ((either ((ji (l_l_index2 + 1.0)) < (jm_size_0 l_l_list)) [1.0] [0.0]) <> 0.0) [
+                either ((either ((jm_size_0 l_l_list) == 2.0) [1.0] [0.0]) <> 0.0) [
                     (jr_aset (jr_aget (jgetf_sepArray l_l_updateMyFontProperties) l_l_index) l_l_index2 (InputMappingHelpPaintable__sget_AND))
                     if (not (jexc == 0.0)) [
                         break
                     ]
                 ] [
-                    either ((ji (l_l_index2 + 2.0)) == (jm_size_0 l_l_list)) [
+                    either ((either ((ji (l_l_index2 + 2.0)) == (jm_size_0 l_l_list)) [1.0] [0.0]) <> 0.0) [
                         (jr_aset (jr_aget (jgetf_sepArray l_l_updateMyFontProperties) l_l_index) l_l_index2 (InputMappingHelpPaintable__sget_MORE_THAN_TWO_IN_LIST_AND))
                         if (not (jexc == 0.0)) [
                             break
@@ -297,7 +297,7 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_
                     ]
                 ]
             ]
-            if (not ((jr_aget (jr_aget (jgetf_sepArray l_l_updateMyFontProperties) l_l_index) l_l_index2) == (InputMappingHelpPaintable__uget_EMPTY_STRING l_this))) [
+            if ((either (not ((jr_aget (jr_aget (jgetf_sepArray l_l_updateMyFontProperties) l_l_index) l_l_index2) == (InputMappingHelpPaintable__uget_EMPTY_STRING l_this))) [1.0] [0.0]) <> 0.0) [
                 (jr_aset (jr_aget (jgetf_sepWidthArray l_l_updateMyFontProperties) l_l_index) l_l_index2 (jm_stringWidth_1__hU l_l_font (jr_aget (jr_aget (jgetf_sepArray l_l_updateMyFontProperties) l_l_index) l_l_index2)))
                 if (not (jexc == 0.0)) [
                     break
@@ -362,7 +362,7 @@ InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input: func [l_this l_p_sel
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N76295: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_gameInputMapping: (jr_aget (InputMappingHelpPaintable__uget_gameInputMappingArray l_this) l_l_index)
@@ -392,7 +392,7 @@ InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input: func [l_this l_p_sel
                 l_l_index2: (ji (l_l_index2 + 1.0))
             ]
             l_jfirst_N76523: 0.0
-            if (not (l_l_index2 < l_l_size2)) [
+            if (not ((either (l_l_index2 < l_l_size2) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             (jr_aset (jr_aget l_l_inputBasicColorArray l_l_index) l_l_index2 (InputMappingHelpPaintable__uget_basicColor l_this))
@@ -403,7 +403,7 @@ InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input: func [l_this l_p_sel
         if (not (jexc == 0.0)) [
             break
         ]
-        either (l_l_gameKey == l_l_selectedGameKey) [
+        either ((either (l_l_gameKey == l_l_selectedGameKey) [1.0] [0.0]) <> 0.0) [
             (jm_delete_2__hII l_l_stringMaker 0.0 (jm_length_0 l_l_stringMaker))
             if (not (jexc == 0.0)) [
                 break
@@ -420,7 +420,7 @@ InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input: func [l_this l_p_sel
             if (not (jexc == 0.0)) [
                 break
             ]
-            if (l_l_indexOfSelectedInput >= 0.0) [
+            if ((either (l_l_indexOfSelectedInput >= 0.0) [1.0] [0.0]) <> 0.0) [
                 (jm_delete_2__hII l_l_stringMaker 0.0 (jm_length_0 l_l_stringMaker))
                 if (not (jexc == 0.0)) [
                     break
@@ -482,7 +482,7 @@ InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList: func [l_this l_p_keyLis
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N77712: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_key: (jr_aget (jgetf_objectArray l_l_keyList) l_l_index)
@@ -493,14 +493,14 @@ InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList: func [l_this l_p_keyLis
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((ji (l_l_index + 1.0)) < (jm_size_0 l_l_keyList)) [
-            either ((jm_size_0 l_l_keyList) == 2.0) [
+        if ((either ((ji (l_l_index + 1.0)) < (jm_size_0 l_l_keyList)) [1.0] [0.0]) <> 0.0) [
+            either ((either ((jm_size_0 l_l_keyList) == 2.0) [1.0] [0.0]) <> 0.0) [
                 (jm_append_1__hS l_l_stringBuffer (InputMappingHelpPaintable__sget_AND))
                 if (not (jexc == 0.0)) [
                     break
                 ]
             ] [
-                either ((ji (l_l_index + 2.0)) == (jm_size_0 l_l_keyList)) [
+                either ((either ((ji (l_l_index + 2.0)) == (jm_size_0 l_l_keyList)) [1.0] [0.0]) <> 0.0) [
                     (jm_append_1__hS l_l_stringBuffer (InputMappingHelpPaintable__sget_MORE_THAN_TWO_IN_LIST_AND))
                     if (not (jexc == 0.0)) [
                         break
@@ -557,7 +557,7 @@ InputMappingHelpPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N78746: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_y: (ji (jr_imul (ji (l_l_index + 3.0)) (jgetf_charHeight (InputMappingHelpPaintable__uget_updateMyFontProperties l_this))))
@@ -597,7 +597,7 @@ InputMappingHelpPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /
                 l_l_index2: (ji (l_l_index2 + 1.0))
             ]
             l_jfirst_N79208: 0.0
-            if (not (l_l_index2 < l_l_size2)) [
+            if (not ((either (l_l_index2 < l_l_size2) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_input: (jr_aget (jgetf_objectArray l_l_list) l_l_index2)

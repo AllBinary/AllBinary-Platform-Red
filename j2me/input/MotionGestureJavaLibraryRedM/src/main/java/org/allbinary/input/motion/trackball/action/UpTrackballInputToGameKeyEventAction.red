@@ -44,7 +44,7 @@ UpTrackballInputToGameKeyEventAction__initFields: func [l_this] [
 ]
 UpTrackballInputToGameKeyEventAction__s_getInstance_0: func [] [
     (UpTrackballInputToGameKeyEventAction__clinit)
-    if ((UpTrackballInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((UpTrackballInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (UpTrackballInputToGameKeyEventAction__sset_instance (UpTrackballInputToGameKeyEventAction__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

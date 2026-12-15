@@ -105,7 +105,7 @@ GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0: func [l_this /local
     l_jfirst_N77138: 1.0
     forever [
         l_jfirst_N77138: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_geographicMapCellPosition: (jm_get_1__hI l_l_list l_l_index)

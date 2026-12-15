@@ -153,7 +153,7 @@ LayerManagerLogging__m_appendAt_2__pOI__xAllBinaryLayer_int: func [l_this l_p_la
 LayerManagerLogging__m_remove_1__pO__xAllBinaryLayer: func [l_this l_p_layerInterface /local l_l_layerInterface] [
     l_l_layerInterface: 0.0
     l_l_layerInterface: l_p_layerInterface
-    either (l_l_layerInterface == 0.0) [
+    either ((either (l_l_layerInterface == 0.0) [1.0] [0.0]) <> 0.0) [
         (jm_delete_2__hII (LayerManagerLogging__uget_stringBuilder l_this) 0.0 (jm_length_0 (LayerManagerLogging__uget_stringBuilder l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -180,7 +180,7 @@ LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolea
     l_l_layerManager: l_p_layerManager
     l_l_layerInterface: l_p_layerInterface
     l_l_result: l_p_result
-    either (l_l_layerInterface == 0.0) [
+    either ((either (l_l_layerInterface == 0.0) [1.0] [0.0]) <> 0.0) [
         (jm_delete_2__hII (LayerManagerLogging__uget_stringBuilder l_this) 0.0 (jm_length_0 (LayerManagerLogging__uget_stringBuilder l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -247,7 +247,7 @@ LayerManagerLogging__m_log_1__pO__xLayerManager: func [l_this l_p_layerManager /
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N72946: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_allBinaryLayer: (jm_getLayerAt_1__hI l_l_layerManager l_l_index)

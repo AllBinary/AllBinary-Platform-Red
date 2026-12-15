@@ -75,7 +75,7 @@ AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCel
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_layerInterface == (AllBinaryLayer__sget_NULL_ALLBINARY_LAYER)) [
+    if ((either (l_l_layerInterface == (AllBinaryLayer__sget_NULL_ALLBINARY_LAYER)) [1.0] [0.0]) <> 0.0) [
         l_l_layerInterface: (jm_getLayerInterface_1__hO__xGeographicMapCellPosition (WaypointCellPositionHistory__s_getInstance_0) l_l_geographicMapCellPosition)
         if (not (jexc == 0.0)) [
             return 0.0

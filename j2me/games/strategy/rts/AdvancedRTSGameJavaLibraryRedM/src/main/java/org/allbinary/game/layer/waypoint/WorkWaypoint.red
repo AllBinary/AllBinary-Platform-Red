@@ -67,14 +67,14 @@ WorkWaypoint__new_1: func [l_p_ownerLayer /local l_this] [
 WorkWaypoint__m_visit_1__pO__xUnitLayer: func [l_this l_p_unitLayer /local l_l_unitLayer l_l_size l_l_occupyList l_l_outOfResources l_l_geologicalGeographicMapCellPosition l_l_geologicalResource l_l_index l_jfirst_N79346 l_l_maxResourceLoad l_l_waypointInfoHudPaintable l_l_unitWaypointBehavior l_l_rtsLayer] [
     l_l_unitLayer: 0.0 l_l_size: 0.0 l_l_occupyList: 0.0 l_l_outOfResources: 0.0 l_l_geologicalGeographicMapCellPosition: 0.0 l_l_geologicalResource: 0.0 l_l_index: 0.0 l_jfirst_N79346: 0.0 l_l_maxResourceLoad: 0.0 l_l_waypointInfoHudPaintable: 0.0 l_l_unitWaypointBehavior: 0.0 l_l_rtsLayer: 0.0
     l_l_unitLayer: l_p_unitLayer
-    if (not ((jr_aget (jm_getGroupInterface_0 l_l_unitLayer) 0.0) == (jr_aget (jm_getGroupInterface_0 (WorkWaypoint__uget_ownerLayer l_this)) 0.0))) [
+    if ((either (not ((jr_aget (jm_getGroupInterface_0 l_l_unitLayer) 0.0) == (jr_aget (jm_getGroupInterface_0 (WorkWaypoint__uget_ownerLayer l_this)) 0.0))) [1.0] [0.0]) <> 0.0) [
         return 0.0
     ]
     l_l_size: (jm_size_0 (jm_getConnectedWaypointList_0 l_this))
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_size > 0.0) [
+    if ((either (l_l_size > 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_occupyList: (jm_getOccupyingGeographicMapCellPositionList_0 (jm_getGeographicMapCellPositionArea_0 (WorkWaypoint__uget_ownerLayer l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -86,7 +86,7 @@ WorkWaypoint__m_visit_1__pO__xUnitLayer: func [l_this l_p_unitLayer /local l_l_u
         l_jfirst_N79346: 1.0
         forever [
             l_jfirst_N79346: 0.0
-            if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+            if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_geologicalGeographicMapCellPosition: (jm_get_1__hI l_l_occupyList l_l_index)
@@ -97,7 +97,7 @@ WorkWaypoint__m_visit_1__pO__xUnitLayer: func [l_this l_p_unitLayer /local l_l_u
             if (not (jexc == 0.0)) [
                 break
             ]
-            if ((jm_getTotal_0 l_l_geologicalResource) >= 1.0) [
+            if ((either ((jm_getTotal_0 l_l_geologicalResource) >= 1.0) [1.0] [0.0]) <> 0.0) [
                 l_l_outOfResources: 0.0
                 l_l_maxResourceLoad: (jm_getMaxResourceLoad_0 l_l_unitLayer)
                 if (not (jexc == 0.0)) [
@@ -120,7 +120,7 @@ WorkWaypoint__m_visit_1__pO__xUnitLayer: func [l_this l_p_unitLayer /local l_l_u
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if ((WorkWaypoint__uget_ownerLayer l_this) == (jm_getRtsLayer_0 l_l_waypointInfoHudPaintable)) [
+        if ((either ((WorkWaypoint__uget_ownerLayer l_this) == (jm_getRtsLayer_0 l_l_waypointInfoHudPaintable)) [1.0] [0.0]) <> 0.0) [
             (jm_updateSelectionInfo_0 l_l_waypointInfoHudPaintable)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -132,7 +132,7 @@ WorkWaypoint__m_visit_1__pO__xUnitLayer: func [l_this l_p_unitLayer /local l_l_u
                 return 0.0
             ]
             l_l_rtsLayer: 0.0
-            while [((jm_size_0 (jm_getConnectedWaypointList_0 l_this)) > 0.0)] [
+            while [((either ((jm_size_0 (jm_getConnectedWaypointList_0 l_this)) > 0.0) [1.0] [0.0]) <> 0.0)] [
                 l_l_rtsLayer: (jm_get_1__hI (jm_getConnectedWaypointList_0 l_this) 0.0)
                 if (not (jexc == 0.0)) [
                     break

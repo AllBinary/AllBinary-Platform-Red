@@ -47,7 +47,7 @@ ApplicationConfiguration__initFields: func [l_this] [
 ]
 ApplicationConfiguration__s_getInstance_0: func [] [
     (ApplicationConfiguration__clinit)
-    if ((ApplicationConfiguration__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((ApplicationConfiguration__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (ApplicationConfiguration__sset_instance (ApplicationConfiguration__new_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -127,7 +127,7 @@ ApplicationConfiguration__m_write_0: func [l_this] [
 ApplicationConfiguration__m_update_1__pO__xFeature: func [l_this l_p_gameFeature /local l_l_gameFeature l_l_features] [
     l_l_gameFeature: 0.0 l_l_features: 0.0
     l_l_gameFeature: l_p_gameFeature
-    if (l_l_gameFeature == (jgetf_FULL_SCREEN (MainFeatureFactory__s_getInstance_0))) [
+    if ((either (l_l_gameFeature == (jgetf_FULL_SCREEN (MainFeatureFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         l_l_features: (Features__s_getInstance_0)
         if (not (jexc == 0.0)) [
             return 0.0

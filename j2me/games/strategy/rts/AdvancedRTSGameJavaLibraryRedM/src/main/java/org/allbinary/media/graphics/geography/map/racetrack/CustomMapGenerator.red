@@ -59,7 +59,7 @@ CustomMapGenerator__init_1: func [l_this l_p_raceTrackGeographicMap /local l_l_r
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (any [(not ((jr_alen l_l_mapArray) == (jr_alen (CustomMapGenerator__uget_customMapArray l_this)))) (not ((jr_alen (jr_aget l_l_mapArray 0.0)) == (jr_alen (jr_aget (CustomMapGenerator__uget_customMapArray l_this) 0.0))))]) [
+    if ((either (any [(not ((jr_alen l_l_mapArray) == (jr_alen (CustomMapGenerator__uget_customMapArray l_this)))) (not ((jr_alen (jr_aget l_l_mapArray 0.0)) == (jr_alen (jr_aget (CustomMapGenerator__uget_customMapArray l_this) 0.0))))]) [1.0] [0.0]) <> 0.0) [
         (jthrow (Exception__new_1 (jr_str (jr_lit "jls_84293361f4c859b2"))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -96,7 +96,7 @@ CustomMapGenerator__m_copyMapIntoCustomMap_0: func [l_this /local l_l_mapArray l
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N77453: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_index2: l_l_startIndex2
@@ -106,7 +106,7 @@ CustomMapGenerator__m_copyMapIntoCustomMap_0: func [l_this /local l_l_mapArray l
                 l_l_index2: (ji (l_l_index2 - 1.0))
             ]
             l_jfirst_N77461: 0.0
-            if (not (l_l_index2 >= 0.0)) [
+            if (not ((either (l_l_index2 >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             (jr_aset (jr_aget (CustomMapGenerator__uget_customMapArray l_this) l_l_index) l_l_index2 (jm_getCustomType_3__hIIU l_this l_l_index2 l_l_index (jr_aget (jr_aget l_l_mapArray l_l_index) l_l_index2)))
@@ -146,7 +146,7 @@ CustomMapGenerator__m_getCustomType_3__pIII: func [l_this l_p_column l_p_row l_p
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if (l_l_layer == (AllBinaryLayer__sget_NULL_ALLBINARY_LAYER)) [
+        if ((either (l_l_layer == (AllBinaryLayer__sget_NULL_ALLBINARY_LAYER)) [1.0] [0.0]) <> 0.0) [
             return l_l_emptyType
         ]
         l_l_rtsLayer: l_l_layer

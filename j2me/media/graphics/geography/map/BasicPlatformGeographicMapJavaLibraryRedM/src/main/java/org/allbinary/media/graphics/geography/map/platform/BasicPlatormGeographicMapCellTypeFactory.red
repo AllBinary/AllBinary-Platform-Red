@@ -145,7 +145,7 @@ BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0: func [l_this] [
 BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType: func [l_this l_p_cellType /local l_l_cellType] [
     l_l_cellType: 0.0
     l_l_cellType: l_p_cellType
-    if ((jm_getType_0 l_l_cellType) == 0.0) [
+    if ((either ((jm_getType_0 l_l_cellType) == 0.0) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
     return 0.0

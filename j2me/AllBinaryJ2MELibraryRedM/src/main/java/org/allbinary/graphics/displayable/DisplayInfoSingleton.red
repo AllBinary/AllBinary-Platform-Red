@@ -192,7 +192,7 @@ DisplayInfoSingleton__init_0: func [l_this /local l_l_size l_l_index l_jfirst_N7
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N78942: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset (DisplayInfoSingleton__uget_last l_this) l_l_index 0.0)
@@ -262,7 +262,7 @@ DisplayInfoSingleton__m_setLastSize_3__pIIS: func [l_this l_p_aLastWidth l_p_aLa
     l_l_aLastWidth: l_p_aLastWidth
     l_l_aLastHeight: l_p_aLastHeight
     l_l_reason: l_p_reason
-    if (any [(not ((jr_aget (DisplayInfoSingleton__uget_full l_this) (DisplayInfoSingleton__uget_WIDTH l_this)) == l_l_aLastWidth)) (not ((jr_aget (DisplayInfoSingleton__uget_full l_this) (DisplayInfoSingleton__uget_HEIGHT l_this)) == l_l_aLastHeight))]) [
+    if ((either (any [(not ((jr_aget (DisplayInfoSingleton__uget_full l_this) (DisplayInfoSingleton__uget_WIDTH l_this)) == l_l_aLastWidth)) (not ((jr_aget (DisplayInfoSingleton__uget_full l_this) (DisplayInfoSingleton__uget_HEIGHT l_this)) == l_l_aLastHeight))]) [1.0] [0.0]) <> 0.0) [
         (jm_setLastSizeForce_3__hIIS l_this l_l_aLastWidth l_l_aLastHeight l_l_reason)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -310,7 +310,7 @@ DisplayInfoSingleton__m_setLastSizeForce_3__pIIS: func [l_this l_p_aLastWidth l_
     ]
     if ((jm_isScalable_0 l_l_operatingSystemInterface) <> 0.0) [
         either ((jm_isPortraitWH_2__hII l_this l_l_aLastWidth l_l_aLastHeight) <> 0.0) [
-            either ((jr_f32 l_l_aLastHeight) > (DisplayInfoSingleton__uget_scaleLargestTo l_this)) [
+            either ((either ((jr_f32 l_l_aLastHeight) > (DisplayInfoSingleton__uget_scaleLargestTo l_this)) [1.0] [0.0]) <> 0.0) [
                 (DisplayInfoSingleton__uset_displayRatio l_this (jr_f32 ((DisplayInfoSingleton__uget_scaleLargestTo l_this) / (jr_f32 l_l_aLastHeight))))
                 (DisplayInfoSingleton__uset_ratio l_this (jr_f32 ((jr_f32 l_l_aLastHeight) / (DisplayInfoSingleton__uget_scaleLargestTo l_this))))
                 (jm_delete_2__hII l_l_stringMaker 0.0 (jm_length_0 l_l_stringMaker))
@@ -335,7 +335,7 @@ DisplayInfoSingleton__m_setLastSizeForce_3__pIIS: func [l_this l_p_aLastWidth l_
                 ]
             ]
         ] [
-            either ((jr_f32 l_l_aLastWidth) > (DisplayInfoSingleton__uget_scaleLargestTo l_this)) [
+            either ((either ((jr_f32 l_l_aLastWidth) > (DisplayInfoSingleton__uget_scaleLargestTo l_this)) [1.0] [0.0]) <> 0.0) [
                 (DisplayInfoSingleton__uset_displayRatio l_this (jr_f32 ((DisplayInfoSingleton__uget_scaleLargestTo l_this) / (jr_f32 l_l_aLastWidth))))
                 (DisplayInfoSingleton__uset_ratio l_this (jr_f32 ((jr_f32 l_l_aLastWidth) / (DisplayInfoSingleton__uget_scaleLargestTo l_this))))
                 (jm_delete_2__hII l_l_stringMaker 0.0 (jm_length_0 l_l_stringMaker))
@@ -418,7 +418,7 @@ DisplayInfoSingleton__m_isPortraitWH_2__pII: func [l_this l_p_lastWidth l_p_last
     l_l_lastWidth: 0.0 l_l_lastHeight: 0.0
     l_l_lastWidth: l_p_lastWidth
     l_l_lastHeight: l_p_lastHeight
-    either (l_l_lastHeight > l_l_lastWidth) [
+    either ((either (l_l_lastHeight > l_l_lastWidth) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ] [
         return 0.0
@@ -460,7 +460,7 @@ DisplayInfoSingleton__m_add_1__pS: func [l_this l_p_reason /local l_l_reason l_l
 DisplayInfoSingleton__m_process_0: func [l_this /local l_l_e] [
     l_l_e: 0.0
     forever [
-        if ((jm_size_0 (DisplayInfoSingleton__uget_list l_this)) > 0.0) [
+        if ((either ((jm_size_0 (DisplayInfoSingleton__uget_list l_this)) > 0.0) [1.0] [0.0]) <> 0.0) [
             (jm_processForced_0 l_this)
             if (not (jexc == 0.0)) [
                 break
@@ -547,7 +547,7 @@ DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String: func [l_this l_p_dis
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (all [(l_l_aLastWidth > 0.0) (l_l_aLastHeight > 0.0)]) [
+    if ((either (all [(l_l_aLastWidth > 0.0) (l_l_aLastHeight > 0.0)]) [1.0] [0.0]) <> 0.0) [
         l_l_features: (Features__s_getInstance_0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -556,7 +556,7 @@ DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String: func [l_this l_p_dis
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if (any [((jnot (jm_isDefault_1__hU l_l_features (jgetf_OPENGL l_l_openGLFeatureFactory))) <> 0.0) (not ((jr_aget (DisplayInfoSingleton__uget_last l_this) (DisplayInfoSingleton__uget_WIDTH l_this)) == l_l_aLastWidth)) (not ((jr_aget (DisplayInfoSingleton__uget_last l_this) (DisplayInfoSingleton__uget_HEIGHT l_this)) == l_l_aLastHeight))]) [
+        if ((either (any [((jnot (jm_isDefault_1__hU l_l_features (jgetf_OPENGL l_l_openGLFeatureFactory))) <> 0.0) (not ((jr_aget (DisplayInfoSingleton__uget_last l_this) (DisplayInfoSingleton__uget_WIDTH l_this)) == l_l_aLastWidth)) (not ((jr_aget (DisplayInfoSingleton__uget_last l_this) (DisplayInfoSingleton__uget_HEIGHT l_this)) == l_l_aLastHeight))]) [1.0] [0.0]) <> 0.0) [
             (jm_delete_2__hII l_l_stringMaker 0.0 (jm_length_0 l_l_stringMaker))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -581,7 +581,7 @@ DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String: func [l_this l_p_dis
             ]
             if ((jm_isScalable_0 l_l_operatingSystemInterface) <> 0.0) [
                 either ((jm_isPortraitWH_2__hII l_this l_l_aLastWidth l_l_aLastHeight) <> 0.0) [
-                    either ((jr_f32 l_l_aLastHeight) > (DisplayInfoSingleton__uget_scaleLargestTo l_this)) [
+                    either ((either ((jr_f32 l_l_aLastHeight) > (DisplayInfoSingleton__uget_scaleLargestTo l_this)) [1.0] [0.0]) <> 0.0) [
                         (DisplayInfoSingleton__uset_displayRatio l_this (jr_f32 ((DisplayInfoSingleton__uget_scaleLargestTo l_this) / (jr_f32 l_l_aLastHeight))))
                         (DisplayInfoSingleton__uset_ratio l_this (jr_f32 ((jr_f32 l_l_aLastHeight) / (DisplayInfoSingleton__uget_scaleLargestTo l_this))))
                         (jm_delete_2__hII l_l_stringMaker 0.0 (jm_length_0 l_l_stringMaker))
@@ -606,7 +606,7 @@ DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String: func [l_this l_p_dis
                         ]
                     ]
                 ] [
-                    either ((jr_f32 l_l_aLastWidth) > (DisplayInfoSingleton__uget_scaleLargestTo l_this)) [
+                    either ((either ((jr_f32 l_l_aLastWidth) > (DisplayInfoSingleton__uget_scaleLargestTo l_this)) [1.0] [0.0]) <> 0.0) [
                         (DisplayInfoSingleton__uset_displayRatio l_this (jr_f32 ((DisplayInfoSingleton__uget_scaleLargestTo l_this) / (jr_f32 l_l_aLastWidth))))
                         (DisplayInfoSingleton__uset_ratio l_this (jr_f32 ((jr_f32 l_l_aLastWidth) / (DisplayInfoSingleton__uget_scaleLargestTo l_this))))
                         (jm_delete_2__hII l_l_stringMaker 0.0 (jm_length_0 l_l_stringMaker))

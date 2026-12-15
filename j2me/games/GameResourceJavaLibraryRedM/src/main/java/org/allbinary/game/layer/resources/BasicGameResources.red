@@ -84,7 +84,7 @@ BasicGameResources__m_init_2__pSA__xString_StringA: func [l_this l_p_ROOT l_p_SI
         if (not (jexc == 0.0)) [
             break
         ]
-        either (all [(l_l_scale > 1.0) ((ji (l_l_scale - 1.0)) < (jr_alen l_l_SIZE))]) [
+        either ((either (all [(l_l_scale > 1.0) ((ji (l_l_scale - 1.0)) < (jr_alen l_l_SIZE))]) [1.0] [0.0]) <> 0.0) [
             (jm_append_2__hSS l_this l_l_ROOT (jr_aget l_l_SIZE (ji (l_l_scale - 1.0))))
             if (not (jexc == 0.0)) [
                 break

@@ -106,10 +106,10 @@ ResourceLoadingLevelFactory__m_getLevelString_1__pI: func [l_this l_p_level /loc
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N66737: 0.0
-        if (not (l_l_index < (jr_alen (ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY l_this)))) [
+        if (not ((either (l_l_index < (jr_alen (ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY l_this))) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        if (l_l_level == (jm_getLevel_0 (jr_aget (ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY l_this) l_l_index))) [
+        if ((either (l_l_level == (jm_getLevel_0 (jr_aget (ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY l_this) l_l_index))) [1.0] [0.0]) <> 0.0) [
             return (jm_getName_0 (jr_aget (ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY l_this) l_l_index))
         ]
     ]

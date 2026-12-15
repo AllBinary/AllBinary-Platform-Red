@@ -65,7 +65,7 @@ GameKeyEventFactory__initFields: func [l_this] [
 ]
 GameKeyEventFactory__s_getInstance_0: func [] [
     (GameKeyEventFactory__clinit)
-    if ((GameKeyEventFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((GameKeyEventFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (GameKeyEventFactory__sset_instance (GameKeyEventFactory__new_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -109,14 +109,14 @@ GameKeyEventFactory__m_init_0: func [l_this /local l_l_nullUtil l_l_size l_l_ind
     l_jfirst_N68434: 1.0
     forever [
         l_jfirst_N68434: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_index2: l_l_size
         l_jfirst_N68442: 1.0
         forever [
             l_jfirst_N68442: 0.0
-            if (not ((l_l_index2: (ji (l_l_index2 - 1.0))) >= 0.0)) [
+            if (not ((either ((l_l_index2: (ji (l_l_index2 - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             (jr_aset (jr_aget (GameKeyEventFactory__uget_ARRAY l_this) l_l_index) l_l_index2 (GameKeyEvent__s_createEvent_3__hUII (jgetf_NULL_OBJECT l_l_nullUtil) l_l_index l_l_index2))

@@ -115,7 +115,7 @@ BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList: func [l_this l_p_list /loc
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N68114: 0.0
-        if (not (l_l_index <= l_l_size)) [
+        if (not ((either (l_l_index <= l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_secondSwapIndex: (ji (l_l_lastMinusOneIndex - l_l_index))
@@ -165,7 +165,7 @@ BasicArrayListUtil__m_log_1__pO__xBasicArrayList: func [l_this l_p_list /local l
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N68640: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_usedList: (jr_aget (jgetf_objectArray l_l_list) l_l_index)

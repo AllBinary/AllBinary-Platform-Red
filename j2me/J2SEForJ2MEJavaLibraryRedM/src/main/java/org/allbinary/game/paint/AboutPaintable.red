@@ -115,7 +115,7 @@ AboutPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics 
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N70383: 0.0
-        if (not (l_l_index < l_l_infoSize)) [
+        if (not ((either (l_l_index < l_l_infoSize) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset (AboutPaintable__uget_infoBeginWidth l_this) l_l_index (jishr (jm_stringWidth_1__hS l_l_font (jr_aget (AboutPaintable__uget_info l_this) l_l_index)) 1.0))
@@ -134,7 +134,7 @@ AboutPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics 
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N70593: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset (AboutPaintable__uget_developersBeginWidth l_this) l_l_index (jishr (jm_stringWidth_1__hS l_l_font (jr_aget (AboutPaintable__uget_developers l_this) l_l_index)) 1.0))
@@ -180,7 +180,7 @@ AboutPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_g
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N71124: 0.0
-        if (not (l_l_index < l_l_infoSize)) [
+        if (not ((either (l_l_index < l_l_infoSize) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_drawString_4__hSIII l_l_graphics (jr_aget (AboutPaintable__uget_info l_this) l_l_index) (ji (l_l_halfWidth - (jr_aget (AboutPaintable__uget_infoBeginWidth l_this) l_l_index))) (ji (jr_imul (ji (4.0 + l_l_index)) (AboutPaintable__uget_charHeight l_this))) (AboutPaintable__uget_anchor l_this))
@@ -199,7 +199,7 @@ AboutPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_g
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N71377: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_drawString_4__hSIII l_l_graphics (jr_aget (AboutPaintable__uget_developers l_this) l_l_index) (ji (l_l_halfWidth - (jr_aget (AboutPaintable__uget_developersBeginWidth l_this) l_l_index))) (ji (jr_imul (ji ((ji (5.0 + l_l_infoSize)) + l_l_index)) (AboutPaintable__uget_charHeight l_this))) (AboutPaintable__uget_anchor l_this))

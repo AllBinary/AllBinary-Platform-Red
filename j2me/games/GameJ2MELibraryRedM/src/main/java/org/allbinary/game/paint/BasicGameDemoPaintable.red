@@ -68,13 +68,13 @@ BasicGameDemoPaintable__new_3: func [l_p_mainDemoStatePaintable l_p_ownershipPai
 BasicGameDemoPaintable__m_setState_1__pI: func [l_this l_p_state /local l_l_state] [
     l_l_state: 0.0
     l_l_state: l_p_state
-    either (l_l_state == 0.0) [
+    either ((either (l_l_state == 0.0) [1.0] [0.0]) <> 0.0) [
         (jm_setCurrentStatePaintable_1__hO l_this (jm_getMainDemoStatePaintable_0 l_this))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
-        either (l_l_state == 1.0) [
+        either ((either (l_l_state == 1.0) [1.0] [0.0]) <> 0.0) [
             (jm_setCurrentStatePaintable_1__hO l_this (BasicGameDemoPaintable__uget_helpPaintableInterface l_this))
             if (not (jexc == 0.0)) [
                 return 0.0

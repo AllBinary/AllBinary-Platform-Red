@@ -87,7 +87,7 @@ NumberTextFieldItemValidator__m_isValid_0: func [l_this /local l_l_result l_l_st
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (all [(l_l_textLength > 0.0) (l_l_textLength < (NumberTextFieldItemValidator__uget_maxChars l_this))]) [
+    either ((either (all [(l_l_textLength > 0.0) (l_l_textLength < (NumberTextFieldItemValidator__uget_maxChars l_this))]) [1.0] [0.0]) <> 0.0) [
         forever [
             (Integer__s_parseInt_1__hS (jm_getString_0 (NumberTextFieldItemValidator__uget_textFieldItem l_this)))
             if (not (jexc == 0.0)) [
@@ -107,13 +107,13 @@ NumberTextFieldItemValidator__m_isValid_0: func [l_this /local l_l_result l_l_st
             return 0.0
         ]
     ] [
-        either (l_l_textLength < 1.0) [
+        either ((either (l_l_textLength < 1.0) [1.0] [0.0]) <> 0.0) [
             l_l_result: (jgetf_FALSE (BooleanFactory__s_getInstance_0))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
-            if (l_l_textLength > (NumberTextFieldItemValidator__uget_maxChars l_this)) [
+            if ((either (l_l_textLength > (NumberTextFieldItemValidator__uget_maxChars l_this)) [1.0] [0.0]) <> 0.0) [
                 l_l_result: (jgetf_FALSE (BooleanFactory__s_getInstance_0))
                 if (not (jexc == 0.0)) [
                     return 0.0
@@ -155,13 +155,13 @@ NumberTextFieldItemValidator__m_toList_0: func [l_this /local l_l_list l_l_strin
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (all [(l_l_textLength > 0.0) (l_l_textLength < (NumberTextFieldItemValidator__uget_maxChars l_this))]) [
+    either ((either (all [(l_l_textLength > 0.0) (l_l_textLength < (NumberTextFieldItemValidator__uget_maxChars l_this))]) [1.0] [0.0]) <> 0.0) [
         forever [
             l_l_number: (jm_createInstance_1__hI l_l_smallIntegerSingletonFactory (Integer__s_parseInt_1__hS (jm_getString_0 (NumberTextFieldItemValidator__uget_textFieldItem l_this))))
             if (not (jexc == 0.0)) [
                 break
             ]
-            either ((jm_intValue_0 l_l_number) > (NumberTextFieldItemValidator__uget_min l_this)) [
+            either ((either ((jm_intValue_0 l_l_number) > (NumberTextFieldItemValidator__uget_min l_this)) [1.0] [0.0]) <> 0.0) [
                 (jm_delete_2__hII l_l_stringMaker 0.0 (jm_length_0 l_l_stringMaker))
                 if (not (jexc == 0.0)) [
                     break
@@ -171,7 +171,7 @@ NumberTextFieldItemValidator__m_toList_0: func [l_this /local l_l_list l_l_strin
                     break
                 ]
             ] [
-                if ((jm_intValue_0 l_l_number) > (NumberTextFieldItemValidator__uget_max l_this)) [
+                if ((either ((jm_intValue_0 l_l_number) > (NumberTextFieldItemValidator__uget_max l_this)) [1.0] [0.0]) <> 0.0) [
                     (jm_delete_2__hII l_l_stringMaker 0.0 (jm_length_0 l_l_stringMaker))
                     if (not (jexc == 0.0)) [
                         break
@@ -200,7 +200,7 @@ NumberTextFieldItemValidator__m_toList_0: func [l_this /local l_l_list l_l_strin
             return 0.0
         ]
     ] [
-        either (l_l_textLength < 1.0) [
+        either ((either (l_l_textLength < 1.0) [1.0] [0.0]) <> 0.0) [
             (jm_delete_2__hII l_l_stringMaker 0.0 (jm_length_0 l_l_stringMaker))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -210,7 +210,7 @@ NumberTextFieldItemValidator__m_toList_0: func [l_this /local l_l_list l_l_strin
                 return 0.0
             ]
         ] [
-            if (l_l_textLength > (NumberTextFieldItemValidator__uget_maxChars l_this)) [
+            if ((either (l_l_textLength > (NumberTextFieldItemValidator__uget_maxChars l_this)) [1.0] [0.0]) <> 0.0) [
                 (jm_delete_2__hII l_l_stringMaker 0.0 (jm_length_0 l_l_stringMaker))
                 if (not (jexc == 0.0)) [
                     return 0.0

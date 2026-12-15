@@ -185,7 +185,7 @@ MyCanvas__m_removeAllCommands_0: func [l_this /local l_l_size l_l_index l_jfirst
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N80708: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (Canvas__m_removeCommand_1__hO__xCommand l_this (jm_pop_0 (MyCanvas__uget_commandStack l_this)))

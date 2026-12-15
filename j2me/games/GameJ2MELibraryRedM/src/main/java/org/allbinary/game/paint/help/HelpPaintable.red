@@ -103,7 +103,7 @@ HelpPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_p_graphics /
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N70491: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset (HelpPaintable__uget_beginWidthArray l_this) l_l_index (jishr (jm_stringWidth_1__hS l_l_font (jr_aget (HelpPaintable__uget_inputInfo l_this) l_l_index)) 1.0))
@@ -160,7 +160,7 @@ HelpPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l_l_gr
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N71179: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_drawString_4__hSIII l_l_graphics (jr_aget (HelpPaintable__uget_inputInfo l_this) l_l_index) (ji (l_l_halfWidth - (jr_aget (HelpPaintable__uget_beginWidthArray l_this) l_l_index))) (ji (jr_imul (ji (l_l_index + 3.0)) (HelpPaintable__uget_charHeight l_this))) (HelpPaintable__uget_anchor l_this))

@@ -88,7 +88,7 @@ IntPermutationVisitor__m_print_2__pAO__xintA_StringMaker: func [l_this l_p_data 
             l_l_i: (ji (l_l_i + 1.0))
         ]
         l_jfirst_N67422: 0.0
-        if (not (l_l_i < l_l_size)) [
+        if (not ((either (l_l_i < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_appendint_1__hI l_l_stringBuilder (jr_aget l_l_data l_l_i))

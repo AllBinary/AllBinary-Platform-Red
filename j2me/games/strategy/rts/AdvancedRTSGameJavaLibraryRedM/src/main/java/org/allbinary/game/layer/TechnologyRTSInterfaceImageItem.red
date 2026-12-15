@@ -106,7 +106,7 @@ TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO__xGraphics: func [l_t
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not (l_l_image == (NullImage__sget_NULL_IMAGE))) [
+    if ((either (not (l_l_image == (NullImage__sget_NULL_IMAGE))) [1.0] [0.0]) <> 0.0) [
         l_l_imageHeight: (jm_getHeight_0 l_l_image)
         if (not (jexc == 0.0)) [
             return 0.0

@@ -108,7 +108,7 @@ PathCacheFactory__m_removeAll_0: func [l_this] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((jm_size_0 (PathCacheFactory__uget_hashtable l_this)) > 0.0) [
+    if ((either ((jm_size_0 (PathCacheFactory__uget_hashtable l_this)) > 0.0) [1.0] [0.0]) <> 0.0) [
         (jthrow (Exception__new_1 (jr_str (jr_lit "jls_2303bf35c89679c5"))))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -124,7 +124,7 @@ PathCacheFactory__m_getOrCreate_1__pO__xInteger: func [l_this l_p_pathIdInteger 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_listCanBeNull == 0.0) [
+    if ((either (l_l_listCanBeNull == 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_listCanBeNull: (jm_getImmutableInstance_0 (PathCacheFactory__uget_basicArrayListUtil l_this))
         if (not (jexc == 0.0)) [
             return 0.0

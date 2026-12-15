@@ -49,7 +49,7 @@ PickupBehavior__initFields: func [l_this] [
 ]
 PickupBehavior__s_getNullInstance_0: func [] [
     (PickupBehavior__clinit)
-    if ((PickupBehavior__sget_NULL_PICKUP_BEHAVIOR) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((PickupBehavior__sget_NULL_PICKUP_BEHAVIOR) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (PickupBehavior__sset_NULL_PICKUP_BEHAVIOR (PickupBehavior__new_2 (CollidableCompositeLayer__s_getNullInstance_0) 0.0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -131,20 +131,20 @@ PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface: func [l_this l_p
         if (not (jexc == 0.0)) [
             break
         ]
-        either (any [(l_l_pickedUpLayerType == (jgetf_BEAM l_l_pickedUpLayerTypeFactory)) (l_l_pickedUpLayerType == (jgetf_MINE l_l_pickedUpLayerTypeFactory)) (l_l_pickedUpLayerType == (jgetf_PROJECTILE l_l_pickedUpLayerTypeFactory)) (l_l_pickedUpLayerType == (jgetf_ENHANCEMENT l_l_pickedUpLayerTypeFactory))]) [
+        either ((either (any [(l_l_pickedUpLayerType == (jgetf_BEAM l_l_pickedUpLayerTypeFactory)) (l_l_pickedUpLayerType == (jgetf_MINE l_l_pickedUpLayerTypeFactory)) (l_l_pickedUpLayerType == (jgetf_PROJECTILE l_l_pickedUpLayerTypeFactory)) (l_l_pickedUpLayerType == (jgetf_ENHANCEMENT l_l_pickedUpLayerTypeFactory))]) [1.0] [0.0]) <> 0.0) [
             (jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface l_this l_l_pickedUpLayerInterfaceFactoryInterface)
             if (not (jexc == 0.0)) [
                 break
             ]
         ] [
-            either ((jm_getPickedUpLayerType_0 l_l_pickedUpLayerInterfaceFactoryInterface) == (jgetf_PART l_l_pickedUpLayerTypeFactory)) [
+            either ((either ((jm_getPickedUpLayerType_0 l_l_pickedUpLayerInterfaceFactoryInterface) == (jgetf_PART l_l_pickedUpLayerTypeFactory)) [1.0] [0.0]) <> 0.0) [
                 l_l_collidableDestroyableDamageableLayer: (PickupBehavior__uget_ownerLayerInterface l_this)
                 (jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface l_l_collidableDestroyableDamageableLayer l_l_pickedUpLayerInterfaceFactoryInterface)
                 if (not (jexc == 0.0)) [
                     break
                 ]
             ] [
-                either (l_l_pickedUpLayerType == (jgetf_NONE l_l_pickedUpLayerTypeFactory)) [
+                either ((either (l_l_pickedUpLayerType == (jgetf_NONE l_l_pickedUpLayerTypeFactory)) [1.0] [0.0]) <> 0.0) [
                 ] [
                     l_l_pickupProcessorInterface: l_l_pickedUpLayerInterfaceFactoryInterface
                     (jm_doPickup_1__hO__xPickupProcessorInterface l_this l_l_pickupProcessorInterface)
@@ -226,7 +226,7 @@ PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUp
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N74692: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_nextCountedLayerInterfaceFactory: (jr_aget (jm_getPartInterfaceArray_0 l_l_collidableDestroyableDamageableLayer) l_l_index)
@@ -241,11 +241,11 @@ PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUp
         l_jfirst_N74790: 1.0
         forever [
             l_jfirst_N74790: 0.0
-            if (not ((l_l_index2: (ji (l_l_index2 - 1.0))) >= 0.0)) [
+            if (not ((either ((l_l_index2: (ji (l_l_index2 - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
-            if ((jm_getPickedUpLayerType_0 l_l_countedPickedUpLayerInterfaceFactory) == (jr_aget l_l_pickedUpLayerTypeArray l_l_index2)) [
-                if ((jm_getTotal_0 l_l_nextCountedLayerInterfaceFactory) > 0.0) [
+            if ((either ((jm_getPickedUpLayerType_0 l_l_countedPickedUpLayerInterfaceFactory) == (jr_aget l_l_pickedUpLayerTypeArray l_l_index2)) [1.0] [0.0]) <> 0.0) [
+                if ((either ((jm_getTotal_0 l_l_nextCountedLayerInterfaceFactory) > 0.0) [1.0] [0.0]) <> 0.0) [
                     return l_l_nextCountedLayerInterfaceFactory
                 ]
             ]
@@ -279,15 +279,15 @@ PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI: func [l_this l_p
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N75325: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_nextCountedLayerInterfaceFactory: (jr_aget (jm_getPartInterfaceArray_0 l_l_collidableDestroyableDamageableLayer) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((jm_getTotal_0 l_l_nextCountedLayerInterfaceFactory) > 0.0) [
-            either (l_l_currentSlot == l_l_slotIndex) [
+        if ((either ((jm_getTotal_0 l_l_nextCountedLayerInterfaceFactory) > 0.0) [1.0] [0.0]) <> 0.0) [
+            either ((either (l_l_currentSlot == l_l_slotIndex) [1.0] [0.0]) <> 0.0) [
                 return l_l_nextCountedLayerInterfaceFactory
             ] [
                 l_l_currentSlot: (ji (l_l_currentSlot + 1.0))

@@ -102,7 +102,7 @@ WaypointCellPositionHistory__m_addList_2__pOO__xBasicArrayList_AllBinaryLayer: f
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N68976: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_add_2__hOO__xCellPosition_AllBinaryLayer l_this (jm_get_1__hI l_l_list l_l_index) l_l_layerInterface)
@@ -123,7 +123,7 @@ WaypointCellPositionHistory__m_remove_1__pO__xCellPosition: func [l_this l_p_cel
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_index >= 0.0) [
+    if ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0) [
         (jm_removeAt_1__hI (WaypointCellPositionHistory__uget_positionList l_this) l_l_index)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -140,12 +140,12 @@ WaypointCellPositionHistory__m_removeLayer_1__pO__xAllBinaryLayer: func [l_this 
     l_l_layerInterface: 0.0 l_l_index: 0.0
     l_l_layerInterface: l_p_layerInterface
     l_l_index: 0.0
-    while [(not (l_l_index == (0.0 - 1.0)))] [
+    while [((either (not (l_l_index == (0.0 - 1.0))) [1.0] [0.0]) <> 0.0)] [
         l_l_index: (jm_indexOf_1__hO__xAllBinaryLayer (WaypointCellPositionHistory__uget_layerList l_this) l_l_layerInterface)
         if (not (jexc == 0.0)) [
             break
         ]
-        if (l_l_index >= 0.0) [
+        if ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0) [
             (jm_removeAt_1__hI (WaypointCellPositionHistory__uget_positionList l_this) l_l_index)
             if (not (jexc == 0.0)) [
                 break
@@ -191,7 +191,7 @@ WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList: f
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N69787: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         if ((jm_isCellPositionWithDrop_1__hO__xCellPosition l_this (jm_get_1__hI l_l_list l_l_index)) <> 0.0) [
@@ -212,7 +212,7 @@ WaypointCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition: func [l_t
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_index >= 0.0) [
+    either ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0) [
         return (jm_get_1__hI (WaypointCellPositionHistory__uget_layerList l_this) l_l_index)
     ] [
         return (AllBinaryLayer__sget_NULL_ALLBINARY_LAYER)

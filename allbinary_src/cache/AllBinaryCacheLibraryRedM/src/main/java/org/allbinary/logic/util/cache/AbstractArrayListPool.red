@@ -99,7 +99,7 @@ AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA: func [l_this l_p_
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N67341: 0.0
-        if (not (l_l_index < (jr_alen l_l_cacheableInterfaces))) [
+        if (not ((either (l_l_index < (jr_alen l_l_cacheableInterfaces)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_add_1__hO (AbstractArrayListPool__uget_buffers l_this) (jr_aget l_l_cacheableInterfaces l_l_index))

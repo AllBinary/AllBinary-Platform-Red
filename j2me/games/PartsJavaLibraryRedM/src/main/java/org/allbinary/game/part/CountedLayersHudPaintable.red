@@ -93,10 +93,10 @@ CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics: func [l_this l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((CountedLayersHudPaintable__uget_dropSize l_this) > (jm_getHeight_0 l_l_font)) [
+    if ((either ((CountedLayersHudPaintable__uget_dropSize l_this) > (jm_getHeight_0 l_l_font)) [1.0] [0.0]) <> 0.0) [
         (CountedLayersHudPaintable__uset_height l_this (CountedLayersHudPaintable__uget_dropSize l_this))
     ]
-    if ((CountedLayersHudPaintable__sget_XXStringWidth) == 0.0) [
+    if ((either ((CountedLayersHudPaintable__sget_XXStringWidth) == 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_XXString: (jr_str (jr_lit "jls_42166a825ec84355"))
         (CountedLayersHudPaintable__sset_XXStringWidth (jm_stringWidth_1__hS l_l_font l_l_XXString))
         if (not (jexc == 0.0)) [
@@ -136,14 +136,14 @@ CountedLayersHudPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N73085: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_countedLayerInterfaceFactory: (jr_aget (CountedLayersHudPaintable__uget_partInterfaceArray l_this) l_l_index)
         if (not (jexc == 0.0)) [
             break
         ]
-        if ((jm_getTotal_0 l_l_countedLayerInterfaceFactory) > 0.0) [
+        if ((either ((jm_getTotal_0 l_l_countedLayerInterfaceFactory) > 0.0) [1.0] [0.0]) <> 0.0) [
             l_l_pickedUpLayerInterfaceFactoryInterface: (jm_getCountedPickedUpLayerInterfaceFactory_0 l_l_countedLayerInterfaceFactory)
             if (not (jexc == 0.0)) [
                 break
@@ -183,7 +183,7 @@ CountedLayersHudPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_count > 0.0) [
+    if ((either (l_l_count > 0.0) [1.0] [0.0]) <> 0.0) [
         (jm_setColor_1__hI l_l_graphics (CountedLayersHudPaintable__uget_countedPartsBorder l_this))
         if (not (jexc == 0.0)) [
             return 0.0

@@ -63,7 +63,7 @@ PaintableComposite__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local l
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N66519: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_paint_1__hO__xGraphics (jr_aget (PaintableComposite__uget_paintableArray l_this) l_l_index) l_l_graphics)
@@ -87,7 +87,7 @@ PaintableComposite__m_paintThreed_1__pO__xGraphics: func [l_this l_p_graphics /l
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N66722: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_paintThreed_1__hO__xGraphics (jr_aget (PaintableComposite__uget_paintableArray l_this) l_l_index) l_l_graphics)

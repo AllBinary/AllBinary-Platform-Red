@@ -120,9 +120,9 @@ BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandLi
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (all [((jnot (jm_isInitialized_0 l_this)) <> 0.0) (any [(l_l_level == (jm_getLevel_0 (jgetf_LOAD_ALL l_l_resourceLoadingLevelFactory))) (l_l_level == (jm_getLevel_0 (jgetf_LOAD_EARLY l_l_resourceLoadingLevelFactory)))])]) [
+    if ((either (all [((jnot (jm_isInitialized_0 l_this)) <> 0.0) (any [(l_l_level == (jm_getLevel_0 (jgetf_LOAD_ALL l_l_resourceLoadingLevelFactory))) (l_l_level == (jm_getLevel_0 (jgetf_LOAD_EARLY l_l_resourceLoadingLevelFactory)))])]) [1.0] [0.0]) <> 0.0) [
         l_l_localPortion: 40.0
-        if (l_l_level == (jm_getLevel_0 (jgetf_LOAD_EARLY l_l_resourceLoadingLevelFactory))) [
+        if ((either (l_l_level == (jm_getLevel_0 (jgetf_LOAD_EARLY l_l_resourceLoadingLevelFactory))) [1.0] [0.0]) <> 0.0) [
             l_l_localPortion: 8.0
         ]
         (jm_setInitialized_1__hZ l_this 1.0)
@@ -192,7 +192,7 @@ BaseGameInitialization__m_resourceInitialization_1__pI: func [l_this l_p_level /
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (all [((jm_resourceAnimationChange_0 l_this) <> 0.0) (l_l_level == (jm_getLevel_0 (jgetf_LOAD_EARLY l_l_resourceLoadingLevelFactory)))]) [
+    if ((either (all [((jm_resourceAnimationChange_0 l_this) <> 0.0) (l_l_level == (jm_getLevel_0 (jgetf_LOAD_EARLY l_l_resourceLoadingLevelFactory)))]) [1.0] [0.0]) <> 0.0) [
         (jm_clearResources_0 l_this)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -202,14 +202,14 @@ BaseGameInitialization__m_resourceInitialization_1__pI: func [l_this l_p_level /
             return 0.0
         ]
     ]
-    if (all [((jm_resourceAnimationChange_0 l_this) <> 0.0) (l_l_level == (jm_getLevel_0 (jgetf_LOAD_ALL l_l_resourceLoadingLevelFactory)))]) [
+    if ((either (all [((jm_resourceAnimationChange_0 l_this) <> 0.0) (l_l_level == (jm_getLevel_0 (jgetf_LOAD_ALL l_l_resourceLoadingLevelFactory)))]) [1.0] [0.0]) <> 0.0) [
         if ((BaseGameInitialization__uget_allLoaded l_this) <> 0.0) [
             (jm_clearResources_0 l_this)
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ]
-        if ((jm_size_0 (jm_getList_0 (FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0))) == 0.0) [
+        if ((either ((jm_size_0 (jm_getList_0 (FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0))) == 0.0) [1.0] [0.0]) <> 0.0) [
             (jm_init_0 (jr_aget (BaseGameInitialization__uget_resourceInitializationArray l_this) (BaseGameInitialization__uget_EARLY_CHANGABLE_RESOURCES l_this)))
             if (not (jexc == 0.0)) [
                 return 0.0

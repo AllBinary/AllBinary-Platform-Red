@@ -49,7 +49,7 @@ CancelTouchButtonInputFactory__initFields: func [l_this] [
 ]
 CancelTouchButtonInputFactory__s_getInstance_0: func [] [
     (CancelTouchButtonInputFactory__clinit)
-    if ((CancelTouchButtonInputFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((CancelTouchButtonInputFactory__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (CancelTouchButtonInputFactory__sset_instance (CancelTouchButtonInputFactory__new_0))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -77,7 +77,7 @@ CancelTouchButtonInputFactory__init_0: func [l_this /local l_l_basicTouchInputFa
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N67580: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset (CancelTouchButtonInputFactory__uget_cancelInputArray l_this) l_l_index (jgetf_NONE l_l_basicTouchInputFactory))

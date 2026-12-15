@@ -44,7 +44,7 @@ DownOrientationInputToGameKeyEventAction__initFields: func [l_this] [
 ]
 DownOrientationInputToGameKeyEventAction__s_getInstance_0: func [] [
     (DownOrientationInputToGameKeyEventAction__clinit)
-    if ((DownOrientationInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((DownOrientationInputToGameKeyEventAction__sget_instance) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (DownOrientationInputToGameKeyEventAction__sset_instance (DownOrientationInputToGameKeyEventAction__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

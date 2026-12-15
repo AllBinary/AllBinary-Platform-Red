@@ -90,7 +90,7 @@ RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellP
         return 0.0
     ]
     l_l_raceTrackGeographicMapCellTypeFactory: (RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory l_this)
-    if (any [(l_l_raceTrackGeographicMapCellType == (jgetf_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE l_l_raceTrackGeographicMapCellTypeFactory)) (l_l_raceTrackGeographicMapCellType == (jgetf_VERTICAL_STRAIGHT_ROAD_CELL_TYPE l_l_raceTrackGeographicMapCellTypeFactory))]) [
+    if ((either (any [(l_l_raceTrackGeographicMapCellType == (jgetf_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE l_l_raceTrackGeographicMapCellTypeFactory)) (l_l_raceTrackGeographicMapCellType == (jgetf_VERTICAL_STRAIGHT_ROAD_CELL_TYPE l_l_raceTrackGeographicMapCellTypeFactory))]) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
     return 0.0
@@ -133,7 +133,7 @@ RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N72918: 0.0
-        if (not (l_l_index > 0.0)) [
+        if (not ((either (l_l_index > 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_geographicMapCellPosition: (jm_get_1__hI l_l_trackedList l_l_index)
@@ -144,7 +144,7 @@ RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_
         l_l_ahead: l_l_index
         while [((jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition l_this (jm_get_1__hI l_l_trackedList l_l_ahead)) <> 0.0)] [
             l_l_total: (ji (l_l_total + 1.0))
-            if (l_l_total > (RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY l_this)) [
+            if ((either (l_l_total > (RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY l_this)) [1.0] [0.0]) <> 0.0) [
                 (jm_add_1__hO__xGeographicMapCellPosition (RaceTrackDropCellPositionGenerator__uget_list l_this) l_l_geographicMapCellPosition)
                 if (not (jexc == 0.0)) [
                     break
@@ -152,7 +152,7 @@ RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_
                 break
             ]
             l_l_ahead: (ji (l_l_ahead + 1.0))
-            if (l_l_ahead > l_l_lastIndex) [
+            if ((either (l_l_ahead > l_l_lastIndex) [1.0] [0.0]) <> 0.0) [
                 break
             ]
         ]
@@ -174,7 +174,7 @@ RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N73353: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_drop_2__hOI__xAllBinaryGameLayerManager_int l_this l_l_allBinaryGameLayerManager l_l_index)

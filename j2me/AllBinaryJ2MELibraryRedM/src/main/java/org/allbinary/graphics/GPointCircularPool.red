@@ -52,7 +52,7 @@ GPointCircularPool__init_1: func [l_this l_p_size /local l_l_size l_l_index l_jf
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N66444: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset (GPointCircularPool__uget_OBJECT_ARRAY l_this) l_l_index (CustomGPoint__s_getInstance3_2__hII 0.0 0.0))

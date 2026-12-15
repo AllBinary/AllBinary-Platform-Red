@@ -129,7 +129,7 @@ SpriteIndexedAnimationFactory__m_getInstance_1__pI: func [l_this l_p_instanceId 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (any [(not ((jgetf_dx (SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0)) (not ((jgetf_dy (SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0))]) [
+    either ((either (any [(not ((jgetf_dx (SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0)) (not ((jgetf_dy (SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) == 0.0))]) [1.0] [0.0]) <> 0.0) [
         return (AdjustedSpriteIndexedAnimation__new_6 l_l_sprite (jm_getImage_0 l_this) (SpriteIndexedAnimationFactory__uget_basicColorArray l_this) (jgetf_dx (SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) (jgetf_dy (SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor l_this)) (jm_getOrCreateInstance_0 (SpriteIndexedAnimationFactory__uget_animationBehaviorFactory l_this)))
     ] [
         return (SpriteIndexedAnimation__new_4 l_l_sprite (jm_getImage_0 l_this) (SpriteIndexedAnimationFactory__uget_basicColorArray l_this) (jm_getOrCreateInstance_0 (SpriteIndexedAnimationFactory__uget_animationBehaviorFactory l_this)))

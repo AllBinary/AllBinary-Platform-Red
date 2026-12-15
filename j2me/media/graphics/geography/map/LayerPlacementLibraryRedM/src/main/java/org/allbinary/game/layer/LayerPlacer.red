@@ -74,7 +74,7 @@ LayerPlacer__m_processList_1__pO__xBasicArrayList: func [l_this l_p_list /local 
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N70066: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_layerPlacementInterface: (jr_aget (jgetf_objectArray l_l_list) l_l_index)
@@ -164,7 +164,7 @@ LayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface: func [l_this l_p_layerP
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_layerPlacementType == (jgetf_MAP (LayerPlacementTypeFactory__s_getInstance_0))) [
+    either ((either (l_l_layerPlacementType == (jgetf_MAP (LayerPlacementTypeFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         l_l_width: (jm_getWidth_0 l_l_layerPlacementInterface)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -183,7 +183,7 @@ LayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface: func [l_this l_p_layerP
         ]
         return (jm_createXY_2__hII l_l_pointFactory l_l_x l_l_y)
     ] [
-        either (l_l_layerPlacementType == (jgetf_UP (LayerPlacementTypeFactory__s_getInstance_0))) [
+        either ((either (l_l_layerPlacementType == (jgetf_UP (LayerPlacementTypeFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
             l_l_width: (jm_getWidth_0 l_l_layerPlacementInterface)
             if (not (jexc == 0.0)) [
                 return 0.0

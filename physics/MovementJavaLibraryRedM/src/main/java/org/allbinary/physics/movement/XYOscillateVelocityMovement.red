@@ -63,14 +63,14 @@ XYOscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer: func [l_this 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((XYOscillateVelocityMovement__uget_oscillate l_this) < (XYOscillateVelocityMovement__uget_oscillateMin l_this)) [
+    either ((either ((XYOscillateVelocityMovement__uget_oscillate l_this) < (XYOscillateVelocityMovement__uget_oscillateMin l_this)) [1.0] [0.0]) <> 0.0) [
         (XYOscillateVelocityMovement__uset_oscillatePositive l_this 1.0)
         (jm_addint_1__hI (jm_getVelocityYBasicDecimalP_0 (jm_getVelocityProperties_0 l_this)) 3000.0)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
-        if ((XYOscillateVelocityMovement__uget_oscillate l_this) > (XYOscillateVelocityMovement__uget_oscillateMax l_this)) [
+        if ((either ((XYOscillateVelocityMovement__uget_oscillate l_this) > (XYOscillateVelocityMovement__uget_oscillateMax l_this)) [1.0] [0.0]) <> 0.0) [
             (XYOscillateVelocityMovement__uset_oscillatePositive l_this 0.0)
             (jm_subtractint_1__hI (jm_getVelocityYBasicDecimalP_0 (jm_getVelocityProperties_0 l_this)) 3000.0)
             if (not (jexc == 0.0)) [

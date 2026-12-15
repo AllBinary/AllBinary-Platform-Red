@@ -117,7 +117,7 @@ VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int: func 
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N69311: 0.0
-            if (not (l_l_index < l_l_size)) [
+            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             (jm_add_1__hU__xGPoint l_l_pointBasicArrayList (jm_createXY_2__hUU l_l_pointFactory (jr_aget (jr_aget l_l_points l_l_index) 0.0) (jr_aget (jr_aget l_l_points l_l_index) 1.0)))
@@ -129,7 +129,7 @@ VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int: func 
             break
         ]
         l_l_index: 0.0
-        while [(l_l_index < l_l_totalAngle)] [
+        while [((either (l_l_index < l_l_totalAngle) [1.0] [0.0]) <> 0.0)] [
             (jm_add_1__hO l_l_pointsBasicArrayList (jm_getListAtAngle_4__hIIOU__xint_int_BasicArrayList_Angle l_this l_l_width l_l_height l_l_pointBasicArrayList (jm_getAt_1__hI (VectorRotationGenerator__uget_angleFactory l_this) l_l_index)))
             if (not (jexc == 0.0)) [
                 break

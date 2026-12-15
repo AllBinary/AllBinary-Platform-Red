@@ -128,7 +128,7 @@ RunnableCanvas__init_3: func [l_this l_p_commandListener l_p_childNameList l_p_h
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (not (l_l_commandListener == 0.0)) [
+    either ((either (not (l_l_commandListener == 0.0)) [1.0] [0.0]) <> 0.0) [
         (jm_initCommands_1__hO__xCommandListener l_this l_l_commandListener)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -166,7 +166,7 @@ RunnableCanvas__m_initCommands_1__pO__xCommandListener: func [l_this l_p_cmdList
     0.0
 ]
 RunnableCanvas__m_isMainCanvas_0: func [l_this] [
-    either (not ((jm_getCustomCommandListener_0 l_this) == 0.0)) [
+    either ((either (not ((jm_getCustomCommandListener_0 l_this) == 0.0)) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ] [
         return 0.0
@@ -201,7 +201,7 @@ RunnableCanvas__m_setRunning_1__pZ: func [l_this l_p_running /local l_l_running]
 ]
 RunnableCanvas__m_isRunning_0: func [l_this /local l_l_stringBuffer] [
     l_l_stringBuffer: 0.0
-    either ((RunnableCanvas__uget_thread l_this) == (RunnableCanvas__uget_currentThread l_this)) [
+    either ((either ((RunnableCanvas__uget_thread l_this) == (RunnableCanvas__uget_currentThread l_this)) [1.0] [0.0]) <> 0.0) [
         return (RunnableCanvas__uget_running l_this)
     ] [
         l_l_stringBuffer: (StringMaker__new_0)
@@ -212,7 +212,7 @@ RunnableCanvas__m_isRunning_0: func [l_this /local l_l_stringBuffer] [
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if (not ((RunnableCanvas__uget_thread l_this) == 0.0)) [
+        if ((either (not ((RunnableCanvas__uget_thread l_this) == 0.0)) [1.0] [0.0]) <> 0.0) [
             (jm_append_1__hS l_l_stringBuffer (jm_toString_0 (RunnableCanvas__uget_thread l_this)))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -222,7 +222,7 @@ RunnableCanvas__m_isRunning_0: func [l_this /local l_l_stringBuffer] [
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if (not ((RunnableCanvas__uget_currentThread l_this) == 0.0)) [
+        if ((either (not ((RunnableCanvas__uget_currentThread l_this) == 0.0)) [1.0] [0.0]) <> 0.0) [
             (jm_append_1__hS l_l_stringBuffer (jm_toString_1__hO (StringUtil__s_getInstance_0) (RunnableCanvas__uget_currentThread l_this)))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -312,7 +312,7 @@ RunnableCanvas__m_waitOnNotify_1__pL: func [l_this l_p_wait /local l_l_wait] [
     l_l_wait: 0.0
     l_l_wait: l_p_wait
     if ((jnot (RunnableCanvas__uget_notified l_this)) <> 0.0) [
-        either (l_l_wait > 0.0) [
+        either ((either (l_l_wait > 0.0) [1.0] [0.0]) <> 0.0) [
             (jm_waitObjectFor_2__hOL (RunnableCanvas__uget_threadObjectUtil l_this) l_this l_l_wait)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -361,7 +361,7 @@ RunnableCanvas__m_processLoopSleep_0: func [l_this /local l_l_stringMaker l_l_cu
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if (all [((jm_isRunning_0 l_this) <> 0.0) ((jnot (jm_isSingleThread_0 l_this)) <> 0.0)]) [
+        if ((either (all [((jm_isRunning_0 l_this) <> 0.0) ((jnot (jm_isSingleThread_0 l_this)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
             (jm_delete_2__hII l_l_stringMaker 0.0 (jm_length_0 l_l_stringMaker))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -374,7 +374,7 @@ RunnableCanvas__m_processLoopSleep_0: func [l_this /local l_l_stringMaker l_l_cu
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
-            while [(all [((jm_isPaused_0 l_this) <> 0.0) ((jm_isRunning_0 l_this) <> 0.0) ((jnot (jm_isSingleThread_0 l_this)) <> 0.0)])] [
+            while [((either (all [((jm_isPaused_0 l_this) <> 0.0) ((jm_isRunning_0 l_this) <> 0.0) ((jnot (jm_isSingleThread_0 l_this)) <> 0.0)]) [1.0] [0.0]) <> 0.0)] [
                 (jm_processSleep_0 l_this)
                 if (not (jexc == 0.0)) [
                     break
@@ -401,7 +401,7 @@ RunnableCanvas__m_processLoopSleep_0: func [l_this /local l_l_stringMaker l_l_cu
         return 0.0
     ]
     l_l_wait: (jgetf_delay (RunnableCanvas__uget_loopTimeHelper l_this))
-    either (l_l_elapsedTime > l_l_wait) [
+    either ((either (l_l_elapsedTime > l_l_wait) [1.0] [0.0]) <> 0.0) [
         l_l_elapsedTime: l_l_wait
     ] [
         (jm_processGameSleep_1__hL l_this (jlsub l_l_wait l_l_elapsedTime))

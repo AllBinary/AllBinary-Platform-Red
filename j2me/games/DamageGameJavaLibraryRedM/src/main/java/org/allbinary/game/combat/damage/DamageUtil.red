@@ -97,7 +97,7 @@ DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeL
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_damage > 20000.0) [
+    if ((either (l_l_damage > 20000.0) [1.0] [0.0]) <> 0.0) [
         l_l_stringBuffer: (StringMaker__new_0)
         if (not (jexc == 0.0)) [
             return 0.0

@@ -129,7 +129,7 @@ ScrollMapPlayerGameInput__m_scrollMiddleX_0: func [l_this /local l_l_terrainTile
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((jm_getWidth_0 l_l_terrainTiledLayer) < (jm_getLastWidth_0 l_l_displayInfo)) [
+    either ((either ((jm_getWidth_0 l_l_terrainTiledLayer) < (jm_getLastWidth_0 l_l_displayInfo)) [1.0] [0.0]) <> 0.0) [
         l_l_diffX: (jishr (ji ((jm_getLastWidth_0 l_l_displayInfo) - (jm_getWidth_0 l_l_terrainTiledLayer))) 1.0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -162,13 +162,13 @@ ScrollMapPlayerGameInput__m_scrollY_1__pI: func [l_this l_p_anchor /local l_l_an
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_anchor == (Graphics__sget_TOP)) [
+    either ((either (l_l_anchor == (Graphics__sget_TOP)) [1.0] [0.0]) <> 0.0) [
         (jm_putF_3__hSOS (ScrollMapPlayerGameInput__uget_logUtil l_this) (jr_str (jr_lit "jls_b5b273408b7f9cc6")) l_this (jr_str (jr_lit "jls_bf6fcf7cee1d66db")))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
-        either (l_l_anchor == (Graphics__sget_BOTTOM)) [
+        either ((either (l_l_anchor == (Graphics__sget_BOTTOM)) [1.0] [0.0]) <> 0.0) [
             (jm_putF_3__hSOS (ScrollMapPlayerGameInput__uget_logUtil l_this) (jr_str (jr_lit "jls_d2bb823243c5ac58")) l_this (jr_str (jr_lit "jls_bf6fcf7cee1d66db")))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -182,7 +182,7 @@ ScrollMapPlayerGameInput__m_scrollY_1__pI: func [l_this l_p_anchor /local l_l_an
                 return 0.0
             ]
         ] [
-            either (l_l_anchor == (Graphics__sget_VCENTER)) [
+            either ((either (l_l_anchor == (Graphics__sget_VCENTER)) [1.0] [0.0]) <> 0.0) [
                 (jm_putF_3__hSOS (ScrollMapPlayerGameInput__uget_logUtil l_this) (jr_str (jr_lit "jls_3e135f82824ed744")) l_this (jr_str (jr_lit "jls_bf6fcf7cee1d66db")))
                 if (not (jexc == 0.0)) [
                     return 0.0
@@ -316,7 +316,7 @@ ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager: func [l_
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N82018: 0.0
-            if (not (l_l_index < l_l_size)) [
+            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_gameKeyEvent: (jm_get_1__hI (ScrollMapPlayerGameInput__uget_inputList l_this) l_l_index)
@@ -372,7 +372,7 @@ ScrollMapPlayerGameInput__m_getSpecialHeight_0: func [l_this /local l_l_terrainT
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((jm_getHeight_0 l_l_terrainTiledLayer) > (jm_getLastHeight_0 l_l_displayInfo)) [
+    either ((either ((jm_getHeight_0 l_l_terrainTiledLayer) > (jm_getLastHeight_0 l_l_displayInfo)) [1.0] [0.0]) <> 0.0) [
         return (ji ((jm_getHeight_0 l_l_terrainTiledLayer) - (jm_getLastHeight_0 l_l_displayInfo)))
     ] [
         return (ji ((ji ((jm_getLastHeight_0 l_l_displayInfo) - (jm_getHeight_0 l_l_terrainTiledLayer))) + (jm_getCellHeight_0 l_l_terrainTiledLayer)))
@@ -390,7 +390,7 @@ ScrollMapPlayerGameInput__m_getSpecialWidth_0: func [l_this /local l_l_terrainTi
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((jm_getWidth_0 l_l_terrainTiledLayer) > (jm_getLastWidth_0 l_l_displayInfo)) [
+    either ((either ((jm_getWidth_0 l_l_terrainTiledLayer) > (jm_getLastWidth_0 l_l_displayInfo)) [1.0] [0.0]) <> 0.0) [
         return (ji ((jm_getWidth_0 l_l_terrainTiledLayer) - (jm_getLastWidth_0 l_l_displayInfo)))
     ] [
         return (ji ((ji ((jm_getLastWidth_0 l_l_displayInfo) - (jm_getWidth_0 l_l_terrainTiledLayer))) + (jm_getCellWidth_0 l_l_terrainTiledLayer)))
@@ -405,7 +405,7 @@ ScrollMapPlayerGameInput__m_keepOnMapMaxY_1__pI: func [l_this l_p_newY /local l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_y > (ji ((ScrollMapPlayerGameInput__uget_maxBottom l_this) + (ScrollMapPlayerGameInput__uget_border l_this)))) [
+    either ((either (l_l_y > (ji ((ScrollMapPlayerGameInput__uget_maxBottom l_this) + (ScrollMapPlayerGameInput__uget_border l_this)))) [1.0] [0.0]) <> 0.0) [
         return 0.0
     ] [
         return 1.0
@@ -420,7 +420,7 @@ ScrollMapPlayerGameInput__m_keepOnMapMinY_1__pI: func [l_this l_p_newY /local l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_y < (ji (0.0 - (ScrollMapPlayerGameInput__uget_border l_this)))) [
+    either ((either (l_l_y < (ji (0.0 - (ScrollMapPlayerGameInput__uget_border l_this)))) [1.0] [0.0]) <> 0.0) [
         return 0.0
     ] [
         return 1.0
@@ -435,7 +435,7 @@ ScrollMapPlayerGameInput__m_keepOnMapMaxX_1__pI: func [l_this l_p_newX /local l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_x < (ji ((ji (0.0 - (ScrollMapPlayerGameInput__uget_maxRight l_this))) - (ScrollMapPlayerGameInput__uget_border l_this)))) [
+    either ((either (l_l_x < (ji ((ji (0.0 - (ScrollMapPlayerGameInput__uget_maxRight l_this))) - (ScrollMapPlayerGameInput__uget_border l_this)))) [1.0] [0.0]) <> 0.0) [
         return 0.0
     ] [
         return 1.0
@@ -450,7 +450,7 @@ ScrollMapPlayerGameInput__m_keepOnMapMinX_1__pI: func [l_this l_p_newX /local l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_x > (ScrollMapPlayerGameInput__uget_border l_this)) [
+    either ((either (l_l_x > (ScrollMapPlayerGameInput__uget_border l_this)) [1.0] [0.0]) <> 0.0) [
         return 0.0
     ] [
         return 1.0

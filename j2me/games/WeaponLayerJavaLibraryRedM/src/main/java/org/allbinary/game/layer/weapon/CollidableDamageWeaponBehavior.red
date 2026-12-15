@@ -83,7 +83,7 @@ CollidableDamageWeaponBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_
     l_l_ownerLayer: l_p_ownerLayer
     l_l_collisionLayer: l_p_collisionLayer
     if ((jm_isCollidable_1__hO__xCollidableCompositeLayer (CollidableDamageWeaponBehavior__uget_collisionHelper l_this) l_l_collisionLayer) <> 0.0) [
-        if (not ((jr_aget (jm_getGroupInterface_0 l_l_ownerLayer) 0.0) == (jr_aget (jm_getGroupInterface_0 l_l_collisionLayer) 0.0))) [
+        if ((either (not ((jr_aget (jm_getGroupInterface_0 l_l_ownerLayer) 0.0) == (jr_aget (jm_getGroupInterface_0 l_l_collisionLayer) 0.0))) [1.0] [0.0]) <> 0.0) [
             return (CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer l_this l_l_ownerLayer l_l_collisionLayer)
         ]
     ]
@@ -109,7 +109,7 @@ CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO__xCollidableCompos
     l_l_collidableInterfaceCompositeInterface: l_p_collidableInterfaceCompositeInterface
     if ((jm_isCollidable_1__hO__xCollidableCompositeLayer (CollidableDamageWeaponBehavior__uget_collisionHelper l_this) l_l_collidableInterfaceCompositeInterface) <> 0.0) [
         l_l_layerInterface: l_l_collidableInterfaceCompositeInterface
-        if (not ((jr_aget (jm_getGroupInterface_0 l_l_ownerLayer) 0.0) == (jr_aget (jm_getGroupInterface_0 l_l_layerInterface) 0.0))) [
+        if ((either (not ((jr_aget (jm_getGroupInterface_0 l_l_ownerLayer) 0.0) == (jr_aget (jm_getGroupInterface_0 l_l_layerInterface) 0.0))) [1.0] [0.0]) <> 0.0) [
             if ((jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer (CollidableDamageWeaponBehavior__uget_layerCollisionUtil l_this) l_l_ownerLayer l_l_layerInterface) <> 0.0) [
                 return 1.0
             ]

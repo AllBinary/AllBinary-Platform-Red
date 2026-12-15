@@ -115,12 +115,12 @@ GameOptionsForm__m_addTextFieldsIfSimulated_0: func [l_this /local l_l_key l_l_h
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not (l_l_hashtable == 0.0)) [
+    if ((either (not (l_l_hashtable == 0.0)) [1.0] [0.0]) <> 0.0) [
         l_l_listCanBeNull: (jm_get_1__hS l_l_hashtable l_l_key)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if (not (l_l_listCanBeNull == 0.0)) [
+        if ((either (not (l_l_listCanBeNull == 0.0)) [1.0] [0.0]) <> 0.0) [
             l_l_list: l_l_listCanBeNull
             if ((jm_contains_1__hU l_l_list (jgetf_SIMULATED_ORIENTATION_SENSORS (SensorFeatureFactory__s_getInstance_0))) <> 0.0) [
                 (jm_addTextFields_0 l_this)
@@ -156,7 +156,7 @@ GameOptionsForm__m_addTextFields_0: func [l_this /local l_l_hashtable l_l_size l
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N83527: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_gameConfigurationTextInput: (jm_get_1__hO__xAny l_l_hashtable (jr_aget l_l_objectArray l_l_index))
@@ -207,7 +207,7 @@ GameOptionsForm__m_addConfiguration_0: func [l_this /local l_l_METHOD_NAME l_l_N
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N84165: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_gameConfiguration: (jr_aget (jgetf_objectArray l_l_list) l_l_index)
@@ -286,7 +286,7 @@ GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface: func [l_this l_p_
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N84906: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_item: (jm_get_1__hI l_this l_l_index)
@@ -358,7 +358,7 @@ GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface: func [l_this l_p_
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N85683: 0.0
-        if (not (l_l_index < l_l_size2)) [
+        if (not ((either (l_l_index < l_l_size2) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_integer: (jr_aget (jgetf_objectArray l_l_list) l_l_index)

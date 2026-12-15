@@ -68,7 +68,7 @@ NumberStringHudFactory__new_0: func [/local l_this] [
 ]
 NumberStringHudFactory__s_getInstance_0: func [] [
     (NumberStringHudFactory__clinit)
-    if ((NumberStringHudFactory__sget_instance) == (NullUtil__s_getInstance_0)) [
+    if ((either ((NumberStringHudFactory__sget_instance) == (NullUtil__s_getInstance_0)) [1.0] [0.0]) <> 0.0) [
         (NumberStringHudFactory__sset_instance (NumberStringHudFactory__new_0))
         if (not (jexc == 0.0)) [
             return 0.0

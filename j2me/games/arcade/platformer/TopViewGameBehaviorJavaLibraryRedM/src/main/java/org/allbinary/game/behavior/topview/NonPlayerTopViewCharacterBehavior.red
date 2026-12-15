@@ -70,19 +70,19 @@ NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_D
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (all [((jm_getColumn_0 l_l_geographicMapCellPosition) > 0.0) ((jm_getColumn_0 l_l_geographicMapCellPosition) < l_l_maxColumns)]) [
+    if ((either (all [((jm_getColumn_0 l_l_geographicMapCellPosition) > 0.0) ((jm_getColumn_0 l_l_geographicMapCellPosition) < l_l_maxColumns)]) [1.0] [0.0]) <> 0.0) [
         l_l_nextTerrainGeographicMapCellPosition: (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
         l_l_geographicMapCellPositionFactory: (jm_getGeographicMapCellPositionFactory_0 (jr_aget l_l_geographicMapInterfaceArray 0.0))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        either (l_l_direction == (jgetf_LEFT (DirectionFactory__s_getInstance_0))) [
+        either ((either (l_l_direction == (jgetf_LEFT (DirectionFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
             l_l_nextTerrainGeographicMapCellPosition: (jm_getAt_2__hII l_l_geographicMapCellPositionFactory (ji ((jm_getColumn_0 l_l_geographicMapCellPosition) - 1.0)) (jm_getRow_0 l_l_geographicMapCellPosition))
             if (not (jexc == 0.0)) [
                 return 0.0
             ]
         ] [
-            if (l_l_direction == (jgetf_RIGHT (DirectionFactory__s_getInstance_0))) [
+            if ((either (l_l_direction == (jgetf_RIGHT (DirectionFactory__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
                 l_l_nextTerrainGeographicMapCellPosition: (jm_getAt_2__hII l_l_geographicMapCellPositionFactory (ji ((jm_getColumn_0 l_l_geographicMapCellPosition) + 1.0)) (jm_getRow_0 l_l_geographicMapCellPosition))
                 if (not (jexc == 0.0)) [
                     return 0.0

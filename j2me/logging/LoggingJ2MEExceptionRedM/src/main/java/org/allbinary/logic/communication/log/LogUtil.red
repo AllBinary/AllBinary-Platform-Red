@@ -80,14 +80,14 @@ LogUtil__new_0: func [/local l_this] [
 LogUtil__m_putL_1__pO__xLog: func [l_this l_p_log /local l_l_log l_l_exception l_l_specialMessage l_l_anyType l_l_functionName] [
     l_l_log: 0.0 l_l_exception: 0.0 l_l_specialMessage: 0.0 l_l_anyType: 0.0 l_l_functionName: 0.0
     l_l_log: l_p_log
-    if (l_l_log == (LogFactory__sget_LOG)) [
+    if ((either (l_l_log == (LogFactory__sget_LOG)) [1.0] [0.0]) <> 0.0) [
         return 0.0
     ]
     l_l_exception: (jm_getThrowable_0 l_l_log)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_exception == 0.0) [
+    if ((either (l_l_exception == 0.0) [1.0] [0.0]) <> 0.0) [
         return 0.0
     ]
     l_l_specialMessage: (jm_getSpecialMessage_0 l_l_log)
@@ -135,7 +135,7 @@ LogUtil__m_put_4__pSOSO__xString_Any_String_Any: func [l_this l_p_specialMessage
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not ((jr_classNameOf l_l_anyType) == 0.0)) [
+    if ((either (not ((jr_classNameOf l_l_anyType) == 0.0)) [1.0] [0.0]) <> 0.0) [
         l_l_className: (jr_newString1 (jr_classNameOf l_l_anyType))
         if (not (jexc == 0.0)) [
             return 0.0

@@ -167,7 +167,7 @@ AbPath__m_getSchema_1__pS: func [l_this l_p_aPath /local l_l_aPath l_l_beginInde
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_beginIndex >= 0.0) [
+    if ((either (l_l_beginIndex >= 0.0) [1.0] [0.0]) <> 0.0) [
         (AbPath__uset_hasSchemaP l_this 1.0)
         return (jm_substring_2__hII l_l_aPath 0.0 l_l_beginIndex)
     ]
@@ -199,12 +199,12 @@ AbPath__m_getPathFromPath_1__pS: func [l_this l_p_aPath /local l_l_aPath l_l_fil
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        if (l_l_beginIndex >= 0.0) [
+        if ((either (l_l_beginIndex >= 0.0) [1.0] [0.0]) <> 0.0) [
             l_l_beginIndex: (ji (l_l_beginIndex + 1.0))
-            while [(any [((jm_charAt_1__hI l_l_tempPath l_l_beginIndex) == (jgetf_SEPARATORCHAR (AbPath__uget_abPathData l_this))) ((jm_charAt_1__hI l_l_tempPath l_l_beginIndex) == (jgetf_SEPARATORCHAR l_l_filePathData))])] [
+            while [((either (any [((jm_charAt_1__hI l_l_tempPath l_l_beginIndex) == (jgetf_SEPARATORCHAR (AbPath__uget_abPathData l_this))) ((jm_charAt_1__hI l_l_tempPath l_l_beginIndex) == (jgetf_SEPARATORCHAR l_l_filePathData))]) [1.0] [0.0]) <> 0.0)] [
                 l_l_beginIndex: (ji (l_l_beginIndex + 1.0))
                 (AbPath__uset_numberOfSeps l_this (ji ((AbPath__uget_numberOfSeps l_this) + 1.0)))
-                if ((AbPath__uget_numberOfSeps l_this) > 2.0) [
+                if ((either ((AbPath__uget_numberOfSeps l_this) > 2.0) [1.0] [0.0]) <> 0.0) [
                     (jthrow (Exception__new_1 (jr_str (jr_lit "jls_9e302902bf72dd4c"))))
                     if (not (jexc == 0.0)) [
                         break

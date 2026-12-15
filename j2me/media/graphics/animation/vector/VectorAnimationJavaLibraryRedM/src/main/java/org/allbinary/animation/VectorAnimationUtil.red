@@ -89,7 +89,7 @@ VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N66680: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_nextBasicArrayList: (jr_aget (jgetf_objectArray l_l_vector) l_l_index)
@@ -107,7 +107,7 @@ VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__
                 l_l_pointIndex: (ji (l_l_pointIndex + 1.0))
             ]
             l_jfirst_N66784: 0.0
-            if (not (l_l_pointIndex < (jr_alen l_l_framePoints))) [
+            if (not ((either (l_l_pointIndex < (jr_alen l_l_framePoints)) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             (jr_aset (jr_aget (jr_aget l_l_points l_l_index) l_l_pointIndex) 0.0 (jr_aget (jr_aget l_l_framePoints l_l_pointIndex) 0.0))
@@ -150,7 +150,7 @@ VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayLis
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N67376: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_nextBasicArrayList: (jr_aget (jgetf_objectArray l_l_vector) l_l_index)
@@ -172,7 +172,7 @@ VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayLis
                 l_l_pointIndex: (ji (l_l_pointIndex + 1.0))
             ]
             l_jfirst_N67548: 0.0
-            if (not (l_l_pointIndex < (jr_alen l_l_framePoints))) [
+            if (not ((either (l_l_pointIndex < (jr_alen l_l_framePoints)) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             (jr_aset (jr_aget (jr_aget l_l_points l_l_index) l_l_pointIndex) 0.0 (jr_aget (jr_aget l_l_framePoints l_l_pointIndex) 0.0))
@@ -213,7 +213,7 @@ VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayLis
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N68045: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_nextPoint: (jr_aget (jgetf_objectArray l_l_list) l_l_index)

@@ -81,7 +81,7 @@ ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int: func [l_this l_p_imag
     l_jfirst_N71433: 1.0
     forever [
         l_jfirst_N71433: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset l_l_scaledImages l_l_index (jm_scale_3__hOII l_this (jr_aget l_l_images l_l_index) l_l_width l_l_height))

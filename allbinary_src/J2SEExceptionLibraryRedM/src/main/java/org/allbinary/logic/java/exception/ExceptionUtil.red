@@ -89,7 +89,7 @@ ExceptionUtil__new_0: func [/local l_this] [
 ExceptionUtil__m_getStackTrace_1__pO__xThrowable: func [l_this l_p_e /local l_l_e l_l_byteArrayOutputStream l_l_printStream l_l_output] [
     l_l_e: 0.0 l_l_byteArrayOutputStream: 0.0 l_l_printStream: 0.0 l_l_output: 0.0
     l_l_e: l_p_e
-    if (not (l_l_e == 0.0)) [
+    if ((either (not (l_l_e == 0.0)) [1.0] [0.0]) <> 0.0) [
         l_l_byteArrayOutputStream: (ByteArrayOutputStream__new_0)
         if (not (jexc == 0.0)) [
             return 0.0

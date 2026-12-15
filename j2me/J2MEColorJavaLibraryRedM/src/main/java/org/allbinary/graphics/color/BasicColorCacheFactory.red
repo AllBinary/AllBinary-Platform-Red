@@ -90,7 +90,7 @@ BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger: func [l_this l_p_integ
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_basicColor == 0.0) [
+    if ((either (l_l_basicColor == 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_basicColor: (jm_createInstance_1__hI (BasicColorFactory__s_getInstance_0) (jm_intValue_0 l_l_integer))
         if (not (jexc == 0.0)) [
             return 0.0

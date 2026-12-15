@@ -78,7 +78,7 @@ PopupMenuInputProcessor__m_init_1__pO__xRectangle: func [l_this l_p_rectangle /l
 PopupMenuInputProcessor__m_processInput_1__pI: func [l_this l_p_key /local l_l_key l_l_gameCanvas] [
     l_l_key: 0.0 l_l_gameCanvas: 0.0
     l_l_key: l_p_key
-    if (l_l_key == (Canvas__sget_KEY_STAR)) [
+    if ((either (l_l_key == (Canvas__sget_KEY_STAR)) [1.0] [0.0]) <> 0.0) [
         l_l_gameCanvas: (jm_getCanvas_0 l_this)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -117,19 +117,19 @@ PopupMenuInputProcessor__m_processInputList_0: func [l_this /local l_l_motionInp
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N82909: 0.0
-            if (not (l_l_index < l_l_size)) [
+            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_gameKeyEvent: (jr_aget (jgetf_objectArray l_l_list) l_l_index)
             if (not (jexc == 0.0)) [
                 break
             ]
-            if (not (l_l_gameKeyEvent == 0.0)) [
+            if ((either (not (l_l_gameKeyEvent == 0.0)) [1.0] [0.0]) <> 0.0) [
                 l_l_key: (jm_getKey_0 l_l_gameKeyEvent)
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                if ((jm_processInput_1__hI l_this l_l_key) == 1.0) [
+                if ((either ((jm_processInput_1__hI l_this l_l_key) == 1.0) [1.0] [0.0]) <> 0.0) [
                     break
                 ]
             ]
@@ -141,7 +141,7 @@ PopupMenuInputProcessor__m_processInputList_0: func [l_this /local l_l_motionInp
         if (not (jexc == 0.0)) [
             break
         ]
-        either (any [(l_l_size > 0.0) (l_l_motionInputsIndex >= 0.0)]) [
+        either ((either (any [(l_l_size > 0.0) (l_l_motionInputsIndex >= 0.0)]) [1.0] [0.0]) <> 0.0) [
             return 1.0
         ] [
             return (0.0 - 1.0)
@@ -169,7 +169,7 @@ PopupMenuInputProcessor__m_processMotionInputs_0: func [l_this /local l_l_lastIn
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_lastIndex >= 0.0) [
+    if ((either (l_l_lastIndex >= 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_motionGestureEvent: (jr_aget (jgetf_objectArray (PopupMenuInputProcessor__uget_motionGestureEventList l_this)) l_l_lastIndex)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -190,7 +190,7 @@ PopupMenuInputProcessor__m_processMotionInputs_0: func [l_this /local l_l_lastIn
 PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent: func [l_this l_p_motionGestureEvent /local l_l_motionGestureEvent l_l_touchMotionGestureFactory l_l_motionGestureInput l_l_point l_l_rectPoint l_l_gameCanvas] [
     l_l_motionGestureEvent: 0.0 l_l_touchMotionGestureFactory: 0.0 l_l_motionGestureInput: 0.0 l_l_point: 0.0 l_l_rectPoint: 0.0 l_l_gameCanvas: 0.0
     l_l_motionGestureEvent: l_p_motionGestureEvent
-    if (l_l_motionGestureEvent == 0.0) [
+    if ((either (l_l_motionGestureEvent == 0.0) [1.0] [0.0]) <> 0.0) [
         (jm_putF_3__hSOS (PopupMenuInputProcessor__uget_logUtil l_this) (jr_str (jr_lit "jls_a55b4b391ed5edec")) l_this (jgetf_PROCESS_MOTION_INPUT (PopupMenuInputProcessor__uget_gameInputStrings l_this)))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -205,7 +205,7 @@ PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent: func [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_motionGestureInput == (jgetf_RELEASED l_l_touchMotionGestureFactory)) [
+    if ((either (l_l_motionGestureInput == (jgetf_RELEASED l_l_touchMotionGestureFactory)) [1.0] [0.0]) <> 0.0) [
         l_l_point: (jm_getCurrentPoint_0 l_l_motionGestureEvent)
         if (not (jexc == 0.0)) [
             return 0.0

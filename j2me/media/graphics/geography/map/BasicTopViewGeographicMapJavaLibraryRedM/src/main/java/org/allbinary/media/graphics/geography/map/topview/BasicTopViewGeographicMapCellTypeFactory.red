@@ -61,7 +61,7 @@ BasicTopViewGeographicMapCellTypeFactory__init_2: func [l_this l_p_tileTypeToTil
         return 0.0
     ]
     l_l_type: 0.0
-    either ((jr_aget l_l_geographicMapCellTypeArray l_l_type) == 0.0) [
+    either ((either ((jr_aget l_l_geographicMapCellTypeArray l_l_type) == 0.0) [1.0] [0.0]) <> 0.0) [
         (RaceTrackGeographicMapCellType__new_4 (jgetf_UNKNOWN (CommonStrings__s_getInstance_0)) l_l_type 999.0 0.0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -93,7 +93,7 @@ BasicTopViewGeographicMapCellTypeFactory__init_2: func [l_this l_p_tileTypeToTil
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69353: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_key: (jr_aget l_l_keyArray l_l_index)
@@ -171,7 +171,7 @@ BasicTopViewGeographicMapCellTypeFactory__init_2: func [l_this l_p_tileTypeToTil
     (BasicTopViewGeographicMapCellTypeFactory__uset_STAIRS_DOWN_CELL_TYPE l_this l_l_STAIRS_DOWN_CELL_TYPE)
     (BasicTopViewGeographicMapCellTypeFactory__uset_OTHER_CELL_TYPE l_this l_l_OTHER_CELL_TYPE)
     l_l_type: (ji ((BasicTopViewGeographicMapCellTypeFactory__uget_maxTileId l_this) - 1.0))
-    either ((jr_aget l_l_geographicMapCellTypeArray l_l_type) == 0.0) [
+    either ((either ((jr_aget l_l_geographicMapCellTypeArray l_l_type) == 0.0) [1.0] [0.0]) <> 0.0) [
         (RaceTrackGeographicMapCellType__new_4 (jgetf_START l_l_commonStrings) l_l_type 1.0 0.0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -179,7 +179,7 @@ BasicTopViewGeographicMapCellTypeFactory__init_2: func [l_this l_p_tileTypeToTil
     ] [
     ]
     l_l_type: (ji ((BasicTopViewGeographicMapCellTypeFactory__uget_maxTileId l_this) - 2.0))
-    either ((jr_aget l_l_geographicMapCellTypeArray l_l_type) == 0.0) [
+    either ((either ((jr_aget l_l_geographicMapCellTypeArray l_l_type) == 0.0) [1.0] [0.0]) <> 0.0) [
         (RaceTrackGeographicMapCellType__new_4 (jgetf_START l_l_commonStrings) l_l_type 1.0 0.0)
         if (not (jexc == 0.0)) [
             return 0.0

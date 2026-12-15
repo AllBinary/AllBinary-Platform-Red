@@ -68,7 +68,7 @@ TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList: func [l_this l_p_list
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N66811: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_baseTouchInput: (jm_get_1__hI (TouchButtonsListBuilder__uget_baseTouchInputList l_this) l_l_index)

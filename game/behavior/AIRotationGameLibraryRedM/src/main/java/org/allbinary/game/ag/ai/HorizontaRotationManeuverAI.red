@@ -129,7 +129,7 @@ HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (all [((ji ((jm_getXP_0 l_l_ownerLayerInterface) - (jm_getWidth_0 l_l_ownerLayerInterface))) <= 0.0) (l_l_frame == (jm_intValue_0 (jgetf_LEFT_FRAME l_l_angleIncrementInfo)))]) [
+    if ((either (all [((ji ((jm_getXP_0 l_l_ownerLayerInterface) - (jm_getWidth_0 l_l_ownerLayerInterface))) <= 0.0) (l_l_frame == (jm_intValue_0 (jgetf_LEFT_FRAME l_l_angleIncrementInfo)))]) [1.0] [0.0]) <> 0.0) [
         (jm_reverse_0 l_this)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -143,7 +143,7 @@ HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (all [((ji ((jm_getX2_0 l_l_ownerLayerInterface) + (jm_getWidth_0 l_l_ownerLayerInterface))) > (jm_getLastWidth_0 l_l_displayInfo)) (l_l_frame == (jm_intValue_0 (jgetf_RIGHT_FRAME l_l_angleIncrementInfo)))]) [
+    if ((either (all [((ji ((jm_getX2_0 l_l_ownerLayerInterface) + (jm_getWidth_0 l_l_ownerLayerInterface))) > (jm_getLastWidth_0 l_l_displayInfo)) (l_l_frame == (jm_intValue_0 (jgetf_RIGHT_FRAME l_l_angleIncrementInfo)))]) [1.0] [0.0]) <> 0.0) [
         (jm_reverse_0 l_this)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -161,7 +161,7 @@ HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (all [((jirem l_l_index (HorizontaRotationManeuverAI__uget_currentSpeedDivisor l_this)) == 0.0) ((jirem l_l_index 2.0) == 0.0)]) [
+    if ((either (all [((jirem l_l_index (HorizontaRotationManeuverAI__uget_currentSpeedDivisor l_this)) == 0.0) ((jirem l_l_index 2.0) == 0.0)]) [1.0] [0.0]) <> 0.0) [
         (BasicAI__m_processKeyAI_1__hU l_this (Canvas__sget_UP))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -175,13 +175,13 @@ HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager: func [l_
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_frame == (jm_intValue_0 (jgetf_LEFT_FRAME l_l_angleIncrementInfo))) [
+    either ((either (l_l_frame == (jm_intValue_0 (jgetf_LEFT_FRAME l_l_angleIncrementInfo))) [1.0] [0.0]) <> 0.0) [
         (BasicAI__m_processKeyAI_1__hI l_this (Canvas__sget_KEY_NUM0))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
-        if (l_l_frame == (jm_intValue_0 (jgetf_RIGHT_FRAME l_l_angleIncrementInfo))) [
+        if ((either (l_l_frame == (jm_intValue_0 (jgetf_RIGHT_FRAME l_l_angleIncrementInfo))) [1.0] [0.0]) <> 0.0) [
             (BasicAI__m_processKeyAI_1__hI l_this (Canvas__sget_KEY_POUND))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -202,7 +202,7 @@ HorizontaRotationManeuverAI__m_reverse_0: func [l_this /local l_l_rotationAnimat
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_frame == (jm_intValue_0 (jgetf_LEFT_FRAME l_l_angleIncrementInfo))) [
+    either ((either (l_l_frame == (jm_intValue_0 (jgetf_LEFT_FRAME l_l_angleIncrementInfo))) [1.0] [0.0]) <> 0.0) [
         l_l_rotationAnimationInterfaceCompositeInterface: (jm_getOwnerLayerInterface_0 l_this)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -216,7 +216,7 @@ HorizontaRotationManeuverAI__m_reverse_0: func [l_this /local l_l_rotationAnimat
             return 0.0
         ]
     ] [
-        if (l_l_frame == (jm_intValue_0 (jgetf_RIGHT_FRAME l_l_angleIncrementInfo))) [
+        if ((either (l_l_frame == (jm_intValue_0 (jgetf_RIGHT_FRAME l_l_angleIncrementInfo))) [1.0] [0.0]) <> 0.0) [
             l_l_rotationAnimationInterfaceCompositeInterface: (jm_getOwnerLayerInterface_0 l_this)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -235,7 +235,7 @@ HorizontaRotationManeuverAI__m_reverse_0: func [l_this /local l_l_rotationAnimat
     0.0
 ]
 HorizontaRotationManeuverAI__m_accelerate_0: func [l_this] [
-    if ((HorizontaRotationManeuverAI__uget_currentSpeedDivisor l_this) > 1.0) [
+    if ((either ((HorizontaRotationManeuverAI__uget_currentSpeedDivisor l_this) > 1.0) [1.0] [0.0]) <> 0.0) [
         (HorizontaRotationManeuverAI__uset_currentSpeedDivisor l_this (ji ((HorizontaRotationManeuverAI__uget_currentSpeedDivisor l_this) - 1.0)))
     ]
     return 0.0
@@ -255,7 +255,7 @@ HorizontaRotationManeuverAI__m_drop_0: func [l_this /local l_l_displayInfo l_l_o
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either ((ji ((jm_getY2_0 l_l_ownerLayerInterface) + (jm_getHeight_0 l_l_ownerLayerInterface))) > (jm_getLastHeight_0 l_l_displayInfo)) [
+    either ((either ((ji ((jm_getY2_0 l_l_ownerLayerInterface) + (jm_getHeight_0 l_l_ownerLayerInterface))) > (jm_getLastHeight_0 l_l_displayInfo)) [1.0] [0.0]) <> 0.0) [
         l_l_y: 0.0
     ] [
         l_l_y: (ji (l_l_y + (ji ((jm_getHeight_0 l_l_ownerLayerInterface) + 1.0))))

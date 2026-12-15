@@ -134,7 +134,7 @@ RTSLayerHudPaintable__m_paint_1__pO__xGraphics: func [l_this l_p_graphics /local
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N77873: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_drawString_4__hSUUI l_l_graphics (jr_aget (RTSLayerHudPaintable__uget_weaponProperties l_this) l_l_index) (RTSLayerHudPaintable__uget_textX l_this) (ji ((RTSLayerHudPaintable__uget_y l_this) + (ji (jr_imul (ji (l_l_index + 1.0)) (RTSLayerHudPaintable__uget_fontHeight l_this))))) 0.0)

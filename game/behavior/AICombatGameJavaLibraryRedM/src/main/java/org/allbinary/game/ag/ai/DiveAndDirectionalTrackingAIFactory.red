@@ -57,7 +57,7 @@ DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBina
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_visitorCanBeNull == 0.0) [
+    if ((either (l_l_visitorCanBeNull == 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_visitorCanBeNull: (ThrustAIVisitorFactory__s_getInstance_0)
         if (not (jexc == 0.0)) [
             return 0.0

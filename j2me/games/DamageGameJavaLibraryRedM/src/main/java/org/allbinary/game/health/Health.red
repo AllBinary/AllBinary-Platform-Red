@@ -123,7 +123,7 @@ Health__m_heal_1__pI: func [l_this l_p_ahealth /local l_l_ahealth l_l_newHealth]
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_newHealth > (jm_getMaxHealth_0 l_this)) [
+    either ((either (l_l_newHealth > (jm_getMaxHealth_0 l_this)) [1.0] [0.0]) <> 0.0) [
         (jm_setHealth_1__hI l_this (jm_getMaxHealth_0 l_this))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -146,7 +146,7 @@ Health__m_healMax_0: func [l_this] [
     0.0
 ]
 Health__m_isDamaged_0: func [l_this] [
-    either (not ((jm_getHealth_0 l_this) == (jm_getMaxHealth_0 l_this))) [
+    either ((either (not ((jm_getHealth_0 l_this) == (jm_getMaxHealth_0 l_this))) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ] [
         return 0.0
@@ -157,7 +157,7 @@ Health__m_isDamaged_0: func [l_this] [
 Health__m_damage_1__pI: func [l_this l_p_ahealth /local l_l_ahealth l_l_stringBuffer l_l_health] [
     l_l_ahealth: 0.0 l_l_stringBuffer: 0.0 l_l_health: 0.0
     l_l_ahealth: l_p_ahealth
-    if (l_l_ahealth < 0.0) [
+    if ((either (l_l_ahealth < 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_stringBuffer: (StringMaker__new_0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -196,7 +196,7 @@ Health__m_damage_1__pI: func [l_this l_p_ahealth /local l_l_ahealth l_l_stringBu
     0.0
 ]
 Health__m_isAlive_0: func [l_this] [
-    either ((jm_getHealth_0 l_this) <= 0.0) [
+    either ((either ((jm_getHealth_0 l_this) <= 0.0) [1.0] [0.0]) <> 0.0) [
         return 0.0
     ] [
         return 1.0
@@ -219,19 +219,19 @@ Health__m_setMaxHealth_1__pI: func [l_this l_p_maxHealth /local l_l_maxHealth] [
 Health__m_setHealth_1__pI: func [l_this l_p_health /local l_l_health] [
     l_l_health: 0.0
     l_l_health: l_p_health
-    either (l_l_health > (jm_getMaxHealth_0 l_this)) [
+    either ((either (l_l_health > (jm_getMaxHealth_0 l_this)) [1.0] [0.0]) <> 0.0) [
         (Health__uset_health l_this (jm_getMaxHealth_0 l_this))
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ] [
-        either (l_l_health < 0.0) [
+        either ((either (l_l_health < 0.0) [1.0] [0.0]) <> 0.0) [
             (Health__uset_health l_this 0.0)
         ] [
             (Health__uset_health l_this l_l_health)
         ]
     ]
-    if (not ((Health__uget_healthListenerInterface l_this) == 0.0)) [
+    if ((either (not ((Health__uget_healthListenerInterface l_this) == 0.0)) [1.0] [0.0]) <> 0.0) [
         (jm_onHealthChange_0 (Health__uget_healthListenerInterface l_this))
         if (not (jexc == 0.0)) [
             return 0.0

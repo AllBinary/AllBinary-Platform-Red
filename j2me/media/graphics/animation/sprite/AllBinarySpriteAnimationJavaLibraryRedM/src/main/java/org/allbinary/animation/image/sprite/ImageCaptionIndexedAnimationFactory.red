@@ -60,7 +60,7 @@ ImageCaptionIndexedAnimationFactory__init_11: func [l_this l_p_captionImage l_p_
         return 0.0
     ]
     (ImageCaptionIndexedAnimationFactory__initFields l_this)
-    if (l_l_animationBehaviorFactory == (AnimationBehaviorFactory__s_getInstance_0)) [
+    if ((either (l_l_animationBehaviorFactory == (AnimationBehaviorFactory__s_getInstance_0)) [1.0] [0.0]) <> 0.0) [
         (ForcedLogUtil__s_log_2__hSO (jr_str (jr_lit "jls_1fe83860bc76887c")) l_this)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -114,7 +114,7 @@ ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI: func [l_this l_p_insta
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_player == 0.0) [
+    if ((either (l_l_player == 0.0) [1.0] [0.0]) <> 0.0) [
         (jthrow (Exception__new_1 (jr_str (jr_lit "jls_19a35ca27a45e38d"))))
         if (not (jexc == 0.0)) [
             return 0.0

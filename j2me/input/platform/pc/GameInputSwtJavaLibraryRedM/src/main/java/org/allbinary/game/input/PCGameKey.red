@@ -42,7 +42,7 @@ PCGameKey__init_2: func [l_this l_p_keyCode l_p_name /local l_l_keyCode l_l_name
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_id >= 0.0) [
+    if ((either (l_l_id >= 0.0) [1.0] [0.0]) <> 0.0) [
         (jm_add_2__hIO (InputFactory__s_getInstance_0) l_l_id l_this)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -75,7 +75,7 @@ PCGameKey__s_getString_1__pI: func [l_p_keyCode /local l_l_keyCode l_l_input] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (not (l_l_input == 0.0)) [
+    either ((either (not (l_l_input == 0.0)) [1.0] [0.0]) <> 0.0) [
         return (jm_getName_0 l_l_input)
     ] [
         return (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))

@@ -103,7 +103,7 @@ TerrainPatrolAI__m_changeDirectionIfCliffReached_0: func [l_this /local l_l_list
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N71651: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_terrainEvent: (jm_removeAt_1__hI l_l_list l_l_index)
@@ -118,7 +118,7 @@ TerrainPatrolAI__m_changeDirectionIfCliffReached_0: func [l_this /local l_l_list
         if (not (jexc == 0.0)) [
             break
         ]
-        if (l_l_angle == (TerrainPatrolAI__uget_DOWN l_this)) [
+        if ((either (l_l_angle == (TerrainPatrolAI__uget_DOWN l_this)) [1.0] [0.0]) <> 0.0) [
             (jm_nextDirection_0 l_this)
             if (not (jexc == 0.0)) [
                 break

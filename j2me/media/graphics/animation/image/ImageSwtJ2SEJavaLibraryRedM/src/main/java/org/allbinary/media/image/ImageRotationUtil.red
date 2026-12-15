@@ -84,7 +84,7 @@ ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int: func [l_this l_p_ori
     l_l_totalAngle: l_p_totalAngle
     l_l_originalImage2: l_l_originalImage
     if ((jm_isFeature_1__hU (ImageRotationUtil__uget_features l_this) (jgetf_OPENGL (OpenGLFeatureFactory__s_getInstance_0))) <> 0.0) [
-        either ((jm_getType_0 l_l_image) >= (OpenGLESImage__sget_TYPE)) [
+        either ((either ((jm_getType_0 l_l_image) >= (OpenGLESImage__sget_TYPE)) [1.0] [0.0]) <> 0.0) [
             l_l_openGLESImage: (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage l_l_image)
             if (not (jexc == 0.0)) [
                 return 0.0

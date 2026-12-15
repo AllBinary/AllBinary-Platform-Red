@@ -80,7 +80,7 @@ PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL__xGeographicMapCellPositi
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_pathFindingNodeCostInfo == 0.0) [
+    either ((either (l_l_pathFindingNodeCostInfo == 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_pathFindingNodeCostInfo: (PathFindingNodeCostInfo__new_2 l_l_costFromStart l_l_costToEnd)
         if (not (jexc == 0.0)) [
             return 0.0

@@ -93,7 +93,7 @@ Log__m_toString_0: func [l_this /local l_l_className l_l_clazz] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not ((jm_getName_0 l_l_clazz) == 0.0)) [
+    if ((either (not ((jm_getName_0 l_l_clazz) == 0.0)) [1.0] [0.0]) <> 0.0) [
         l_l_className: (jm_getName_0 l_l_clazz)
         if (not (jexc == 0.0)) [
             return 0.0

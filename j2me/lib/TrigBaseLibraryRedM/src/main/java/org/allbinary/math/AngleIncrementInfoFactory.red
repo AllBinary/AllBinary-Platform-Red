@@ -81,7 +81,7 @@ AngleIncrementInfoFactory__m_getAt_1__pI: func [l_this l_p_angleIncrement /local
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_angleIncrementInfoCanBeNull == 0.0) [
+    either ((either (l_l_angleIncrementInfoCanBeNull == 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_angleIncrementInfo: (AngleIncrementInfo__new_1 l_l_angleIncrement)
         if (not (jexc == 0.0)) [
             return 0.0

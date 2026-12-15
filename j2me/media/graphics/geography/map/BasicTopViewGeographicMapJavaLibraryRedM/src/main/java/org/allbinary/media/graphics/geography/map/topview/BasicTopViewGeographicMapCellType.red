@@ -79,7 +79,7 @@ BasicTopViewGeographicMapCellType__init_3: func [l_this l_p_name l_p_types l_p_c
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N68323: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_typeAsInteger: (jm_get_1__hI l_l_types l_l_index)
@@ -90,7 +90,7 @@ BasicTopViewGeographicMapCellType__init_3: func [l_this l_p_name l_p_types l_p_c
         if (not (jexc == 0.0)) [
             break
         ]
-        either ((jr_aget (jm_getGeographicMapCellTypeArray_0 (GeographicMapCellTypeFactory__s_getInstance_0)) l_l_type) == 0.0) [
+        either ((either ((jr_aget (jm_getGeographicMapCellTypeArray_0 (GeographicMapCellTypeFactory__s_getInstance_0)) l_l_type) == 0.0) [1.0] [0.0]) <> 0.0) [
             (RaceTrackGeographicMapCellType__new_4 l_l_name l_l_type l_l_cost 0.0)
             if (not (jexc == 0.0)) [
                 break
@@ -140,10 +140,10 @@ BasicTopViewGeographicMapCellType__m_hasType_1__pI: func [l_this l_p_type /local
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N68949: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        if ((jr_aget (BasicTopViewGeographicMapCellType__uget_types l_this) l_l_index) == l_l_type) [
+        if ((either ((jr_aget (BasicTopViewGeographicMapCellType__uget_types l_this) l_l_index) == l_l_type) [1.0] [0.0]) <> 0.0) [
             return 1.0
         ]
     ]
@@ -173,7 +173,7 @@ BasicTopViewGeographicMapCellType__m_toString_0: func [l_this /local l_l_stringM
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69276: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_append_1__hS (jm_appendint_1__hI l_l_stringMaker (jr_aget (BasicTopViewGeographicMapCellType__uget_types l_this) l_l_index)) (jgetf_COMMA (CommonSeps__s_getInstance_0)))

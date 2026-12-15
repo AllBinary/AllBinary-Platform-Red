@@ -63,7 +63,7 @@ PrimitiveArrayToString__s_toString_1__pA: func [l_p_floats /local l_l_floats l_l
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N66068: 0.0
-        if (not (l_l_index < (jr_alen l_l_floats))) [
+        if (not ((either (l_l_index < (jr_alen l_l_floats)) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jm_appendfloat_1__hD l_l_stringBuffer (jr_aget l_l_floats l_l_index))

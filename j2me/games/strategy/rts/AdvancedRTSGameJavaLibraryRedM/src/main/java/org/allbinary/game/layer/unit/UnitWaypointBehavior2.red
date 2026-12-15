@@ -186,7 +186,7 @@ UnitWaypointBehavior2__m_processTick_1__pO__xAllBinaryLayerManager: func [l_this
     l_l_allBinaryLayerManager: 0.0
     l_l_allBinaryLayerManager: l_p_allBinaryLayerManager
     if ((jm_isRunning_0 (UnitWaypointBehavior2__uget_waypointPathRunnable l_this)) <> 0.0) [
-        either (not ((UnitWaypointBehavior2__uget_waypointPathsListP l_this) == (UnitWaypointBehavior2__sget_runningWaypointPathList))) [
+        either ((either (not ((UnitWaypointBehavior2__uget_waypointPathsListP l_this) == (UnitWaypointBehavior2__sget_runningWaypointPathList))) [1.0] [0.0]) <> 0.0) [
             (jm_setRunning_1__hZ (UnitWaypointBehavior2__uget_waypointPathRunnable l_this) 0.0)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -251,7 +251,7 @@ UnitWaypointBehavior2__m_onEnemyMovement_1__pO__xAdvancedRTSGameLayer: func [l_t
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (l_l_layerInterface == (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this)) [
+    either ((either (l_l_layerInterface == (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this)) [1.0] [0.0]) <> 0.0) [
         (jm_setCurrentTargetDistance_1__hI l_this l_l_anotherTargetDistance)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -281,7 +281,7 @@ UnitWaypointBehavior2__m_processPossibleTarget_2__pOI__xAdvancedRTSGameLayer_int
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    either (all [((jm_isWaypointListEmptyOrOnlyTargets_0 l_this) <> 0.0) ((jm_isInSensorRange_2__hOI__xAdvancedRTSGameLayer_int l_this l_l_layerInterface l_l_anotherTargetDistance) <> 0.0) (any [(l_l_isShorterThanCurrentTargetDistance <> 0.0) (l_l_isCurrentTargetDestroyed <> 0.0)])]) [
+    either ((either (all [((jm_isWaypointListEmptyOrOnlyTargets_0 l_this) <> 0.0) ((jm_isInSensorRange_2__hOI__xAdvancedRTSGameLayer_int l_this l_l_layerInterface l_l_anotherTargetDistance) <> 0.0) (any [(l_l_isShorterThanCurrentTargetDistance <> 0.0) (l_l_isCurrentTargetDestroyed <> 0.0)])]) [1.0] [0.0]) <> 0.0) [
         (jm_processSetTarget_4__hUOOI (jgetf_waypoint2LogHelperP (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this)) (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this) l_this l_l_layerInterface l_l_anotherTargetDistance)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -291,7 +291,7 @@ UnitWaypointBehavior2__m_processPossibleTarget_2__pOI__xAdvancedRTSGameLayer_int
             return 0.0
         ]
     ] [
-        if (all [((jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int l_this l_l_layerInterface l_l_anotherTargetDistance) <> 0.0) (any [(l_l_isShorterThanCurrentTargetDistance <> 0.0) (l_l_isCurrentTargetDestroyed <> 0.0)])]) [
+        if ((either (all [((jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int l_this l_l_layerInterface l_l_anotherTargetDistance) <> 0.0) (any [(l_l_isShorterThanCurrentTargetDistance <> 0.0) (l_l_isCurrentTargetDestroyed <> 0.0)])]) [1.0] [0.0]) <> 0.0) [
             (jm_processPossibleTargetCloser_4__hUOOI (jgetf_waypoint2LogHelperP (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this)) (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this) l_this l_l_layerInterface l_l_anotherTargetDistance)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -307,8 +307,8 @@ UnitWaypointBehavior2__m_processPossibleTarget_2__pOI__xAdvancedRTSGameLayer_int
 ]
 UnitWaypointBehavior2__m_teleportIfNoProgress_0: func [l_this /local l_l_geographicMapCellPosition] [
     l_l_geographicMapCellPosition: 0.0
-    if (any [((jm_isTrackingWaypoint_0 l_this) <> 0.0) ((jm_isDestroyed_0 (jm_getParentLayer_0 (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this))) <> 0.0)]) [
-        if (all [((jm_isTimeTNT_0 (UnitWaypointBehavior2__uget_progressTimeDelayHelper l_this)) <> 0.0) (not ((UnitWaypointBehavior2__uget_nextUnvisitedPathGeographicMapCellPosition l_this) == (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))]) [
+    if ((either (any [((jm_isTrackingWaypoint_0 l_this) <> 0.0) ((jm_isDestroyed_0 (jm_getParentLayer_0 (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this))) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
+        if ((either (all [((jm_isTimeTNT_0 (UnitWaypointBehavior2__uget_progressTimeDelayHelper l_this)) <> 0.0) (not ((UnitWaypointBehavior2__uget_nextUnvisitedPathGeographicMapCellPosition l_this) == (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))]) [1.0] [0.0]) <> 0.0) [
             (jm_teleportTo_1__hO (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this) (UnitWaypointBehavior2__uget_nextUnvisitedPathGeographicMapCellPosition l_this))
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -360,7 +360,7 @@ UnitWaypointBehavior2__m_setTarget_2__pOI__xAdvancedRTSGameLayer_int: func [l_th
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (all [((jnot (jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int l_this l_l_layerInterface l_l_anotherTargetDistance)) <> 0.0) ((jm_canInsertWaypoint_2__hIU l_this 0.0 (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this)) <> 0.0)]) [
+    if ((either (all [((jnot (jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int l_this l_l_layerInterface l_l_anotherTargetDistance)) <> 0.0) ((jm_canInsertWaypoint_2__hIU l_this 0.0 (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this)) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
         l_l_geographicMapCellPosition: (jm_getCurrentGeographicMapCellPosition_0 (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -378,10 +378,10 @@ UnitWaypointBehavior2__m_setTarget_2__pOI__xAdvancedRTSGameLayer_int: func [l_th
         if (not (jexc == 0.0)) [
             return 0.0
         ]
-        either ((UnitWaypointBehavior2__uget_waypointPathsListP l_this) == 0.0) [
+        either ((either ((UnitWaypointBehavior2__uget_waypointPathsListP l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
             (UnitWaypointBehavior2__uset_targetWithoutCachedPathLayerInterface l_this (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this))
         ] [
-            if (not ((jm_size_0 (UnitWaypointBehavior2__uget_waypointPathsListP l_this)) == 0.0)) [
+            if ((either (not ((jm_size_0 (UnitWaypointBehavior2__uget_waypointPathsListP l_this)) == 0.0)) [1.0] [0.0]) <> 0.0) [
                 (jm_setTargetPath_0 l_this)
                 if (not (jexc == 0.0)) [
                     return 0.0
@@ -393,7 +393,7 @@ UnitWaypointBehavior2__m_setTarget_2__pOI__xAdvancedRTSGameLayer_int: func [l_th
     0.0
 ]
 UnitWaypointBehavior2__m_setTargetPath_0: func [l_this] [
-    if (not ((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) [
+    if ((either (not ((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) [1.0] [0.0]) <> 0.0) [
         if ((jm_isDestroyed_0 (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this)) <> 0.0) [
             (jm_setTargetPath_1__hU (jgetf_waypoint2LogHelperP (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this)) (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this))
             if (not (jexc == 0.0)) [
@@ -409,7 +409,7 @@ UnitWaypointBehavior2__m_setTargetPath_0: func [l_this] [
             ]
             return 0.0
         ]
-        if ((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this) == (jm_getTargetLayer_0 (UnitWaypointBehavior2__uget_waypointPathRunnable l_this))) [
+        if ((either ((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this) == (jm_getTargetLayer_0 (UnitWaypointBehavior2__uget_waypointPathRunnable l_this))) [1.0] [0.0]) <> 0.0) [
             (jm_setTargetPathIgnoreNewPath_2__hUO (jgetf_waypoint2LogHelperP (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this)) (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this) l_this)
             if (not (jexc == 0.0)) [
                 return 0.0
@@ -448,7 +448,7 @@ UnitWaypointBehavior2__m_processWaypoint_0: func [l_this /local l_l_size l_l_tar
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (l_l_size > 0.0) [
+    if ((either (l_l_size > 0.0) [1.0] [0.0]) <> 0.0) [
         l_l_targetLayer: (jm_get_1__hI (UnitWaypointBehavior2__uget_targetList l_this) 0.0)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -482,7 +482,7 @@ UnitWaypointBehavior2__m_processWaypoint_0: func [l_this /local l_l_size l_l_tar
                         return 0.0
                     ]
                 ]
-                if (all [((jm_isAllVisited2_0 (UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP l_this)) <> 0.0) (not ((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0)))]) [
+                if ((either (all [((jm_isAllVisited2_0 (UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP l_this)) <> 0.0) (not ((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0)))]) [1.0] [0.0]) <> 0.0) [
                     l_l_oldWaypointLayer: (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this)
                     (jm_visit_1__hU (jm_getWaypoint_0 (jm_getWaypointBehavior_0 l_l_oldWaypointLayer)) (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this))
                     if (not (jexc == 0.0)) [
@@ -498,7 +498,7 @@ UnitWaypointBehavior2__m_processWaypoint_0: func [l_this /local l_l_size l_l_tar
                     ]
                 ]
             ] [
-                if (any [((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this) == 0.0) ((UnitWaypointBehavior2__uget_waypointOverridesAttacking l_this) <> 0.0)]) [
+                if ((either (any [((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this) == 0.0) ((UnitWaypointBehavior2__uget_waypointOverridesAttacking l_this) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
                     l_l_list: (jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition (jm_getWaypoint_0 (jm_getWaypointBehavior_0 l_l_targetLayer)) l_l_geographicMapCellPosition)
                     if (not (jexc == 0.0)) [
                         return 0.0
@@ -507,7 +507,7 @@ UnitWaypointBehavior2__m_processWaypoint_0: func [l_this /local l_l_size l_l_tar
                     if (not (jexc == 0.0)) [
                         return 0.0
                     ]
-                    if ((UnitWaypointBehavior2__uget_waypointPathsListP l_this) == 0.0) [
+                    if ((either ((UnitWaypointBehavior2__uget_waypointPathsListP l_this) == 0.0) [1.0] [0.0]) <> 0.0) [
                         (UnitWaypointBehavior2__uset_waitingOnWaypointPath l_this 1.0)
                         (jm_update_2__hSU (jm_getCaptionAnimationHelper_0 (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this)) (jgetf_THINKING (UnitWaypointBehavior2__uget_unitWaypointStrings l_this)) (jgetf_GREEN (UnitWaypointBehavior2__uget_basicColorFactory l_this)))
                         if (not (jexc == 0.0)) [
@@ -572,7 +572,7 @@ UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO__xGeographicMapCellPosition: fu
     l_l_geographicMapCellPosition: 0.0 l_l_unitLayer: 0.0 l_l_point: 0.0 l_l_afterNextPoint: 0.0 l_l_beyondMidPoint: 0.0
     l_l_geographicMapCellPosition: l_p_geographicMapCellPosition
     l_l_unitLayer: (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this)
-    if (all [(not (l_l_geographicMapCellPosition == (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION))) ((UnitWaypointBehavior2__uget_nextUnvisitedPathGeographicMapCellPosition l_this) == l_l_geographicMapCellPosition)]) [
+    if ((either (all [(not (l_l_geographicMapCellPosition == (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION))) ((UnitWaypointBehavior2__uget_nextUnvisitedPathGeographicMapCellPosition l_this) == l_l_geographicMapCellPosition)]) [1.0] [0.0]) <> 0.0) [
         l_l_point: (jm_getMidPoint_0 l_l_geographicMapCellPosition)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -582,26 +582,26 @@ UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO__xGeographicMapCellPosition: fu
             return 0.0
         ]
         l_l_beyondMidPoint: 1.0
-        either ((jm_getColumn_0 l_l_geographicMapCellPosition) == (jm_getColumn_0 (UnitWaypointBehavior2__uget_afterNextUnvisitedPathGeographicMapCellPosition l_this))) [
+        either ((either ((jm_getColumn_0 l_l_geographicMapCellPosition) == (jm_getColumn_0 (UnitWaypointBehavior2__uget_afterNextUnvisitedPathGeographicMapCellPosition l_this))) [1.0] [0.0]) <> 0.0) [
         ] [
-            either ((jm_getX_0 l_l_point) < (jm_getX_0 l_l_afterNextPoint)) [
-                if ((ji ((jm_getXP_0 l_l_unitLayer) + (jm_getHalfWidth_0 l_l_unitLayer))) < (jm_getX_0 l_l_point)) [
+            either ((either ((jm_getX_0 l_l_point) < (jm_getX_0 l_l_afterNextPoint)) [1.0] [0.0]) <> 0.0) [
+                if ((either ((ji ((jm_getXP_0 l_l_unitLayer) + (jm_getHalfWidth_0 l_l_unitLayer))) < (jm_getX_0 l_l_point)) [1.0] [0.0]) <> 0.0) [
                     l_l_beyondMidPoint: 0.0
                 ]
             ] [
-                if ((ji ((jm_getXP_0 l_l_unitLayer) + (jm_getHalfWidth_0 l_l_unitLayer))) > (jm_getX_0 l_l_point)) [
+                if ((either ((ji ((jm_getXP_0 l_l_unitLayer) + (jm_getHalfWidth_0 l_l_unitLayer))) > (jm_getX_0 l_l_point)) [1.0] [0.0]) <> 0.0) [
                     l_l_beyondMidPoint: 0.0
                 ]
             ]
         ]
-        either ((jm_getRow_0 l_l_geographicMapCellPosition) == (jm_getRow_0 (UnitWaypointBehavior2__uget_afterNextUnvisitedPathGeographicMapCellPosition l_this))) [
+        either ((either ((jm_getRow_0 l_l_geographicMapCellPosition) == (jm_getRow_0 (UnitWaypointBehavior2__uget_afterNextUnvisitedPathGeographicMapCellPosition l_this))) [1.0] [0.0]) <> 0.0) [
         ] [
-            either ((jm_getY_0 l_l_point) < (jm_getY_0 l_l_afterNextPoint)) [
-                if ((ji ((jm_getYP_0 l_l_unitLayer) + (jm_getHalfHeight_0 l_l_unitLayer))) < (jm_getY_0 l_l_point)) [
+            either ((either ((jm_getY_0 l_l_point) < (jm_getY_0 l_l_afterNextPoint)) [1.0] [0.0]) <> 0.0) [
+                if ((either ((ji ((jm_getYP_0 l_l_unitLayer) + (jm_getHalfHeight_0 l_l_unitLayer))) < (jm_getY_0 l_l_point)) [1.0] [0.0]) <> 0.0) [
                     l_l_beyondMidPoint: 0.0
                 ]
             ] [
-                if ((ji ((jm_getYP_0 l_l_unitLayer) + (jm_getHalfHeight_0 l_l_unitLayer))) > (jm_getY_0 l_l_point)) [
+                if ((either ((ji ((jm_getYP_0 l_l_unitLayer) + (jm_getHalfHeight_0 l_l_unitLayer))) > (jm_getY_0 l_l_point)) [1.0] [0.0]) <> 0.0) [
                     l_l_beyondMidPoint: 0.0
                 ]
             ]
@@ -627,7 +627,7 @@ UnitWaypointBehavior2__m_processTargetList_0: func [l_this /local l_l_index l_jf
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N88529: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_layerInterface: (jm_get_1__hI (jm_getPossibleTargetList_0 l_this) l_l_index)
@@ -649,7 +649,7 @@ UnitWaypointBehavior2__m_processTargetList_0: func [l_this /local l_l_index l_jf
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not ((UnitWaypointBehavior2__uget_targetWithoutCachedPathLayerInterface l_this) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) [
+    if ((either (not ((UnitWaypointBehavior2__uget_targetWithoutCachedPathLayerInterface l_this) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) [1.0] [0.0]) <> 0.0) [
         (UnitWaypointBehavior2__uset_waitingOnTargetPath l_this 1.0)
         (jm_update_2__hSU (jm_getCaptionAnimationHelper_0 (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this)) (jgetf_THINKING_ABOUT_TARGET (UnitWaypointBehavior2__uget_unitWaypointStrings l_this)) (jgetf_GREEN (UnitWaypointBehavior2__uget_basicColorFactory l_this)))
         if (not (jexc == 0.0)) [
@@ -669,7 +669,7 @@ UnitWaypointBehavior2__m_processTargetList_0: func [l_this /local l_l_index l_jf
 ]
 UnitWaypointBehavior2__m_processTargeting_0: func [l_this /local l_l_dx l_l_dy l_l_point] [
     l_l_dx: 0.0 l_l_dy: 0.0 l_l_point: 0.0
-    either (all [(not ((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) (any [((jm_isInSensorRange_2__hUI l_this (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this) (jm_getCurrentTargetDistance_0 l_this)) <> 0.0) ((jm_isTrackingWaypoint_0 l_this) <> 0.0)])]) [
+    either ((either (all [(not ((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) (any [((jm_isInSensorRange_2__hUI l_this (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this) (jm_getCurrentTargetDistance_0 l_this)) <> 0.0) ((jm_isTrackingWaypoint_0 l_this) <> 0.0)])]) [1.0] [0.0]) <> 0.0) [
         if ((jm_isDestroyed_0 (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this)) <> 0.0) [
             (jm_targetDestroyed_1__hU (jgetf_waypoint2LogHelperP (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this)) (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this))
             if (not (jexc == 0.0)) [
@@ -765,7 +765,7 @@ UnitWaypointBehavior2__m_updateCurrentPathGeographicMapCellPosition_0: func [l_t
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not ((jm_getCurrentPathGeographicMapCellPosition_0 l_this) == (UnitWaypointBehavior2__uget_nextUnvisitedPathGeographicMapCellPosition l_this))) [
+    if ((either (not ((jm_getCurrentPathGeographicMapCellPosition_0 l_this) == (UnitWaypointBehavior2__uget_nextUnvisitedPathGeographicMapCellPosition l_this))) [1.0] [0.0]) <> 0.0) [
         (jm_setStartTimeTNT_0 (UnitWaypointBehavior2__uget_progressTimeDelayHelper l_this))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -777,7 +777,7 @@ UnitWaypointBehavior2__m_updateCurrentPathGeographicMapCellPosition_0: func [l_t
 UnitWaypointBehavior2__m_setWaypointPath_1__pO__xAdvancedRTSGameLayer: func [l_this l_p_waypointLayer /local l_l_waypointLayer l_l_MAX] [
     l_l_waypointLayer: 0.0 l_l_MAX: 0.0
     l_l_waypointLayer: l_p_waypointLayer
-    either (not ((jm_size_0 (UnitWaypointBehavior2__uget_waypointPathsListP l_this)) == 0.0)) [
+    either ((either (not ((jm_size_0 (UnitWaypointBehavior2__uget_waypointPathsListP l_this)) == 0.0)) [1.0] [0.0]) <> 0.0) [
         (jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer l_this l_l_waypointLayer)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -856,7 +856,7 @@ UnitWaypointBehavior2__m_removeWaypoint_2__pOS__xRTSLayer_String: func [l_this l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if ((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this) == l_l_waypointLayer) [
+    if ((either ((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this) == l_l_waypointLayer) [1.0] [0.0]) <> 0.0) [
         (jm_removeWaypointClear_1__hU (jgetf_waypoint2LogHelperP (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this)) (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -898,7 +898,7 @@ UnitWaypointBehavior2__m_clearTarget_0: func [l_this /local l_l_MAX] [
 UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0: func [l_this /local l_l_list l_l_index l_jfirst_N91949 l_l_layerInterface] [
     l_l_list: 0.0 l_l_index: 0.0 l_jfirst_N91949: 0.0 l_l_layerInterface: 0.0
     l_l_list: (UnitWaypointBehavior2__uget_targetList l_this)
-    if ((jm_size_0 l_l_list) == 0.0) [
+    if ((either ((jm_size_0 l_l_list) == 0.0) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
     l_l_index: (ji ((jm_size_0 l_l_list) - 1.0))
@@ -908,7 +908,7 @@ UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0: func [l_this /local
             l_l_index: (ji (l_l_index - 1.0))
         ]
         l_jfirst_N91949: 0.0
-        if (not (l_l_index >= 0.0)) [
+        if (not ((either (l_l_index >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_layerInterface: (jm_get_1__hI l_l_list l_l_index)
@@ -948,7 +948,7 @@ UnitWaypointBehavior2__m_getCurrentTargetingStateString_0: func [l_this /local l
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    if (not ((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) [
+    if ((either (not ((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))) [1.0] [0.0]) <> 0.0) [
         (jm_append_1__hS l_l_stringBuffer (UnitWaypointBehavior2__sget_TARGET_LAYER))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -1090,7 +1090,7 @@ BuildingSteeringVisitor__m_visit_1__pO__xAny: func [l_this l_p_anyType /local l_
         return 0.0
     ]
     forever [
-        if ((jm_size_0 (jm_getList_0 l_this)) > 0.0) [
+        if ((either ((jm_size_0 (jm_getList_0 l_this)) > 0.0) [1.0] [0.0]) <> 0.0) [
             l_l_allbinaryLayer: (jm_get_1__hI (jm_getList_0 l_this) 0.0)
             if (not (jexc == 0.0)) [
                 break

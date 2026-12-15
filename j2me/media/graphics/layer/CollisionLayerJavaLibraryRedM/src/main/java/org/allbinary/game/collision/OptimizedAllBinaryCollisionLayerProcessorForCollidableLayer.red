@@ -77,7 +77,7 @@ OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI
                 l_l_index: (ji (l_l_index + 1.0))
             ]
             l_jfirst_N70584: 0.0
-            if (not (l_l_index < l_l_size)) [
+            if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
                 break
             ]
             l_l_collidableInterfaceCompositeInterface2: (jm_getLayerAt_1__hI l_l_layerManager l_l_index)
@@ -88,7 +88,7 @@ OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI
             if (not (jexc == 0.0)) [
                 break
             ]
-            if (all [((jm_isCollidable_1__hO__xCollidableCompositeLayer l_l_collidableBase2 l_l_collidableInterfaceCompositeInterface) <> 0.0) ((jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer l_l_collidableBase l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2) <> 0.0)]) [
+            if ((either (all [((jm_isCollidable_1__hO__xCollidableCompositeLayer l_l_collidableBase2 l_l_collidableInterfaceCompositeInterface) <> 0.0) ((jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer l_l_collidableBase l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
                 (jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer l_l_collidableBase l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2)
                 if (not (jexc == 0.0)) [
                     break

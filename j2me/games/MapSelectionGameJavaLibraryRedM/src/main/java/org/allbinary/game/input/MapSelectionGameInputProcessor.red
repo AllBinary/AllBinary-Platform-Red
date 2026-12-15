@@ -97,7 +97,7 @@ MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList: func [l_this l
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N85961: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_anyType: (jm_get_1__hI l_l_list l_l_index)
@@ -108,7 +108,7 @@ MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList: func [l_this l
         if (not (jexc == 0.0)) [
             break
         ]
-        either (any [(l_l_key == (Canvas__sget_LEFT)) (l_l_key == (Canvas__sget_RIGHT)) (l_l_key == (Canvas__sget_UP)) (l_l_key == (Canvas__sget_DOWN))]) [
+        either ((either (any [(l_l_key == (Canvas__sget_LEFT)) (l_l_key == (Canvas__sget_RIGHT)) (l_l_key == (Canvas__sget_UP)) (l_l_key == (Canvas__sget_DOWN))]) [1.0] [0.0]) <> 0.0) [
             if ((jm_isTimeTNT_0 (MapSelectionGameInputProcessor__uget_inputTimeHelper l_this)) <> 0.0) [
                 (jm_add_1__hU__xSound (SecondaryPlayerQueueFactory__s_getInstance_0) (SelectSound__s_getInstance_0))
                 if (not (jexc == 0.0)) [
@@ -121,12 +121,12 @@ MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList: func [l_this l
                 break
             ]
         ] [
-            if (l_l_key == (Canvas__sget_KEY_NUM0)) [
+            if ((either (l_l_key == (Canvas__sget_KEY_NUM0)) [1.0] [0.0]) <> 0.0) [
                 l_l_selectedIndex: (jm_getSelectedIndex_0 (jm_getPreGameSelectionForm_0 (MapSelectionGameInputProcessor__uget_preGameSelectorPaintable l_this)))
                 if (not (jexc == 0.0)) [
                     break
                 ]
-                either (any [(l_l_selectedIndex < (MapSelectionGameInputProcessor__uget_lockedIndex l_this)) ((jnot (jm_isLocked_0 (LockedUtil__s_getInstance_0))) <> 0.0)]) [
+                either ((either (any [(l_l_selectedIndex < (MapSelectionGameInputProcessor__uget_lockedIndex l_this)) ((jnot (jm_isLocked_0 (LockedUtil__s_getInstance_0))) <> 0.0)]) [1.0] [0.0]) <> 0.0) [
                     if ((jnot (jm_isRunning_0 (MapSelectionGameInputProcessor__uget_abRunnable l_this))) <> 0.0) [
                         (jm_setRunning_1__hZ (MapSelectionGameInputProcessor__uget_abRunnable l_this) 1.0)
                         if (not (jexc == 0.0)) [

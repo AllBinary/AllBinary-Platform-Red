@@ -139,7 +139,7 @@ UpGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject: func [l_thi
     l_jfirst_N68264: 1.0
     forever [
         l_jfirst_N68264: 0.0
-        if (not ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0)) [
+        if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         forever [
@@ -216,7 +216,7 @@ UpGameKeyEventHandlerBase__m_toString_0: func [l_this /local l_l_stringBuffer l_
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N69155: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         forever [

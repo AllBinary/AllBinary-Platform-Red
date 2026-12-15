@@ -68,7 +68,7 @@ AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryL
             l_l_localIndex: (ji (l_l_localIndex + 1.0))
         ]
         l_jfirst_N66933: 0.0
-        if (not (l_l_localIndex < l_l_total)) [
+        if (not ((either (l_l_localIndex < l_l_total) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset (AllBinaryLayerCircularPool__uget_OBJECT_ARRAY l_this) l_l_localIndex (jm_getInstance_0 l_l_allbinaryLayerFactoryInterface))

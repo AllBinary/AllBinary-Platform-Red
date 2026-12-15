@@ -185,7 +185,7 @@ VelocityProperties__m_limitMaxXYVelocity_1__pI: func [l_this l_p_maxVelocity /lo
 VelocityProperties__m_limitMaxPositiveYVelocity_1__pI: func [l_this l_p_maxVelocity /local l_l_maxVelocity] [
     l_l_maxVelocity: 0.0
     l_l_maxVelocity: l_p_maxVelocity
-    if ((jm_getUnscaled_0 (VelocityProperties__uget_velocityYBasicDecimal l_this)) > l_l_maxVelocity) [
+    if ((either ((jm_getUnscaled_0 (VelocityProperties__uget_velocityYBasicDecimal l_this)) > l_l_maxVelocity) [1.0] [0.0]) <> 0.0) [
         (jm_setint_1__hI (VelocityProperties__uget_velocityYBasicDecimal l_this) l_l_maxVelocity)
         if (not (jexc == 0.0)) [
             return 0.0
@@ -197,7 +197,7 @@ VelocityProperties__m_limitMaxPositiveYVelocity_1__pI: func [l_this l_p_maxVeloc
 VelocityProperties__m_limitMaxNegativeYVelocity_1__pI: func [l_this l_p_maxVelocity /local l_l_maxVelocity] [
     l_l_maxVelocity: 0.0
     l_l_maxVelocity: l_p_maxVelocity
-    if ((jm_getUnscaled_0 (VelocityProperties__uget_velocityYBasicDecimal l_this)) < (ji (0.0 - l_l_maxVelocity))) [
+    if ((either ((jm_getUnscaled_0 (VelocityProperties__uget_velocityYBasicDecimal l_this)) < (ji (0.0 - l_l_maxVelocity))) [1.0] [0.0]) <> 0.0) [
         (jm_setint_1__hI (VelocityProperties__uget_velocityYBasicDecimal l_this) (ji (0.0 - l_l_maxVelocity)))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -223,13 +223,13 @@ VelocityProperties__m_limitMaxYVelocity_1__pI: func [l_this l_p_maxVelocity /loc
 VelocityProperties__m_limitMaxXVelocity_1__pI: func [l_this l_p_maxVelocity /local l_l_maxVelocity] [
     l_l_maxVelocity: 0.0
     l_l_maxVelocity: l_p_maxVelocity
-    if ((jm_getUnscaled_0 (VelocityProperties__uget_velocityXBasicDecimal l_this)) > l_l_maxVelocity) [
+    if ((either ((jm_getUnscaled_0 (VelocityProperties__uget_velocityXBasicDecimal l_this)) > l_l_maxVelocity) [1.0] [0.0]) <> 0.0) [
         (jm_setint_1__hI (VelocityProperties__uget_velocityXBasicDecimal l_this) l_l_maxVelocity)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ]
-    if ((jm_getUnscaled_0 (VelocityProperties__uget_velocityXBasicDecimal l_this)) < (ji (0.0 - l_l_maxVelocity))) [
+    if ((either ((jm_getUnscaled_0 (VelocityProperties__uget_velocityXBasicDecimal l_this)) < (ji (0.0 - l_l_maxVelocity))) [1.0] [0.0]) <> 0.0) [
         (jm_setint_1__hI (VelocityProperties__uget_velocityXBasicDecimal l_this) (ji (0.0 - l_l_maxVelocity)))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -241,16 +241,16 @@ VelocityProperties__m_limitMaxXVelocity_1__pI: func [l_this l_p_maxVelocity /loc
 VelocityProperties__m_isOverXYMaxVelocity_1__pI: func [l_this l_p_maxVelocity /local l_l_maxVelocity] [
     l_l_maxVelocity: 0.0
     l_l_maxVelocity: l_p_maxVelocity
-    if ((jm_getUnscaled_0 (VelocityProperties__uget_velocityXBasicDecimal l_this)) > l_l_maxVelocity) [
+    if ((either ((jm_getUnscaled_0 (VelocityProperties__uget_velocityXBasicDecimal l_this)) > l_l_maxVelocity) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
-    if ((jm_getUnscaled_0 (VelocityProperties__uget_velocityXBasicDecimal l_this)) < (ji (0.0 - l_l_maxVelocity))) [
+    if ((either ((jm_getUnscaled_0 (VelocityProperties__uget_velocityXBasicDecimal l_this)) < (ji (0.0 - l_l_maxVelocity))) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
-    if ((jm_getUnscaled_0 (VelocityProperties__uget_velocityYBasicDecimal l_this)) > l_l_maxVelocity) [
+    if ((either ((jm_getUnscaled_0 (VelocityProperties__uget_velocityYBasicDecimal l_this)) > l_l_maxVelocity) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
-    if ((jm_getUnscaled_0 (VelocityProperties__uget_velocityYBasicDecimal l_this)) < (ji (0.0 - l_l_maxVelocity))) [
+    if ((either ((jm_getUnscaled_0 (VelocityProperties__uget_velocityYBasicDecimal l_this)) < (ji (0.0 - l_l_maxVelocity))) [1.0] [0.0]) <> 0.0) [
         return 1.0
     ]
     return 0.0

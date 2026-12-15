@@ -163,7 +163,7 @@ ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int: fun
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N76648: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         l_l_angle: (ji (jr_imul (jidiv l_l_totalAngle l_l_size) l_l_index))
@@ -185,11 +185,11 @@ ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA: func [l_thi
     l_l_columns: 9.0
     l_l_rows: 0.0
     l_l_size: (jr_alen l_l_bufferedImageArray)
-    if (l_l_size < l_l_columns) [
+    if ((either (l_l_size < l_l_columns) [1.0] [0.0]) <> 0.0) [
         l_l_columns: l_l_size
     ]
     l_l_rows: (jidiv l_l_size l_l_columns)
-    if (not ((jirem l_l_size l_l_columns) == 0.0)) [
+    if ((either (not ((jirem l_l_size l_l_columns) == 0.0)) [1.0] [0.0]) <> 0.0) [
         l_l_rows: (ji (l_l_rows + 1.0))
     ]
     l_l_firstBufferedImage: (jr_aget l_l_bufferedImageArray 0.0)
@@ -226,10 +226,10 @@ ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA: func [l_thi
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N77638: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
-        if (all [(not ((jidiv l_l_index 9.0) == 0.0)) ((jirem l_l_index 9.0) == 0.0)]) [
+        if ((either (all [(not ((jidiv l_l_index 9.0) == 0.0)) ((jirem l_l_index 9.0) == 0.0)]) [1.0] [0.0]) <> 0.0) [
             l_l_rowIndex: (ji (l_l_rowIndex + 1.0))
             l_l_columnIndex: 0.0
         ]

@@ -63,13 +63,13 @@ AnalogLocationInputFactory__m_addPlayer_1__pI: func [l_this l_p_playerInputId /l
     l_l_playerInputId: 0.0 l_l_analogLocationInput: 0.0
     l_l_playerInputId: l_p_playerInputId
     l_l_analogLocationInput: (AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT)
-    if (l_l_playerInputId < (jm_size_0 (AnalogLocationInputFactory__uget_list l_this))) [
+    if ((either (l_l_playerInputId < (jm_size_0 (AnalogLocationInputFactory__uget_list l_this))) [1.0] [0.0]) <> 0.0) [
         l_l_analogLocationInput: (jm_get_1__hI (AnalogLocationInputFactory__uget_list l_this) l_l_playerInputId)
         if (not (jexc == 0.0)) [
             return 0.0
         ]
     ]
-    if (l_l_analogLocationInput == (AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT)) [
+    if ((either (l_l_analogLocationInput == (AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT)) [1.0] [0.0]) <> 0.0) [
         l_l_analogLocationInput: (AnalogLocationInput__new_1 l_l_playerInputId)
         if (not (jexc == 0.0)) [
             return 0.0

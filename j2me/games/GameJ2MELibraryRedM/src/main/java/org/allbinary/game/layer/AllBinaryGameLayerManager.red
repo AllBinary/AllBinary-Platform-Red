@@ -62,7 +62,7 @@ AllBinaryGameLayerManager__initFields: func [l_this] [
 ]
 AllBinaryGameLayerManager__s_getNullInstance_0: func [] [
     (AllBinaryGameLayerManager__clinit)
-    if ((AllBinaryGameLayerManager__sget_NULL_ALLBINARY_LAYER_MANAGER) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [
+    if ((either ((AllBinaryGameLayerManager__sget_NULL_ALLBINARY_LAYER_MANAGER) == (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))) [1.0] [0.0]) <> 0.0) [
         (AllBinaryGameLayerManager__sset_NULL_ALLBINARY_LAYER_MANAGER (AllBinaryGameLayerManager__new_3 (jgetf_BLACK (BasicColorFactory__s_getInstance_0)) (jgetf_WHITE (BasicColorFactory__s_getInstance_0)) (GameInfo__sget_NONE)))
         if (not (jexc == 0.0)) [
             return 0.0
@@ -179,7 +179,7 @@ AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList: func 
             l_l_index: (ji (l_l_index + 1.0))
         ]
         l_jfirst_N71323: 0.0
-        if (not (l_l_index < l_l_size)) [
+        if (not ((either (l_l_index < l_l_size) [1.0] [0.0]) <> 0.0)) [
             break
         ]
         (jr_aset l_l_layerProcessorInterfaceArray l_l_index (jr_aget (jgetf_objectArray l_l_list) l_l_index))
