@@ -40,7 +40,7 @@ FullScreenPaintableFactory__clinit: func [] [
     0.0
 ]
 FullScreenPaintableFactory__initFields: func [l_this] [
-    (FullScreenPaintableFactory__uset_paintable l_this (NullPaintable__s_getInstance_0))
+    (FullScreenPaintableFactory__uset_paintable l_this (FullScreenPaintable__s_getInstance_0))
     if (not (jexc == 0.0)) [
         return 0.0
     ]

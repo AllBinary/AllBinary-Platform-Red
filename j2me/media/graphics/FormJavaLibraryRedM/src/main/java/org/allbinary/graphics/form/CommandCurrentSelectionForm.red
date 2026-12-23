@@ -17,12 +17,25 @@
 ; jclass CommandCurrentSelectionForm extends ScrollCurrentSelectionForm implements UpdateMyFontInterface
 ; jfield CommandCurrentSelectionForm selectedAnimationArray unSelectedAnimationArray
 CommandCurrentSelectionForm__sinit: 0.0
+CommandCurrentSelectionForm__sv_BUTTON_GAP: 0.0
+CommandCurrentSelectionForm__sget_BUTTON_GAP: func [] [
+    (CommandCurrentSelectionForm__clinit)
+    return CommandCurrentSelectionForm__sv_BUTTON_GAP
+    0.0
+]
+CommandCurrentSelectionForm__sset_BUTTON_GAP: func [l_v] [
+    (CommandCurrentSelectionForm__clinit)
+    CommandCurrentSelectionForm__sv_BUTTON_GAP: l_v
+    return l_v
+    0.0
+]
 CommandCurrentSelectionForm__clinit: func [] [
     if (not (CommandCurrentSelectionForm__sinit == 0.0)) [
         return 0.0
     ]
     CommandCurrentSelectionForm__sinit: 1.0
     (ScrollCurrentSelectionForm__clinit)
+    CommandCurrentSelectionForm__sv_BUTTON_GAP: 3.0
     return 0.0
     0.0
 ]
@@ -35,6 +48,37 @@ CommandCurrentSelectionForm__initFields: func [l_this] [
     if (not (jexc == 0.0)) [
         return 0.0
     ]
+    return 0.0
+    0.0
+]
+CommandCurrentSelectionForm__m_centeredLeft_1__pI: func [l_this l_p_width /local l_l_width] [
+    l_l_width: 0.0
+    l_l_width: l_p_width
+    return (jidiv (ji ((jm_getMaxX_0 (CommandCurrentSelectionForm__uget_rectangle l_this)) - l_l_width)) 2.0)
+    return 0.0
+    0.0
+]
+CommandCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int: func [l_this l_p_index l_p_item l_p_dx l_p_dy /local l_l_index l_l_item l_l_dx l_l_dy l_l_buttonWidth] [
+    l_l_index: 0.0 l_l_item: 0.0 l_l_dx: 0.0 l_l_dy: 0.0 l_l_buttonWidth: 0.0
+    l_l_index: l_p_index
+    l_l_item: l_p_item
+    l_l_dx: l_p_dx
+    l_l_dy: l_p_dy
+    l_l_buttonWidth: (ji ((ji ((jm_getMinimumWidth_0 l_l_item) + (CommandCurrentSelectionForm__uget_border l_this))) - (CommandCurrentSelectionForm__sget_BUTTON_GAP)))
+    if (not (jexc == 0.0)) [
+        return 0.0
+    ]
+    return (ji ((ji ((ji ((jm_centeredLeft_1__hI l_this l_l_buttonWidth) - l_l_dx)) + (CommandCurrentSelectionForm__uget_halfBorder l_this))) + (CommandCurrentSelectionForm__sget_BUTTON_GAP)))
+    return 0.0
+    0.0
+]
+CommandCurrentSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int: func [l_this l_p_index l_p_item l_p_dx l_p_dy /local l_l_index l_l_item l_l_dx l_l_dy] [
+    l_l_index: 0.0 l_l_item: 0.0 l_l_dx: 0.0 l_l_dy: 0.0
+    l_l_index: l_p_index
+    l_l_item: l_p_item
+    l_l_dx: l_p_dx
+    l_l_dy: l_p_dy
+    return (jm_centeredLeft_1__hU l_this (ji ((jm_getMinimumWidth_0 l_l_item) + (CommandCurrentSelectionForm__uget_border l_this))))
     return 0.0
     0.0
 ]
@@ -87,16 +131,16 @@ CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics: func [l_this 
     return 0.0
     0.0
 ]
-CommandCurrentSelectionForm__m_initAnimations_0: func [l_this /local l_l_nullAnimation l_l_index l_jfirst_N75437 l_jfirst_N75551] [
-    l_l_nullAnimation: 0.0 l_l_index: 0.0 l_jfirst_N75437: 0.0 l_jfirst_N75551: 0.0
+CommandCurrentSelectionForm__m_initAnimations_0: func [l_this /local l_l_nullAnimation l_l_index l_jfirst_N78812 l_jfirst_N78926] [
+    l_l_nullAnimation: 0.0 l_l_index: 0.0 l_jfirst_N78812: 0.0 l_jfirst_N78926: 0.0
     l_l_nullAnimation: (jm_getInstance_1__hI (NullAnimationFactory__s_getFactoryInstance_0) 0.0)
     if (not (jexc == 0.0)) [
         return 0.0
     ]
     l_l_index: (jr_alen (CommandCurrentSelectionForm__uget_selectedAnimationArray l_this))
-    l_jfirst_N75437: 1.0
+    l_jfirst_N78812: 1.0
     forever [
-        l_jfirst_N75437: 0.0
+        l_jfirst_N78812: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -109,9 +153,9 @@ CommandCurrentSelectionForm__m_initAnimations_0: func [l_this /local l_l_nullAni
         return 0.0
     ]
     l_l_index: (jr_alen (CommandCurrentSelectionForm__uget_unSelectedAnimationArray l_this))
-    l_jfirst_N75551: 1.0
+    l_jfirst_N78926: 1.0
     forever [
-        l_jfirst_N75551: 0.0
+        l_jfirst_N78926: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -126,13 +170,13 @@ CommandCurrentSelectionForm__m_initAnimations_0: func [l_this /local l_l_nullAni
     return 0.0
     0.0
 ]
-CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA: func [l_this l_p_items /local l_l_items l_l_index l_jfirst_N75690] [
-    l_l_items: 0.0 l_l_index: 0.0 l_jfirst_N75690: 0.0
+CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA: func [l_this l_p_items /local l_l_items l_l_index l_jfirst_N79065] [
+    l_l_items: 0.0 l_l_index: 0.0 l_jfirst_N79065: 0.0
     l_l_items: l_p_items
     l_l_index: (jr_alen l_l_items)
-    l_jfirst_N75690: 1.0
+    l_jfirst_N79065: 1.0
     forever [
-        l_jfirst_N75690: 0.0
+        l_jfirst_N79065: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -165,7 +209,7 @@ CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem: func [l_this l_p
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_adjustedBorder: 3.0
+    l_l_adjustedBorder: (CommandCurrentSelectionForm__sget_BUTTON_GAP)
     l_l_offset: (ji (0.0 - (ji ((CommandCurrentSelectionForm__uget_halfBorder l_this) + l_l_adjustedBorder))))
     l_l_rectWidth: (ji ((ji (l_l_width + (CommandCurrentSelectionForm__uget_border l_this))) - l_l_adjustedBorder))
     l_l_rectHeight: (ji ((ji (l_l_height + (CommandCurrentSelectionForm__uget_border l_this))) - l_l_adjustedBorder))
@@ -195,14 +239,14 @@ CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem: func [l_this l_p
     return 0.0
     0.0
 ]
-CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA: func [l_this l_p_graphics l_p_items /local l_l_graphics l_l_items l_l_index l_jfirst_N76875] [
-    l_l_graphics: 0.0 l_l_items: 0.0 l_l_index: 0.0 l_jfirst_N76875: 0.0
+CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA: func [l_this l_p_graphics l_p_items /local l_l_graphics l_l_items l_l_index l_jfirst_N80262] [
+    l_l_graphics: 0.0 l_l_items: 0.0 l_l_index: 0.0 l_jfirst_N80262: 0.0
     l_l_graphics: l_p_graphics
     l_l_items: l_p_items
     l_l_index: (jr_alen l_l_items)
-    l_jfirst_N76875: 1.0
+    l_jfirst_N80262: 1.0
     forever [
-        l_jfirst_N76875: 0.0
+        l_jfirst_N80262: 0.0
         if (not ((either ((l_l_index: (ji (l_l_index - 1.0))) >= 0.0) [1.0] [0.0]) <> 0.0)) [
             break
         ]
@@ -239,7 +283,7 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem: func [l_this 
     if (not (jexc == 0.0)) [
         return 0.0
     ]
-    l_l_adjustedBorder: 3.0
+    l_l_adjustedBorder: (CommandCurrentSelectionForm__sget_BUTTON_GAP)
     l_l_offset: (ji (0.0 - (ji ((CommandCurrentSelectionForm__uget_halfBorder l_this) + l_l_adjustedBorder))))
     l_l_rectWidth: (ji ((ji (l_l_width + (CommandCurrentSelectionForm__uget_border l_this))) - l_l_adjustedBorder))
     l_l_rectHeight: (ji ((ji (l_l_height + (CommandCurrentSelectionForm__uget_border l_this))) - l_l_adjustedBorder))
